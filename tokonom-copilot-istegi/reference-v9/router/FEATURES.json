@@ -1,0 +1,332 @@
+{
+  "schema": "tv9.features.v1",
+  "task": "TV9-R-1225",
+  "label": "TV9-1225",
+  "generatedAt": "2026-12-25T21:20:00Z",
+  "statusLegend": {
+    "PASS": "verified by local deterministic tests, independent oracle/golden fixtures, CLI, and isolated joint NEX launcher/bridge where marked",
+    "FAIL": "failed verification",
+    "BLOCKED": "external dependency unavailable",
+    "NOT_RUN": "requires live service/account/provider/paid test/physical two-PC/independent QA"
+  },
+  "policy": {
+    "defaultMode": "off",
+    "invalidMode": "off",
+    "active": "isolated temporary test copy only (MODEL_ROUTER_V9_ISOLATED_TEST=1 or isolatedTest option; NEX requires NEX_AP_V6_MODE=isolated)",
+    "modes": ["off", "shadow", "active"],
+    "actions": ["baseline", "local", "review", "hold", "replan", "stop-optional", "rollback-v8"],
+    "notification": {"v": 9, "run": "TV9-1225", "mode": "shadow", "action": "baseline", "reason": "missing_evidence", "cap": null},
+    "handshake": {"schema": "tv9.router_nex_handshake.v1", "contractVersion": "9.0", "run": "TV9-1225"},
+    "advisoryOnly": true,
+    "liveConfigTouched": false,
+    "paidTests": false,
+    "batchApi": false,
+    "nexWrites": false
+  },
+  "features": [
+    {
+      "id": "W01",
+      "name": "trusted-local-template-codegen",
+      "status": "PASS",
+      "v8Equivalent": "V8 had no API template/code generator; V8 localRoutine.ts compiled allowlisted read-only routines for execution, not typed API client/docs generation. Starter V9 core/policy.mjs generate ported as policy.ts::generate.",
+      "newCaller": [
+        "model-router/src/core/v9/generator.ts::V9TemplateStore.generateTemplate/registerTemplate/surfaceForModel",
+        "model-router/src/core/v9/policy.ts::generate",
+        "model-router/src/cli/index.ts::cmdV9 template generate|surface",
+        "nexowire/plugins/tokonom/v9-policy.js::generate/applyPolicyRequest",
+        "exchange-v9/router/compat/nex_v9_bridge.mjs::W01"
+      ],
+      "trigger": "Bridge W01/W06/W22-style template calls and CLI `mr v9 template --file <json>`; opt-in Tokonom v9PolicyRequest fn=generate; template id/version/license/allowlist/AST/digest enforced. Default off for transport; template store is local explicit call.",
+      "evidence": [
+        "model-router/tests/v23-tv9.test.ts::W01/W06/W09 generator test (order independence, unsafe definitions rejected, surface-only, AST, digest)",
+        "exchange-v9/router/evidence/policy_parity.json (starter vs Router TS vs Tokonom JS, 310 cases all equal)",
+        "exchange-v9/router/evidence/w_shared_results.json#W01 (NEX shadow policy generate vs Router fingerprint equal; 5/5 checks)",
+        "exchange-v9/router/evidence/cli/template_result.json"
+      ],
+      "remainingBlocker": "None for local/isolated scope. Real provider/invoice/cash/Go quota/subscription UNKNOWN; paid pilot/physical two-PC/live service/independent QA NOT_RUN.",
+      "paths": {
+        "automatic": "NEX V9 adapter -> bridge W01 -> Router V9TemplateStore.generateTemplate when W01 is exercised in the isolated joint flow; generated client is a thin typed request adapter with authorization:'host-existing' (no ACL/business logic).",
+        "manual": "CLI `mr v9 template --file <json>` (list|generate|surface|drift); Tokonom v9PolicyRequest {fn:'generate', spec}; V9TemplateStore API.",
+        "fixtureOnly": "model-router/tests/v23-tv9.test.ts W01/W06/W09; model-router/tests/fixtures/v9-independent-oracle.json; bridge W01 fixtures; benchmark T15/T22."
+      }
+    },
+    {
+      "id": "W02",
+      "name": "generated-parametric-tests-independent-oracle-faulty-version",
+      "status": "PASS",
+      "v8Equivalent": "V8 had independent local verification checks (astEdit typecheck/tests, routine replay) but no generated API boundary/error/authority/old-version test suite or independent golden oracle.",
+      "newCaller": [
+        "model-router/src/core/v9/testsGen.ts::validateV9GoldenOracle/generateV9Tests/runGeneratedV9Tests/runFaultyVersionProbe",
+        "exchange-v9/router/compat/nex_v9_bridge.mjs::W02",
+        "model-router/tests/fixtures/v9-independent-oracle.json"
+      ],
+      "trigger": "W02 joint flow builds Tests from trusted template + independent fixture (42 tests: 36 generated allowed/denied/authority/invalid/error/old-version + 6 boundary validation) and executes parsed requests against the real isolated NEX sidecar HTTP handlers over loopback; faulty version probe must be caught.",
+      "evidence": [
+        "model-router/tests/v23-tv9.test.ts::W02 generated boundary/error/authority/old-version tests with independent oracle catch faulty version",
+        "exchange-v9/router/evidence/w_shared_results.json#W02 (real NEX HTTP allowed/denied/authority/invalid/old-version; synthetic error injection; 4/4 checks)",
+        "model-router/tests/fixtures/v9-independent-oracle.json"
+      ],
+      "remainingBlocker": "None local/isolated. Upstream 503 error case is a local synthetic injection because the fake local provider is healthy; real provider failures NOT_RUN.",
+      "paths": {
+        "automatic": "Bridge W02 invokes Router generateV9Tests + runGeneratedV9Tests against real isolated NEX handlers over loopback; runFaultyVersionProbe wraps handler with version defect and verifies catch.",
+        "manual": "Router API generateV9Tests/runGeneratedV9Tests/runFaultyVersionProbe with a trusted oracle fixture. No CLI subcommand added for W02.",
+        "fixtureOnly": "Independent oracle fixture + model-router/tests/v23-tv9.test.ts W02 mock handler; bridge W02 loopback fixture."
+      }
+    },
+    {
+      "id": "W03",
+      "name": "reproducible-local-evidence-report",
+      "status": "PASS",
+      "v8Equivalent": "V8 measure.ts evaluatePriceEvidence/RetryChargeLedger handled price/retry evidence; V8 taskMemory held per-task test evidence, but no mandatory-list-fixed reproducible multi-test report or trust-digest report verdict.",
+      "newCaller": [
+        "model-router/src/core/v9/results.ts::freezeV9RequiredTests/buildV9EvidenceReport/localStatistics/verifyReportReproducible",
+        "model-router/src/core/v9/policy.ts::results",
+        "exchange-v9/router/compat/nex_v9_bridge.mjs::W03",
+        "nexowire/plugins/tokonom/v9-policy.js::results"
+      ],
+      "trigger": "Build report with required list frozen before execution, local source/commit/runId and trusted local evidence digests; missing/duplicate/stale/foreign/fabricated/unknown-status records fail closed. Bridge W03 also calls NEX /v1/v9/report active isolated and compares reproducibility/negatives.",
+      "evidence": [
+        "model-router/tests/v23-tv9.test.ts::W03 reproducible local report rejects missing/duplicate/stale/fabricated evidence",
+        "exchange-v9/router/evidence/w_shared_results.json#W03 (Router + NEX report active, 5/5 checks)",
+        "exchange-v9/router/evidence/policy_parity.json results parity",
+        "benchmark T16/T23 fail-closed evidence"
+      ],
+      "remainingBlocker": "Local single-machine evidence only; two physical PCs and independent QA NOT_RUN.",
+      "paths": {
+        "automatic": "Bridge W03 calls Router buildV9EvidenceReport + NEX /v1/v9/report active isolated; policy.results central port.",
+        "manual": "Router API buildV9EvidenceReport; Tokonom v9PolicyRequest fn=results; NEX /v1/v9/report (NEX-owned handler).",
+        "fixtureOnly": "model-router/tests/v23-tv9.test.ts W03; bridge W03 fixture records with bound commit/runId."
+      }
+    },
+    {
+      "id": "W04",
+      "name": "task-boundary-acceptance-optional-stop",
+      "status": "PASS",
+      "v8Equivalent": "V8 sessionDecision.ts verifiedCompletion/planSessionTransfer and gateway boundary checks decided session handoff; V8 did not implement the V9 stop-optional acceptance gate requiring separate acceptance + delivery + zero open mandatory items after the V8 quality threshold.",
+      "newCaller": [
+        "model-router/src/core/v9/nextStepBudget.ts::passesV8QualityThreshold/decideV9TaskBoundary",
+        "model-router/src/core/v9/policy.ts::nextStep",
+        "model-router/src/core/v9/contract.ts::evaluateV9Decision",
+        "model-router/src/cli/index.ts::cmdV9 boundary",
+        "exchange-v9/router/compat/nex_v9_bridge.mjs::W04"
+      ],
+      "trigger": "Task-boundary evaluation: V8 quality threshold first; regression => rollback-v8; stop-optional allowed only when accepted && independent && current && openItems===0 && delivered && regression===false and separate acceptance/delivery proof exists; two green tests alone rejected; failures exhausted hold; repeated no-progress replan; baseline paid work with missing price holds.",
+      "evidence": [
+        "model-router/tests/v23-tv9.test.ts::W04 task boundary test + policy nextStep parity matrix (256 cases)",
+        "exchange-v9/router/evidence/w_shared_results.json#W04 (Router + NEX active completion, 5/5 checks)",
+        "exchange-v9/router/evidence/cli/boundary_result.json"
+      ],
+      "remainingBlocker": "None local/isolated. Optional-turn stop is advisory/gate only; no live session/account/automatic activation.",
+      "paths": {
+        "automatic": "Router evaluateV9Decision active isolated may return stop-optional; bridge W04 calls NEX /v1/v9/completion active isolated.",
+        "manual": "CLI `mr v9 boundary --file <json>`; NEX /v1/v9/completion/action; Router API decideV9TaskBoundary.",
+        "fixtureOnly": "model-router/tests/v23-tv9.test.ts W04; bridge W04 fixture states (full, missing delivery/open item, tests-only, quality fail)."
+      }
+    },
+    {
+      "id": "W05",
+      "name": "output-budget-reserve-safe-split",
+      "status": "PASS",
+      "v8Equivalent": "V8 budget/cost controls existed in policy/session decisions and quota.ts, but V8 had no output-token budget allocation/hold/safe-split policy for patches/response/evidence files.",
+      "newCaller": [
+        "model-router/src/core/v9/nextStepBudget.ts::planV9OutputAllocation/allocateChunks",
+        "model-router/src/core/v9/policy.ts::budget",
+        "model-router/src/cli/index.ts::cmdV9 allocation",
+        "exchange-v9/router/compat/nex_v9_bridge.mjs::W05",
+        "nexowire/plugins/tokonom/v9-policy.js::budget"
+      ],
+      "trigger": "planV9OutputAllocation calls policy.budget on integer micro-units; reserve protected, cap computed, verified cheaper local template only when local; missing price hold; patch kept atomic (never partial), response/evidence split at safe chunks >= minOut when possible else hold, no silent truncation.",
+      "evidence": [
+        "model-router/tests/v23-tv9.test.ts::W05 output budget test",
+        "exchange-v9/router/evidence/w_shared_results.json#W05 (Router allocation + NEX /v1/v9/budget/plan active, cap 250 matches, hold/unknown/local, 5/5 checks)",
+        "exchange-v9/router/evidence/cli/allocation_result.json"
+      ],
+      "remainingBlocker": "None local/isolated. No live model output budget enforcement claimed; real prices UNKNOWN.",
+      "paths": {
+        "automatic": "Router evaluateV9Decision/planV9OutputAllocation when budgetInput provided; bridge W05 and NEX budget/plan active isolated.",
+        "manual": "CLI `mr v9 allocation --file <json>`; Tokonom applyPolicyRequest fn=budget; NEX /v1/v9/budget/plan.",
+        "fixtureOnly": "model-router/tests/v23-tv9.test.ts W05; bridge W05 budget fixtures."
+      }
+    },
+    {
+      "id": "W06",
+      "name": "versioned-template-store-cache-invalidation-manual-edit-preserve",
+      "status": "PASS",
+      "v8Equivalent": "V8 had no versioned local file template store; V8 solution memory (astEdit SolutionMemory) quarantined code solutions, not API template cache invalidation or manual-edit preservation.",
+      "newCaller": [
+        "model-router/src/core/v9/generator.ts::V9TemplateStore.writeOutput/registerTemplate/generateTemplate",
+        "model-router/src/cli/index.ts::cmdV9 template",
+        "exchange-v9/router/compat/nex_v9_bridge.mjs::W06"
+      ],
+      "trigger": "Template version change invalidates fingerprint cache; dry-run writes nothing; write goes to isolated caller root via atomic temp+rename; repeated same input produces zero diff; manual edits are never overwritten (digest compare to last generated); NEX active template generate cache hit on same version and manual edit preserved on fresh isolated instance sharing its temp runtime.",
+      "evidence": [
+        "model-router/tests/v23-tv9.test.ts::W01/W06/W09 generator test (dry-run, zero diff, manual preserve, version bump)",
+        "exchange-v9/router/evidence/w_shared_results.json#W06 (Router temp files + NEX active cache/manual preserve, 5/5 checks)",
+        "model-router/third_party/v9/CHANGES.md and licenses/CHANGES.md"
+      ],
+      "remainingBlocker": "None local/isolated; only isolated temporary runtime dirs are written. No project source files overwritten by generator.",
+      "paths": {
+        "automatic": "Bridge W06 active isolated NEX template generation + Router V9TemplateStore output in temp dir; template store default prototype only when explicitly called.",
+        "manual": "Router V9TemplateStore.writeOutput(templateId, root, {dryRun}) API; CLI `mr v9 template generate` reports digests/surface; no project writes.",
+        "fixtureOnly": "model-router/tests/v23-tv9.test.ts W01/W06; bridge W06 temp roots and two isolated NEX instances sharing own temp runtime dir."
+      }
+    },
+    {
+      "id": "W07",
+      "name": "isolated-mechanical-fix-adapter",
+      "status": "PASS",
+      "v8Equivalent": "V8 astEdit.ts planAstEdit/applyAstEditIsolated/SolutionMemory performed TypeScript-AST symbol/version-preconditioned minimal edits on isolated copies with typecheck/test quarantine. V9 adds allowlisted TS/lint mechanical diagnostics, idempotent key replay, protected security/auth/data-model/business paths/symbols, failed-target stop, external-edit-preserving own-patch rollback.",
+      "newCaller": [
+        "model-router/src/core/v9/mechanicalFix.ts::V9MechanicalFixer.apply/isV9ProtectedFixPath/isV9ProtectedFixSymbol/typecheckV9IsolatedFile",
+        "model-router/src/cli/index.ts::cmdV9 fix",
+        "exchange-v9/router/compat/nex_v9_bridge.mjs::W07"
+      ],
+      "trigger": "Only isolatedRoot allowed (constructor rejects isolatedRoot===realRoot); allowlisted codes TS6133/prefer-const/no-trailing-spaces; AST preconditions, internal strict TypeScript typecheck on isolated file, mandatory host regression hook; idempotency key replay returns prior response; protected path/symbol rejected; failure reverts only own patch and stops same target; external concurrent edit preserved.",
+      "evidence": [
+        "model-router/tests/v23-tv9.test.ts::W07 mechanical fix test (isolated, idempotent, protected path/symbol, side-effect init, typecheck revert, test failure revert, external edit preserve)",
+        "exchange-v9/router/evidence/w_shared_results.json#W07 (Router fixer + NEX active /v1/v9/fixes/apply applied/replay/failTest revert + runtime status, 5/5 checks)",
+        "exchange-v9/router/evidence/cli/fix_result.json"
+      ],
+      "remainingBlocker": "None local/isolated. Never edits real project files; no shell/arbitrary execution; live auto-patch disabled.",
+      "paths": {
+        "automatic": "Bridge W07 active isolated NEX fixes/apply and Router V9MechanicalFixer only when explicitly called with isolatedRoot + regression hook; not wired into gateway automatic editing.",
+        "manual": "CLI `mr v9 fix --file <json>` requires isolatedRoot and host regressionPassed outcome; V9MechanicalFixer API; NEX /v1/v9/fixes/apply active isolated.",
+        "fixtureOnly": "model-router/tests/v23-tv9.test.ts W07 temp isolated/real roots; bridge W07 isolated temp runtime fixtures."
+      }
+    },
+    {
+      "id": "W08",
+      "name": "shared-read-only-analysis-single-owner",
+      "status": "PASS",
+      "v8Equivalent": "V8 executeToolBundle provided bounded dependency grouping/ownership; V8 had no scoped analysis fingerprint, waiter coalescing read-only analysis coordinator, or remote-write uncertainty gate across agents.",
+      "newCaller": [
+        "model-router/src/core/v9/analysis.ts::computeV9AnalysisFingerprint/V9AnalysisCoordinator/V9RemoteWriteGate/verifyV9LocalEvidence",
+        "model-router/src/cli/index.ts::cmdV9 analysis fingerprint",
+        "exchange-v9/router/compat/nex_v9_bridge.mjs::W08"
+      ],
+      "trigger": "Fingerprint from project/permissionScope/worktreeDigest/dirtyContentDigest/toolVersion/templateVersion + canonical normalized request; local single-owner computes once while waiters share result; different permission/revision separated; cache hit on repeat; remote write gate refuses second write after unknown ACK/lost network until explicit reconcile; local-only evidence rejects notifications/unverified claims.",
+      "evidence": [
+        "model-router/tests/v23-tv9.test.ts::W08 fingerprint/coalescing/evidence/remote-write gate test",
+        "exchange-v9/router/evidence/w_shared_results.json#W08 (Router coordinator + NEX active claim/publish/consume/ACL/offline/status, 6/6 checks)",
+        "exchange-v9/router/evidence/cli/analysis_result.json"
+      ],
+      "remainingBlocker": "Physical two-PC shared analysis NOT_RUN; loopback/two-agent simulation is not physical two-PC evidence.",
+      "paths": {
+        "automatic": "Bridge W08 active isolated NEX /v1/v9/analysis claim/publish/consume/offline and Router V9AnalysisCoordinator concurrency.",
+        "manual": "CLI `mr v9 analysis --file <json>` action=fingerprint; Router coordinator API; NEX /v1/v9/analysis.",
+        "fixtureOnly": "model-router/tests/v23-tv9.test.ts W08 synthetic concurrent requests; bridge W08 fixture agents/ACL scopes."
+      }
+    },
+    {
+      "id": "W09",
+      "name": "api-doc-vs-implementation-drift-secret-redaction",
+      "status": "PASS",
+      "v8Equivalent": "V8 had no API documentation drift detector; V8 task memory stored digests only. V9 adds docs/contract vs sanitized observations drift comparison with secret field redaction.",
+      "newCaller": [
+        "model-router/src/core/v9/generator.ts::V9TemplateStore.detectDocsDrift",
+        "model-router/src/cli/index.ts::cmdV9 template drift",
+        "exchange-v9/router/compat/nex_v9_bridge.mjs::W09"
+      ],
+      "trigger": "Compares trusted docs/contract endpoints/expected response keys against sanitized observations (ids/method/path/status/body key names only). Reports missing/undeclared endpoints, status drift and missing required keys; never returns raw values, query strings, headers or secret-like field names; counts redacted fields.",
+      "evidence": [
+        "model-router/tests/v23-tv9.test.ts::W01/W06/W09 generator test (clean/drift/missing endpoint/status/secret redaction)",
+        "exchange-v9/router/evidence/w_shared_results.json#W09 (real isolated NEX 6 endpoint keys clean; Router + NEX dirty drift detected; secrets not in serialized outputs; 5/5 checks)",
+        "model-router/tests/fixtures/v9-independent-oracle.json route contract"
+      ],
+      "remainingBlocker": "None local/isolated. Detects drift for trusted read-only sidecar API contract; real external OpenAPI services NOT_RUN.",
+      "paths": {
+        "automatic": "Bridge W09 active isolated calls real NEX GET endpoints for sanitized observations + /v1/v9/templates/drift; Router detectDocsDrift mirrors.",
+        "manual": "CLI `mr v9 template --file <json>` action=drift with observations; V9TemplateStore.detectDocsDrift API; NEX /v1/v9/templates/drift.",
+        "fixtureOnly": "model-router/tests/v23-tv9.test.ts W01/W06/W09 synthetic dirty observations with secret sentinel; bridge W09 loopback real observations."
+      }
+    },
+    {
+      "id": "W10",
+      "name": "pre-work-micro-unit-cost-model",
+      "status": "PASS",
+      "v8Equivalent": "V8 measure.ts evaluatePriceEvidence/RetryChargeLedger and policy comparePairs handled known/unknown price evidence, retry charges and micro-unit comparison. V9 extends into a pre-work integer micro-unit estimator covering input, cache read/write, expected output + reasoning dedupe, template fixed local, local verification and failed recovery probability, with BigInt exact ceil and separate modeled/real columns.",
+      "newCaller": [
+        "model-router/src/core/v9/nextStepBudget.ts::estimateV9TaskCost/buildV9BudgetFromEstimates",
+        "model-router/src/cli/index.ts::cmdV9 cost/cost-total",
+        "exchange-v9/router/compat/nex_v9_bridge.mjs::W10"
+      ],
+      "trigger": "estimateV9TaskCost requires verified prices and integer tokens; sums rational micro-USD*1e6 numerator exactly, rounds once up (ceil) carrying remainder; reasoning tokens priced separately only when not already included in output tokens; recovery = ceil(prob * base/den); any missing/invalid price/field => known:false, totalMicro:null, unknownFields. Both budget alternatives include fallback cost via recoveryBaseMicro.",
+      "evidence": [
+        "model-router/tests/v23-tv9.test.ts::W10/W11 cost estimation test (exact micro values, reasoning dedupe, unknown null, budget integration)",
+        "exchange-v9/router/evidence/w_shared_results.json#W10 (Router + NEX shadow cost/estimate components 1.2/50.12/0.615/0/recovery, total 51.935, real columns UNKNOWN, missing fields null, 5/5 checks)",
+        "exchange-v9/router/evidence/cli/cost_result.json",
+        "BENCHMARK.json modeled-only columns separated from UNKNOWN real columns"
+      ],
+      "remainingBlocker": "Real provider billing/invoice/cash/Go quota/subscription UNKNOWN; modeled micro-unit projection is not real savings.",
+      "paths": {
+        "automatic": "Bridge W10 calls Router estimateV9TaskCost and NEX /v1/v9/cost/estimate; budget planning uses same unit via buildV9BudgetFromEstimates.",
+        "manual": "CLI `mr v9 cost --file <json>` / `mr v9 cost-total --file <json>`; NEX /v1/v9/cost/estimate; Router API.",
+        "fixtureOnly": "model-router/tests/v23-tv9.test.ts W10 fixtures; bridge W10 sample prices; benchmark modeled micro projections."
+      }
+    },
+    {
+      "id": "W11",
+      "name": "bounded-retry-reconcile-failed-job-cost",
+      "status": "PASS",
+      "v8Equivalent": "V8 RetryChargeLedger tracked attempts/charges and ignored duplicate settlement; V8 measure comparePairs rejected unsettled/price-unknown rows. V9 adds V9RetryGuard (no repeat same failure fingerprint+revision without progress, new revision fresh evaluation, bounded progress retries, uncertain ACK hold/reconcile, no duplicate send) and totalJobCostMicro including failed/blocked jobs or UNKNOWN if any cost missing.",
+      "newCaller": [
+        "model-router/src/core/v9/nextStepBudget.ts::V9RetryGuard/totalJobCostMicro",
+        "model-router/src/cli/index.ts::cmdV9 cost-total",
+        "exchange-v9/router/compat/nex_v9_bridge.mjs::W11"
+      ],
+      "trigger": "Retry decisions keyed by jobId; first attempt allowed; same fingerprint/revision with progress!==true stops paid retry; progress enables bounded retries; revision change resets; ackUncertain/alreadySent never re-send; reconcile sent blocks permanently, not_sent clears uncertainty; cost total includes failed jobs and returns null/known:false when any cost unknown.",
+      "evidence": [
+        "model-router/tests/v23-tv9.test.ts::W10/W11 retry guard/lost ACK/failed-job cost test",
+        "exchange-v9/router/evidence/w_shared_results.json#W11 (Router guard + NEX active /v1/v9/retry bounded/uncertain/reconcile/status, 6/6 checks)",
+        "BENCHMARK.json failureInclusion and T11/T24 cost rows"
+      ],
+      "remainingBlocker": "None local/isolated. Real provider retry billing UNKNOWN; no paid retry attempted.",
+      "paths": {
+        "automatic": "Bridge W11 active isolated NEX /v1/v9/retry record/evaluate/markUncertain/reconcile; Router V9RetryGuard used in bridge/benchmark flows.",
+        "manual": "Router V9RetryGuard API; CLI `mr v9 cost-total --file <json>`; NEX /v1/v9/retry.",
+        "fixtureOnly": "model-router/tests/v23-tv9.test.ts W10/W11; bridge W11 synthetic job keys and reconcile outcomes."
+      }
+    },
+    {
+      "id": "W12",
+      "name": "per-feature-governance-rollback-to-v8",
+      "status": "PASS",
+      "v8Equivalent": "V8 transport.ts createV8PreCallGuard/installV8Guard/evaluateV8Rollback + policy comparePairs and gateway optional v8 field. V9 layers optional v9 field on top of the V8 guard, evaluateV9Decision/evaluateV9Rollback, per-feature comparePairs benefit, V9FeatureGate (immediate disable on safety/quality loss, economic quarantine, no auto activation), and rollback-v8 off fallback.",
+      "newCaller": [
+        "model-router/src/core/v9/contract.ts::evaluateV9Decision/evaluateV9Rollback/makeV9Notification/parseV9Notification/resolveV9Mode/negotiateHandshake",
+        "model-router/src/core/v9/transport.ts::createV9PreCallGuard/installV9Guard/safeV9FromGuard",
+        "model-router/src/core/v9/analysis.ts::evaluateV9PerFeatureBenefits/V9FeatureGate",
+        "model-router/src/core/v19/gateway.ts optional v9 field",
+        "model-router/src/cli/index.ts::cmdV9 contract",
+        "nexowire/plugins/tokonom/v9-policy.js::evaluateLocal/resolveMode/parseNotification",
+        "nexowire/plugins/tokonom/index.ts optional tokonomV9 hooks",
+        "exchange-v9/router/compat/nex_v9_bridge.mjs::W12"
+      ],
+      "trigger": "V9 mode off => base V8/V7 guard result byte-equal, no v9 field; shadow => base guard called once, advisory notification/decision added only, allow/v7/v8 fields preserved, zero extra provider/reservation; active isolated => authority/uncertainty hold, verified regression returns to V8 base result without v9; gateway propagates optional v9; NEX shadow/off adds nothing, active verified regression degrades to v8c; feature gate disables/quarantines only faulty feature, no auto activation from insufficient samples.",
+      "evidence": [
+        "model-router/tests/v23-tv9.test.ts::W12 per-feature benefit/gate test, V9 transport guard test, real gateway transport V9 off/shadow/active test",
+        "nexowire/tests/tv9_tokonom.test.cjs::real Tokonom plugin entry V9 default/off/shadow/active + source wiring preserves V7/V8",
+        "exchange-v9/router/evidence/w_shared_results.json#W12 (Router V7->V8->V9 chain + feature gate + NEX shadow/off/active regression degrade, 6/6 checks)",
+        "exchange-v9/router/evidence/w_shared_results.json#W01/W02/W03/W04/W05 etc (NEX active handlers mode active handshake 9.0)",
+        "BENCHMARK.json featureOff 12/12"
+      ],
+      "remainingBlocker": "None local/isolated. Live activation/deploy/restart NOT_RUN; all live config unchanged; default off; real economic benefit UNKNOWN.",
+      "paths": {
+        "automatic": "Gateway preCallGuard (Router) and plugin hooks (Tokonom) automatically evaluate only when opt-in mode is shadow or active-isolated; default off preserves V8/V7 byte-for-byte; bridge W12 automatic rollback path.",
+        "manual": "CLI `mr v9 contract --file <json>` parse/make/evaluate/rollback/mode; V9FeatureGate API; NEX /v1/v9/router/decide and /v1/v9/rollback-guard; Tokonom opts.tokonomV9/opts.tokonomV9Mode/opts.tokonomV9IsolatedTest.",
+        "fixtureOnly": "model-router/tests/v23-tv9.test.ts W12/transport/gateway tests; Tokonom probe; bridge W12 isolated loopback NEX instances; benchmark feature-off checks."
+      }
+    }
+  ],
+  "summary": {"total": 12, "pass": 12, "fail": 0, "blocked": 0, "notRun": 0},
+  "openConditions": {
+    "realProviderInvoice": "UNKNOWN",
+    "realProviderCostAndSavings": "UNKNOWN",
+    "realGoQuota": "UNKNOWN",
+    "paid120TaskPilot": "NOT_RUN",
+    "physicalTwoPc": "NOT_RUN",
+    "liveServiceAccountBrowserRestart": "NOT_RUN",
+    "independentQa": "NOT_RUN",
+    "batchApi": "NOT_RUN_NOT_ADDED"
+  }
+}

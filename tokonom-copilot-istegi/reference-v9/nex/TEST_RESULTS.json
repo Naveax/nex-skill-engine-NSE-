@@ -1,0 +1,67 @@
+{
+  "schema": "nex.v9.testResults.v1",
+  "generated_at": "2026-12-25T21:17:30.000Z",
+  "task_id": "TV9-N-1225",
+  "comparison_label": "TV9-1225",
+  "delivery_commit": "a34f65c",
+  "delivery_commit_full": "a34f65c05388b4cf7ee661302b285a3412ac189d",
+  "preserved_v8_commit": "382eb6b",
+  "preserved_v7_commit": "eca09a3",
+  "preserved_v6c_commit": "251fc5b",
+  "preserved_v6_commit": "92a034b",
+  "preserved_v5_commit": "42e8d8b",
+  "branch": "v1.0.0-hardening",
+  "environment": {
+    "platform": "win32", "node": "v24.15.0",
+    "batch_api_added_or_called": false, "live_config_or_restart_or_deploy_or_push_or_merge": false,
+    "external_network_used": false, "paid_test_or_live_provider_or_batch_api": false,
+    "real_browser_account_tab_clipboard_used": false, "second_physical_pc_used": false,
+    "extra_subagent_launched": false, "package_v9_inputs_modified": false, "v8_or_v7_deliveries_modified_by_nex": false,
+    "router_or_tokonom_files_modified_by_nex": false, "real_two_pc_used": false
+  },
+  "summary": {
+    "npm_run_check": { "command": "npm run check", "cwd": "nex-work/autopilot/sidecar", "exit_code": 0, "source_checks": 66, "evidence": "evidence/npm-check.txt" },
+    "npm_test": { "command": "npm test", "cwd": "nex-work/autopilot/sidecar", "exit_code": 0, "tests_total": 398, "pass": 398, "fail": 0, "breakdown": { "v9": 98, "preserved_v8_v7_v6c_v5": 300 }, "v9_breakdown": { "v9-policy": 67, "v9-contract": 7, "v9-templates-report": 3, "v9-control": 5, "v9-patch-analysis": 4, "v9-w-scenarios": 12 }, "previous_v8_tests_preserved": 300, "evidence": "evidence/npm-test.txt" },
+    "v9_targeted_tests": { "command": "node --test --test-reporter=spec test/v9-policy.test.mjs test/v9-contract.test.mjs test/v9-templates-report.test.mjs test/v9-control.test.mjs test/v9-patch-analysis.test.mjs test/v9-w-scenarios.test.mjs", "cwd": "nex-work/autopilot/sidecar", "exit_code": 0, "tests_total": 98, "pass": 98, "fail": 0, "evidence": "evidence/v9-tests.txt" },
+    "policy_parity": { "command": "node run_v9_policy_parity.mjs", "cwd": "exchange-v9/nex", "exit_code": 0, "total": 56, "pass": 56, "mismatches": 0, "production_imports_package_policy": false, "evidence": ["evidence/policy_parity.json", "evidence/policy-parity-stdout.txt"] },
+    "v9_package_integrity": { "command": "SHA256SUMS check V9 package inputs", "entries": 6, "mismatch": 0, "evidence": "evidence/v9-package-sha256.txt" },
+    "v8_package_integrity": { "command": "SHA256SUMS check V8 package inputs", "entries": 6, "mismatch": 0, "evidence": "evidence/v8-package-sha256.txt" },
+    "v7_package_integrity": { "command": "SHA256SUMS check V7 package", "entries": 50, "mismatch": 0, "evidence": "evidence/v7-package-sha256.txt" },
+    "v8_preserved_adapter": { "command": "node run_v8_preserved_check.mjs", "cwd": "exchange-v9/nex", "exit_code": 0, "pass": 12, "total": 12, "scope": "Z01-Z12 joint adapter chain preserved read-only", "evidence": ["evidence/v8_preserved_z_adapter_check.json", "evidence/v8-preserved-stdout.txt"] },
+    "v9_adapter_negative_tests": { "command": "node --test --test-reporter=spec test_v9_adapter_negative.mjs", "cwd": "exchange-v9/nex", "exit_code": 0, "pass": 2, "total": 2, "evidence": "evidence/adapter-negative.txt" },
+    "w_nex_scenarios": { "command": "node run_w_nex_e2e.mjs", "cwd": "exchange-v9/nex", "exit_code": 0, "pass": 12, "total": 12, "scope": "NEX_BOUNDARY_ONLY_NOT_JOINT", "evidence": ["evidence/w_nex_results.json", "evidence/w-nex-e2e-stdout.txt"] },
+    "w_adapter_check_joint": { "command": "node run_v9_adapter_check.mjs", "cwd": "exchange-v9/nex", "exit_code": 0, "ok": true, "status": "PASS", "distinct_ids": 12, "joint_pass": 12, "fail": 0, "error": 0, "blocked": 0, "runId": "tv9-nex-adapter-1798233370261", "adapter_sha256": "fc9bbe181415fcc405bf1dd8a3421a7c5c219d2480333586d8358da6b9940efb", "router_bridge_sha256": "9fba9f15c6e87d13123544fce7aa4beb9020b64f0bcc84cc99c4b7866948656d", "router_driver_sha256": "f17667dbcea80b90a01d25a96ad6615359dfca0ab23a6c341fd40a9f6eb1a4ff", "detail": "Router V9 bridge and driver published; NEX V9 adapter -> Router V9 bridge joint W01-W12 12/12 PASS (real Router V9 core + real isolated NEX handlers). Router driver run_3 also PASS 12/12.", "router_driver_reference": { "owner": "Router (read-only reference)", "file": "../router/evidence/w_shared_run_3/w_shared_results.json", "status": "PASS", "jointStatus": "PASS", "summary": { "pass": 12, "distinctIds": 12 }, "driverValidation": true, "runId": "tv9-w-20261225211442-27116", "source": "TV9-1225", "note": "Router-owned driver/evidence referenced read-only; NEX did not launch a second Router joint driver run." }, "evidence": ["evidence/w_adapter_check.json", "evidence/adapter-check-stdout.txt"] },
+    "benchmark": { "file": "BENCHMARK.json", "variants": 16, "matched_tasks_per_variant": 20, "normal_variants_success": true, "failure_example_expected_errors": 20, "cold_v8_median_ms": 62.037, "cold_v8_p95_ms": 76.074, "cold_v9_median_ms": 59.879, "cold_v9_p95_ms": 65.235, "warm_v8_median_ms": 51.028, "warm_v8_p95_ms": 68.985, "warm_v9_median_ms": 56.246, "warm_v9_p95_ms": 65.104, "warm_v8_reverse_median_ms": 50.203, "warm_v9_reverse_median_ms": 50.273, "written_output_chars_per_success": 24, "written_output_chars_total_normal_variant": 480, "model_turns_per_normal_variant": 20, "tool_turns": 0, "provider_dispatches_per_normal_variant": 20, "retries_normal": 0, "cache_hit": 0, "cache_miss": 0, "input_output_tokens": "UNKNOWN", "total_cost_including_failed_attempts": "UNKNOWN", "accepted_per_task_cost": "UNKNOWN", "cash_usd": "UNKNOWN", "go_quota": "UNKNOWN", "subscription": "UNKNOWN", "verifiable_invoice": false, "real_savings": "UNKNOWN" },
+    "features": { "file": "FEATURES.json", "v9_features": 6, "policy_functions_adapted": 4, "w_cases": 12 },
+    "w03_evidence_report": { "file": "EVIDENCE_REPORT.md", "matrix_file": "evidence/w03_report.json", "single_machine_only": true, "two_physical_pcs": false }
+  },
+  "w_cases": [
+    { "id": "W01", "nex_side": "PASS", "joint": "PASS", "focus": "same API definition different input order identical output; unsafe path/traversal rejected; generated client/docs/fingerprint; no runtime compilation" },
+    { "id": "W02", "nex_side": "PASS", "joint": "PASS", "focus": "real isolated allowed/denied/invalid/missing/traversal/old-version parametric suite 21 cases independent oracle; deliberately broken handler caught; cancel/boundary" },
+    { "id": "W03", "nex_side": "PASS", "joint": "PASS", "focus": "reproducible report/matrix/API notes; missing NOT_RUN; duplicate/stale commit/wrong runId/unknown status rejected; no raw secrets; single-machine not two-PC" },
+    { "id": "W04", "nex_side": "PASS", "joint": "PASS", "focus": "optional turns stop only complete acceptance with zero dispatch; incomplete acceptance continues; missing test shown; main non-optional request continues" },
+    { "id": "W05", "nex_side": "PASS", "joint": "PASS", "focus": "low budget/reserve/missing price hold with no partial output; review cap 200 continues; verified cost shown; V8 reservation not double-decremented" },
+    { "id": "W06", "nex_side": "PASS", "joint": "PASS", "focus": "versioned template change invalidates only relevant cache; manual edited docs/client preserved; unedited client regenerated; deterministic hashes" },
+    { "id": "W07", "nex_side": "PASS", "joint": "PASS", "focus": "allowlisted no-var/prefer-const/no-trailing-spaces isolated fix idempotent; failed test reverts only own patch; external edits preserved; traversal/disallowed rejected; no raw code in response" },
+    { "id": "W08", "nex_side": "PASS", "joint": "PASS", "focus": "two concurrent consumers single producer compute once; ACL/scope/revoked/revision checks; TTL/owner loss/stale late result/out-of-order/restart/waiter cancel/offline; raw rejected; no network" },
+    { "id": "W09", "nex_side": "PASS", "joint": "PASS", "focus": "real handler probes match generated docs; injected status/shape/undeclared drift detected; token/query/secret values never in drift report" },
+    { "id": "W10", "nex_side": "PASS", "joint": "PASS", "focus": "pre-work cost production+verification+cache+recovery totals 29.5 opaque units; missing fields null; local/estimated/real columns separate; billing/cash/Go/subscription UNKNOWN" },
+    { "id": "W11", "nex_side": "PASS", "joint": "PASS", "focus": "same error bounded retry then hold; new revision new evaluation; uncertain ACK blocks duplicate send; reconciled sent never resends; not_sent allows one send" },
+    { "id": "W12", "nex_side": "PASS", "joint": "PASS", "focus": "9 features individually disabled preserve V8; degrade V9 -> V8 baseline no V9 header/field, no replays; V9 off preserves V8/V7/V6C; shadow local only" }
+  ],
+  "evidence_classes": {
+    "LOCAL_REAL_NEX_HANDLERS_FAKE_PROVIDER": "PASS (V9 tests 98, W01-W12 NEX-boundary 12/12, benchmark 16 variants)",
+    "AUTOMATIC_CHAT_PATH": "PASS in test/v9-contract.test.mjs and W04/W05/W11/W12 (off/shadow/active budget/completion/retry/router hold/degraded fallback)",
+    "MANUAL_CALLABLE_API": "PASS in V9 HTTP tests (templates/docs/report/budget/cost/completion/retry/fixes/analysis/rollback-guard)",
+    "FIXTURE_ONLY": "adapter negative tests 2/2 and W NEX harness real isolated handlers",
+    "POLICY_PARITY": "PASS 56/56 vs read-only core/policy.mjs; zero package import in production v9-*.mjs",
+    "JOINT_ROUTER_V9_BRIDGE": "PASS 12/12: run_v9_adapter_check.mjs exit 0 through NEX V9 adapter -> Router V9 bridge (real Router V9 core + real isolated NEX handlers); Router driver reference ../router/evidence/w_shared_run_3/w_shared_results.json PASS 12/12 driverValidation true; no fake joint PASS",
+    "NOT_RUN_BLOCKED": ["real provider invoice/tokens/USD/Go quota/cash/subscription", "two physical PCs", "live browser/account/tab/clipboard", "live service/restart/deploy/push/merge", "paid pilot", "independent QA", "Batch API (rejected)"]
+  },
+  "remaining_blockers": [
+    "Real provider invoice/tokens/USD/Go quota/cash/subscription and physical two-PC/browser/account/clipboard evidence NOT_RUN; real economics UNKNOWN.",
+    "No independent QA/live deployment; active mode isolated-test only.",
+    "Generated W01-W12 test rows/template cases are not counted as independent benchmark tasks; benchmark uses 20 independent local chat requests per variant."
+  ],
+  "evidence_inventory": ["npm-check.txt", "npm-test.txt", "v9-tests.txt", "policy_parity.json", "policy-parity-stdout.txt", "v9-package-sha256.txt", "v8-package-sha256.txt", "v7-package-sha256.txt", "v8_preserved_z_adapter_check.json", "v8-preserved-stdout.txt", "adapter-negative.txt", "w_nex_results.json", "w-nex-e2e-stdout.txt", "w_adapter_check.json", "adapter-check-stdout.txt", "benchmark-stdout.txt", "benchmark-stderr.txt", "w03_report.json"]
+}

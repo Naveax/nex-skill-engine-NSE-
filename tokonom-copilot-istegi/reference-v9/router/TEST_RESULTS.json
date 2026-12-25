@@ -1,0 +1,603 @@
+{
+  "schema": "tv9.testResults.v1",
+  "task": "TV9-R-1225",
+  "label": "TV9-1225",
+  "generatedAt": "2026-12-25T21:30:21.516832Z",
+  "overallStatus": "PASS",
+  "environment": {
+    "platform": "win32",
+    "node": "v24.15.0",
+    "python": "3.13.15",
+    "workspaceRoot": "<workspace>",
+    "liveConfigTouched": false,
+    "paidTests": false,
+    "batchApi": false
+  },
+  "suites": [
+    {
+      "name": "starter_policy_test",
+      "command": "node --test core/policy.test.mjs",
+      "cwd": "<v9-package>",
+      "exitCode": 0,
+      "counts": {
+        "tests": 52,
+        "pass": 52,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "checksumBad": 0,
+      "evidenceFile": "qa/starter_policy_tests.txt",
+      "status": "PASS"
+    },
+    {
+      "name": "policy_parity",
+      "command": "node exchange-v9/router/experiments/run_policy_parity.mjs --out exchange-v9/router/evidence/policy_parity.json",
+      "cwd": "<package>",
+      "exitCode": 0,
+      "cases": 310,
+      "equal": 310,
+      "evidenceFile": "qa/policy_parity.txt",
+      "status": "PASS"
+    },
+    {
+      "name": "router_typecheck",
+      "command": "npm run typecheck",
+      "cwd": "<model-router>",
+      "exitCode": 0,
+      "evidenceFile": "qa/router_typecheck.txt",
+      "status": "PASS"
+    },
+    {
+      "name": "router_build",
+      "command": "npm run build",
+      "cwd": "<model-router>",
+      "exitCode": 0,
+      "artifacts": [
+        {
+          "path": "dist/cli.js",
+          "bytes": 1819903,
+          "sha256": "d924b6572b1eebf58ae22ba08d571c423e84925b40e59264b6fe32c03849ab7e"
+        },
+        {
+          "path": "dist/plugin/index.js",
+          "bytes": 370441,
+          "sha256": "7a6dca2b285ca2b43ef3f39bc3265be89a3928fbb22c6adaae61e78e35a98635"
+        }
+      ],
+      "evidenceFile": "qa/router_build.txt",
+      "status": "PASS"
+    },
+    {
+      "name": "router_full_tests",
+      "command": "node --import tsx --test --test-concurrency=1 tests/*.test.ts",
+      "cwd": "<model-router>",
+      "exitCode": 0,
+      "counts": {
+        "tests": 521,
+        "pass": 521,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "exitCode": 0,
+          "counts": {
+            "tests": 521,
+            "pass": 521,
+            "fail": 0,
+            "cancelled": 0,
+            "skipped": 0,
+            "todo": 0
+          },
+          "evidenceFile": "qa/router_full_tests.txt"
+        }
+      ],
+      "evidenceFile": "qa/router_full_tests.txt",
+      "note": "Includes preserved V6C 13 + V7 20 + V8 16 + new V9 14 tests; pre-existing SQLite contention retries preserved; no test skipped/edited.",
+      "status": "PASS"
+    },
+    {
+      "name": "router_v9_focused",
+      "command": "node --import tsx --test --test-concurrency=1 tests/v23-tv9.test.ts",
+      "cwd": "<model-router>",
+      "exitCode": 0,
+      "counts": {
+        "tests": 14,
+        "pass": 14,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "exitCode": 0,
+          "counts": {
+            "tests": 14,
+            "pass": 14,
+            "fail": 0,
+            "cancelled": 0,
+            "skipped": 0,
+            "todo": 0
+          },
+          "evidenceFile": "qa/router_v9_focused.txt"
+        }
+      ],
+      "evidenceFile": "qa/router_v9_focused.txt",
+      "status": "PASS"
+    },
+    {
+      "name": "router_v8_focused",
+      "command": "node --import tsx --test --test-concurrency=1 tests/v23-tv8.test.ts",
+      "cwd": "<model-router>",
+      "exitCode": 0,
+      "counts": {
+        "tests": 16,
+        "pass": 16,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "exitCode": 0,
+          "counts": {
+            "tests": 16,
+            "pass": 16,
+            "fail": 0,
+            "cancelled": 0,
+            "skipped": 0,
+            "todo": 0
+          },
+          "evidenceFile": "qa/router_v8_focused.txt"
+        }
+      ],
+      "evidenceFile": "qa/router_v8_focused.txt",
+      "status": "PASS"
+    },
+    {
+      "name": "router_v7_focused",
+      "command": "node --import tsx --test --test-concurrency=1 tests/v23-tv7.test.ts",
+      "cwd": "<model-router>",
+      "exitCode": 0,
+      "counts": {
+        "tests": 20,
+        "pass": 20,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "exitCode": 0,
+          "counts": {
+            "tests": 20,
+            "pass": 20,
+            "fail": 0,
+            "cancelled": 0,
+            "skipped": 0,
+            "todo": 0
+          },
+          "evidenceFile": "qa/router_v7_focused.txt"
+        }
+      ],
+      "evidenceFile": "qa/router_v7_focused.txt",
+      "status": "PASS"
+    },
+    {
+      "name": "router_v6c_regression",
+      "command": "node --import tsx --test --test-concurrency=1 tests\\v23-tv6c-r1.test.ts tests\\v23-tv6c-r2.test.ts",
+      "cwd": "<model-router>",
+      "exitCode": 0,
+      "counts": {
+        "tests": 13,
+        "pass": 13,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "exitCode": 0,
+          "counts": {
+            "tests": 13,
+            "pass": 13,
+            "fail": 0,
+            "cancelled": 0,
+            "skipped": 0,
+            "todo": 0
+          },
+          "evidenceFile": "qa/router_v6c_regression.txt"
+        }
+      ],
+      "evidenceFile": "qa/router_v6c_regression.txt",
+      "status": "PASS"
+    },
+    {
+      "name": "tokonom_full_tests",
+      "command": "node --test tests/*.test.cjs",
+      "cwd": "<nexowire>",
+      "exitCode": 0,
+      "counts": {
+        "tests": 60,
+        "pass": 60,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "evidenceFile": "qa/tokonom_full_tests.txt",
+      "status": "PASS"
+    },
+    {
+      "name": "tokonom_ci_selftest",
+      "command": "python -B tests/ci_selftest.py",
+      "cwd": "<nexowire>",
+      "exitCode": 0,
+      "evidenceFile": "qa/tokonom_ci_selftest.txt",
+      "status": "PASS"
+    },
+    {
+      "name": "tokonom_ci",
+      "command": "python -B scripts/ci.py --project-root . --json-out <exchange-v9-router>/qa/tokonom_ci_report_v9.json",
+      "cwd": "<nexowire>",
+      "exitCode": 0,
+      "summary": {
+        "total": 16,
+        "passed": 15,
+        "failed": 0,
+        "skipped": 1,
+        "elapsed_sec": 8.583
+      },
+      "evidenceFile": "qa/tokonom_ci_output_v9.txt",
+      "sideEffects": "May refresh local STATE/security-audit.json and research/router_eval/metrics.* (not source deliverable).",
+      "status": "PASS"
+    },
+    {
+      "name": "nex_v9_adapter_negative",
+      "command": "node test_v9_adapter_negative.mjs (read-only NEX-owned harness)",
+      "cwd": "<v9-package>/exchange-v9/nex",
+      "exitCode": 0,
+      "counts": {
+        "tests": 2,
+        "pass": 2,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "evidenceFile": "qa/nex_v9_adapter_negative.txt",
+      "status": "PASS"
+    },
+    {
+      "name": "driver_negative_checks",
+      "command": "node exchange-v9/router/experiments/run_v9_negative_checks.mjs --out exchange-v9/router/evidence/driver_negative_checks.json",
+      "cwd": "<package>",
+      "exitCode": 0,
+      "total": 20,
+      "rejectedAsExpected": 20,
+      "allPassed": true,
+      "evidenceFile": "qa/driver_negative_checks.txt",
+      "status": "PASS"
+    },
+    {
+      "name": "v8_v7_regression_z_shared",
+      "command": "V8 package: node exchange-v8/router/experiments/run_z_shared.mjs --out <exchange-v9>/evidence/v8_regression",
+      "cwd": "<v8-package>",
+      "status": "PASS",
+      "summary": {
+        "distinctIds": 12,
+        "total": 12,
+        "pass": 12,
+        "fail": 0,
+        "blocked": 0,
+        "error": 0,
+        "verifiedJointPass": 12,
+        "independentPass": 0
+      },
+      "runId": "tv8-z-20261225211921-26996",
+      "adapterMode": "NEX_V8_ADAPTER",
+      "evidenceFile": "evidence/v8_regression/z_shared_results.json",
+      "note": "V8 delivery under exchange-v8 unchanged; regression driver invoked read-only with new V9 evidence output dir."
+    },
+    {
+      "name": "v7_y_regression",
+      "command": "V7 package: node exchange-v7/router/experiments/run_y_shared.mjs --out <exchange-v9>/evidence/v7_regression",
+      "cwd": "<v7-package>",
+      "status": "PASS",
+      "summary": {
+        "distinctIds": 10,
+        "total": 10,
+        "pass": 10,
+        "fail": 0,
+        "blocked": 0,
+        "error": 0,
+        "verifiedJointPass": 10,
+        "independentPass": 0
+      },
+      "runId": "tv7-y-20261225211921-26572",
+      "evidenceFile": "evidence/v7_regression/y_shared_results.json",
+      "note": "V7 delivery under exchange-v7 unchanged; regression driver invoked read-only with new V9 evidence output dir."
+    }
+  ],
+  "cliChecks": [
+    {
+      "name": "policy",
+      "command": "node dist/cli.js v9 policy --file input_policy.json --out policy_result.json",
+      "exitCode": 0,
+      "evidenceFile": "qa/cli_v9_policy.txt",
+      "outputJson": "evidence/cli/policy_result.json",
+      "expectedOutputOk": true,
+      "status": "PASS"
+    },
+    {
+      "name": "template",
+      "command": "node dist/cli.js v9 template --file input_template.json --out template_result.json",
+      "exitCode": 0,
+      "evidenceFile": "qa/cli_v9_template.txt",
+      "outputJson": "evidence/cli/template_result.json",
+      "expectedOutputOk": true,
+      "status": "PASS"
+    },
+    {
+      "name": "allocation",
+      "command": "node dist/cli.js v9 allocation --file input_allocation.json --out allocation_result.json",
+      "exitCode": 0,
+      "evidenceFile": "qa/cli_v9_allocation.txt",
+      "outputJson": "evidence/cli/allocation_result.json",
+      "expectedOutputOk": true,
+      "status": "PASS"
+    },
+    {
+      "name": "boundary",
+      "command": "node dist/cli.js v9 boundary --file input_boundary.json --out boundary_result.json",
+      "exitCode": 0,
+      "evidenceFile": "qa/cli_v9_boundary.txt",
+      "outputJson": "evidence/cli/boundary_result.json",
+      "expectedOutputOk": true,
+      "status": "PASS"
+    },
+    {
+      "name": "cost",
+      "command": "node dist/cli.js v9 cost --file input_cost.json --out cost_result.json",
+      "exitCode": 0,
+      "evidenceFile": "qa/cli_v9_cost.txt",
+      "outputJson": "evidence/cli/cost_result.json",
+      "expectedOutputOk": true,
+      "status": "PASS"
+    },
+    {
+      "name": "fix",
+      "command": "node dist/cli.js v9 fix --file input_fix.json --out fix_result.json",
+      "exitCode": 0,
+      "evidenceFile": "qa/cli_v9_fix.txt",
+      "outputJson": "evidence/cli/fix_result.json",
+      "expectedOutputOk": true,
+      "status": "PASS"
+    },
+    {
+      "name": "analysis",
+      "command": "node dist/cli.js v9 analysis --file input_analysis.json --out analysis_result.json",
+      "exitCode": 0,
+      "evidenceFile": "qa/cli_v9_analysis.txt",
+      "outputJson": "evidence/cli/analysis_result.json",
+      "expectedOutputOk": true,
+      "status": "PASS"
+    },
+    {
+      "name": "contract",
+      "command": "node dist/cli.js v9 contract --file input_contract.json --out contract_result.json",
+      "exitCode": 0,
+      "evidenceFile": "qa/cli_v9_contract.txt",
+      "outputJson": "evidence/cli/contract_result.json",
+      "expectedOutputOk": true,
+      "status": "PASS"
+    }
+  ],
+  "jointW": {
+    "status": "PASS",
+    "adapterMode": "NEX_V9_ADAPTER",
+    "jointStatus": "PASS",
+    "runId": "tv9-w-20261225211442-27116",
+    "summary": {
+      "distinctIds": 12,
+      "total": 12,
+      "pass": 12,
+      "fail": 0,
+      "blocked": 0,
+      "error": 0,
+      "verifiedJointPass": 12,
+      "independentPass": 0
+    },
+    "driverValidation": {
+      "ok": true,
+      "errors": []
+    },
+    "evidenceFile": "evidence/w_shared_results.json",
+    "chain": "driver -> exchange-v9/nex/v9_adapter.mjs -> exchange-v9/router/compat/nex_v9_bridge.mjs -> real Router V9 core + preserved V8/V7/V6C guard + real isolated NEX launcher/handlers",
+    "cases": [
+      {
+        "id": "W01",
+        "status": "PASS",
+        "checks": 5,
+        "validation": {
+          "ok": true,
+          "errors": []
+        }
+      },
+      {
+        "id": "W02",
+        "status": "PASS",
+        "checks": 4,
+        "validation": {
+          "ok": true,
+          "errors": []
+        }
+      },
+      {
+        "id": "W03",
+        "status": "PASS",
+        "checks": 5,
+        "validation": {
+          "ok": true,
+          "errors": []
+        }
+      },
+      {
+        "id": "W04",
+        "status": "PASS",
+        "checks": 5,
+        "validation": {
+          "ok": true,
+          "errors": []
+        }
+      },
+      {
+        "id": "W05",
+        "status": "PASS",
+        "checks": 5,
+        "validation": {
+          "ok": true,
+          "errors": []
+        }
+      },
+      {
+        "id": "W06",
+        "status": "PASS",
+        "checks": 5,
+        "validation": {
+          "ok": true,
+          "errors": []
+        }
+      },
+      {
+        "id": "W07",
+        "status": "PASS",
+        "checks": 5,
+        "validation": {
+          "ok": true,
+          "errors": []
+        }
+      },
+      {
+        "id": "W08",
+        "status": "PASS",
+        "checks": 6,
+        "validation": {
+          "ok": true,
+          "errors": []
+        }
+      },
+      {
+        "id": "W09",
+        "status": "PASS",
+        "checks": 5,
+        "validation": {
+          "ok": true,
+          "errors": []
+        }
+      },
+      {
+        "id": "W10",
+        "status": "PASS",
+        "checks": 5,
+        "validation": {
+          "ok": true,
+          "errors": []
+        }
+      },
+      {
+        "id": "W11",
+        "status": "PASS",
+        "checks": 6,
+        "validation": {
+          "ok": true,
+          "errors": []
+        }
+      },
+      {
+        "id": "W12",
+        "status": "PASS",
+        "checks": 6,
+        "validation": {
+          "ok": true,
+          "errors": []
+        }
+      }
+    ]
+  },
+  "v8Regression": {
+    "status": "PASS",
+    "summary": {
+      "distinctIds": 12,
+      "total": 12,
+      "pass": 12,
+      "fail": 0,
+      "blocked": 0,
+      "error": 0,
+      "verifiedJointPass": 12,
+      "independentPass": 0
+    },
+    "runId": "tv8-z-20261225211921-26996",
+    "evidenceFile": "evidence/v8_regression/z_shared_results.json"
+  },
+  "v7Regression": {
+    "status": "PASS",
+    "summary": {
+      "distinctIds": 10,
+      "total": 10,
+      "pass": 10,
+      "fail": 0,
+      "blocked": 0,
+      "error": 0,
+      "verifiedJointPass": 10,
+      "independentPass": 0
+    },
+    "runId": "tv7-y-20261225211921-26572",
+    "evidenceFile": "evidence/v7_regression/y_shared_results.json"
+  },
+  "policyParity": {
+    "total": 310,
+    "equal": 310,
+    "allEqual": true,
+    "starter": {
+      "path": "Tokonom-V9-20261225-309c1b45/core/policy.mjs",
+      "importedByRuntime": false
+    },
+    "evidenceFile": "evidence/policy_parity.json"
+  },
+  "statusCounts": {
+    "PASS": "verified local deterministic/fixture/joint isolated",
+    "FAIL": 0,
+    "BLOCKED": 0,
+    "NOT_RUN": "physical two-PC, live service/account/browser, paid pilot, real invoice/provider quota, independent QA"
+  },
+  "unknownOrNotRun": {
+    "realProviderInvoice": "UNKNOWN",
+    "realProviderCostAndSavings": "UNKNOWN",
+    "realGoQuota": "UNKNOWN",
+    "paid120TaskPilot": "NOT_RUN",
+    "physicalTwoPc": "NOT_RUN",
+    "liveServiceAccountBrowserRestart": "NOT_RUN",
+    "independentQa": "NOT_RUN",
+    "batchApi": "NOT_RUN_NOT_ADDED"
+  },
+  "notes": [
+    "All tests/local fixtures/isolated NEX loopback launcher only; no paid provider/model call, no live config, no NEX write, no Batch API.",
+    "Full Router suite runs with --test-concurrency=1; pre-existing SQLite contention flakes (if any) retried without skipping/editing tests and all attempts preserved in qa/.",
+    "Tokonom CI may refresh local STATE/security-audit.json and research/router_eval/metrics.* outside the tracked source manifest; disclosed and not a V9 deliverable input.",
+    "Default mode off; active only isolated temporary test copies; no real activation/savings claimed."
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "opencode-model-router",
+  "version": "1.0.0-rc.1",
+  "description": "Adaptive multi-model orchestration for OpenCode V2: registry, complementarity learning, quota-aware routing, privacy policy, benchmark harness and CLI.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "mr": "./dist/cli.js",
+    "model-router": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "skills",
+    "third_party",
+    "README.md",
+    "THIRD_PARTY_NOTICES",
+    "LICENSE"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "node scripts/build.mjs",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "install-global": "node scripts/install.mjs",
+    "uninstall-global": "node scripts/uninstall.mjs",
+    "cli": "node --import tsx src/cli/index.ts"
+  },
+  "devDependencies": {
+    "@opencode/plugin": "2.6.6",
+    "@types/node": "^24.0.0",
+    "esbuild": "^0.25.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}

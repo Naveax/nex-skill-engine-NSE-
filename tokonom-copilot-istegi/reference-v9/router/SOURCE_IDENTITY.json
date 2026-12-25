@@ -1,0 +1,846 @@
+{
+  "schema": "tv9.sourceIdentity.v1",
+  "task": "TV9-R-1225",
+  "label": "TV9-1225",
+  "generatedAt": "2026-12-25T21:24:58.837616Z",
+  "git": {
+    "modelRouter": "not a git repository (SHA-256 source manifest)",
+    "tokonom": "not a git repository (SHA-256 source manifest)",
+    "nexWork": {
+      "branch": "v1.0.0-hardening",
+      "head": "a34f65c05388b4cf7ee661302b285a3412ac189d",
+      "statusLineCount": 25,
+      "statusTop": [
+        "?? EVIDENCE/",
+        "?? candidate-v0.51.0/",
+        "?? candidate-v1.0.0/",
+        "?? candidate-v1.1.0/",
+        "?? candidate-v1.2.0/",
+        "?? candidate-v1.3.0-chrome/",
+        "?? candidate-v1.3.0/",
+        "?? candidate-v1.3.1-chrome/",
+        "?? candidate-v1.3.1/",
+        "?? candidate-v1.3.2-chrome/",
+        "?? candidate-v1.3.2/",
+        "?? chrome-extension-v1.3.0/",
+        "?? chrome-extension-v1.3.1/",
+        "?? chrome-extension-v1.3.2/",
+        "?? goal-v1/update-goal-memory-20261221.py",
+        "?? goal-v1/update-goal-memory-v132.py",
+        "?? goal-v1/update-v131-docs-20261221.py",
+        "?? goal-v1/update-v131-docs-text-20261221.py",
+        "?? goal-v1/wp21-session/",
+        "?? goal-v1/wp22-chrome-session/",
+        "?? goal-v1/wp22-multi-session/",
+        "?? goal-v1/wp22-simple-session/",
+        "?? goal-v1/wp22-v131-session/",
+        "?? qa-tools/package-lock.json",
+        "?? qa-tools/package.json"
+      ],
+      "note": "NEX-owned read-only; Router did not write; NEX concurrent V9 work may have advanced HEAD/status."
+    },
+    "prIssueCi": "not available (no git remotes/owned repositories; NEX read-only)"
+  },
+  "baseline": {
+    "file": "evidence/source_manifest_before.json",
+    "origin": "V8 delivery source manifest 479 modelRouter + 43 Tokonom",
+    "counts": {
+      "modelRouter": 479,
+      "tokonom": 43,
+      "supplementalTracked": 1
+    }
+  },
+  "after": {
+    "file": "evidence/source_manifest_after.json",
+    "counts": {
+      "modelRouter": 493,
+      "tokonom": 46
+    }
+  },
+  "diff": {
+    "file": "evidence/change_diff.json",
+    "added": 17,
+    "modified": 3,
+    "removed": 0,
+    "supplementalModified": 1
+  },
+  "added": [
+    {
+      "root": "modelRouter",
+      "path": "src/core/v9/analysis.ts",
+      "sha256": "fcc169fa43c2ce4581572e8f4c82394bddfcace52bf337966525cec7dd59ecab",
+      "bytes": 20407
+    },
+    {
+      "root": "modelRouter",
+      "path": "src/core/v9/contract.ts",
+      "sha256": "c1d4b0ba1bc4b5ddb9d0d5613ca3160d5232d60e854a755d4af41a6fa78fc6e5",
+      "bytes": 15327
+    },
+    {
+      "root": "modelRouter",
+      "path": "src/core/v9/generator.ts",
+      "sha256": "5ac34e73e8b59e18f0b65f455c2209b0eb1970906dc1c001a7609b93e61f4dee",
+      "bytes": 29458
+    },
+    {
+      "root": "modelRouter",
+      "path": "src/core/v9/index.ts",
+      "sha256": "51ba0e2b57d093cbefa626d9dbf3add86f8d1e841f0f74ba66f075ba75c7e090",
+      "bytes": 464
+    },
+    {
+      "root": "modelRouter",
+      "path": "src/core/v9/mechanicalFix.ts",
+      "sha256": "da1037d1412851d17b102034ee513c99f82cdfbeade3f4629bbb2f63d589d9a8",
+      "bytes": 26298
+    },
+    {
+      "root": "modelRouter",
+      "path": "src/core/v9/nextStepBudget.ts",
+      "sha256": "d3df4895fd78abef364f8ce5f638d9f0d93d0e1cacb2049041b4c7d66f6b94b4",
+      "bytes": 30924
+    },
+    {
+      "root": "modelRouter",
+      "path": "src/core/v9/policy.ts",
+      "sha256": "608fb63c018dacf94d8a2784c0cebbe3b5b57b729057f7fa50734345bb196031",
+      "bytes": 7372
+    },
+    {
+      "root": "modelRouter",
+      "path": "src/core/v9/results.ts",
+      "sha256": "a4f14b250b5f95f54083be91b91a77e071de0a2573f03c67b4237a9f209cb61e",
+      "bytes": 10271
+    },
+    {
+      "root": "modelRouter",
+      "path": "src/core/v9/testsGen.ts",
+      "sha256": "be98ced4fbb403bc05a8adb01c0f5b20ce25c2d301de5316cec3be716c8cb130",
+      "bytes": 13569
+    },
+    {
+      "root": "modelRouter",
+      "path": "src/core/v9/transport.ts",
+      "sha256": "361c4b520d6471882cdfb9e9b51447c359321cbe24a64e5166e42f378db317e7",
+      "bytes": 5620
+    },
+    {
+      "root": "modelRouter",
+      "path": "tests/fixtures/v9-independent-oracle.json",
+      "sha256": "e6982ff6e54d2e9b7db34ffe4d2663095ae2022c4d19c8ae017196b266ee86f8",
+      "bytes": 2081
+    },
+    {
+      "root": "modelRouter",
+      "path": "tests/v23-tv9.test.ts",
+      "sha256": "8280b65387e760751569c931e2636e93bfeaafea38b46051b49c13eff1f48d98",
+      "bytes": 78157
+    },
+    {
+      "root": "modelRouter",
+      "path": "third_party/v9/CHANGES.md",
+      "sha256": "14aa6179dc661d42add4bfc20f63a56caae6ee59d2409259eaf475ba23643e73",
+      "bytes": 2734
+    },
+    {
+      "root": "modelRouter",
+      "path": "third_party/v9/policy.reference.mjs",
+      "sha256": "b2f859f6748ca9e99a2223f5a6dc1f00a51f5f6895949013a3e1c8f5db6c05c3",
+      "bytes": 3344
+    },
+    {
+      "root": "tokonom",
+      "path": "plugins/tokonom/v9-LICENSES/CHANGES.md",
+      "sha256": "14aa6179dc661d42add4bfc20f63a56caae6ee59d2409259eaf475ba23643e73",
+      "bytes": 2734
+    },
+    {
+      "root": "tokonom",
+      "path": "plugins/tokonom/v9-policy.js",
+      "sha256": "1a9762aafb33dfd2a9f0b1342c6e2d56ea87f5b3f10606c1361b1b0cef2daa99",
+      "bytes": 11827
+    },
+    {
+      "root": "tokonom",
+      "path": "tests/tv9_tokonom.test.cjs",
+      "sha256": "216cab27b7c8a2613fe0c336b8b107a2aa0d712df8b16516e5ec78e4982abda2",
+      "bytes": 19251
+    }
+  ],
+  "trackedModified": [
+    {
+      "root": "modelRouter",
+      "path": "src/cli/index.ts",
+      "before": "e2c92dbe3df29826a1a0a3c6e9b7dc8c8a9421af08b6ee0bcef6932be858d521",
+      "after": "9c0f02ab88ecc5e42a20d18defc38e1566e16f7447b72f76f6582d66f2c48811",
+      "bytesBefore": 213741,
+      "bytesAfter": 220630
+    },
+    {
+      "root": "modelRouter",
+      "path": "src/core/v19/gateway.ts",
+      "before": "cc15d311210c5ccd25d4cc55443f30fb4433d5a824045e954842587dba7c8f6b",
+      "after": "1b2182d754d030725d580e94be5dbe0314f9cc453e29744b4d62e733e78c2edb",
+      "bytesBefore": 91763,
+      "bytesAfter": 92333
+    },
+    {
+      "root": "tokonom",
+      "path": "plugins/tokonom/index.ts",
+      "before": "b28b51018333707c46d24b3d4f319f4a9b89af086cf01e55b72cb1b0c90043c0",
+      "after": "63c8fbf7e178e17432e031fe6d61e7f9afcc707755fcff2c23ff42bbc6d1470e",
+      "bytesBefore": 74544,
+      "bytesAfter": 78238
+    }
+  ],
+  "supplementalModified": [
+    {
+      "root": "modelRouter",
+      "path": "THIRD_PARTY_NOTICES",
+      "before": "2ccb96e059157c0b802a3e8f1dbe6ad45783e39c15015fb2a3849360c4ff88c2",
+      "after": "dbaf3cb49f5d27ceabc12f77ab8be234c065e148bb61568d8cfa8855ca3870be",
+      "bytesBefore": 22113,
+      "bytesAfter": 22730,
+      "note": "Existing notice outside tracked V8 source manifest; V9 starter policy provenance section appended (V8 note preserved)."
+    }
+  ],
+  "removed": [],
+  "generatedArtifacts": [
+    {
+      "root": "modelRouter",
+      "path": "dist/cli.js",
+      "sha256": "d924b6572b1eebf58ae22ba08d571c423e84925b40e59264b6fe32c03849ab7e",
+      "bytes": 1819903,
+      "note": "generated build artifact; excluded from source manifest"
+    },
+    {
+      "root": "modelRouter",
+      "path": "dist/plugin/index.js",
+      "sha256": "7a6dca2b285ca2b43ef3f39bc3265be89a3928fbb22c6adaae61e78e35a98635",
+      "bytes": 370441,
+      "note": "generated build artifact; excluded from source manifest"
+    }
+  ],
+  "preservedDeliveries": {
+    "v7": {
+      "allCheckedUnchanged": true,
+      "fileCount": 72,
+      "checked": [
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/AGENT_REPORT.md",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/BENCHMARK.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/CHANGE_LIST.md",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/DONOR_MAP.md",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/HANDOFF.md",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/METHOD_EQUIVALENCE_V7.md",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/PATCH.diff",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/RERUN_COMMANDS.md",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/ROLLBACK.md",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/SOURCE_IDENTITY.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/TEST_RESULTS.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/compat/nex_v7_bridge.mjs",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/evidence/change_diff.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/evidence/cli/decide_active_hold.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/evidence/cli/decide_shadow.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/evidence/cli/evidence_pack.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/evidence/cli/impact_report.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/evidence/cli/input_decide_active_hold.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/evidence/cli/input_decide_shadow.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/evidence/cli/input_evidence.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/evidence/cli/input_impact.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/evidence/cli/input_loop.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/evidence/cli/input_routine_mine.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/evidence/cli/input_routine_replay.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/evidence/cli/loop_report.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/evidence/cli/routine_mine.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/evidence/cli/routine_replay.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/evidence/driver_negative_checks.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/evidence/end_identity.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/evidence/source_manifest_after.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/evidence/source_manifest_before.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/evidence/start_identity.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/evidence/y_shared_results.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/evidence/y_shared_run_1/y_shared_results.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/evidence/y_shared_run_2/y_shared_results.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/evidence/y_shared_run_final2/y_shared_results.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/experiments/driver_validation.mjs",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/experiments/run_v7_benchmark.mjs",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/experiments/run_v7_negative_checks.mjs",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/experiments/run_y_shared.mjs",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/integration/v7-off-equivalence.example.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/integration/v7-rollback.example.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/licenses/CHANGES.md",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/licenses/LICENSE-TokenEconomizer-MIT.txt",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/licenses/LICENSE-codebase-memory-MIT.txt",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/licenses/LICENSE-codegraph-MIT.txt",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/licenses/LICENSE-etchplan-Apache-2.0.txt",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/licenses/NOTICE-etchplan.txt",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/qa/cli_v7_decide_active_hold.txt",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/qa/cli_v7_decide_shadow.txt",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/qa/cli_v7_evidence.txt",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/qa/cli_v7_impact.txt",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/qa/cli_v7_loop.txt",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/qa/cli_v7_routine_mine.txt",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/qa/cli_v7_routine_replay.txt",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/qa/driver_negative_checks.txt",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/qa/router_build.txt",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/qa/router_full_tests.txt",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/qa/router_full_tests_attempt1_transient.txt",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/qa/router_full_tests_attempt2.txt",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/qa/router_typecheck.txt",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/qa/router_v6c_regression.txt",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/qa/starter_bridge_tests.txt",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/qa/tokonom_ci_output_v7.txt",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/qa/tokonom_ci_report_v7.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/qa/tokonom_ci_selftest.txt",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/qa/tokonom_full_tests.txt",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/scripts/collect_test_evidence.py",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/scripts/gen_donor_map.py",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/scripts/gen_method_equivalence.py",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/scripts/gen_patch.py",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V7-20261225-f0d4df77/exchange-v7/router/scripts/gen_source_identity.py",
+          "unchanged": true
+        }
+      ],
+      "yRegression": "evidence/v7_regression/y_shared_results.json",
+      "yRegressionStatus": "PASS 10/10"
+    },
+    "v8": {
+      "allCheckedUnchanged": true,
+      "fileCount": 73,
+      "checked": [
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/AGENT_REPORT.md",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/BENCHMARK.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/FEATURES.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/HANDOFF.md",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/PATCH.diff",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/RERUN.md",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/ROLLBACK.md",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/SOURCE_IDENTITY.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/TEST_RESULTS.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/compat/nex_v8_bridge.mjs",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/evidence/change_diff.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/evidence/cli/ast_plan.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/evidence/cli/bundle_result.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/evidence/cli/compare_result.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/evidence/cli/direct_timing.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/evidence/cli/input_ast.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/evidence/cli/input_bundle.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/evidence/cli/input_compare.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/evidence/cli/input_memory.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/evidence/cli/input_policy.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/evidence/cli/input_routine.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/evidence/cli/input_session.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/evidence/cli/input_timing.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/evidence/cli/memory_plan.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/evidence/cli/policy_result.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/evidence/cli/routine_compiled.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/evidence/cli/session_decision.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/evidence/driver_negative_checks.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/evidence/end_identity.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/evidence/policy_parity.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/evidence/source_manifest_after.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/evidence/source_manifest_before.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/evidence/start_identity.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/evidence/v7_regression/y_shared_results.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/evidence/z_shared_results.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/evidence/z_shared_run_1/z_shared_results.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/evidence/z_shared_run_2/z_shared_results.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/evidence/z_shared_run_final/z_shared_results.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/experiments/driver_validation.mjs",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/experiments/run_policy_parity.mjs",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/experiments/run_v8_benchmark.mjs",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/experiments/run_v8_negative_checks.mjs",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/experiments/run_z_shared.mjs",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/integration/v8-rollback.example.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/licenses/CHANGES.md",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/licenses/policy.reference.mjs",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/qa/cli_v8_ast.txt",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/qa/cli_v8_bundle.txt",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/qa/cli_v8_compare.txt",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/qa/cli_v8_memory.txt",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/qa/cli_v8_policy.txt",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/qa/cli_v8_routine.txt",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/qa/cli_v8_session.txt",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/qa/cli_v8_timing.txt",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/qa/driver_negative_checks.txt",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/qa/nex_v8_adapter_negative.txt",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/qa/policy_parity.txt",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/qa/router_build.txt",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/qa/router_full_tests.txt",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/qa/router_full_tests_attempt2.txt",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/qa/router_typecheck.txt",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/qa/router_v6c_regression.txt",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/qa/router_v7_focused.txt",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/qa/router_v8_focused.txt",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/qa/starter_policy_tests.txt",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/qa/tokonom_ci_output_v8.txt",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/qa/tokonom_ci_report_v8.json",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/qa/tokonom_ci_selftest.txt",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/qa/tokonom_full_tests.txt",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/qa/v7_regression_y.log",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/scripts/collect_test_evidence_v8.py",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/scripts/gen_patch_v8.py",
+          "unchanged": true
+        },
+        {
+          "path": "Tokonom-V8-20261225-50aab55b/exchange-v8/router/scripts/gen_source_identity_v8.py",
+          "unchanged": true
+        }
+      ],
+      "zRegression": "evidence/v8_regression/z_shared_results.json",
+      "zRegressionStatus": "PASS 12/12"
+    },
+    "note": "exchange-v7/** and exchange-v8/** delivery files captured at V9 start remain byte-identical; V7/V8 source files were only extended by the 4 tracked modified files + 17 new V9 files; V7/V8 driver regressions re-ran into exchange-v9 evidence with PASS."
+  },
+  "boundaries": [
+    "Only model-router, nexowire/plugins/tokonom (plus new Tokonom V9 test file) and new exchange-v9/router were written by Router V9.",
+    "V7/V8 deliveries, exchange-v9/nex/**, nex-work/**, V9 package inputs (docs, core/policy.mjs, SHA256SUMS, zip) were read-only.",
+    "No production config/live service/restart/release/merge/push/paid test/external network/NEX write/Batch API; Tokonom CI may refresh local STATE/security-audit.json and research/router_eval/metrics.* (disclosed, outside tracked manifest)."
+  ],
+  "verification": {
+    "afterManifestMatchesCurrentSourceAtCapture": true,
+    "mismatches": [],
+    "count": 539,
+    "v7DeliveryUnchanged": true,
+    "v8DeliveryUnchanged": true
+  },
+  "openConditions": {
+    "realBilling": "UNKNOWN",
+    "realSavings": "UNKNOWN",
+    "realGoQuota": "UNKNOWN",
+    "physicalTwoPc": "NOT_RUN",
+    "paidPilot": "NOT_RUN",
+    "liveServiceAccountBrowserRestart": "NOT_RUN",
+    "independentQa": "NOT_RUN",
+    "batchApi": "NOT_RUN_NOT_ADDED"
+  }
+}

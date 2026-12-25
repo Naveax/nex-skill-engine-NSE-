@@ -1,0 +1,433 @@
+{
+  "schema": "nex.v9.sourceIdentity.v1",
+  "task_id": "TV9-N-1225",
+  "generated_at": "2026-12-25T21:18:13.889Z",
+  "project": {
+    "name": "NEX MultiChat (nex-work/autopilot)",
+    "repo_label": "../nex-work",
+    "branch": "v1.0.0-hardening",
+    "remote": null,
+    "note": "Local git only; no remote/PR/CI; no push/merge/deploy."
+  },
+  "start_end_git_records": {
+    "start": {
+      "project": "NEX MultiChat (nex-work/autopilot)",
+      "branch": "v1.0.0-hardening",
+      "head": "382eb6bd01dc1432553f46e4368ec37f08f578fc",
+      "head_short": "382eb6b",
+      "status_short_autopilot": "",
+      "state": "V8 delivered baseline 382eb6b preserved; V9 edits not yet applied",
+      "diff_vs_v8_baseline": "none"
+    },
+    "end": {
+      "project": "NEX MultiChat (nex-work/autopilot)",
+      "branch": "v1.0.0-hardening",
+      "head": "a34f65c05388b4cf7ee661302b285a3412ac189d",
+      "head_short": "a34f65c",
+      "status_short_autopilot": "",
+      "working_tree_clean_for_autopilot": true,
+      "diff_vs_v8_baseline": "21 files changed, 2928 insertions(+), 9 deletions(-)",
+      "diff_file_count": 21,
+      "patch_file": "PATCH.diff",
+      "patch_sha256": "27f8f63a51eafe9381aa7c92998e3e812d7ec035ba9f8b3acf14262e6c2da735"
+    },
+    "accessible_pr_issue_ci": {
+      "repository": "local nex-work only; git remote -v empty",
+      "remotes": [],
+      "pr": "N/A - no remote/hosted PR",
+      "issues": "N/A - no remote issue tracker",
+      "ci": "N/A - no hosted CI configured or known",
+      "note": "No PR/issue/CI record was accessible or fabricated; local tests are the executed CI-equivalent evidence."
+    }
+  },
+  "baseline_commit": "382eb6b",
+  "baseline_commit_full": "382eb6bd01dc1432553f46e4368ec37f08f578fc",
+  "preserved_baselines": {
+    "v8_delivery_commit": "382eb6b",
+    "v8_delivery_commit_full": "382eb6bd01dc1432553f46e4368ec37f08f578fc",
+    "v8_package_sha256sums": {
+      "entries": 6,
+      "all_match": true,
+      "mismatches": []
+    },
+    "v7_delivery_commit": "eca09a3",
+    "v7_package_sha256sums": {
+      "entries": 50,
+      "all_match": true,
+      "mismatches": []
+    },
+    "v6c_baseline_commit": "251fc5b",
+    "v6_baseline_commit": "92a034b",
+    "v5_baseline_commit": "42e8d8b",
+    "v8_adapter_preserved": {
+      "ok": true,
+      "summary": {
+        "total": 12,
+        "pass": 12,
+        "fail": 0
+      },
+      "evidence": "evidence/v8_preserved_z_adapter_check.json"
+    }
+  },
+  "delivery_commit": "a34f65c",
+  "delivery_commit_full": "a34f65c05388b4cf7ee661302b285a3412ac189d",
+  "working_tree_clean_for_autopilot": true,
+  "changed_count": 21,
+  "added": [
+    "autopilot/sidecar/src/v9-analysis.mjs",
+    "autopilot/sidecar/src/v9-contract.mjs",
+    "autopilot/sidecar/src/v9-control.mjs",
+    "autopilot/sidecar/src/v9-patch.mjs",
+    "autopilot/sidecar/src/v9-policy.mjs",
+    "autopilot/sidecar/src/v9-report.mjs",
+    "autopilot/sidecar/src/v9-runtime.mjs",
+    "autopilot/sidecar/src/v9-templates.mjs",
+    "autopilot/sidecar/test/harness/v9-benchmark.mjs",
+    "autopilot/sidecar/test/harness/v9-w-nex.mjs",
+    "autopilot/sidecar/test/v9-contract.test.mjs",
+    "autopilot/sidecar/test/v9-control.test.mjs",
+    "autopilot/sidecar/test/v9-patch-analysis.test.mjs",
+    "autopilot/sidecar/test/v9-policy.test.mjs",
+    "autopilot/sidecar/test/v9-templates-report.test.mjs",
+    "autopilot/sidecar/test/v9-w-scenarios.test.mjs"
+  ],
+  "modified": [
+    "autopilot/sidecar/README.md",
+    "autopilot/sidecar/package.json",
+    "autopilot/sidecar/src/config.mjs",
+    "autopilot/sidecar/src/server.mjs",
+    "autopilot/sidecar/test/harness/v5-sidecar-launcher.mjs"
+  ],
+  "changed_files": [
+    {
+      "status": "M",
+      "path_in_repo": "autopilot/sidecar/README.md",
+      "before_sha256": "8412e7b468144a34ca633f388503fadc25c739ff75fef4a4d71cedb2f088786a",
+      "after_sha256": "f79d36aa420864ddb1a268018a60dd08be6f4519a318359f803b15a0a41b769f",
+      "bytes": 62245
+    },
+    {
+      "status": "M",
+      "path_in_repo": "autopilot/sidecar/package.json",
+      "before_sha256": "2a5658cd249fbfee349731e992b91007116ceda81fad6425234bae31185a6602",
+      "after_sha256": "c6a606d3a10fb89c3b35b9fb74080fd9e65d7d35c8b4f3962b25be1735eae156",
+      "bytes": 2799
+    },
+    {
+      "status": "M",
+      "path_in_repo": "autopilot/sidecar/src/config.mjs",
+      "before_sha256": "c57663912766ae2449b1333cd7eb8e82eb75eb8b39cc45e53e8802bbed6a8788",
+      "after_sha256": "b29491443135d20343b91330213160069b4c9035d4178a93c69433bc45687fef",
+      "bytes": 21910
+    },
+    {
+      "status": "M",
+      "path_in_repo": "autopilot/sidecar/src/server.mjs",
+      "before_sha256": "10756f224e5450df2c63b69513759d56918480b53248300812ed03288e33cf1d",
+      "after_sha256": "a27320856389973edea98271b806496fef39b1a0597975562307fb6a30894156",
+      "bytes": 76977
+    },
+    {
+      "status": "A",
+      "path_in_repo": "autopilot/sidecar/src/v9-analysis.mjs",
+      "before_sha256": null,
+      "after_sha256": "784c83633deebcadc2a7c2f15d1f09fef484336364d75b9752625756fe7b4960",
+      "bytes": 13639
+    },
+    {
+      "status": "A",
+      "path_in_repo": "autopilot/sidecar/src/v9-contract.mjs",
+      "before_sha256": null,
+      "after_sha256": "23e8b2ab1c80b52d26195a4f9b0702c189a2d5737c864579cf2add3fcfc20131",
+      "bytes": 10549
+    },
+    {
+      "status": "A",
+      "path_in_repo": "autopilot/sidecar/src/v9-control.mjs",
+      "before_sha256": null,
+      "after_sha256": "7ecd6cf69c9d7d4b71bcb131fc88351c567c89911817701b2aad51c9574f4ccf",
+      "bytes": 17471
+    },
+    {
+      "status": "A",
+      "path_in_repo": "autopilot/sidecar/src/v9-patch.mjs",
+      "before_sha256": null,
+      "after_sha256": "7768b1896ca90bcf7c7d7602acd8ebbaebb7a927bdd6c3ff6e8abc946ae2f171",
+      "bytes": 7746
+    },
+    {
+      "status": "A",
+      "path_in_repo": "autopilot/sidecar/src/v9-policy.mjs",
+      "before_sha256": null,
+      "after_sha256": "5c3340bcce3fad9531661376e9a1fca7478bbff9d2117b8b8da96d76e3dbe859",
+      "bytes": 3564
+    },
+    {
+      "status": "A",
+      "path_in_repo": "autopilot/sidecar/src/v9-report.mjs",
+      "before_sha256": null,
+      "after_sha256": "9c69d3ca3488ebaa3719528297d812a9886e8aa2407173290fd128e56853787b",
+      "bytes": 6167
+    },
+    {
+      "status": "A",
+      "path_in_repo": "autopilot/sidecar/src/v9-runtime.mjs",
+      "before_sha256": null,
+      "after_sha256": "c7bed9088a488c6e29efb299bb4eb3e79c293c6a2a59aad8bea9d983318b1f3f",
+      "bytes": 31756
+    },
+    {
+      "status": "A",
+      "path_in_repo": "autopilot/sidecar/src/v9-templates.mjs",
+      "before_sha256": null,
+      "after_sha256": "4f59eba27dceb64f1b7b53368222e591a15405fbb66e8630bc504a8729691b1a",
+      "bytes": 19745
+    },
+    {
+      "status": "M",
+      "path_in_repo": "autopilot/sidecar/test/harness/v5-sidecar-launcher.mjs",
+      "before_sha256": "49e81e7a47c76e1eb65317f9875318b6d0f5c1e4d5841615ba8b5102fc4800ec",
+      "after_sha256": "b83903d31dd33368bc08e09d7edf67c0a1a6817ae0dd3c57983d809fba73ad5c",
+      "bytes": 14892
+    },
+    {
+      "status": "A",
+      "path_in_repo": "autopilot/sidecar/test/harness/v9-benchmark.mjs",
+      "before_sha256": null,
+      "after_sha256": "2ca118f11f60b5ff74ecb71e0f34182c3dfdd3ac36af9c2516e0b76e29a2fd40",
+      "bytes": 16423
+    },
+    {
+      "status": "A",
+      "path_in_repo": "autopilot/sidecar/test/harness/v9-w-nex.mjs",
+      "before_sha256": null,
+      "after_sha256": "703999bed0438104cc37534d9d5e70cb3a9175c933ccd5bcd5e43f2098a0e06b",
+      "bytes": 35507
+    },
+    {
+      "status": "A",
+      "path_in_repo": "autopilot/sidecar/test/v9-contract.test.mjs",
+      "before_sha256": null,
+      "after_sha256": "6f9357ddfa748cc2ed6b4e1ef2bf33916506537ad27f8ea8536e77f551d43cc7",
+      "bytes": 28350
+    },
+    {
+      "status": "A",
+      "path_in_repo": "autopilot/sidecar/test/v9-control.test.mjs",
+      "before_sha256": null,
+      "after_sha256": "50d92af0baa86d351790a862e70669a10eefd8223c9999c3eb7f849884b2f2c3",
+      "bytes": 14993
+    },
+    {
+      "status": "A",
+      "path_in_repo": "autopilot/sidecar/test/v9-patch-analysis.test.mjs",
+      "before_sha256": null,
+      "after_sha256": "cd21afb8379493a0ef3fb232923a81a942ac9b47fa13e3342a5d793a43010dd4",
+      "bytes": 19316
+    },
+    {
+      "status": "A",
+      "path_in_repo": "autopilot/sidecar/test/v9-policy.test.mjs",
+      "before_sha256": null,
+      "after_sha256": "5517de2d3c6a37128e83d951d3741da03aaa7c96d12701bc74ea80e6d82d56e9",
+      "bytes": 6688
+    },
+    {
+      "status": "A",
+      "path_in_repo": "autopilot/sidecar/test/v9-templates-report.test.mjs",
+      "before_sha256": null,
+      "after_sha256": "b8fb0352d253ab44d613650c2567a13ad4a36363e1ed7c05948ce714d940ad62",
+      "bytes": 15917
+    },
+    {
+      "status": "A",
+      "path_in_repo": "autopilot/sidecar/test/v9-w-scenarios.test.mjs",
+      "before_sha256": null,
+      "after_sha256": "d2d1912d350f3a3b2b1afa8fbbd752dd41659cebe04fd938c4b9a7b1eff5d288",
+      "bytes": 937
+    }
+  ],
+  "package_inputs": {
+    "package": "Tokonom-V9-20261225-309c1b45",
+    "sha256sums_file": "SHA256SUMS",
+    "entries": 6,
+    "all_match": true,
+    "mismatches": [],
+    "package_inputs_read_only": true,
+    "note": "V9 package inputs (00_ORTAK/01_ROUTER/02_NEX/03_KAYNAKLAR/core policy+test) SHA256SUMS verified 6/6; V8 package 6/6; V7 package 50/50; no package input modified."
+  },
+  "no_package_policy_import_in_production": {
+    "verified": true,
+    "bad_imports": [],
+    "package_references_in_v9_sources": [],
+    "note": "All production v9-*.mjs imports are node:* built-ins or local ./ modules; core/policy.mjs was adapted into src/v9-policy.mjs, not imported."
+  },
+  "v9_new_source_files": [
+    "autopilot/sidecar/src/v9-analysis.mjs",
+    "autopilot/sidecar/src/v9-contract.mjs",
+    "autopilot/sidecar/src/v9-control.mjs",
+    "autopilot/sidecar/src/v9-patch.mjs",
+    "autopilot/sidecar/src/v9-policy.mjs",
+    "autopilot/sidecar/src/v9-report.mjs",
+    "autopilot/sidecar/src/v9-runtime.mjs",
+    "autopilot/sidecar/src/v9-templates.mjs"
+  ],
+  "tests": {
+    "npm_test": {
+      "command": "npm test",
+      "cwd": "nex-work/autopilot/sidecar",
+      "exit_code": 0,
+      "tests_total": 398,
+      "pass": 398,
+      "fail": 0,
+      "breakdown": {
+        "v9": 98,
+        "preserved_v8_v7_v6c_v5": 300
+      },
+      "v9_breakdown": {
+        "v9-policy": 67,
+        "v9-contract": 7,
+        "v9-templates-report": 3,
+        "v9-control": 5,
+        "v9-patch-analysis": 4,
+        "v9-w-scenarios": 12
+      },
+      "previous_v8_tests_preserved": 300,
+      "evidence": "evidence/npm-test.txt"
+    },
+    "v9_targeted": {
+      "command": "node --test --test-reporter=spec test/v9-policy.test.mjs test/v9-contract.test.mjs test/v9-templates-report.test.mjs test/v9-control.test.mjs test/v9-patch-analysis.test.mjs test/v9-w-scenarios.test.mjs",
+      "cwd": "nex-work/autopilot/sidecar",
+      "exit_code": 0,
+      "tests_total": 98,
+      "pass": 98,
+      "fail": 0,
+      "evidence": "evidence/v9-tests.txt"
+    },
+    "policy_parity": {
+      "command": "node run_v9_policy_parity.mjs",
+      "cwd": "exchange-v9/nex",
+      "exit_code": 0,
+      "total": 56,
+      "pass": 56,
+      "mismatches": 0,
+      "production_imports_package_policy": false,
+      "evidence": [
+        "evidence/policy_parity.json",
+        "evidence/policy-parity-stdout.txt"
+      ]
+    },
+    "w_nex": {
+      "command": "node run_w_nex_e2e.mjs",
+      "cwd": "exchange-v9/nex",
+      "exit_code": 0,
+      "pass": 12,
+      "total": 12,
+      "scope": "NEX_BOUNDARY_ONLY_NOT_JOINT",
+      "evidence": [
+        "evidence/w_nex_results.json",
+        "evidence/w-nex-e2e-stdout.txt"
+      ]
+    },
+    "v8_preserved": {
+      "command": "node run_v8_preserved_check.mjs",
+      "cwd": "exchange-v9/nex",
+      "exit_code": 0,
+      "pass": 12,
+      "total": 12,
+      "scope": "Z01-Z12 joint adapter chain preserved read-only",
+      "evidence": [
+        "evidence/v8_preserved_z_adapter_check.json",
+        "evidence/v8-preserved-stdout.txt"
+      ]
+    }
+  },
+  "joint_v9_adapter_status": {
+    "ok": true,
+    "summary": {
+      "total": 12,
+      "distinct_ids": 12,
+      "joint_pass": 12,
+      "fail": 0,
+      "error": 0,
+      "blocked": 0,
+      "statuses": {
+        "W01": "PASS",
+        "W02": "PASS",
+        "W03": "PASS",
+        "W04": "PASS",
+        "W05": "PASS",
+        "W06": "PASS",
+        "W07": "PASS",
+        "W08": "PASS",
+        "W09": "PASS",
+        "W10": "PASS",
+        "W11": "PASS",
+        "W12": "PASS"
+      }
+    },
+    "evidence": "evidence/w_adapter_check.json",
+    "note": "Router V9 bridge and driver published; joint W01-W12 12/12 PASS through NEX adapter and real Router/isolated NEX handlers; no fake PASS."
+  },
+  "exchange_v9_nex_artifacts_not_in_git": {
+    "dir": "Tokonom-V9-20261225-309c1b45/exchange-v9/nex",
+    "signed_artifacts": {
+      "v9_adapter.mjs": {
+        "sha256": "fc9bbe181415fcc405bf1dd8a3421a7c5c219d2480333586d8358da6b9940efb",
+        "bytes": 13422
+      },
+      "fixture.w01-w12.json": {
+        "sha256": "f860bc2097126f33a83bb52f6c171d0a813dbe16fbdf2f11dd97fe788a8c14b9",
+        "bytes": 377
+      },
+      "test_v9_adapter_negative.mjs": {
+        "sha256": "d9da96a752a19f2ad73fcc78b18c28197ff2b5efada17c94c930de91f64e79af",
+        "bytes": 6000
+      },
+      "run_w_nex_e2e.mjs": {
+        "sha256": "e038cad5847f104789e35173a2cac14a149c1e7fc15ec9d81e4d118a8a2c60cd",
+        "bytes": 2074
+      },
+      "run_v9_adapter_check.mjs": {
+        "sha256": "573ad38cd7096a4506bde1a20eb1fcfd245a2e6cba3132bffdae68171cbc59fe",
+        "bytes": 3574
+      },
+      "run_v9_policy_parity.mjs": {
+        "sha256": "aedc9c63343277c952dc72563aaf91db0668de4273660d16c4b0e0a94cf96e44",
+        "bytes": 5459
+      },
+      "run_v8_preserved_check.mjs": {
+        "sha256": "5263606c6144217b2f6b1f460cf3a06d9e1ed9e65a3fbab082691128c1c8765e",
+        "bytes": 2770
+      },
+      "build_source_identity.mjs": {
+        "sha256": "284b121216848bbbc36defbd8a7027f1aa52e204ba8a98e85439c848629566d4",
+        "bytes": 9072
+      },
+      "PATCH.diff": {
+        "sha256": "27f8f63a51eafe9381aa7c92998e3e812d7ec035ba9f8b3acf14262e6c2da735",
+        "bytes": 291179
+      }
+    },
+    "manifest_file": "MANIFEST.json",
+    "note": "Docs/evidence outside git; code source is nex-work commit a34f65c."
+  },
+  "read_only_boundaries": [
+    "Tokonom-V9 package 00_ORTAK/01_ROUTER/02_NEX/03_KAYNAKLAR/SHA256SUMS/core/**/zip",
+    "Tokonom-V8 package exchange-v8/** and V8 evidence",
+    "Tokonom-V7 package exchange-v7/** and older deliveries",
+    "exchange-v9/router/** (Router-owned)",
+    "model-router/** and nexowire/** (Router/Tokonom-owned)"
+  ],
+  "policy": {
+    "batch_api": "not_added_user_rejected",
+    "live_config_or_restart_or_deploy_or_push_or_merge": false,
+    "real_browser_account_clipboard": false,
+    "second_physical_pc": false,
+    "external_network_used": false,
+    "paid_test": false,
+    "extra_agent": false,
+    "real_billing": "UNKNOWN",
+    "real_savings": "UNKNOWN"
+  }
+}

@@ -1,0 +1,271 @@
+{
+ "schema_version": 1,
+ "generated_from": [
+  "C:\\Users\\umut\\Documents\\Varsayılan Proje\\nexowire\\skills\\selected",
+  "C:\\Users\\umut\\Documents\\Varsayılan Proje\\nexowire\\skills\\core"
+ ],
+ "skills": [
+  {
+   "id": "caveman",
+   "name": "caveman",
+   "description": "Terse mode: drop filler, articles and pleasantries, keep technical accuracy, about 75% fewer tokens, and stay in it. Load whenever the user asks for fewer words, shorter answers, less tokens, caveman mode or /caveman.",
+   "keywords": [
+    "caveman",
+    "terse",
+    "tersely",
+    "concise",
+    "brevity",
+    "kısa yaz",
+    "kisa yaz",
+    "kısa cevap",
+    "kısaca",
+    "daha kısa",
+    "az yaz",
+    "fewer tokens",
+    "save tokens",
+    "token tasarrufu",
+    "verbose",
+    "filler",
+    "no fluff",
+    "shorten response",
+    "kısalt"
+   ]
+  },
+  {
+   "id": "generic-subagent",
+   "name": "generic-subagent",
+   "description": "Context-efficient delegation to subagents (read-only default, READ-WRITE opt-in)",
+   "keywords": [
+    "delegate",
+    "delegation",
+    "subagent",
+    "sub-agent",
+    "outsource context",
+    "large files",
+    "görev devri",
+    "gorev devri",
+    "alt ajan",
+    "bağlam maliyeti",
+    "baglam maliyeti",
+    "context-efficient",
+    "parallel research",
+    "keşif",
+    "kesif"
+   ]
+  },
+  {
+   "id": "instruction-auditor",
+   "name": "instruction-auditor",
+   "description": "Audits a system prompt or an instruction artifact (AGENTS.md, CLAUDE.md, GEMINI.md, .cursor/rules, copilot-instructions.md) and reports contradictions, vague or unenforceable rules, excessive size, and procedures that belong in a skill or a tool. Use when the user asks to review, audit, shorten, or ",
+   "keywords": [
+    "instruction audit",
+    "system prompt",
+    "agents.md",
+    "claude.md",
+    "prompt review",
+    "shorten instructions",
+    "prompt bloat",
+    "instruction bloat",
+    "talimat denetimi",
+    "sistem promptu",
+    "prompt şişkinliği",
+    "prompt siskinligi",
+    "kuralları kısalt",
+    "rules audit",
+    "kısalt"
+   ]
+  },
+  {
+   "id": "memory-designer",
+   "name": "memory-designer",
+   "description": "Designs or reviews how an agent remembers and tracks information: short-term (session) memory, long-term memory, session state, and workflow state. Proposes what goes where, what gets written, selected, compressed, or forgotten, and reports problems in the current design. Use when the user asks how ",
+   "keywords": [
+    "memory design",
+    "agent memory",
+    "session state",
+    "workflow state",
+    "forgetting",
+    "hafıza",
+    "bellek",
+    "memory architecture",
+    "context retention",
+    "remembers",
+    "unutuyor",
+    "memory audit",
+    "state management",
+    "durum yönetimi"
+   ]
+  },
+  {
+   "id": "requesting-code-review",
+   "name": "requesting-code-review",
+   "description": "Use when completing tasks, implementing major features, or before merging to verify work meets requirements",
+   "keywords": [
+    "requesting code review",
+    "code review",
+    "code reviewer",
+    "review code",
+    "reviewer subagent",
+    "before merge",
+    "pull request review",
+    "pr review",
+    "kod inceleme",
+    "kod review",
+    "inceleme iste",
+    "gözden geçir",
+    "gozden gecir",
+    "merge öncesi",
+    "merge oncesi",
+    "son kontrol"
+   ]
+  },
+  {
+   "id": "token-budget-auditor",
+   "name": "token-budget-auditor",
+   "description": "Measures how many tokens each context source (instructions, tools, external knowledge, memory and history, user input) contributes to an agent's model calls, compares the total with a token budget, and reports where to select, compress, or isolate context. Use when the user asks why their context is",
+   "keywords": [
+    "token budget",
+    "token count",
+    "context budget",
+    "token audit",
+    "context window",
+    "token maliyeti",
+    "token ölçümü",
+    "token olcumu",
+    "token tasarrufu",
+    "token savings",
+    "context cost",
+    "bağlam bütçesi",
+    "baglam butcesi",
+    "token bütçesi",
+    "token butcesi",
+    "count tokens",
+    "tokens"
+   ]
+  },
+  {
+   "id": "white-box-red-testing",
+   "name": "white-box-red-testing",
+   "description": "Find bugs by writing tests that should pass but don't. Invoke manually on user-chosen scope (commits, files, or coverage threshold). Outputs red tests with structured rationale. Use when user asks to \"stress-test\", \"find bugs in\", \"attack\", or \"break\" code.",
+   "keywords": [
+    "white-box red testing",
+    "white box testing",
+    "find bugs",
+    "bug hunt",
+    "red tests",
+    "failing tests",
+    "write tests",
+    "stress test",
+    "attack code",
+    "edge case tests",
+    "coverage",
+    "hata bul",
+    "hata avı",
+    "hata avi",
+    "kırmızı test",
+    "kirmizi test",
+    "test yaz",
+    "güvenlik açığı",
+    "guvenlik acigi",
+    "şüpheli kod",
+    "supheli kod"
+   ]
+  },
+  {
+   "id": "checkpoint-resume",
+   "name": "Checkpoint Resume",
+   "description": "Write or resume a compact handoff checkpoint for long multi-step tasks, context compaction, or fresh sessions; keeps goal, done, next, and open questions in under 80 lines.",
+   "keywords": [
+    "checkpoint",
+    "handoff",
+    "resume",
+    "long task",
+    "compact",
+    "session",
+    "kaldığın yerden",
+    "devir",
+    "uzun görev",
+    "kaydet",
+    "ara ver"
+   ]
+  },
+  {
+   "id": "context-triage",
+   "name": "Context Triage",
+   "description": "Choose the smallest context needed before reading files, running searches, or fetching pages; use when a task involves large files, logs, or repositories.",
+   "keywords": [
+    "context triage",
+    "read less",
+    "large file",
+    "log",
+    "grep",
+    "search first",
+    "context window",
+    "bağlam",
+    "dosya çok büyük",
+    "önce ara",
+    "okuma",
+    "token israfı"
+   ]
+  },
+  {
+   "id": "token-accounting",
+   "name": "token-accounting",
+   "description": "Measure token cost of prompts, skills, and tool outputs with the real tokenizer or the OpenCode usage API instead of guessing; use when comparing configs, deciding whether to advertise or hide a skill, or proving token savings.",
+   "keywords": [
+    "token count",
+    "count tokens",
+    "tokenizer",
+    "token accounting",
+    "token maliyeti",
+    "token sayısı",
+    "token sayimi",
+    "ölçüm",
+    "olcum",
+    "benchmark",
+    "cacheread",
+    "context usage",
+    "usage api",
+    "tiktoken",
+    "deepseek tokenizer",
+    "kaç token"
+   ]
+  },
+  {
+   "id": "tool-output-budget",
+   "name": "Tool Output Budget",
+   "description": "Decide when to filter, summarize, or re-run a command so bulky tool output does not flood the context window; applies to logs, test failures, diffs, JSON/CSV, and web pages.",
+   "keywords": [
+    "tool output",
+    "too many lines",
+    "huge log",
+    "stack trace",
+    "truncate",
+    "filter output",
+    "çıktı çok uzun",
+    "log çok büyük",
+    "satır sayısı",
+    "filtrele",
+    "test çıktısı"
+   ]
+  },
+  {
+   "id": "verify-before-claim",
+   "name": "Verify Before Claim",
+   "description": "Require concrete evidence (command output, test result, or file:line) before claiming a change is complete or a bug is fixed; use for every implementation, fix, or review task.",
+   "keywords": [
+    "verify",
+    "evidence",
+    "test claim",
+    "worked",
+    "fixed",
+    "completion claim",
+    "kanıt",
+    "doğrula",
+    "test geçti",
+    "tamamlandı",
+    "iddia"
+   ]
+  }
+ ]
+}

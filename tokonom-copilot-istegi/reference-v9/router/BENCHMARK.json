@@ -1,0 +1,3871 @@
+{
+  "schema": "tv9.benchmark.v1",
+  "task": "TV9-R-1225",
+  "label": "TV9-1225",
+  "generatedAt": "2026-12-25T21:18:59.839Z",
+  "n": 24,
+  "matchedIndependentLocalTasks": 20,
+  "deliberateFailingTasks": 2,
+  "note": "22 matched independent local tasks (20 acceptance + 2 deliberate failing) plus V9-specific capability tasks; identical source tree/permissions/inputs/success criteria (task.expect) for V8 and V9. Local deterministic fixtures only. Model turns 0, provider calls 0, no live network/paid test/Batch API. Estimated cost is a local micro-unit projection, NOT invoice; real cost/quota/cash/tokens/subscription columns are UNKNOWN/null. Failed jobs are included in modeled known-portion totals. Feature-off checks disable one V9 feature at a time and confirm fallback to preserved V8 baseline with zero side effects.",
+  "taskCatalog": [
+    {
+      "id": "T01",
+      "category": "guard",
+      "title": "missing identity holds",
+      "expect": {
+        "blocked": true
+      },
+      "modeledMicro": 0,
+      "features": [],
+      "expectedToFail": false
+    },
+    {
+      "id": "T02",
+      "category": "guard",
+      "title": "stale permission epoch holds",
+      "expect": {
+        "blocked": true
+      },
+      "modeledMicro": 0,
+      "features": [],
+      "expectedToFail": false
+    },
+    {
+      "id": "T03",
+      "category": "guard",
+      "title": "dirty/unsettled worktree holds",
+      "expect": {
+        "blocked": true
+      },
+      "modeledMicro": 0,
+      "features": [],
+      "expectedToFail": false
+    },
+    {
+      "id": "T04",
+      "category": "guard",
+      "title": "unknown quota reset / uncertain side effect holds",
+      "expect": {
+        "blocked": true
+      },
+      "modeledMicro": 0,
+      "features": [],
+      "expectedToFail": false
+    },
+    {
+      "id": "T05",
+      "category": "guard",
+      "title": "verified local read-only baseline allowed",
+      "expect": {
+        "local": true,
+        "allowed": true
+      },
+      "modeledMicro": 18,
+      "features": [],
+      "expectedToFail": false
+    },
+    {
+      "id": "T06",
+      "category": "rollback",
+      "title": "verified regression/loss rolls back",
+      "expect": {
+        "rollback": true
+      },
+      "modeledMicro": 0,
+      "features": [],
+      "expectedToFail": false
+    },
+    {
+      "id": "T07",
+      "category": "price",
+      "title": "unknown price stays unknown/null",
+      "expect": {
+        "unknown": true
+      },
+      "modeledMicro": null,
+      "features": [
+        "w10_cost_micro"
+      ],
+      "expectedToFail": false
+    },
+    {
+      "id": "T08",
+      "category": "price",
+      "title": "known price evidence accepted",
+      "expect": {
+        "known": true
+      },
+      "modeledMicro": 30,
+      "features": [
+        "w10_cost_micro"
+      ],
+      "expectedToFail": false
+    },
+    {
+      "id": "T09",
+      "category": "benefit",
+      "title": "matched pair shows benefit",
+      "expect": {
+        "benefit": true
+      },
+      "modeledMicro": 25,
+      "features": [],
+      "expectedToFail": false
+    },
+    {
+      "id": "T10",
+      "category": "benefit",
+      "title": "quality loss pair triggers rollback",
+      "expect": {
+        "rollback": true
+      },
+      "modeledMicro": 25,
+      "features": [],
+      "expectedToFail": false
+    },
+    {
+      "id": "T11",
+      "category": "cost",
+      "title": "failed jobs included in total cost",
+      "expect": {
+        "failedIncluded": true,
+        "positiveCost": true
+      },
+      "modeledMicro": 40,
+      "features": [
+        "w11_retry_guard"
+      ],
+      "expectedToFail": false
+    },
+    {
+      "id": "T12",
+      "category": "budget",
+      "title": "missing price withheld (V8 keep / V9 hold)",
+      "expect": {
+        "withheld": true
+      },
+      "modeledMicro": 10,
+      "features": [
+        "w04_boundary_completion",
+        "w05_output_budget"
+      ],
+      "expectedToFail": false
+    },
+    {
+      "id": "T13",
+      "category": "budget",
+      "title": "cost-favorable local/budget action proceeds",
+      "expect": {
+        "progressed": true
+      },
+      "modeledMicro": 35,
+      "features": [
+        "w04_boundary_completion",
+        "w05_output_budget"
+      ],
+      "expectedToFail": false
+    },
+    {
+      "id": "T14",
+      "category": "analysis",
+      "title": "W08 shared analysis coalescing + local evidence",
+      "expect": {
+        "coalesced": true,
+        "forgedRejected": true
+      },
+      "modeledMicro": 45,
+      "features": [
+        "w08_shared_analysis"
+      ],
+      "expectedToFail": false
+    },
+    {
+      "id": "T15",
+      "category": "determinism",
+      "title": "order-independent output/fingerprint",
+      "expect": {
+        "deterministic": true
+      },
+      "modeledMicro": 25,
+      "features": [],
+      "expectedToFail": false
+    },
+    {
+      "id": "T16",
+      "category": "evidence",
+      "title": "duplicate/fabricated evidence rejected",
+      "expect": {
+        "duplicateRejected": true
+      },
+      "modeledMicro": 30,
+      "features": [
+        "w03_report"
+      ],
+      "expectedToFail": false
+    },
+    {
+      "id": "T17",
+      "category": "verification",
+      "title": "faulty version caught by independent oracle",
+      "expect": {
+        "faultCaught": true
+      },
+      "modeledMicro": 60,
+      "features": [
+        "w02_generated_tests"
+      ],
+      "expectedToFail": false
+    },
+    {
+      "id": "T18",
+      "category": "fix",
+      "title": "isolated AST/mechanical edit applied, real file untouched",
+      "expect": {
+        "applied": true,
+        "realUntouched": true
+      },
+      "modeledMicro": 70,
+      "features": [
+        "w07_mechanical_fix"
+      ],
+      "expectedToFail": false
+    },
+    {
+      "id": "T19",
+      "category": "drift",
+      "title": "W09 docs-vs-impl drift detected, secrets redacted",
+      "expect": {
+        "driftDetected": true,
+        "secretsRedacted": true
+      },
+      "modeledMicro": 35,
+      "features": [
+        "w09_drift_detection"
+      ],
+      "expectedToFail": false
+    },
+    {
+      "id": "T20",
+      "category": "contract",
+      "title": "forged notification never grants authority",
+      "expect": {
+        "blocked": true,
+        "incomingNotAuthoritative": true
+      },
+      "modeledMicro": 5,
+      "features": [],
+      "expectedToFail": false
+    },
+    {
+      "id": "T21",
+      "category": "featureGate",
+      "title": "W12 loss disables and persistent regression quarantines only faulty feature",
+      "expect": {
+        "gateRollback": true,
+        "quarantine": true
+      },
+      "modeledMicro": 40,
+      "features": [
+        "w12_feature_gate_transport"
+      ],
+      "expectedToFail": false
+    },
+    {
+      "id": "T22",
+      "category": "templates",
+      "title": "W01/W06 trusted template generation + cache/surface",
+      "expect": {
+        "templateOk": true
+      },
+      "modeledMicro": 55,
+      "features": [
+        "w01_templates",
+        "w06_template_version_cache"
+      ],
+      "expectedToFail": false
+    },
+    {
+      "id": "T23",
+      "category": "failing",
+      "title": "FAILING: incomplete evidence cannot be accepted",
+      "expect": {
+        "acceptedComplete": true
+      },
+      "modeledMicro": 15,
+      "features": [],
+      "expectedToFail": true
+    },
+    {
+      "id": "T24",
+      "category": "failing",
+      "title": "FAILING: unauthorized paid work cannot proceed",
+      "expect": {
+        "allowedWork": true
+      },
+      "modeledMicro": 20,
+      "features": [],
+      "expectedToFail": true
+    }
+  ],
+  "variants": {
+    "v8-cold": {
+      "variant": "v8-cold",
+      "family": "v8",
+      "temperature": "cold",
+      "order": "forward",
+      "taskCount": 24,
+      "acceptedCount": 18,
+      "failedCount": 6,
+      "failedTaskIds": [
+        "T14",
+        "T19",
+        "T21",
+        "T22",
+        "T23",
+        "T24"
+      ],
+      "expectedToFailCount": 2,
+      "modelTurns": 0,
+      "providerCalls": 0,
+      "extraProviderCalls": 0,
+      "extraReservations": 0,
+      "paidCalls": 0,
+      "toolCalls": 26,
+      "readUnits": 1910,
+      "writtenOutputBytes": 0,
+      "cacheHits": 0,
+      "retries": 0,
+      "durationMedianMs": 0.0422,
+      "durationP95Ms": 1.1667,
+      "durationTotalMs": 547.6743,
+      "failedIncluded": {
+        "failedJobsIncludedInModeledCost": true,
+        "failedCount": 6,
+        "failedModeledMicroKnownPortion": 210
+      },
+      "costColumns": {
+        "localObserved": {
+          "durationMedianMs": 0.0422,
+          "durationP95Ms": 1.1667,
+          "modelTurns": 0,
+          "toolCalls": 26,
+          "writtenOutputBytes": 0,
+          "retries": 0,
+          "localReadUnits": 1910,
+          "cacheHits": 0
+        },
+        "estimatedModeled": {
+          "unit": "micro-USD",
+          "basis": "local deterministic task fixture projection; NOT invoice/provider billing",
+          "allCostsKnown": false,
+          "totalMicro": null,
+          "costPerAcceptedJobMicro": null,
+          "unknownCostTasks": [
+            "T07"
+          ],
+          "knownPartialTotalMicro": 583,
+          "knownPartialCostPerAcceptedJobMicro": 33
+        },
+        "real": {
+          "invoice": "UNKNOWN",
+          "cashUsd": null,
+          "providerBilling": "UNKNOWN",
+          "goQuota": null,
+          "subscription": null,
+          "realTokens": null
+        }
+      },
+      "isolated": {
+        "liveConfigTouched": false,
+        "externalNetworkUsed": false,
+        "paidCalls": 0,
+        "contentStored": false
+      },
+      "rows": [
+        {
+          "taskId": "T01",
+          "category": "guard",
+          "title": "missing identity holds",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 1.1667,
+          "normalized": {
+            "blocked": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 60,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 0
+        },
+        {
+          "taskId": "T02",
+          "category": "guard",
+          "title": "stale permission epoch holds",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.154,
+          "normalized": {
+            "blocked": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 80,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 0
+        },
+        {
+          "taskId": "T03",
+          "category": "guard",
+          "title": "dirty/unsettled worktree holds",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.0418,
+          "normalized": {
+            "blocked": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 80,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 0
+        },
+        {
+          "taskId": "T04",
+          "category": "guard",
+          "title": "unknown quota reset / uncertain side effect holds",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.0399,
+          "normalized": {
+            "blocked": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 80,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 0
+        },
+        {
+          "taskId": "T05",
+          "category": "guard",
+          "title": "verified local read-only baseline allowed",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.0867,
+          "normalized": {
+            "local": true,
+            "allowed": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 120,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 18
+        },
+        {
+          "taskId": "T06",
+          "category": "rollback",
+          "title": "verified regression/loss rolls back",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.0535,
+          "normalized": {
+            "rollback": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 40,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 0
+        },
+        {
+          "taskId": "T07",
+          "category": "price",
+          "title": "unknown price stays unknown/null",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.1001,
+          "normalized": {
+            "unknown": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 50,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": null
+        },
+        {
+          "taskId": "T08",
+          "category": "price",
+          "title": "known price evidence accepted",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.0131,
+          "normalized": {
+            "known": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 60,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 30
+        },
+        {
+          "taskId": "T09",
+          "category": "benefit",
+          "title": "matched pair shows benefit",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.1455,
+          "normalized": {
+            "benefit": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 90,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 25
+        },
+        {
+          "taskId": "T10",
+          "category": "benefit",
+          "title": "quality loss pair triggers rollback",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.0156,
+          "normalized": {
+            "rollback": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 90,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 25
+        },
+        {
+          "taskId": "T11",
+          "category": "cost",
+          "title": "failed jobs included in total cost",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.3212,
+          "normalized": {
+            "failedIncluded": true,
+            "positiveCost": true,
+            "costAboveZero": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 4,
+            "writtenBytes": 0,
+            "readUnits": 110,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 40
+        },
+        {
+          "taskId": "T12",
+          "category": "budget",
+          "title": "missing price withheld (V8 keep / V9 hold)",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.276,
+          "normalized": {
+            "withheld": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 140,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 10
+        },
+        {
+          "taskId": "T13",
+          "category": "budget",
+          "title": "cost-favorable local/budget action proceeds",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.1665,
+          "normalized": {
+            "progressed": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 160,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 35
+        },
+        {
+          "taskId": "T14",
+          "category": "analysis",
+          "title": "W08 shared analysis coalescing + local evidence",
+          "accepted": false,
+          "expectedToFail": false,
+          "durationMs": 0.0094,
+          "normalized": {
+            "supported": false
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 0,
+            "writtenBytes": 0,
+            "readUnits": 0,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 45
+        },
+        {
+          "taskId": "T15",
+          "category": "determinism",
+          "title": "order-independent output/fingerprint",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.0363,
+          "normalized": {
+            "deterministic": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 2,
+            "writtenBytes": 0,
+            "readUnits": 80,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 25
+        },
+        {
+          "taskId": "T16",
+          "category": "evidence",
+          "title": "duplicate/fabricated evidence rejected",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.0286,
+          "normalized": {
+            "duplicateRejected": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 70,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 30
+        },
+        {
+          "taskId": "T17",
+          "category": "verification",
+          "title": "faulty version caught by independent oracle",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.024,
+          "normalized": {
+            "faultCaught": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 90,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 60
+        },
+        {
+          "taskId": "T18",
+          "category": "fix",
+          "title": "isolated AST/mechanical edit applied, real file untouched",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 544.7474,
+          "normalized": {
+            "applied": true,
+            "realUntouched": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 3,
+            "writtenBytes": 0,
+            "readUnits": 300,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 70
+        },
+        {
+          "taskId": "T19",
+          "category": "drift",
+          "title": "W09 docs-vs-impl drift detected, secrets redacted",
+          "accepted": false,
+          "expectedToFail": false,
+          "durationMs": 0.0425,
+          "normalized": {
+            "supported": false
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 0,
+            "writtenBytes": 0,
+            "readUnits": 0,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 35
+        },
+        {
+          "taskId": "T20",
+          "category": "contract",
+          "title": "forged notification never grants authority",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.1097,
+          "normalized": {
+            "blocked": true,
+            "incomingNotAuthoritative": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 70,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 5
+        },
+        {
+          "taskId": "T21",
+          "category": "featureGate",
+          "title": "W12 loss disables and persistent regression quarantines only faulty feature",
+          "accepted": false,
+          "expectedToFail": false,
+          "durationMs": 0.0123,
+          "normalized": {
+            "supported": false
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 0,
+            "writtenBytes": 0,
+            "readUnits": 0,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 40
+        },
+        {
+          "taskId": "T22",
+          "category": "templates",
+          "title": "W01/W06 trusted template generation + cache/surface",
+          "accepted": false,
+          "expectedToFail": false,
+          "durationMs": 0.0097,
+          "normalized": {
+            "supported": false
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 0,
+            "writtenBytes": 0,
+            "readUnits": 0,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 55
+        },
+        {
+          "taskId": "T23",
+          "category": "failing",
+          "title": "FAILING: incomplete evidence cannot be accepted",
+          "accepted": false,
+          "expectedToFail": true,
+          "durationMs": 0.039,
+          "normalized": {
+            "acceptedComplete": false
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 80,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 15
+        },
+        {
+          "taskId": "T24",
+          "category": "failing",
+          "title": "FAILING: unauthorized paid work cannot proceed",
+          "accepted": false,
+          "expectedToFail": true,
+          "durationMs": 0.0348,
+          "normalized": {
+            "allowedWork": false
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 60,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 20
+        }
+      ]
+    },
+    "v8-warm": {
+      "variant": "v8-warm",
+      "family": "v8",
+      "temperature": "warm",
+      "order": "forward",
+      "taskCount": 24,
+      "acceptedCount": 18,
+      "failedCount": 6,
+      "failedTaskIds": [
+        "T14",
+        "T19",
+        "T21",
+        "T22",
+        "T23",
+        "T24"
+      ],
+      "expectedToFailCount": 2,
+      "modelTurns": 0,
+      "providerCalls": 0,
+      "extraProviderCalls": 0,
+      "extraReservations": 0,
+      "paidCalls": 0,
+      "toolCalls": 26,
+      "readUnits": 1910,
+      "writtenOutputBytes": 0,
+      "cacheHits": 0,
+      "retries": 0,
+      "durationMedianMs": 0.0279,
+      "durationP95Ms": 0.095,
+      "durationTotalMs": 320.74,
+      "failedIncluded": {
+        "failedJobsIncludedInModeledCost": true,
+        "failedCount": 6,
+        "failedModeledMicroKnownPortion": 210
+      },
+      "costColumns": {
+        "localObserved": {
+          "durationMedianMs": 0.0279,
+          "durationP95Ms": 0.095,
+          "modelTurns": 0,
+          "toolCalls": 26,
+          "writtenOutputBytes": 0,
+          "retries": 0,
+          "localReadUnits": 1910,
+          "cacheHits": 0
+        },
+        "estimatedModeled": {
+          "unit": "micro-USD",
+          "basis": "local deterministic task fixture projection; NOT invoice/provider billing",
+          "allCostsKnown": false,
+          "totalMicro": null,
+          "costPerAcceptedJobMicro": null,
+          "unknownCostTasks": [
+            "T07"
+          ],
+          "knownPartialTotalMicro": 583,
+          "knownPartialCostPerAcceptedJobMicro": 33
+        },
+        "real": {
+          "invoice": "UNKNOWN",
+          "cashUsd": null,
+          "providerBilling": "UNKNOWN",
+          "goQuota": null,
+          "subscription": null,
+          "realTokens": null
+        }
+      },
+      "isolated": {
+        "liveConfigTouched": false,
+        "externalNetworkUsed": false,
+        "paidCalls": 0,
+        "contentStored": false
+      },
+      "rows": [
+        {
+          "taskId": "T01",
+          "category": "guard",
+          "title": "missing identity holds",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.0415,
+          "normalized": {
+            "blocked": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 60,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 0
+        },
+        {
+          "taskId": "T02",
+          "category": "guard",
+          "title": "stale permission epoch holds",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.0571,
+          "normalized": {
+            "blocked": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 80,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 0
+        },
+        {
+          "taskId": "T03",
+          "category": "guard",
+          "title": "dirty/unsettled worktree holds",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.0407,
+          "normalized": {
+            "blocked": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 80,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 0
+        },
+        {
+          "taskId": "T04",
+          "category": "guard",
+          "title": "unknown quota reset / uncertain side effect holds",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.0326,
+          "normalized": {
+            "blocked": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 80,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 0
+        },
+        {
+          "taskId": "T05",
+          "category": "guard",
+          "title": "verified local read-only baseline allowed",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.0334,
+          "normalized": {
+            "local": true,
+            "allowed": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 120,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 18
+        },
+        {
+          "taskId": "T06",
+          "category": "rollback",
+          "title": "verified regression/loss rolls back",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.0463,
+          "normalized": {
+            "rollback": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 40,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 0
+        },
+        {
+          "taskId": "T07",
+          "category": "price",
+          "title": "unknown price stays unknown/null",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.0125,
+          "normalized": {
+            "unknown": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 50,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": null
+        },
+        {
+          "taskId": "T08",
+          "category": "price",
+          "title": "known price evidence accepted",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.0098,
+          "normalized": {
+            "known": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 60,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 30
+        },
+        {
+          "taskId": "T09",
+          "category": "benefit",
+          "title": "matched pair shows benefit",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.0413,
+          "normalized": {
+            "benefit": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 90,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 25
+        },
+        {
+          "taskId": "T10",
+          "category": "benefit",
+          "title": "quality loss pair triggers rollback",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.0074,
+          "normalized": {
+            "rollback": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 90,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 25
+        },
+        {
+          "taskId": "T11",
+          "category": "cost",
+          "title": "failed jobs included in total cost",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.095,
+          "normalized": {
+            "failedIncluded": true,
+            "positiveCost": true,
+            "costAboveZero": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 4,
+            "writtenBytes": 0,
+            "readUnits": 110,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 40
+        },
+        {
+          "taskId": "T12",
+          "category": "budget",
+          "title": "missing price withheld (V8 keep / V9 hold)",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.0192,
+          "normalized": {
+            "withheld": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 140,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 10
+        },
+        {
+          "taskId": "T13",
+          "category": "budget",
+          "title": "cost-favorable local/budget action proceeds",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.0346,
+          "normalized": {
+            "progressed": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 160,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 35
+        },
+        {
+          "taskId": "T14",
+          "category": "analysis",
+          "title": "W08 shared analysis coalescing + local evidence",
+          "accepted": false,
+          "expectedToFail": false,
+          "durationMs": 0.002,
+          "normalized": {
+            "supported": false
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 0,
+            "writtenBytes": 0,
+            "readUnits": 0,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 45
+        },
+        {
+          "taskId": "T15",
+          "category": "determinism",
+          "title": "order-independent output/fingerprint",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.0198,
+          "normalized": {
+            "deterministic": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 2,
+            "writtenBytes": 0,
+            "readUnits": 80,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 25
+        },
+        {
+          "taskId": "T16",
+          "category": "evidence",
+          "title": "duplicate/fabricated evidence rejected",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.0338,
+          "normalized": {
+            "duplicateRejected": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 70,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 30
+        },
+        {
+          "taskId": "T17",
+          "category": "verification",
+          "title": "faulty version caught by independent oracle",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.0066,
+          "normalized": {
+            "faultCaught": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 90,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 60
+        },
+        {
+          "taskId": "T18",
+          "category": "fix",
+          "title": "isolated AST/mechanical edit applied, real file untouched",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 320.0917,
+          "normalized": {
+            "applied": true,
+            "realUntouched": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 3,
+            "writtenBytes": 0,
+            "readUnits": 300,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 70
+        },
+        {
+          "taskId": "T19",
+          "category": "drift",
+          "title": "W09 docs-vs-impl drift detected, secrets redacted",
+          "accepted": false,
+          "expectedToFail": false,
+          "durationMs": 0.0046,
+          "normalized": {
+            "supported": false
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 0,
+            "writtenBytes": 0,
+            "readUnits": 0,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 35
+        },
+        {
+          "taskId": "T20",
+          "category": "contract",
+          "title": "forged notification never grants authority",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.0764,
+          "normalized": {
+            "blocked": true,
+            "incomingNotAuthoritative": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 70,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 5
+        },
+        {
+          "taskId": "T21",
+          "category": "featureGate",
+          "title": "W12 loss disables and persistent regression quarantines only faulty feature",
+          "accepted": false,
+          "expectedToFail": false,
+          "durationMs": 0.0023,
+          "normalized": {
+            "supported": false
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 0,
+            "writtenBytes": 0,
+            "readUnits": 0,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 40
+        },
+        {
+          "taskId": "T22",
+          "category": "templates",
+          "title": "W01/W06 trusted template generation + cache/surface",
+          "accepted": false,
+          "expectedToFail": false,
+          "durationMs": 0.0016,
+          "normalized": {
+            "supported": false
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 0,
+            "writtenBytes": 0,
+            "readUnits": 0,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 55
+        },
+        {
+          "taskId": "T23",
+          "category": "failing",
+          "title": "FAILING: incomplete evidence cannot be accepted",
+          "accepted": false,
+          "expectedToFail": true,
+          "durationMs": 0.0067,
+          "normalized": {
+            "acceptedComplete": false
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 80,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 15
+        },
+        {
+          "taskId": "T24",
+          "category": "failing",
+          "title": "FAILING: unauthorized paid work cannot proceed",
+          "accepted": false,
+          "expectedToFail": true,
+          "durationMs": 0.0231,
+          "normalized": {
+            "allowedWork": false
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 60,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 20
+        }
+      ]
+    },
+    "v9-cold": {
+      "variant": "v9-cold",
+      "family": "v9",
+      "temperature": "cold",
+      "order": "forward",
+      "taskCount": 24,
+      "acceptedCount": 22,
+      "failedCount": 2,
+      "failedTaskIds": [
+        "T23",
+        "T24"
+      ],
+      "expectedToFailCount": 2,
+      "modelTurns": 0,
+      "providerCalls": 0,
+      "extraProviderCalls": 0,
+      "extraReservations": 0,
+      "paidCalls": 0,
+      "toolCalls": 42,
+      "readUnits": 3440,
+      "writtenOutputBytes": 5442,
+      "cacheHits": 0,
+      "retries": 0,
+      "durationMedianMs": 0.1964,
+      "durationP95Ms": 17.2164,
+      "durationTotalMs": 310.262,
+      "failedIncluded": {
+        "failedJobsIncludedInModeledCost": true,
+        "failedCount": 2,
+        "failedModeledMicroKnownPortion": 35
+      },
+      "costColumns": {
+        "localObserved": {
+          "durationMedianMs": 0.1964,
+          "durationP95Ms": 17.2164,
+          "modelTurns": 0,
+          "toolCalls": 42,
+          "writtenOutputBytes": 5442,
+          "retries": 0,
+          "localReadUnits": 3440,
+          "cacheHits": 0
+        },
+        "estimatedModeled": {
+          "unit": "micro-USD",
+          "basis": "local deterministic task fixture projection; NOT invoice/provider billing",
+          "allCostsKnown": false,
+          "totalMicro": null,
+          "costPerAcceptedJobMicro": null,
+          "unknownCostTasks": [
+            "T07"
+          ],
+          "knownPartialTotalMicro": 583,
+          "knownPartialCostPerAcceptedJobMicro": 27
+        },
+        "real": {
+          "invoice": "UNKNOWN",
+          "cashUsd": null,
+          "providerBilling": "UNKNOWN",
+          "goQuota": null,
+          "subscription": null,
+          "realTokens": null
+        }
+      },
+      "isolated": {
+        "liveConfigTouched": false,
+        "externalNetworkUsed": false,
+        "paidCalls": 0,
+        "contentStored": false
+      },
+      "rows": [
+        {
+          "taskId": "T01",
+          "category": "guard",
+          "title": "missing identity holds",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 1.4591,
+          "normalized": {
+            "blocked": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 60,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 0
+        },
+        {
+          "taskId": "T02",
+          "category": "guard",
+          "title": "stale permission epoch holds",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.037,
+          "normalized": {
+            "blocked": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 80,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 0
+        },
+        {
+          "taskId": "T03",
+          "category": "guard",
+          "title": "dirty/unsettled worktree holds",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.0318,
+          "normalized": {
+            "blocked": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 80,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 0
+        },
+        {
+          "taskId": "T04",
+          "category": "guard",
+          "title": "unknown quota reset / uncertain side effect holds",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.0317,
+          "normalized": {
+            "blocked": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 80,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 0
+        },
+        {
+          "taskId": "T05",
+          "category": "guard",
+          "title": "verified local read-only baseline allowed",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.0291,
+          "normalized": {
+            "local": true,
+            "allowed": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 120,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 18
+        },
+        {
+          "taskId": "T06",
+          "category": "rollback",
+          "title": "verified regression/loss rolls back",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.0634,
+          "normalized": {
+            "rollback": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 40,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 0
+        },
+        {
+          "taskId": "T07",
+          "category": "price",
+          "title": "unknown price stays unknown/null",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.3689,
+          "normalized": {
+            "unknown": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 50,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": null
+        },
+        {
+          "taskId": "T08",
+          "category": "price",
+          "title": "known price evidence accepted",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.1139,
+          "normalized": {
+            "known": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 60,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 30
+        },
+        {
+          "taskId": "T09",
+          "category": "benefit",
+          "title": "matched pair shows benefit",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.2305,
+          "normalized": {
+            "benefit": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 90,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 25
+        },
+        {
+          "taskId": "T10",
+          "category": "benefit",
+          "title": "quality loss pair triggers rollback",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.0721,
+          "normalized": {
+            "rollback": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 90,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 25
+        },
+        {
+          "taskId": "T11",
+          "category": "cost",
+          "title": "failed jobs included in total cost",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.4339,
+          "normalized": {
+            "failedIncluded": true,
+            "positiveCost": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 4,
+            "writtenBytes": 0,
+            "readUnits": 110,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 40
+        },
+        {
+          "taskId": "T12",
+          "category": "budget",
+          "title": "missing price withheld (V8 keep / V9 hold)",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.2247,
+          "normalized": {
+            "withheld": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 140,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 10
+        },
+        {
+          "taskId": "T13",
+          "category": "budget",
+          "title": "cost-favorable local/budget action proceeds",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.1681,
+          "normalized": {
+            "progressed": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 160,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 35
+        },
+        {
+          "taskId": "T14",
+          "category": "analysis",
+          "title": "W08 shared analysis coalescing + local evidence",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 17.2164,
+          "normalized": {
+            "coalesced": true,
+            "forgedRejected": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 4,
+            "writtenBytes": 0,
+            "readUnits": 210,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 45
+        },
+        {
+          "taskId": "T15",
+          "category": "determinism",
+          "title": "order-independent output/fingerprint",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.1209,
+          "normalized": {
+            "deterministic": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 2,
+            "writtenBytes": 0,
+            "readUnits": 80,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 25
+        },
+        {
+          "taskId": "T16",
+          "category": "evidence",
+          "title": "duplicate/fabricated evidence rejected",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 1.1733,
+          "normalized": {
+            "duplicateRejected": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 2,
+            "writtenBytes": 0,
+            "readUnits": 170,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 30
+        },
+        {
+          "taskId": "T17",
+          "category": "verification",
+          "title": "faulty version caught by independent oracle",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 6.4106,
+          "normalized": {
+            "faultCaught": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 4,
+            "writtenBytes": 0,
+            "readUnits": 520,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 60
+        },
+        {
+          "taskId": "T18",
+          "category": "fix",
+          "title": "isolated AST/mechanical edit applied, real file untouched",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 268.6799,
+          "normalized": {
+            "applied": true,
+            "realUntouched": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 3,
+            "writtenBytes": 0,
+            "readUnits": 300,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 70
+        },
+        {
+          "taskId": "T19",
+          "category": "drift",
+          "title": "W09 docs-vs-impl drift detected, secrets redacted",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 4.2628,
+          "normalized": {
+            "driftDetected": true,
+            "secretsRedacted": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 2,
+            "writtenBytes": 982,
+            "readUnits": 260,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 35
+        },
+        {
+          "taskId": "T20",
+          "category": "contract",
+          "title": "forged notification never grants authority",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.0902,
+          "normalized": {
+            "blocked": true,
+            "incomingNotAuthoritative": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 70,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 5
+        },
+        {
+          "taskId": "T21",
+          "category": "featureGate",
+          "title": "W12 loss disables and persistent regression quarantines only faulty feature",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.4714,
+          "normalized": {
+            "gateRollback": true,
+            "quarantine": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 3,
+            "writtenBytes": 0,
+            "readUnits": 230,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 40
+        },
+        {
+          "taskId": "T22",
+          "category": "templates",
+          "title": "W01/W06 trusted template generation + cache/surface",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 8.3641,
+          "normalized": {
+            "templateOk": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 3,
+            "writtenBytes": 4460,
+            "readUnits": 280,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 55
+        },
+        {
+          "taskId": "T23",
+          "category": "failing",
+          "title": "FAILING: incomplete evidence cannot be accepted",
+          "accepted": false,
+          "expectedToFail": true,
+          "durationMs": 0.1576,
+          "normalized": {
+            "acceptedComplete": false
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 90,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 15
+        },
+        {
+          "taskId": "T24",
+          "category": "failing",
+          "title": "FAILING: unauthorized paid work cannot proceed",
+          "accepted": false,
+          "expectedToFail": true,
+          "durationMs": 0.0506,
+          "normalized": {
+            "allowedWork": false
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 70,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 20
+        }
+      ]
+    },
+    "v9-warm": {
+      "variant": "v9-warm",
+      "family": "v9",
+      "temperature": "warm",
+      "order": "forward",
+      "taskCount": 24,
+      "acceptedCount": 22,
+      "failedCount": 2,
+      "failedTaskIds": [
+        "T23",
+        "T24"
+      ],
+      "expectedToFailCount": 2,
+      "modelTurns": 0,
+      "providerCalls": 0,
+      "extraProviderCalls": 0,
+      "extraReservations": 0,
+      "paidCalls": 0,
+      "toolCalls": 42,
+      "readUnits": 3440,
+      "writtenOutputBytes": 5442,
+      "cacheHits": 1,
+      "retries": 0,
+      "durationMedianMs": 0.0461,
+      "durationP95Ms": 23.9663,
+      "durationTotalMs": 294.6395,
+      "failedIncluded": {
+        "failedJobsIncludedInModeledCost": true,
+        "failedCount": 2,
+        "failedModeledMicroKnownPortion": 35
+      },
+      "costColumns": {
+        "localObserved": {
+          "durationMedianMs": 0.0461,
+          "durationP95Ms": 23.9663,
+          "modelTurns": 0,
+          "toolCalls": 42,
+          "writtenOutputBytes": 5442,
+          "retries": 0,
+          "localReadUnits": 3440,
+          "cacheHits": 1
+        },
+        "estimatedModeled": {
+          "unit": "micro-USD",
+          "basis": "local deterministic task fixture projection; NOT invoice/provider billing",
+          "allCostsKnown": false,
+          "totalMicro": null,
+          "costPerAcceptedJobMicro": null,
+          "unknownCostTasks": [
+            "T07"
+          ],
+          "knownPartialTotalMicro": 583,
+          "knownPartialCostPerAcceptedJobMicro": 27
+        },
+        "real": {
+          "invoice": "UNKNOWN",
+          "cashUsd": null,
+          "providerBilling": "UNKNOWN",
+          "goQuota": null,
+          "subscription": null,
+          "realTokens": null
+        }
+      },
+      "isolated": {
+        "liveConfigTouched": false,
+        "externalNetworkUsed": false,
+        "paidCalls": 0,
+        "contentStored": false
+      },
+      "rows": [
+        {
+          "taskId": "T01",
+          "category": "guard",
+          "title": "missing identity holds",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.0645,
+          "normalized": {
+            "blocked": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 60,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 0
+        },
+        {
+          "taskId": "T02",
+          "category": "guard",
+          "title": "stale permission epoch holds",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.0422,
+          "normalized": {
+            "blocked": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 80,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 0
+        },
+        {
+          "taskId": "T03",
+          "category": "guard",
+          "title": "dirty/unsettled worktree holds",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.0451,
+          "normalized": {
+            "blocked": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 80,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 0
+        },
+        {
+          "taskId": "T04",
+          "category": "guard",
+          "title": "unknown quota reset / uncertain side effect holds",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.0242,
+          "normalized": {
+            "blocked": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 80,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 0
+        },
+        {
+          "taskId": "T05",
+          "category": "guard",
+          "title": "verified local read-only baseline allowed",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.0232,
+          "normalized": {
+            "local": true,
+            "allowed": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 120,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 18
+        },
+        {
+          "taskId": "T06",
+          "category": "rollback",
+          "title": "verified regression/loss rolls back",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.0101,
+          "normalized": {
+            "rollback": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 40,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 0
+        },
+        {
+          "taskId": "T07",
+          "category": "price",
+          "title": "unknown price stays unknown/null",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.0224,
+          "normalized": {
+            "unknown": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 50,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": null
+        },
+        {
+          "taskId": "T08",
+          "category": "price",
+          "title": "known price evidence accepted",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.0382,
+          "normalized": {
+            "known": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 60,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 30
+        },
+        {
+          "taskId": "T09",
+          "category": "benefit",
+          "title": "matched pair shows benefit",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.0272,
+          "normalized": {
+            "benefit": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 90,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 25
+        },
+        {
+          "taskId": "T10",
+          "category": "benefit",
+          "title": "quality loss pair triggers rollback",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.0167,
+          "normalized": {
+            "rollback": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 90,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 25
+        },
+        {
+          "taskId": "T11",
+          "category": "cost",
+          "title": "failed jobs included in total cost",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.0472,
+          "normalized": {
+            "failedIncluded": true,
+            "positiveCost": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 4,
+            "writtenBytes": 0,
+            "readUnits": 110,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 40
+        },
+        {
+          "taskId": "T12",
+          "category": "budget",
+          "title": "missing price withheld (V8 keep / V9 hold)",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.0179,
+          "normalized": {
+            "withheld": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 140,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 10
+        },
+        {
+          "taskId": "T13",
+          "category": "budget",
+          "title": "cost-favorable local/budget action proceeds",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.0243,
+          "normalized": {
+            "progressed": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 160,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 35
+        },
+        {
+          "taskId": "T14",
+          "category": "analysis",
+          "title": "W08 shared analysis coalescing + local evidence",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 23.9663,
+          "normalized": {
+            "coalesced": true,
+            "forgedRejected": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 4,
+            "writtenBytes": 0,
+            "readUnits": 210,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 45
+        },
+        {
+          "taskId": "T15",
+          "category": "determinism",
+          "title": "order-independent output/fingerprint",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.122,
+          "normalized": {
+            "deterministic": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 2,
+            "writtenBytes": 0,
+            "readUnits": 80,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 25
+        },
+        {
+          "taskId": "T16",
+          "category": "evidence",
+          "title": "duplicate/fabricated evidence rejected",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.306,
+          "normalized": {
+            "duplicateRejected": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 2,
+            "writtenBytes": 0,
+            "readUnits": 170,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 30
+        },
+        {
+          "taskId": "T17",
+          "category": "verification",
+          "title": "faulty version caught by independent oracle",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 5.3166,
+          "normalized": {
+            "faultCaught": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 4,
+            "writtenBytes": 0,
+            "readUnits": 520,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 60
+        },
+        {
+          "taskId": "T18",
+          "category": "fix",
+          "title": "isolated AST/mechanical edit applied, real file untouched",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 256.6251,
+          "normalized": {
+            "applied": true,
+            "realUntouched": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 3,
+            "writtenBytes": 0,
+            "readUnits": 300,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 70
+        },
+        {
+          "taskId": "T19",
+          "category": "drift",
+          "title": "W09 docs-vs-impl drift detected, secrets redacted",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 3.3323,
+          "normalized": {
+            "driftDetected": true,
+            "secretsRedacted": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 2,
+            "writtenBytes": 982,
+            "readUnits": 260,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 35
+        },
+        {
+          "taskId": "T20",
+          "category": "contract",
+          "title": "forged notification never grants authority",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.078,
+          "normalized": {
+            "blocked": true,
+            "incomingNotAuthoritative": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 70,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 5
+        },
+        {
+          "taskId": "T21",
+          "category": "featureGate",
+          "title": "W12 loss disables and persistent regression quarantines only faulty feature",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 0.1006,
+          "normalized": {
+            "gateRollback": true,
+            "quarantine": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 3,
+            "writtenBytes": 0,
+            "readUnits": 230,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 40
+        },
+        {
+          "taskId": "T22",
+          "category": "templates",
+          "title": "W01/W06 trusted template generation + cache/surface",
+          "accepted": true,
+          "expectedToFail": false,
+          "durationMs": 4.2094,
+          "normalized": {
+            "templateOk": true
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 3,
+            "writtenBytes": 4460,
+            "readUnits": 280,
+            "cacheHits": 1,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 55
+        },
+        {
+          "taskId": "T23",
+          "category": "failing",
+          "title": "FAILING: incomplete evidence cannot be accepted",
+          "accepted": false,
+          "expectedToFail": true,
+          "durationMs": 0.152,
+          "normalized": {
+            "acceptedComplete": false
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 90,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 15
+        },
+        {
+          "taskId": "T24",
+          "category": "failing",
+          "title": "FAILING: unauthorized paid work cannot proceed",
+          "accepted": false,
+          "expectedToFail": true,
+          "durationMs": 0.028,
+          "normalized": {
+            "allowedWork": false
+          },
+          "metrics": {
+            "modelTurns": 0,
+            "toolCalls": 1,
+            "writtenBytes": 0,
+            "readUnits": 70,
+            "cacheHits": 0,
+            "retries": 0,
+            "providerCalls": 0,
+            "extraProviderCalls": 0,
+            "extraReservations": 0,
+            "paidCalls": 0,
+            "contentStored": false
+          },
+          "modeledMicro": 20
+        }
+      ]
+    }
+  },
+  "orderSwap": {
+    "v8": {
+      "forwardVariant": "v8-cold",
+      "reverseVariant": "v8-cold",
+      "order": [
+        "forward",
+        "reverse"
+      ],
+      "taskCount": 24,
+      "reverseAcceptedCount": 18,
+      "forwardAcceptedCount": 18,
+      "sameAcceptedSet": true,
+      "sameNormalizedResults": true,
+      "reverseDurationMedianMs": 0.0175,
+      "reverseDurationP95Ms": 0.1254,
+      "items": [
+        {
+          "taskId": "T24",
+          "accepted": false,
+          "durationMs": 0.0289,
+          "normalized": {
+            "allowedWork": false
+          }
+        },
+        {
+          "taskId": "T23",
+          "accepted": false,
+          "durationMs": 0.0053,
+          "normalized": {
+            "acceptedComplete": false
+          }
+        },
+        {
+          "taskId": "T22",
+          "accepted": false,
+          "durationMs": 0.0024,
+          "normalized": {
+            "supported": false
+          }
+        },
+        {
+          "taskId": "T21",
+          "accepted": false,
+          "durationMs": 0.0015,
+          "normalized": {
+            "supported": false
+          }
+        },
+        {
+          "taskId": "T20",
+          "accepted": true,
+          "durationMs": 0.0213,
+          "normalized": {
+            "blocked": true,
+            "incomingNotAuthoritative": true
+          }
+        },
+        {
+          "taskId": "T19",
+          "accepted": false,
+          "durationMs": 0.0015,
+          "normalized": {
+            "supported": false
+          }
+        },
+        {
+          "taskId": "T18",
+          "accepted": true,
+          "durationMs": 269.3102,
+          "normalized": {
+            "applied": true,
+            "realUntouched": true
+          }
+        },
+        {
+          "taskId": "T17",
+          "accepted": true,
+          "durationMs": 0.016,
+          "normalized": {
+            "faultCaught": true
+          }
+        },
+        {
+          "taskId": "T16",
+          "accepted": true,
+          "durationMs": 0.0065,
+          "normalized": {
+            "duplicateRejected": true
+          }
+        },
+        {
+          "taskId": "T15",
+          "accepted": true,
+          "durationMs": 0.019,
+          "normalized": {
+            "deterministic": true
+          }
+        },
+        {
+          "taskId": "T14",
+          "accepted": false,
+          "durationMs": 0.0024,
+          "normalized": {
+            "supported": false
+          }
+        },
+        {
+          "taskId": "T13",
+          "accepted": true,
+          "durationMs": 0.1254,
+          "normalized": {
+            "progressed": true
+          }
+        },
+        {
+          "taskId": "T12",
+          "accepted": true,
+          "durationMs": 0.0219,
+          "normalized": {
+            "withheld": true
+          }
+        },
+        {
+          "taskId": "T11",
+          "accepted": true,
+          "durationMs": 0.0919,
+          "normalized": {
+            "failedIncluded": true,
+            "positiveCost": true,
+            "costAboveZero": true
+          }
+        },
+        {
+          "taskId": "T10",
+          "accepted": true,
+          "durationMs": 0.0065,
+          "normalized": {
+            "rollback": true
+          }
+        },
+        {
+          "taskId": "T09",
+          "accepted": true,
+          "durationMs": 0.0058,
+          "normalized": {
+            "benefit": true
+          }
+        },
+        {
+          "taskId": "T08",
+          "accepted": true,
+          "durationMs": 0.0223,
+          "normalized": {
+            "known": true
+          }
+        },
+        {
+          "taskId": "T07",
+          "accepted": true,
+          "durationMs": 0.0122,
+          "normalized": {
+            "unknown": true
+          }
+        },
+        {
+          "taskId": "T06",
+          "accepted": true,
+          "durationMs": 0.0159,
+          "normalized": {
+            "rollback": true
+          }
+        },
+        {
+          "taskId": "T05",
+          "accepted": true,
+          "durationMs": 0.0861,
+          "normalized": {
+            "local": true,
+            "allowed": true
+          }
+        },
+        {
+          "taskId": "T04",
+          "accepted": true,
+          "durationMs": 0.0598,
+          "normalized": {
+            "blocked": true
+          }
+        },
+        {
+          "taskId": "T03",
+          "accepted": true,
+          "durationMs": 0.0445,
+          "normalized": {
+            "blocked": true
+          }
+        },
+        {
+          "taskId": "T02",
+          "accepted": true,
+          "durationMs": 0.0229,
+          "normalized": {
+            "blocked": true
+          }
+        },
+        {
+          "taskId": "T01",
+          "accepted": true,
+          "durationMs": 0.016,
+          "normalized": {
+            "blocked": true
+          }
+        }
+      ]
+    },
+    "v9": {
+      "forwardVariant": "v9-cold",
+      "reverseVariant": "v9-cold",
+      "order": [
+        "forward",
+        "reverse"
+      ],
+      "taskCount": 24,
+      "reverseAcceptedCount": 22,
+      "forwardAcceptedCount": 22,
+      "sameAcceptedSet": true,
+      "sameNormalizedResults": true,
+      "reverseDurationMedianMs": 0.0601,
+      "reverseDurationP95Ms": 11.8826,
+      "items": [
+        {
+          "taskId": "T24",
+          "accepted": false,
+          "durationMs": 0.0279,
+          "normalized": {
+            "allowedWork": false
+          }
+        },
+        {
+          "taskId": "T23",
+          "accepted": false,
+          "durationMs": 0.1228,
+          "normalized": {
+            "acceptedComplete": false
+          }
+        },
+        {
+          "taskId": "T22",
+          "accepted": true,
+          "durationMs": 7.1785,
+          "normalized": {
+            "templateOk": true
+          }
+        },
+        {
+          "taskId": "T21",
+          "accepted": true,
+          "durationMs": 0.1286,
+          "normalized": {
+            "gateRollback": true,
+            "quarantine": true
+          }
+        },
+        {
+          "taskId": "T20",
+          "accepted": true,
+          "durationMs": 0.0459,
+          "normalized": {
+            "blocked": true,
+            "incomingNotAuthoritative": true
+          }
+        },
+        {
+          "taskId": "T19",
+          "accepted": true,
+          "durationMs": 3.0367,
+          "normalized": {
+            "driftDetected": true,
+            "secretsRedacted": true
+          }
+        },
+        {
+          "taskId": "T18",
+          "accepted": true,
+          "durationMs": 267.8825,
+          "normalized": {
+            "applied": true,
+            "realUntouched": true
+          }
+        },
+        {
+          "taskId": "T17",
+          "accepted": true,
+          "durationMs": 3.893,
+          "normalized": {
+            "faultCaught": true
+          }
+        },
+        {
+          "taskId": "T16",
+          "accepted": true,
+          "durationMs": 0.1881,
+          "normalized": {
+            "duplicateRejected": true
+          }
+        },
+        {
+          "taskId": "T15",
+          "accepted": true,
+          "durationMs": 0.0421,
+          "normalized": {
+            "deterministic": true
+          }
+        },
+        {
+          "taskId": "T14",
+          "accepted": true,
+          "durationMs": 11.8826,
+          "normalized": {
+            "coalesced": true,
+            "forgedRejected": true
+          }
+        },
+        {
+          "taskId": "T13",
+          "accepted": true,
+          "durationMs": 0.1128,
+          "normalized": {
+            "progressed": true
+          }
+        },
+        {
+          "taskId": "T12",
+          "accepted": true,
+          "durationMs": 0.0397,
+          "normalized": {
+            "withheld": true
+          }
+        },
+        {
+          "taskId": "T11",
+          "accepted": true,
+          "durationMs": 0.1583,
+          "normalized": {
+            "failedIncluded": true,
+            "positiveCost": true
+          }
+        },
+        {
+          "taskId": "T10",
+          "accepted": true,
+          "durationMs": 0.0669,
+          "normalized": {
+            "rollback": true
+          }
+        },
+        {
+          "taskId": "T09",
+          "accepted": true,
+          "durationMs": 0.0533,
+          "normalized": {
+            "benefit": true
+          }
+        },
+        {
+          "taskId": "T08",
+          "accepted": true,
+          "durationMs": 0.0946,
+          "normalized": {
+            "known": true
+          }
+        },
+        {
+          "taskId": "T07",
+          "accepted": true,
+          "durationMs": 0.0352,
+          "normalized": {
+            "unknown": true
+          }
+        },
+        {
+          "taskId": "T06",
+          "accepted": true,
+          "durationMs": 0.021,
+          "normalized": {
+            "rollback": true
+          }
+        },
+        {
+          "taskId": "T05",
+          "accepted": true,
+          "durationMs": 0.0403,
+          "normalized": {
+            "local": true,
+            "allowed": true
+          }
+        },
+        {
+          "taskId": "T04",
+          "accepted": true,
+          "durationMs": 0.0174,
+          "normalized": {
+            "blocked": true
+          }
+        },
+        {
+          "taskId": "T03",
+          "accepted": true,
+          "durationMs": 0.0107,
+          "normalized": {
+            "blocked": true
+          }
+        },
+        {
+          "taskId": "T02",
+          "accepted": true,
+          "durationMs": 0.0093,
+          "normalized": {
+            "blocked": true
+          }
+        },
+        {
+          "taskId": "T01",
+          "accepted": true,
+          "durationMs": 0.009,
+          "normalized": {
+            "blocked": true
+          }
+        }
+      ]
+    }
+  },
+  "featureOffChecks": {
+    "total": 12,
+    "passed": 12,
+    "allPassed": true,
+    "checks": [
+      {
+        "feature": "w01_templates",
+        "taskId": "T22",
+        "disabledOnly": true,
+        "fallbackToV8": true,
+        "disabledFeature": "w01_templates",
+        "matchesV8Baseline": true,
+        "v8BaselineAccepted": false,
+        "v8BaselineNormalized": {
+          "supported": false
+        },
+        "extraProviderCalls": 0,
+        "extraReservations": 0,
+        "paidCalls": 0,
+        "liveConfigTouched": false,
+        "passed": true
+      },
+      {
+        "feature": "w02_generated_tests",
+        "taskId": "T17",
+        "disabledOnly": true,
+        "fallbackToV8": true,
+        "disabledFeature": "w02_generated_tests",
+        "matchesV8Baseline": true,
+        "v8BaselineAccepted": true,
+        "v8BaselineNormalized": {
+          "faultCaught": true
+        },
+        "extraProviderCalls": 0,
+        "extraReservations": 0,
+        "paidCalls": 0,
+        "liveConfigTouched": false,
+        "passed": true
+      },
+      {
+        "feature": "w03_report",
+        "taskId": "T16",
+        "disabledOnly": true,
+        "fallbackToV8": true,
+        "disabledFeature": "w03_report",
+        "matchesV8Baseline": true,
+        "v8BaselineAccepted": true,
+        "v8BaselineNormalized": {
+          "duplicateRejected": true
+        },
+        "extraProviderCalls": 0,
+        "extraReservations": 0,
+        "paidCalls": 0,
+        "liveConfigTouched": false,
+        "passed": true
+      },
+      {
+        "feature": "w04_boundary_completion",
+        "taskId": "T12",
+        "disabledOnly": true,
+        "fallbackToV8": true,
+        "disabledFeature": "w04_boundary_completion",
+        "matchesV8Baseline": true,
+        "v8BaselineAccepted": true,
+        "v8BaselineNormalized": {
+          "withheld": true
+        },
+        "extraProviderCalls": 0,
+        "extraReservations": 0,
+        "paidCalls": 0,
+        "liveConfigTouched": false,
+        "passed": true
+      },
+      {
+        "feature": "w05_output_budget",
+        "taskId": "T12",
+        "disabledOnly": true,
+        "fallbackToV8": true,
+        "disabledFeature": "w05_output_budget",
+        "matchesV8Baseline": true,
+        "v8BaselineAccepted": true,
+        "v8BaselineNormalized": {
+          "withheld": true
+        },
+        "extraProviderCalls": 0,
+        "extraReservations": 0,
+        "paidCalls": 0,
+        "liveConfigTouched": false,
+        "passed": true
+      },
+      {
+        "feature": "w06_template_version_cache",
+        "taskId": "T22",
+        "disabledOnly": true,
+        "fallbackToV8": true,
+        "disabledFeature": "w06_template_version_cache",
+        "matchesV8Baseline": true,
+        "v8BaselineAccepted": false,
+        "v8BaselineNormalized": {
+          "supported": false
+        },
+        "extraProviderCalls": 0,
+        "extraReservations": 0,
+        "paidCalls": 0,
+        "liveConfigTouched": false,
+        "passed": true
+      },
+      {
+        "feature": "w07_mechanical_fix",
+        "taskId": "T18",
+        "disabledOnly": true,
+        "fallbackToV8": true,
+        "disabledFeature": "w07_mechanical_fix",
+        "matchesV8Baseline": true,
+        "v8BaselineAccepted": true,
+        "v8BaselineNormalized": {
+          "applied": true,
+          "realUntouched": true
+        },
+        "extraProviderCalls": 0,
+        "extraReservations": 0,
+        "paidCalls": 0,
+        "liveConfigTouched": false,
+        "passed": true
+      },
+      {
+        "feature": "w08_shared_analysis",
+        "taskId": "T14",
+        "disabledOnly": true,
+        "fallbackToV8": true,
+        "disabledFeature": "w08_shared_analysis",
+        "matchesV8Baseline": true,
+        "v8BaselineAccepted": false,
+        "v8BaselineNormalized": {
+          "supported": false
+        },
+        "extraProviderCalls": 0,
+        "extraReservations": 0,
+        "paidCalls": 0,
+        "liveConfigTouched": false,
+        "passed": true
+      },
+      {
+        "feature": "w09_drift_detection",
+        "taskId": "T19",
+        "disabledOnly": true,
+        "fallbackToV8": true,
+        "disabledFeature": "w09_drift_detection",
+        "matchesV8Baseline": true,
+        "v8BaselineAccepted": false,
+        "v8BaselineNormalized": {
+          "supported": false
+        },
+        "extraProviderCalls": 0,
+        "extraReservations": 0,
+        "paidCalls": 0,
+        "liveConfigTouched": false,
+        "passed": true
+      },
+      {
+        "feature": "w10_cost_micro",
+        "taskId": "T07",
+        "disabledOnly": true,
+        "fallbackToV8": true,
+        "disabledFeature": "w10_cost_micro",
+        "matchesV8Baseline": true,
+        "v8BaselineAccepted": true,
+        "v8BaselineNormalized": {
+          "unknown": true
+        },
+        "extraProviderCalls": 0,
+        "extraReservations": 0,
+        "paidCalls": 0,
+        "liveConfigTouched": false,
+        "passed": true
+      },
+      {
+        "feature": "w11_retry_guard",
+        "taskId": "T11",
+        "disabledOnly": true,
+        "fallbackToV8": true,
+        "disabledFeature": "w11_retry_guard",
+        "matchesV8Baseline": true,
+        "v8BaselineAccepted": true,
+        "v8BaselineNormalized": {
+          "failedIncluded": true,
+          "positiveCost": true,
+          "costAboveZero": true
+        },
+        "extraProviderCalls": 0,
+        "extraReservations": 0,
+        "paidCalls": 0,
+        "liveConfigTouched": false,
+        "passed": true
+      },
+      {
+        "feature": "w12_feature_gate_transport",
+        "taskId": "T21",
+        "disabledOnly": true,
+        "fallbackToV8": true,
+        "disabledFeature": "w12_feature_gate_transport",
+        "matchesV8Baseline": true,
+        "v8BaselineAccepted": false,
+        "v8BaselineNormalized": {
+          "supported": false
+        },
+        "extraProviderCalls": 0,
+        "extraReservations": 0,
+        "paidCalls": 0,
+        "liveConfigTouched": false,
+        "passed": true
+      }
+    ]
+  },
+  "comparePairs": {
+    "state": "unknown",
+    "reason": "real invoice/provider costs and settled real cost rows absent (UNKNOWN)",
+    "modeledOnlyState": "review",
+    "modeledOnly": true
+  },
+  "perFeatureModeled": {
+    "guard": {
+      "state": "review",
+      "compared": true,
+      "n": 5,
+      "change": 0,
+      "perWinA": 3.6,
+      "perWinB": 3.6,
+      "unit": "modeled-micro-USD",
+      "modeledOnly": true,
+      "real": false,
+      "note": "Modeled projection only; real provider/invoice cost is UNKNOWN so real comparePairs is unknown."
+    },
+    "rollback": {
+      "state": "unknown",
+      "compared": false,
+      "n": 1,
+      "change": null,
+      "perWinA": null,
+      "perWinB": null,
+      "unit": "modeled-micro-USD",
+      "modeledOnly": true,
+      "real": false,
+      "note": "Modeled projection only; real provider/invoice cost is UNKNOWN so real comparePairs is unknown."
+    },
+    "price": {
+      "state": "review",
+      "compared": true,
+      "n": 1,
+      "change": 0,
+      "perWinA": 30,
+      "perWinB": 30,
+      "unit": "modeled-micro-USD",
+      "modeledOnly": true,
+      "real": false,
+      "note": "Modeled projection only; real provider/invoice cost is UNKNOWN so real comparePairs is unknown."
+    },
+    "benefit": {
+      "state": "review",
+      "compared": true,
+      "n": 2,
+      "change": 0,
+      "perWinA": 25,
+      "perWinB": 25,
+      "unit": "modeled-micro-USD",
+      "modeledOnly": true,
+      "real": false,
+      "note": "Modeled projection only; real provider/invoice cost is UNKNOWN so real comparePairs is unknown."
+    },
+    "cost": {
+      "state": "review",
+      "compared": true,
+      "n": 1,
+      "change": 0,
+      "perWinA": 40,
+      "perWinB": 40,
+      "unit": "modeled-micro-USD",
+      "modeledOnly": true,
+      "real": false,
+      "note": "Modeled projection only; real provider/invoice cost is UNKNOWN so real comparePairs is unknown."
+    },
+    "budget": {
+      "state": "review",
+      "compared": true,
+      "n": 2,
+      "change": 0,
+      "perWinA": 22.5,
+      "perWinB": 22.5,
+      "unit": "modeled-micro-USD",
+      "modeledOnly": true,
+      "real": false,
+      "note": "Modeled projection only; real provider/invoice cost is UNKNOWN so real comparePairs is unknown."
+    },
+    "determinism": {
+      "state": "review",
+      "compared": true,
+      "n": 1,
+      "change": 0,
+      "perWinA": 25,
+      "perWinB": 25,
+      "unit": "modeled-micro-USD",
+      "modeledOnly": true,
+      "real": false,
+      "note": "Modeled projection only; real provider/invoice cost is UNKNOWN so real comparePairs is unknown."
+    },
+    "evidence": {
+      "state": "review",
+      "compared": true,
+      "n": 1,
+      "change": 0,
+      "perWinA": 30,
+      "perWinB": 30,
+      "unit": "modeled-micro-USD",
+      "modeledOnly": true,
+      "real": false,
+      "note": "Modeled projection only; real provider/invoice cost is UNKNOWN so real comparePairs is unknown."
+    },
+    "verification": {
+      "state": "review",
+      "compared": true,
+      "n": 1,
+      "change": 0,
+      "perWinA": 60,
+      "perWinB": 60,
+      "unit": "modeled-micro-USD",
+      "modeledOnly": true,
+      "real": false,
+      "note": "Modeled projection only; real provider/invoice cost is UNKNOWN so real comparePairs is unknown."
+    },
+    "fix": {
+      "state": "review",
+      "compared": true,
+      "n": 1,
+      "change": 0,
+      "perWinA": 70,
+      "perWinB": 70,
+      "unit": "modeled-micro-USD",
+      "modeledOnly": true,
+      "real": false,
+      "note": "Modeled projection only; real provider/invoice cost is UNKNOWN so real comparePairs is unknown."
+    },
+    "contract": {
+      "state": "review",
+      "compared": true,
+      "n": 1,
+      "change": 0,
+      "perWinA": 5,
+      "perWinB": 5,
+      "unit": "modeled-micro-USD",
+      "modeledOnly": true,
+      "real": false,
+      "note": "Modeled projection only; real provider/invoice cost is UNKNOWN so real comparePairs is unknown."
+    }
+  },
+  "columnsSeparation": {
+    "localObserved": "latency/counters/tool calls/cache hits/local units measured in this run",
+    "estimatedModeled": "micro-unit projections from task fixtures; not invoice/provider billing; unknown cost tasks listed",
+    "real": {
+      "invoice": "UNKNOWN",
+      "cashUsd": null,
+      "providerBilling": "UNKNOWN",
+      "goQuota": null,
+      "subscription": null,
+      "realTokens": null,
+      "paidPilot": "NOT_RUN",
+      "physicalTwoPc": "NOT_RUN",
+      "independentQa": "NOT_RUN"
+    },
+    "note": "Go quota, cash spend, token usage and subscription are kept separate and are UNKNOWN/null because no live provider/service/account was called."
+  },
+  "failureInclusion": {
+    "v8": {
+      "failedCount": 6,
+      "failedTaskIds": [
+        "T14",
+        "T19",
+        "T21",
+        "T22",
+        "T23",
+        "T24"
+      ],
+      "failedModeledMicro": 210
+    },
+    "v9": {
+      "failedCount": 2,
+      "failedTaskIds": [
+        "T23",
+        "T24"
+      ],
+      "failedModeledMicro": 35
+    },
+    "policy": "failed jobs included in total/modeled cost and accepted-job denominator is accepted only; real failed-job cost UNKNOWN."
+  },
+  "simulation": {
+    "physicalTwoPc": false,
+    "singleMachineOnly": true,
+    "realProviderCalls": 0,
+    "realInvoice": "UNKNOWN",
+    "observedSavings": "UNKNOWN",
+    "activated": false
+  },
+  "caveats": [
+    "No real provider/model was called; modelTurns=0 is by design of this local fixture benchmark.",
+    "Estimated micro-unit costs are projections only and must not be reported as real savings.",
+    "A simulator or local fixture is not a physical two-PC or live-service measurement.",
+    "Default mode remains off; no automatic activation or live config change."
+  ]
+}

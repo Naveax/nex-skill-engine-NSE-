@@ -1,0 +1,10 @@
+{
+  "name": "nex-autopilot-opencode-plugin",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "OpenCode V2 local plugin that registers the NEX Autopilot primary agent and subagents on the nex-web provider.",
+  "exports": {
+    ".": "./index.ts"
+  }
+}
