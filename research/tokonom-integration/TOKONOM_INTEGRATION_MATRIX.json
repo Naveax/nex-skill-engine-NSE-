@@ -1,0 +1,176 @@
+[
+  {
+    "feature": "context selection",
+    "decision": "KEEP",
+    "conditions": "NSE must bind source snapshot and capability identity.",
+    "evidence": "https://github.com/Naveax/nex-skill-engine-NSE-/blob/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/nex/sidecar/src/context-selection.mjs"
+  },
+  {
+    "feature": "targeted read",
+    "decision": "EXTEND",
+    "conditions": "Add AST/symbol slices for files; preserve tab/origin/revision check.",
+    "evidence": "https://github.com/Naveax/nex-skill-engine-NSE-/blob/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/nex/sidecar/src/targeted-read.mjs"
+  },
+  {
+    "feature": "read coalescer",
+    "decision": "REUSE",
+    "conditions": "Share scoped inflight reads, not writes.",
+    "evidence": "https://github.com/Naveax/nex-skill-engine-NSE-/blob/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/nex/sidecar/src/read-coalescer.mjs"
+  },
+  {
+    "feature": "failure memory",
+    "decision": "KEEP",
+    "conditions": "Only deterministic, classified failures; do not suppress evidence-required retry.",
+    "evidence": "https://github.com/Naveax/nex-skill-engine-NSE-/blob/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/nex/sidecar/src/failure-memory.mjs"
+  },
+  {
+    "feature": "negative cache",
+    "decision": "EXTEND",
+    "conditions": "Add provenance/revision/test environment invalidation.",
+    "evidence": "https://github.com/Naveax/nex-skill-engine-NSE-/blob/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/nex/sidecar/src/v8-memory.mjs"
+  },
+  {
+    "feature": "persistent memory ownership",
+    "decision": "EXTEND",
+    "conditions": "Separate private runtime memory from public corpus.",
+    "evidence": "https://github.com/Naveax/nex-skill-engine-NSE-/blob/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/nex/sidecar/src/v8-memory.mjs"
+  },
+  {
+    "feature": "read recipes",
+    "decision": "REUSE",
+    "conditions": "Extend typed read workflow IR, avoid arbitrary shell.",
+    "evidence": "https://github.com/Naveax/nex-skill-engine-NSE-/blob/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/nex/sidecar/src/read-recipes.mjs"
+  },
+  {
+    "feature": "recipe exchange",
+    "decision": "KEEP",
+    "conditions": "Use signed artifact provenance; no transfer of credentials.",
+    "evidence": "https://github.com/Naveax/nex-skill-engine-NSE-/blob/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/nex/sidecar/src/recipe-exchange.mjs"
+  },
+  {
+    "feature": "budget guard",
+    "decision": "KEEP",
+    "conditions": "NSE calls existing budget/settlement authority; $0.30 daily incremental ceiling is not approval to spend.",
+    "evidence": "https://github.com/Naveax/nex-skill-engine-NSE-/blob/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/nex/sidecar/src/v9-control.mjs"
+  },
+  {
+    "feature": "completion gate",
+    "decision": "KEEP",
+    "conditions": "Verification engine supplies immutable scoped evidence, not trusted boolean from skill.",
+    "evidence": "https://github.com/Naveax/nex-skill-engine-NSE-/blob/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/nex/sidecar/src/v9-control.mjs"
+  },
+  {
+    "feature": "retry protection",
+    "decision": "KEEP",
+    "conditions": "No automatic fallback after unconfirmed side effect.",
+    "evidence": "https://github.com/Naveax/nex-skill-engine-NSE-/blob/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/nex/sidecar/src/v9-control.mjs"
+  },
+  {
+    "feature": "duplicate send prevention",
+    "decision": "KEEP",
+    "conditions": "Transaction journal with request digest and generation.",
+    "evidence": "https://github.com/Naveax/nex-skill-engine-NSE-/blob/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/nex/sidecar/src/idempotency-store.mjs"
+  },
+  {
+    "feature": "local decision",
+    "decision": "REUSE",
+    "conditions": "Route approved exact workflows before model calls.",
+    "evidence": "https://github.com/Naveax/nex-skill-engine-NSE-/blob/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/nex/sidecar/src/local-decision.mjs"
+  },
+  {
+    "feature": "v7 runtime",
+    "decision": "KEEP",
+    "conditions": "Adapter boundary; no implicit activation.",
+    "evidence": "https://github.com/Naveax/nex-skill-engine-NSE-/blob/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/nex/sidecar/src/v7-runtime.mjs"
+  },
+  {
+    "feature": "v8 policy",
+    "decision": "KEEP",
+    "conditions": "No conflation of subscription, quota and invoice.",
+    "evidence": "https://github.com/Naveax/nex-skill-engine-NSE-/blob/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/nex/sidecar/src/v8-policy.mjs"
+  },
+  {
+    "feature": "V9 runtime",
+    "decision": "KEEP",
+    "conditions": "Shadow first, feature flags and fallback.",
+    "evidence": "https://github.com/Naveax/nex-skill-engine-NSE-/blob/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/nex/sidecar/src/v9-runtime.mjs"
+  },
+  {
+    "feature": "templates",
+    "decision": "EXTEND",
+    "conditions": "Expand to signed, deterministic template registry with verification.",
+    "evidence": "https://github.com/Naveax/nex-skill-engine-NSE-/blob/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/nex/sidecar/src/v9-templates.mjs"
+  },
+  {
+    "feature": "parametric templates",
+    "decision": "BENCHMARK_REQUIRED",
+    "conditions": "Compare exact task coverage vs Cookiecutter/Copier patterns.",
+    "evidence": "https://github.com/Naveax/nex-skill-engine-NSE-/blob/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/plugin/parametric-templates.js"
+  },
+  {
+    "feature": "solution library",
+    "decision": "EXTEND",
+    "conditions": "Require current source hash, input contract, tests and license.",
+    "evidence": "https://github.com/Naveax/nex-skill-engine-NSE-/blob/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/plugin/solution-library.js"
+  },
+  {
+    "feature": "adaptive core",
+    "decision": "KEEP",
+    "conditions": "Only one authoritative router.",
+    "evidence": "https://github.com/Naveax/nex-skill-engine-NSE-/blob/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/plugin/adaptive-core.js"
+  },
+  {
+    "feature": "context retrieval",
+    "decision": "EXTEND",
+    "conditions": "Benchmark FTS5/Tantivy plus optional local vector reranking.",
+    "evidence": "https://github.com/Naveax/nex-skill-engine-NSE-/blob/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/model-router/src/core/hybridRetrieval.ts"
+  },
+  {
+    "feature": "model routing",
+    "decision": "KEEP",
+    "conditions": "Skill selection distinct from model choice.",
+    "evidence": "https://github.com/Naveax/nex-skill-engine-NSE-/blob/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/model-router/src/core/router.ts"
+  },
+  {
+    "feature": "cost ledger",
+    "decision": "KEEP",
+    "conditions": "Reconcile provider bill and cached token fields, include failed calls.",
+    "evidence": "https://github.com/Naveax/nex-skill-engine-NSE-/blob/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/model-router/src/core/costLedger.ts"
+  },
+  {
+    "feature": "feature flags",
+    "decision": "KEEP",
+    "conditions": "Versioned per tenant and safe fallback.",
+    "evidence": "https://github.com/Naveax/nex-skill-engine-NSE-/blob/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/model-router/src/core/featureFlags.ts"
+  },
+  {
+    "feature": "context engine",
+    "decision": "EXTEND",
+    "conditions": "Structural index and commit-scoped graph.",
+    "evidence": "https://github.com/Naveax/nex-skill-engine-NSE-/blob/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/model-router/src/core/contextEngine.ts"
+  },
+  {
+    "feature": "mechanical fixes",
+    "decision": "EXTEND",
+    "conditions": "AST transform and test-gated patch approval.",
+    "evidence": "https://github.com/Naveax/nex-skill-engine-NSE-/blob/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/model-router/src/core/v9/mechanicalFix.ts"
+  },
+  {
+    "feature": "model budget plan",
+    "decision": "KEEP",
+    "conditions": "Keep paid fallback disabled unless separately approved.",
+    "evidence": "https://github.com/Naveax/nex-skill-engine-NSE-/blob/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/model-router/src/core/v9/nextStepBudget.ts"
+  },
+  {
+    "feature": "tool output",
+    "decision": "BENCHMARK_REQUIRED",
+    "conditions": "RTK-like filters as reversible optional comparator.",
+    "evidence": "https://github.com/Naveax/nex-skill-engine-NSE-/blob/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/nex/sidecar/src/v6-tool-output.mjs"
+  },
+  {
+    "feature": "safe degradation / shadow / fallback",
+    "decision": "KEEP",
+    "conditions": "Fail closed on permissions; baseline fallback only if no duplicate side effects.",
+    "evidence": "https://github.com/Naveax/nex-skill-engine-NSE-/blob/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/plugin/v9-policy.js"
+  }
+]
