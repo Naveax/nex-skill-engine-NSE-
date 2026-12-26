@@ -1,0 +1,53 @@
+{
+  "records": 39,
+  "prior_class_counts": {
+    "PRIOR_PRIMARY_OR_RESOURCE": 3,
+    "PRIOR_SCREENED_HF_CANDIDATE": 21,
+    "PRIOR_RAW_HF_CANDIDATE": 5,
+    "NEW_URL_VS_PRIOR_CHECKPOINT": 10
+  },
+  "kind_counts": {
+    "metadata_index": 2,
+    "marketplace_snapshot": 1,
+    "skill_text_corpus": 2,
+    "derived_chunk_index": 1,
+    "derived_history": 1,
+    "security_labeled_corpus": 1,
+    "normalized_skill_corpus_security": 1,
+    "probable_mirror": 2,
+    "retrieval_corpus": 1,
+    "sampled_security_audit": 1,
+    "security_manifest": 1,
+    "serialized_packages": 1,
+    "empty_or_stub": 1,
+    "derived_materialized_corpus": 1,
+    "benchmark_environment": 1,
+    "skill_evolution_benchmark": 1,
+    "adversarial_benchmark": 1,
+    "small_skill_index": 1,
+    "retrieval_benchmark_derived": 1,
+    "benchmark_skill_graph": 1,
+    "desktop_trajectory": 1,
+    "robotics_procedural": 1,
+    "synthetic_training": 1,
+    "evaluation_adjacent": 1,
+    "skill_catalog_index": 1,
+    "retrieval_benchmark_possible_mirror": 1,
+    "benchmark_adjacent": 2,
+    "hosted_research_corpus_claim": 1,
+    "trajectory_dataset": 1,
+    "benchmark_environment_and_trajectory": 1,
+    "static_quality_metadata": 1,
+    "publisher_cross_platform_mirror": 1,
+    "specialist_toolkit": 1,
+    "single_research_skill": 2
+  },
+  "hf_metadata_requests": 30,
+  "hf_metadata_status_counts": {
+    "PUBLIC_METADATA_VERIFIED": 28,
+    "BLOCKED_METADATA_SIZE_LIMIT": 2
+  },
+  "archives_downloaded": 0,
+  "skills_executed": 0,
+  "global_unique_skill_count": null
+}

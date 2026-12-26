@@ -1,0 +1,34 @@
+{
+  "status": "PARTIAL_OR_BLOCKED",
+  "source": "https://huggingface.co/datasets/mvaccargiu/gitskills",
+  "license": "CC BY 4.0 compilation/metadata",
+  "manifest_url": "https://datasets-server.huggingface.co/parquet?dataset=mvaccargiu%2Fgitskills",
+  "columns": [
+    "repo_full_name",
+    "filename",
+    "frontmatter_valid",
+    "dedup_primary",
+    "has_scripts"
+  ],
+  "shards_total": 31,
+  "shards_projected": 0,
+  "publisher_rows_read": 0,
+  "exact_case_skill_md_occurrences": 0,
+  "repo_urls_with_exact_case_skill_md": 0,
+  "repo_urls_with_two_or_more_paths": 0,
+  "frontmatter_valid_flags_true": 0,
+  "dedup_representative_flags_true": 0,
+  "script_presence_flags_true": 0,
+  "range_bytes_requested": 65536,
+  "budget": 36000000,
+  "shards": [
+    {
+      "shard": "0000.parquet",
+      "status": "BLOCKED_OR_ERROR",
+      "error_type": "OSError",
+      "reason": "metadata range cap",
+      "range_bytes_requested": 65536
+    }
+  ],
+  "limits": "Publisher snapshot counts, no independent tree verification; flags not runtime correctness; dedup primary flags not global hash count; case-sensitive filename, lower bound if incomplete shards. No skill content column read."
+}

@@ -1,0 +1,60 @@
+name,url,kind,reported_count,count_metric,observation_status,license_metadata,approved_for_reuse
+RuleHub,https://www.agkey.net/,catalog,2082862,SKILL.md path listings,PUBLISHER_PAGE,Compilation rights reserved by publisher; upstream skills per-source,False
+Fudan DataHub,https://news.fudan.edu.cn/2026/0311/c235a148370/page.htm,catalog_announcement,1400000,minimum claimed skills,PUBLISHER_ANNOUNCEMENT,UNKNOWN,False
+AgentSkills China,https://www.agentskills.market/,catalog,137465,indexed listings,PUBLISHER_PAGE_STALE,UNKNOWN,False
+TopRank Skills,https://www.toprankskills.com/,catalog,96528,indexed skills,PUBLISHER_PAGE,UNKNOWN,False
+AI呀 skills library,https://aiya.pw/skills-library.html,repository_index,51603,skill repositories,PUBLISHER_PAGE,UNKNOWN,False
+知己AI,https://gnjai.io/skills,catalog,28000,minimum claimed open-source skills,PUBLISHER_PAGE,UNKNOWN,False
+Akilima,https://www.akilima.io/skills,catalog_mirror,22164,agent skills synchronized from skills.sh,PUBLISHER_PAGE,UNKNOWN,False
+Skillpedia,https://www.useskillpedia.com/zh-cn/,catalog,15220,skills,PUBLISHER_PAGE,UNKNOWN,False
+skillZs,https://skillzs.dev/,catalog,14836,reusable skill workflows,PUBLISHER_PAGE,UNKNOWN,False
+theskillmd,https://www.theskillmd.com/,catalog,12856,indexed skills,PUBLISHER_PAGE,UNKNOWN,False
+PlugMCP,https://plugmcp.ai/ru/skills,catalog,11003,indexed SKILL.md files,PUBLISHER_PAGE,UNKNOWN,False
+开心鸟AI,https://www.kaixinniao.com/skills,catalog,10783,skill listings,PUBLISHER_PAGE,UNKNOWN,False
+SkillsGrove,https://skillsgrove.com/zh-cn/,specialist_catalog,8977,indexed skills,PUBLISHER_PAGE,UNKNOWN,False
+SkillKit Chinese,https://www.skillkit.cc/skills.html,catalog,4597,indexed skills,PUBLISHER_PAGE,UNKNOWN,False
+TakeSubscription,https://takesubscription.com/skills,catalog,4565,skill entries,PUBLISHER_PAGE,UNKNOWN,False
+Claude Cowork Plugins,https://www.claudecoworkplugins.com/skills/,catalog,3755,SKILL.md-derived skills,PUBLISHER_PAGE,UNKNOWN,False
+AgentSkillsGuide,https://www.agentskillsguide.dev/claude-skills-directory/,catalog,3500,curated skill cap,PUBLISHER_PAGE,UNKNOWN,False
+Agent Skill Exchange,https://github.com/agentskillexchange/skills,source_collection,3442,published skills (README claim),PUBLISHER_PAGE,MIT repository claimed; upstream per-item UNKNOWN,False
+The Prompt Index,https://www.thepromptindex.com/skill-database.php,catalog,2645,listed skills,PUBLISHER_PAGE,UNKNOWN,False
+EveryAI,https://www.every-ai.com/skills,catalog,2582,skills,PUBLISHER_PAGE,UNKNOWN,False
+Cody,https://agentcody.ai/skills,catalog,1698,skills,PUBLISHER_PAGE,UNKNOWN,False
+mdskills.ai,https://www.mdskills.ai/zh/skills,catalog,1427,skills,PUBLISHER_PAGE,UNKNOWN,False
+AI Skills Catalog Poland,https://eb2b.max-rem.pl/stats,catalog,591,published skills,PUBLISHER_PAGE,"No blanket CSV license, per-skill upstream",False
+MySkills.tools,https://www.myskills.tools/skills/,catalog,501,skill entries,PUBLISHER_PAGE,UNKNOWN,False
+Swarmnest,https://swarmnest.ai/agent-skills/,mixed_catalog,479,agent skill listings subset,PUBLISHER_PAGE,UNKNOWN,False
+PromptSpace,https://skills.promptspace.in/all,catalog,329,skill listings,PUBLISHER_PAGE_STALE,UNKNOWN,False
+Chinese Agent Skills,https://sanhuang520-ship-it.github.io/awesome-chinese-ai-tools/,curated_catalog,212,skill packs,PUBLISHER_PAGE,UNKNOWN,False
+SkillMDFile,https://skillmdfile.com/directory/,catalog,168,skills shown,PUBLISHER_PAGE,UNKNOWN,False
+AI Gear Base,https://aigearbase.com/skills,catalog,167,SKILL.md entries,PUBLISHER_PAGE_STALE,UNKNOWN,False
+算粒AI,https://ai.notvitamin.com/learn/skills/,catalog,47,open-source skills,PUBLISHER_PAGE,UNKNOWN,False
+YUML,https://www.yuml.com/skills/,catalog,20,skill modules,PUBLISHER_PAGE,UNKNOWN,False
+AgentAPIGate,https://agentapigate.ai/skills-marketplace,mixed_catalog,20,open skill packs,PUBLISHER_PAGE,MIT/Apache publisher claim only,False
+Open Agent Capability Registry,https://skills.spboucher.ai/,registry,10,agent skills,PUBLISHER_PAGE,UNKNOWN,False
+Agent Skills Hub Dev,https://agentskillshub.dev/,mixed_catalog,1253,mixed MCP servers and Claude/Codex skills,PUBLISHER_PAGE,UNKNOWN,False
+AwesomeAgentSkills.dev,https://awesomeagentskills.dev/,mixed_catalog,26385,skills and tools combined,PUBLISHER_PAGE_STALE,UNKNOWN,False
+Promptslib,https://promptslib.org/ru/skills,catalog,,unknown,PUBLISHER_PAGE,UNKNOWN,False
+Nova Syndicate,https://novasyndicate.ru/skills,mixed_catalog,,unknown,PUBLISHER_PAGE,UNKNOWN,False
+SkillAI Korea,https://skillai.kr/,catalog,,unknown,PUBLISHER_PAGE,UNKNOWN,False
+NavXD,https://navxd.com/ai-skill-square,catalog,,unknown,PUBLISHER_PAGE,UNKNOWN,False
+Neira,https://neira.app/skills,catalog,,unknown,PUBLISHER_PAGE,UNKNOWN,False
+OpenSkills.cc,https://openskills.cc/zh/skills,catalog,,unknown,PUBLISHER_PAGE_STALE,UNKNOWN,False
+AI Craft Campus,https://www.aicraftcampus.jp/market/,curated_catalog,,unknown,PUBLISHER_PAGE,UNKNOWN,False
+KNOWHY,https://skill.knowhy.net/zh/directory/,specialist_catalog,,unknown,PUBLISHER_PAGE,UNKNOWN,False
+AgentSkills.host,https://agentskills.host/en/about,catalog,,unknown,PUBLISHER_PAGE,UNKNOWN,False
+Skill Issue,https://skillissue.si/,registry,,unknown,PUBLISHER_PAGE,UNKNOWN,False
+skills.vishalvoid.com,https://skills.vishalvoid.com/,mixed_catalog,,unknown,PUBLISHER_PAGE,UNKNOWN,False
+SkillsIndex.net,https://skillsindex.net/,catalog,,unknown,PUBLISHER_PAGE,UNKNOWN,False
+Skillz.directory,https://www.skillz.directory/,catalog,,unknown,PUBLISHER_PAGE,UNKNOWN,False
+ITU/GovStack Skills Marketplace,https://ai-skills-marketplace.assembly.govstack.global/knowledgebase/skills,curated_catalog,,unknown,PUBLISHER_PAGE,UNKNOWN,False
+AI Source Hub,https://yuanmazhan.net/en/skills/,catalog,,unknown,PUBLISHER_PAGE,UNKNOWN,False
+Skill.broker,https://skill.broker/,marketplace,,unknown,PUBLISHER_PAGE,UNKNOWN,False
+skills.pub,https://skills.pub/en,catalog,,unknown,PUBLISHER_PAGE,UNKNOWN,False
+ClaudeSkills.org,https://www.claudeskills.org/,catalog,,unknown,PUBLISHER_PAGE,UNKNOWN,False
+AgentSkills.me,https://agentskills.me/,catalog,,unknown,PUBLISHER_PAGE,UNKNOWN,False
+skill0,https://skill0.io/en,marketplace,,unknown,PUBLISHER_PAGE_STALE,UNKNOWN,False
+Fluxly Skill,https://skill.qerit.com/en/,marketplace,,unknown,PUBLISHER_PAGE,UNKNOWN,False
+Microsoft CAT Agent Skills,https://microsoft.github.io/cat-agent-skills/,official_catalog,,unknown,PUBLISHER_PAGE,UNKNOWN,False
+skill-sets.md,https://skill-sets.md/articles/find-all-ai-skills-directories/,meta_catalog,,unknown,PUBLISHER_PAGE,UNKNOWN,False
+vawe directory index,https://github.com/vawe-hq/awesome-agent-skills-directories/blob/main/README.md,meta_catalog,,unknown,PUBLISHER_PAGE,CC0-1.0 index claimed,False

@@ -1,0 +1,5 @@
+{
+  "status": "BLOCKED_OR_ERROR",
+  "source": "https://raw.githubusercontent.com/lawrence3699/agent-skills-corpus/5b5b4df597b0474c01f6a28f2061c109d3ad9d72/data/metadata.public.jsonl.gz",
+  "error_type": "HTTPError"
+}

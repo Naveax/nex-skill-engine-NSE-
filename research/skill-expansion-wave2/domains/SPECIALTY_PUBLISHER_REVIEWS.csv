@@ -1,0 +1,59 @@
+url,evidence_url,domain,review_kind,publisher_count,count_metric,license_metadata,prior_candidate,mirror_or_overlap_suspected,license_clearance
+https://github.com/Agentic-Assets/Agent-Skills,https://github.com/Agentic-Assets/Agent-Skills,finance_business,collection,,,,False,False,False
+https://github.com/ai-skills-without-borders/skills,https://github.com/ai-skills-without-borders/skills,clinical_research,collection,,,,False,False,False
+https://github.com/aimat-lab/agent-skills,https://github.com/aimat-lab/agent-skills,materials_chemistry,collection,,,,False,False,False
+https://github.com/aklofas/kicad-happy,https://github.com/aklofas/kicad-happy,hardware_eda,collection,,,MIT,False,False,False
+https://github.com/almasumdev/awesome-mobile-accessibility-agent-skills,https://github.com/almasumdev/awesome-mobile-accessibility-agent-skills,accessibility,collection,,,,False,False,False
+https://github.com/aniruddhaadak80/skills,https://github.com/aniruddhaadak80/skills,cross_domain,collection,580,Publisher README reported curated skills,MIT,False,False,False
+https://github.com/anthropics/healthcare,https://github.com/anthropics/healthcare,clinical_research,collection,,,,False,False,False
+https://github.com/ashfordeOU/aero-agent-skills,https://github.com/ashfordeOU/aero-agent-skills,aerospace,collection,3200,Publisher-reported skills; 86 installable packs,Apache-2.0,False,False,False
+https://github.com/Ashigo-Research/mhs-ics-skills,https://github.com/Ashigo-Research/mhs-ics-skills,industrial_automation,collection,,,MIT,False,False,False
+https://github.com/BaratiLab/mechanical-engineering-skills,https://github.com/BaratiLab/mechanical-engineering-skills,mechanical_engineering,collection,33,README reported current skills,,True,False,False
+https://github.com/cmudrc/engineering-design-skills,https://github.com/cmudrc/engineering-design-skills,mechanical_engineering,collection,,,MIT,False,False,False
+https://github.com/cqframework/cqf-skills,https://github.com/cqframework/cqf-skills,clinical_research,collection,,,,False,False,False
+https://github.com/danmaps/gis-agent-skills,https://github.com/danmaps/gis-agent-skills,geospatial,single_or_uncertain,,,,False,False,False
+https://github.com/ecmwf/ecmwf-weather-skills,https://github.com/ecmwf/ecmwf-weather-skills,weather_climate,collection,,,Apache-2.0,False,False,False
+https://github.com/EditAtlas/skills,https://github.com/EditAtlas/skills,media,collection,,,,True,False,False
+https://github.com/eumetsat/skills,https://github.com/eumetsat/skills,weather_climate,collection,,,,False,False,False
+https://github.com/farmfriend-labs/agent-skills-farming,https://github.com/farmfriend-labs/agent-skills-farming,agriculture,collection,,,MIT,False,False,False
+https://github.com/GAJETOso/financeskills,https://github.com/GAJETOso/financeskills,finance,collection,,,MIT,False,False,False
+https://github.com/garethmanning/education-agent-skills,https://github.com/garethmanning/education-agent-skills,education,collection,165,Publisher README reported 165: 152 educator + 13 learner skills,,True,False,False
+https://github.com/harvard-lil/lawskills-hub,https://github.com/harvard-lil/lawskills-hub,law_education,collection,,,,False,False,False
+https://github.com/heliopaivajr/civil-skills,https://github.com/heliopaivajr/civil-skills,civil_construction,single_or_uncertain,,,,False,False,False
+https://github.com/HorizonRobotics/OE-Skills,https://github.com/HorizonRobotics/OE-Skills,robotics_embedded_ai,collection,,,,False,False,False
+https://github.com/HuntIntegrativeSolutions/his-controls-skills,https://github.com/HuntIntegrativeSolutions/his-controls-skills,industrial_automation,collection,12,README lists 12 SKILL.md entries,,False,False,False
+https://github.com/intel/gpu-ai-skills,https://github.com/intel/gpu-ai-skills,hpc,collection,,,,True,False,False
+https://github.com/isaaccorley/geospatial-skills,https://github.com/isaaccorley/geospatial-skills,geospatial,collection,,,Apache-2.0 (authored and named upstream portions),False,False,False
+https://github.com/jammyfu/open-game-skills,https://github.com/jammyfu/open-game-skills,games,collection,,,MIT,False,False,False
+https://github.com/KalarisLabs/research-agent-skills,https://github.com/KalarisLabs/research-agent-skills,science,collection,250,Publisher README lower bound 250+,MIT,True,False,False
+https://github.com/kesslernity/awesome-copilot-agent-skills,https://github.com/kesslernity/awesome-copilot-agent-skills,business,collection,137,Publisher repository description,CC-BY-SA-4.0 (publisher label),True,False,False
+https://github.com/learning-commons-org/agent-skills,https://github.com/learning-commons-org/agent-skills,education,collection,,,,True,False,False
+https://github.com/LegalQuants/lq-skills,https://github.com/LegalQuants/lq-skills,law,collection,,,,False,False,False
+https://github.com/mash/kicad-skills,https://github.com/mash/kicad-skills,hardware_eda,collection,,,,False,False,False
+https://github.com/mgifford/accessibility-skills,https://github.com/mgifford/accessibility-skills,accessibility,collection,,,,True,False,False
+https://github.com/mrcalderon3d/everything-game-dev-code,https://github.com/mrcalderon3d/everything-game-dev-code,games,collection,86,Publisher repository description; excludes 42 agents and 51 commands,MIT,False,False,False
+https://github.com/NVIDIA-Medtech/medical-AI-skills,https://github.com/NVIDIA-Medtech/medical-AI-skills,clinical_research,collection,,,,False,False,False
+https://github.com/pbzona/godot-skills,https://github.com/pbzona/godot-skills,games,collection,,,MIT,False,False,False
+https://github.com/polar-bear-org/claude-skills,https://github.com/polar-bear-org/claude-skills,business,collection,1073,Publisher repository description; 37 skill packs,,True,False,False
+https://github.com/portolan-sdi/portolan-skills,https://github.com/portolan-sdi/portolan-skills,geospatial,collection,,,,False,False,False
+https://github.com/PositiveLoss/math-skills,https://github.com/PositiveLoss/math-skills,mathematics,collection,,,,False,False,False
+https://github.com/PowerGridModel/power-grid-model-ai,https://github.com/PowerGridModel/power-grid-model-ai,energy,collection,2,Minimum two explicit SKILL.md links in README,MPL-2.0,False,False,False
+https://github.com/rahulbachina/robotics-skills,https://github.com/rahulbachina/robotics-skills,robotics_embedded_ai,collection,,,,False,False,False
+https://github.com/raulonastool/industrial-agent-skills,https://github.com/raulonastool/industrial-agent-skills,industrial_automation,collection,,,,False,False,False
+https://github.com/RoboDK/RoboDK-Agent-Skills,https://github.com/RoboDK/RoboDK-Agent-Skills,robotics_embedded_ai,collection,,,"Mixed: MIT, proprietary robodk-shape-builder, Apache-2.0 bundled SDK",False,False,False
+https://github.com/robotics-playground/skills,https://github.com/robotics-playground/skills,robotics_embedded_ai,collection,,,MIT,True,False,False
+https://github.com/SciMate-AI/HPC-Skills,https://github.com/SciMate-AI/HPC-Skills,hpc,collection,,,MIT,True,False,False
+https://github.com/seanrobertwright/lril-kicad-skills,https://github.com/seanrobertwright/lril-kicad-skills,hardware_eda,collection,,,,False,False,False
+https://github.com/shuffleo/production-crew,https://github.com/shuffleo/production-crew,media,collection,64,README canonical .agents/skills count,AGPL-3.0,False,False,False
+https://github.com/SIASA-NI/AI-SIASANI-Skills,https://github.com/SIASA-NI/AI-SIASANI-Skills,cross_domain,collection,63,Publisher README canonical SKILL.md tree count,GPL-3.0 (publisher label),False,False,False
+https://github.com/TakeOff-Team/claude-tutor,https://github.com/TakeOff-Team/claude-tutor,education,collection,8,Publisher repository description,,False,False,False
+https://github.com/TexasInstruments/ti-agentic-skills,https://github.com/TexasInstruments/ti-agentic-skills,hardware_eda,collection,,,,False,False,False
+https://github.com/TheMarco/godot-game-skills,https://github.com/TheMarco/godot-game-skills,games,collection,,,MIT,False,False,False
+https://github.com/ThiagoFdaSLopes/game-dev-skills,https://github.com/ThiagoFdaSLopes/game-dev-skills,games,collection,,,,False,False,False
+https://github.com/TianhuaGao/math-prose,https://github.com/TianhuaGao/math-prose,mathematics,single_or_uncertain,,,,False,False,False
+https://github.com/twglhk/gamedev-agent-skills,https://github.com/twglhk/gamedev-agent-skills,games,collection,,,MIT,False,False,False
+https://github.com/vargHQ/skills,https://github.com/vargHQ/skills,media,collection,83,Publisher repository description,,True,False,False
+https://github.com/Viprasol-Tech/viprasol-agent-skills,https://github.com/Viprasol-Tech/viprasol-agent-skills,finance,collection,,,MIT,False,False,False
+https://github.com/Vivian1987/awesome-gamedev-agent-skills,https://github.com/Vivian1987/awesome-gamedev-agent-skills,games,collection,79,Publisher repository description,,False,True,False
+https://github.com/WolframResearch/skills,https://github.com/WolframResearch/skills,mathematics,collection,,,MIT,False,False,False
+https://github.com/xshi19/xshi-skills,https://github.com/xshi19/xshi-skills,mathematics,collection,,,,False,False,False
