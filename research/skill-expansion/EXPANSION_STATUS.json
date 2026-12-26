@@ -1,0 +1,71 @@
+{
+  "status": "PARTIAL_RATE_LIMIT_STOP",
+  "prior_inventory_rows": 4667,
+  "prior_library_inventory_rows": 21,
+  "previous_verified_multi_trees": 16,
+  "search_repository_observations": 15766,
+  "unique_combined_repository_candidates": 22340,
+  "new_candidates_not_in_prior_inventory": 21387,
+  "combined_publisher_indexed_repo_pointers": 11334,
+  "publisher_pointers_not_in_prior_inventory": 10990,
+  "tree_attempt_observations": 1255,
+  "verified_multi_skill_repositories_total": 987,
+  "new_verified_multi_collections_excluding_prior_21_and_prior_verified_multi": 987,
+  "verified_new_to_prior_general_inventory": 925,
+  "verified_new_skill_md_path_occurrences": 45477,
+  "verified_all_skill_md_path_occurrences": 45477,
+  "global_distinct_skill_count": null,
+  "domain_sample_cross_repo_distinct_blob_ids": 25322,
+  "skills_installed": 0,
+  "skills_executed": 0,
+  "full_archives_downloaded": 0,
+  "primary_catalog_dataset_sources": 80,
+  "third_party_resource_records": 248,
+  "hf_raw_dataset_candidates": 1497,
+  "hf_screen_counts": {
+    "UNSCREENED_OR_NONMATCH": 1221,
+    "RELEVANCE_CANDIDATE": 276
+  },
+  "queries_and_api_log_rows": 350,
+  "verified_domain_counts_overlap": {
+    "data_ai": 78,
+    "science": 86,
+    "general": 392,
+    "international": 22,
+    "compute": 62,
+    "devops": 93,
+    "languages": 89,
+    "office_business": 86,
+    "frameworks": 98,
+    "multimedia": 74
+  },
+  "verified_license_metadata_counts": {
+    "NOASSERTION": 46,
+    "Apache-2.0": 64,
+    "UNKNOWN": 418,
+    "MIT": 435,
+    "CC-BY-4.0": 4,
+    "CC-BY-SA-4.0": 3,
+    "AGPL-3.0": 5,
+    "BSD-3-Clause": 2,
+    "MIT-0": 3,
+    "GPL-3.0": 1,
+    "GPL-2.0": 2,
+    "Unlicense": 1,
+    "CC0-1.0": 3
+  },
+  "evidence_level_counts": {
+    "TREE_VERIFIED_MULTI": 987,
+    "PUBLISHER_POINTER": 11164,
+    "RAW_SEARCH_CANDIDATE": 7446,
+    "METADATA_SEARCH_CANDIDATE": 2743
+  },
+  "limitations": [
+    "Global candidate URLs are not independently verified libraries.",
+    "Publisher metadata source count cannot be treated as unique skill count.",
+    "Direct tree verification is a count of SKILL.md paths; no safety, license clearance or runtime acceptance.",
+    "No paid API requests or skill file execution.",
+    "GitHub API rate limit stopped discovery; no bypass."
+  ],
+  "public_delivery_policy": "Only allowlisted public URLs, tree IDs, counts and metadata; raw connector/API logs excluded."
+}
