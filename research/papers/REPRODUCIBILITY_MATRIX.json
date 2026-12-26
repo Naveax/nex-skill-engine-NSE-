@@ -1,0 +1,578 @@
+[
+  {
+    "id": "P01",
+    "paper_url": "https://arxiv.org/abs/2603.29919",
+    "code_or_project_url": null,
+    "dataset_url": null,
+    "source_review": "Source text §§ III–V + Appendix E; code/data link unresolved.",
+    "artifact_pin": null,
+    "artifact_integrity_check": "NOT_RUN",
+    "reproduction_status": "NOT_RUN",
+    "paid_api_permitted": false,
+    "reproduction_prerequisites": [
+      "Canonical source artifact unresolved; verify with paper authors/project.",
+      "Resolve dataset and split, or document unavailable artifact.",
+      "Pin evaluation harness/model revisions and hardware; retain complete telemetry; reproduce reported baseline and compare paired conditions."
+    ],
+    "limitations": "Author-defined quality oracle; static size reduction != whole-task tokens; offline bulk compile cost not negligible.",
+    "nse_experiment": "First replicate selective on-demand compaction and routing fidelity; prefer cheap deterministic pruning, retain original."
+  },
+  {
+    "id": "P02",
+    "paper_url": "https://arxiv.org/abs/2602.12670",
+    "code_or_project_url": "https://github.com/benchflow-ai/skillsbench",
+    "dataset_url": null,
+    "source_review": "Full text App H + repo README; no tests executed.",
+    "artifact_pin": null,
+    "artifact_integrity_check": "NOT_RUN",
+    "reproduction_status": "NOT_RUN",
+    "paid_api_permitted": false,
+    "reproduction_prerequisites": [
+      "Fetch official project at fixed commit; verify license and dependency lock.",
+      "Resolve dataset and split, or document unavailable artifact.",
+      "Pin evaluation harness/model revisions and hardware; retain complete telemetry; reproduce reported baseline and compare paired conditions."
+    ],
+    "limitations": "Different task domains, harnesses and incomplete telemetry; published per-trial token means unpaired availability; no guarantee for NSE.",
+    "nse_experiment": "Matched success-per-token and cost-per-success; never assume installing skill saves tokens."
+  },
+  {
+    "id": "P03",
+    "paper_url": "https://arxiv.org/abs/2603.02176",
+    "code_or_project_url": "https://github.com/ynulihao/AgentSkillOS",
+    "dataset_url": null,
+    "source_review": "Full text §§3–4; project page/source link; no rerun.",
+    "artifact_pin": null,
+    "artifact_integrity_check": "NOT_RUN",
+    "reproduction_status": "NOT_RUN",
+    "paid_api_permitted": false,
+    "reproduction_prerequisites": [
+      "Fetch official project at fixed commit; verify license and dependency lock.",
+      "Resolve dataset and split, or document unavailable artifact.",
+      "Pin evaluation harness/model revisions and hardware; retain complete telemetry; reproduce reported baseline and compare paired conditions."
+    ],
+    "limitations": "LLM categorization/judging and curated base; task count low; 200K corpus claim not independent uniqueness or token reduction.",
+    "nse_experiment": "Evaluate hybrid tree + FTS/embedding and typed DAG; replace judging gate with deterministic software verifiers wherever possible."
+  },
+  {
+    "id": "P04",
+    "paper_url": "https://arxiv.org/abs/2607.07676",
+    "code_or_project_url": "https://github.com/LabRAI/SkillCenter",
+    "dataset_url": "https://huggingface.co/datasets/Tommysha/skillcenter-bundles",
+    "source_review": "Full text §§2.1,2.5, Appendix F and project website, dataset link not downloaded.",
+    "artifact_pin": null,
+    "artifact_integrity_check": "NOT_RUN",
+    "reproduction_status": "NOT_RUN",
+    "paid_api_permitted": false,
+    "reproduction_prerequisites": [
+      "Fetch official project at fixed commit; verify license and dependency lock.",
+      "Pin dataset revision and expected checksums.",
+      "Pin evaluation harness/model revisions and hardware; retain complete telemetry; reproduce reported baseline and compare paired conditions."
+    ],
+    "limitations": "License audit: 32,655 pipeline no SPDX tag; community bypass gate and license whitelist. Safety regex is not semantic correctness. Project web page shows older 125,114.",
+    "nse_experiment": "Use database format and provenance research; quarantine community entries; don’t sum overlapping collections."
+  },
+  {
+    "id": "P05",
+    "paper_url": "https://arxiv.org/abs/2305.16291",
+    "code_or_project_url": "https://voyager.minedojo.org/",
+    "dataset_url": null,
+    "source_review": "Abstract + project link; no source-level test.",
+    "artifact_pin": null,
+    "artifact_integrity_check": "NOT_RUN",
+    "reproduction_status": "NOT_RUN",
+    "paid_api_permitted": false,
+    "reproduction_prerequisites": [
+      "Fetch official project at fixed commit; verify license and dependency lock.",
+      "Resolve dataset and split, or document unavailable artifact.",
+      "Pin evaluation harness/model revisions and hardware; retain complete telemetry; reproduce reported baseline and compare paired conditions."
+    ],
+    "limitations": "Minecraft environment, not arbitrary software repository; self-verification may fail.",
+    "nse_experiment": "Compile only repeatable operations with environment fingerprint and external verifier; separate skill admission and use."
+  },
+  {
+    "id": "P06",
+    "paper_url": "https://arxiv.org/abs/2504.07079",
+    "code_or_project_url": "https://github.com/OSU-NLP-Group/SkillWeaver",
+    "dataset_url": null,
+    "source_review": "Abstract + repository inventory link.",
+    "artifact_pin": null,
+    "artifact_integrity_check": "NOT_RUN",
+    "reproduction_status": "NOT_RUN",
+    "paid_api_permitted": false,
+    "reproduction_prerequisites": [
+      "Fetch official project at fixed commit; verify license and dependency lock.",
+      "Resolve dataset and split, or document unavailable artifact.",
+      "Pin evaluation harness/model revisions and hardware; retain complete telemetry; reproduce reported baseline and compare paired conditions."
+    ],
+    "limitations": "Web navigation; local deterministic code tasks differ; website changes invalidate cached APIs.",
+    "nse_experiment": "Practice/verify typed adapters offline; dependency fingerprint, expiration and drift tests."
+  },
+  {
+    "id": "P07",
+    "paper_url": "https://arxiv.org/abs/2310.05736",
+    "code_or_project_url": "https://aka.ms/LLMLingua",
+    "dataset_url": null,
+    "source_review": "Abstract and Microsoft project; no artifact rerun.",
+    "artifact_pin": null,
+    "artifact_integrity_check": "NOT_RUN",
+    "reproduction_status": "NOT_RUN",
+    "paid_api_permitted": false,
+    "reproduction_prerequisites": [
+      "Fetch official project at fixed commit; verify license and dependency lock.",
+      "Resolve dataset and split, or document unavailable artifact.",
+      "Pin evaluation harness/model revisions and hardware; retain complete telemetry; reproduce reported baseline and compare paired conditions."
+    ],
+    "limitations": "Up-to claim not guaranteed, can remove code semantics or exception conditions.",
+    "nse_experiment": "Run only on low-risk prose after AST/symbol reads; exact preservation of code, tests and requirements."
+  },
+  {
+    "id": "P08",
+    "paper_url": "https://arxiv.org/abs/2310.06839",
+    "code_or_project_url": "https://aka.ms/LongLLMLingua",
+    "dataset_url": null,
+    "source_review": "Abstract, no independent reproduction.",
+    "artifact_pin": null,
+    "artifact_integrity_check": "NOT_RUN",
+    "reproduction_status": "NOT_RUN",
+    "paid_api_permitted": false,
+    "reproduction_prerequisites": [
+      "Fetch official project at fixed commit; verify license and dependency lock.",
+      "Resolve dataset and split, or document unavailable artifact.",
+      "Pin evaluation harness/model revisions and hardware; retain complete telemetry; reproduce reported baseline and compare paired conditions."
+    ],
+    "limitations": "Task-specific QA; cannot extrapolate to security/code paths.",
+    "nse_experiment": "Benchmark relevance ranking before expensive token pruning."
+  },
+  {
+    "id": "P09",
+    "paper_url": "https://arxiv.org/abs/2403.12968",
+    "code_or_project_url": "https://aka.ms/LLMLingua-2",
+    "dataset_url": null,
+    "source_review": "Abstract + project docs.",
+    "artifact_pin": null,
+    "artifact_integrity_check": "NOT_RUN",
+    "reproduction_status": "NOT_RUN",
+    "paid_api_permitted": false,
+    "reproduction_prerequisites": [
+      "Fetch official project at fixed commit; verify license and dependency lock.",
+      "Resolve dataset and split, or document unavailable artifact.",
+      "Pin evaluation harness/model revisions and hardware; retain complete telemetry; reproduce reported baseline and compare paired conditions."
+    ],
+    "limitations": "Prose extraction not reversible. CPU time and model artifact license must be measured.",
+    "nse_experiment": "Local optional compressor; compare against masking, simple retrieval and exact preservation."
+  },
+  {
+    "id": "P10",
+    "paper_url": "https://arxiv.org/abs/2308.10144",
+    "code_or_project_url": "https://andrewzh112.github.io/expel/",
+    "dataset_url": null,
+    "source_review": "Abstract + project link.",
+    "artifact_pin": null,
+    "artifact_integrity_check": "NOT_RUN",
+    "reproduction_status": "NOT_RUN",
+    "paid_api_permitted": false,
+    "reproduction_prerequisites": [
+      "Fetch official project at fixed commit; verify license and dependency lock.",
+      "Resolve dataset and split, or document unavailable artifact.",
+      "Pin evaluation harness/model revisions and hardware; retain complete telemetry; reproduce reported baseline and compare paired conditions."
+    ],
+    "limitations": "Unverified natural-language insight could reinforce wrong policy; training calls costly.",
+    "nse_experiment": "Store test-verified success/failure recipes with version and tenant scope; no autonomous trust elevation."
+  },
+  {
+    "id": "P11",
+    "paper_url": "https://arxiv.org/abs/2303.11366",
+    "code_or_project_url": "https://github.com/noahshinn024/reflexion",
+    "dataset_url": null,
+    "source_review": "NeurIPS full paper search and abstract.",
+    "artifact_pin": null,
+    "artifact_integrity_check": "NOT_RUN",
+    "reproduction_status": "NOT_RUN",
+    "paid_api_permitted": false,
+    "reproduction_prerequisites": [
+      "Fetch official project at fixed commit; verify license and dependency lock.",
+      "Resolve dataset and split, or document unavailable artifact.",
+      "Pin evaluation harness/model revisions and hardware; retain complete telemetry; reproduce reported baseline and compare paired conditions."
+    ],
+    "limitations": "Not repository-scale SWE; model-generated feedback may be inaccurate; retries cost.",
+    "nse_experiment": "Use bounded retries and independently verified lessons only."
+  },
+  {
+    "id": "P12",
+    "paper_url": "https://arxiv.org/abs/2310.06770",
+    "code_or_project_url": "https://github.com/swe-bench/SWE-bench",
+    "dataset_url": "https://huggingface.co/datasets/princeton-nlp/SWE-bench",
+    "source_review": "Abstract, ICLR 2024 + repo README.",
+    "artifact_pin": null,
+    "artifact_integrity_check": "NOT_RUN",
+    "reproduction_status": "NOT_RUN",
+    "paid_api_permitted": false,
+    "reproduction_prerequisites": [
+      "Fetch official project at fixed commit; verify license and dependency lock.",
+      "Pin dataset revision and expected checksums.",
+      "Pin evaluation harness/model revisions and hardware; retain complete telemetry; reproduce reported baseline and compare paired conditions."
+    ],
+    "limitations": "Py-focused and contamination/solvability concerns; verified subset later; harness version pin critical.",
+    "nse_experiment": "Use fail-to-pass and pass-to-pass tests, private novel fixture suite and multi-language workloads."
+  },
+  {
+    "id": "P13",
+    "paper_url": "https://arxiv.org/abs/2407.01489",
+    "code_or_project_url": null,
+    "dataset_url": null,
+    "source_review": "Abstract and full text; upstream code link not independently resolved; fork not adopted.",
+    "artifact_pin": null,
+    "artifact_integrity_check": "NOT_RUN",
+    "reproduction_status": "NOT_RUN",
+    "paid_api_permitted": false,
+    "reproduction_prerequisites": [
+      "Canonical source artifact unresolved; verify with paper authors/project.",
+      "Resolve dataset and split, or document unavailable artifact.",
+      "Pin evaluation harness/model revisions and hardware; retain complete telemetry; reproduce reported baseline and compare paired conditions."
+    ],
+    "limitations": "Agentless still uses LLM; cannot label zero API. Potential ground-truth leakage in original benchmark addressed by Lite-S.",
+    "nse_experiment": "Model-free coordinator + bounded model repair; compare with deterministic patch templates."
+  },
+  {
+    "id": "P14",
+    "paper_url": "https://arxiv.org/abs/2405.15793",
+    "code_or_project_url": null,
+    "dataset_url": null,
+    "source_review": "Abstract; code URL pending verified lookup.",
+    "artifact_pin": null,
+    "artifact_integrity_check": "NOT_RUN",
+    "reproduction_status": "NOT_RUN",
+    "paid_api_permitted": false,
+    "reproduction_prerequisites": [
+      "Canonical source artifact unresolved; verify with paper authors/project.",
+      "Resolve dataset and split, or document unavailable artifact.",
+      "Pin evaluation harness/model revisions and hardware; retain complete telemetry; reproduce reported baseline and compare paired conditions."
+    ],
+    "limitations": "Requires sandbox, issue snapshot and verified tool behavior.",
+    "nse_experiment": "Measure structured/small tool output and command ergonomics independent of model."
+  },
+  {
+    "id": "P15",
+    "paper_url": "https://arxiv.org/abs/2303.12570",
+    "code_or_project_url": "https://github.com/microsoft/CodeT/tree/main/RepoCoder",
+    "dataset_url": null,
+    "source_review": "Abstract with code link.",
+    "artifact_pin": null,
+    "artifact_integrity_check": "NOT_RUN",
+    "reproduction_status": "NOT_RUN",
+    "paid_api_permitted": false,
+    "reproduction_prerequisites": [
+      "Fetch official project at fixed commit; verify license and dependency lock.",
+      "Resolve dataset and split, or document unavailable artifact.",
+      "Pin evaluation harness/model revisions and hardware; retain complete telemetry; reproduce reported baseline and compare paired conditions."
+    ],
+    "limitations": "Completion vs end-to-end repo bug fixing; iterative retrieval may increase calls.",
+    "nse_experiment": "Compare one-shot symbol/BM25 retrieval vs bounded iterative recovery."
+  },
+  {
+    "id": "P16",
+    "paper_url": "https://arxiv.org/abs/2410.14684",
+    "code_or_project_url": "https://github.com/ozyyshr/RepoGraph",
+    "dataset_url": null,
+    "source_review": "arXiv and ICLR 2025 proceedings, code link.",
+    "artifact_pin": null,
+    "artifact_integrity_check": "NOT_RUN",
+    "reproduction_status": "NOT_RUN",
+    "paid_api_permitted": false,
+    "reproduction_prerequisites": [
+      "Fetch official project at fixed commit; verify license and dependency lock.",
+      "Resolve dataset and split, or document unavailable artifact.",
+      "Pin evaluation harness/model revisions and hardware; retain complete telemetry; reproduce reported baseline and compare paired conditions."
+    ],
+    "limitations": "Static graph misses dynamic dependencies; source pin and multi-language tests required.",
+    "nse_experiment": "Incremental graph for references, caller/callee, imports; dynamic traces and fallback lexical reads."
+  },
+  {
+    "id": "P17",
+    "paper_url": "https://arxiv.org/abs/2404.05427",
+    "code_or_project_url": null,
+    "dataset_url": null,
+    "source_review": "Abstract, secondary fork/legacy app results rejected for canonical donor.",
+    "artifact_pin": null,
+    "artifact_integrity_check": "NOT_RUN",
+    "reproduction_status": "NOT_RUN",
+    "paid_api_permitted": false,
+    "reproduction_prerequisites": [
+      "Canonical source artifact unresolved; verify with paper authors/project.",
+      "Resolve dataset and split, or document unavailable artifact.",
+      "Pin evaluation harness/model revisions and hardware; retain complete telemetry; reproduce reported baseline and compare paired conditions."
+    ],
+    "limitations": "Not verified current public upstream after cloud app deprecated; do not adopt fork blindly.",
+    "nse_experiment": "Use AST paths, targeted dependencies and verifier; source identity unresolved."
+  },
+  {
+    "id": "P18",
+    "paper_url": "https://arxiv.org/abs/2006.08381",
+    "code_or_project_url": null,
+    "dataset_url": null,
+    "source_review": "Abstract + journal DOI 10.1098/rsta.2022.0050; code pending.",
+    "artifact_pin": null,
+    "artifact_integrity_check": "NOT_RUN",
+    "reproduction_status": "NOT_RUN",
+    "paid_api_permitted": false,
+    "reproduction_prerequisites": [
+      "Canonical source artifact unresolved; verify with paper authors/project.",
+      "Resolve dataset and split, or document unavailable artifact.",
+      "Pin evaluation harness/model revisions and hardware; retain complete telemetry; reproduce reported baseline and compare paired conditions."
+    ],
+    "limitations": "Restricted DSL and domain; not solve arbitrary programming, learned abstractions require checks.",
+    "nse_experiment": "Use bounded typed synthesis of small reusable transforms; verify semantics, avoid arbitrary auto-conversion of prose."
+  },
+  {
+    "id": "P19",
+    "paper_url": "https://arxiv.org/abs/2310.03714",
+    "code_or_project_url": "https://github.com/stanfordnlp/dspy",
+    "dataset_url": null,
+    "source_review": "Abstract + source link.",
+    "artifact_pin": null,
+    "artifact_integrity_check": "NOT_RUN",
+    "reproduction_status": "NOT_RUN",
+    "paid_api_permitted": false,
+    "reproduction_prerequisites": [
+      "Fetch official project at fixed commit; verify license and dependency lock.",
+      "Resolve dataset and split, or document unavailable artifact.",
+      "Pin evaluation harness/model revisions and hardware; retain complete telemetry; reproduce reported baseline and compare paired conditions."
+    ],
+    "limitations": "Compilation needs model calls and objective; not model-free.",
+    "nse_experiment": "Compile deterministic logic separately from adaptive LLM module; holdout objective and cost amortization."
+  },
+  {
+    "id": "P20",
+    "paper_url": "https://arxiv.org/abs/2302.04761",
+    "code_or_project_url": null,
+    "dataset_url": null,
+    "source_review": "Abstract only.",
+    "artifact_pin": null,
+    "artifact_integrity_check": "NOT_RUN",
+    "reproduction_status": "NOT_RUN",
+    "paid_api_permitted": false,
+    "reproduction_prerequisites": [
+      "Canonical source artifact unresolved; verify with paper authors/project.",
+      "Resolve dataset and split, or document unavailable artifact.",
+      "Pin evaluation harness/model revisions and hardware; retain complete telemetry; reproduce reported baseline and compare paired conditions."
+    ],
+    "limitations": "Model training required; not model-free selection; external integrations may be side-effectful.",
+    "nse_experiment": "Rule-based tool routing first, tool model fallback optional."
+  },
+  {
+    "id": "P21",
+    "paper_url": "https://arxiv.org/abs/2310.08560",
+    "code_or_project_url": "https://memgpt.ai",
+    "dataset_url": null,
+    "source_review": "Abstract; source project link.",
+    "artifact_pin": null,
+    "artifact_integrity_check": "NOT_RUN",
+    "reproduction_status": "NOT_RUN",
+    "paid_api_permitted": false,
+    "reproduction_prerequisites": [
+      "Fetch official project at fixed commit; verify license and dependency lock.",
+      "Resolve dataset and split, or document unavailable artifact.",
+      "Pin evaluation harness/model revisions and hardware; retain complete telemetry; reproduce reported baseline and compare paired conditions."
+    ],
+    "limitations": "Memory control via model itself adds calls; privacy, stale memory.",
+    "nse_experiment": "Tiered content-addressed memory with provenance and access checks; deterministic invalidation."
+  },
+  {
+    "id": "P22",
+    "paper_url": "https://arxiv.org/abs/2406.18665",
+    "code_or_project_url": "https://github.com/lm-sys/RouteLLM",
+    "dataset_url": null,
+    "source_review": "Abstract + repo README.",
+    "artifact_pin": null,
+    "artifact_integrity_check": "NOT_RUN",
+    "reproduction_status": "NOT_RUN",
+    "paid_api_permitted": false,
+    "reproduction_prerequisites": [
+      "Fetch official project at fixed commit; verify license and dependency lock.",
+      "Resolve dataset and split, or document unavailable artifact.",
+      "Pin evaluation harness/model revisions and hardware; retain complete telemetry; reproduce reported baseline and compare paired conditions."
+    ],
+    "limitations": "Task cost not token reduction; preference domain shift and failover threshold.",
+    "nse_experiment": "Calibrate on NSE tasks under hard budget and non-inferiority."
+  },
+  {
+    "id": "P23",
+    "paper_url": "https://arxiv.org/abs/2305.05176",
+    "code_or_project_url": "https://github.com/stanford-futuredata/FrugalGPT",
+    "dataset_url": null,
+    "source_review": "Abstract + source link.",
+    "artifact_pin": null,
+    "artifact_integrity_check": "NOT_RUN",
+    "reproduction_status": "NOT_RUN",
+    "paid_api_permitted": false,
+    "reproduction_prerequisites": [
+      "Fetch official project at fixed commit; verify license and dependency lock.",
+      "Resolve dataset and split, or document unavailable artifact.",
+      "Pin evaluation harness/model revisions and hardware; retain complete telemetry; reproduce reported baseline and compare paired conditions."
+    ],
+    "limitations": "Provider prices outdated; cascade retry may inflate total tokens; task-specific verification needed.",
+    "nse_experiment": "Budget and calibrated cascade, log every retry/cost. No universal savings claim."
+  },
+  {
+    "id": "P24",
+    "paper_url": "https://arxiv.org/abs/2508.21433",
+    "code_or_project_url": "https://github.com/JetBrains-Research/the-complexity-trap",
+    "dataset_url": null,
+    "source_review": "Full text + repository README.",
+    "artifact_pin": null,
+    "artifact_integrity_check": "NOT_RUN",
+    "reproduction_status": "NOT_RUN",
+    "paid_api_permitted": false,
+    "reproduction_prerequisites": [
+      "Fetch official project at fixed commit; verify license and dependency lock.",
+      "Resolve dataset and split, or document unavailable artifact.",
+      "Pin evaluation harness/model revisions and hardware; retain complete telemetry; reproduce reported baseline and compare paired conditions."
+    ],
+    "limitations": "Older verification evidence must be recoverable; result model/workload-specific.",
+    "nse_experiment": "High-priority cheap baseline; protect latest evidence and recover exact old observations."
+  },
+  {
+    "id": "P25",
+    "paper_url": "https://arxiv.org/abs/2609.08318",
+    "code_or_project_url": null,
+    "dataset_url": null,
+    "source_review": "Full text §5 Table 1 and §4 metric formulas.",
+    "artifact_pin": null,
+    "artifact_integrity_check": "NOT_RUN",
+    "reproduction_status": "NOT_RUN",
+    "paid_api_permitted": false,
+    "reproduction_prerequisites": [
+      "Canonical source artifact unresolved; verify with paper authors/project.",
+      "Resolve dataset and split, or document unavailable artifact.",
+      "Pin evaluation harness/model revisions and hardware; retain complete telemetry; reproduce reported baseline and compare paired conditions."
+    ],
+    "limitations": "Proxy overhead, quality drop; sample and model-specific; no local reproduction.",
+    "nse_experiment": "Benchmark as conditional option only; fail if non-inferiority fails."
+  },
+  {
+    "id": "P26",
+    "paper_url": "https://arxiv.org/abs/2005.11401",
+    "code_or_project_url": null,
+    "dataset_url": null,
+    "source_review": "Abstract.",
+    "artifact_pin": null,
+    "artifact_integrity_check": "NOT_RUN",
+    "reproduction_status": "NOT_RUN",
+    "paid_api_permitted": false,
+    "reproduction_prerequisites": [
+      "Canonical source artifact unresolved; verify with paper authors/project.",
+      "Resolve dataset and split, or document unavailable artifact.",
+      "Pin evaluation harness/model revisions and hardware; retain complete telemetry; reproduce reported baseline and compare paired conditions."
+    ],
+    "limitations": "QA study not code safety; retrieval can inject stale or malicious instructions.",
+    "nse_experiment": "Hybrid local retrieval with trust/permissions filtering; use deterministic graph evidence."
+  },
+  {
+    "id": "P27",
+    "paper_url": "https://arxiv.org/abs/2312.07104",
+    "code_or_project_url": null,
+    "dataset_url": null,
+    "source_review": "Abstract.",
+    "artifact_pin": null,
+    "artifact_integrity_check": "NOT_RUN",
+    "reproduction_status": "NOT_RUN",
+    "paid_api_permitted": false,
+    "reproduction_prerequisites": [
+      "Canonical source artifact unresolved; verify with paper authors/project.",
+      "Resolve dataset and split, or document unavailable artifact.",
+      "Pin evaluation harness/model revisions and hardware; retain complete telemetry; reproduce reported baseline and compare paired conditions."
+    ],
+    "limitations": "Throughput/KV benefit ≠ fewer billed API tokens; local computation and memory cost.",
+    "nse_experiment": "Local inference optimization benchmark independently from external token ledger."
+  },
+  {
+    "id": "P28",
+    "paper_url": "https://arxiv.org/abs/2309.06180",
+    "code_or_project_url": null,
+    "dataset_url": null,
+    "source_review": "Abstract.",
+    "artifact_pin": null,
+    "artifact_integrity_check": "NOT_RUN",
+    "reproduction_status": "NOT_RUN",
+    "paid_api_permitted": false,
+    "reproduction_prerequisites": [
+      "Canonical source artifact unresolved; verify with paper authors/project.",
+      "Resolve dataset and split, or document unavailable artifact.",
+      "Pin evaluation harness/model revisions and hardware; retain complete telemetry; reproduce reported baseline and compare paired conditions."
+    ],
+    "limitations": "Inference memory not logical token reduction; cache isolation.",
+    "nse_experiment": "Measure serving TTFT/TPS and cost locally; avoid cross-tenant cache reuse."
+  },
+  {
+    "id": "P29",
+    "paper_url": "https://arxiv.org/abs/1603.09320",
+    "code_or_project_url": null,
+    "dataset_url": null,
+    "source_review": "Abstract.",
+    "artifact_pin": null,
+    "artifact_integrity_check": "NOT_RUN",
+    "reproduction_status": "NOT_RUN",
+    "paid_api_permitted": false,
+    "reproduction_prerequisites": [
+      "Canonical source artifact unresolved; verify with paper authors/project.",
+      "Resolve dataset and split, or document unavailable artifact.",
+      "Pin evaluation harness/model revisions and hardware; retain complete telemetry; reproduce reported baseline and compare paired conditions."
+    ],
+    "limitations": "Approximate retrieval can miss relevant skill; high-dimensional RAM; compare exact index.",
+    "nse_experiment": "Ground truth exact vectors, query latency and recall; fall back to lexical and safety filters."
+  },
+  {
+    "id": "P30",
+    "paper_url": "https://arxiv.org/abs/2406.13352",
+    "code_or_project_url": "https://github.com/ethz-spylab/agentdojo",
+    "dataset_url": null,
+    "source_review": "Abstract + repo metadata.",
+    "artifact_pin": null,
+    "artifact_integrity_check": "NOT_RUN",
+    "reproduction_status": "NOT_RUN",
+    "paid_api_permitted": false,
+    "reproduction_prerequisites": [
+      "Fetch official project at fixed commit; verify license and dependency lock.",
+      "Resolve dataset and split, or document unavailable artifact.",
+      "Pin evaluation harness/model revisions and hardware; retain complete telemetry; reproduce reported baseline and compare paired conditions."
+    ],
+    "limitations": "Simulated tool tasks; no live attacker/exfil; NSE requires filesystem and code boundaries.",
+    "nse_experiment": "Use controlled canary tests, compare allowed effects vs attacked effects; never execute harmful payload from corpus."
+  },
+  {
+    "id": "P31",
+    "paper_url": "https://arxiv.org/abs/2403.02691",
+    "code_or_project_url": "https://github.com/uiuc-kang-lab/InjecAgent",
+    "dataset_url": null,
+    "source_review": "Abstract.",
+    "artifact_pin": null,
+    "artifact_integrity_check": "NOT_RUN",
+    "reproduction_status": "NOT_RUN",
+    "paid_api_permitted": false,
+    "reproduction_prerequisites": [
+      "Fetch official project at fixed commit; verify license and dependency lock.",
+      "Resolve dataset and split, or document unavailable artifact.",
+      "Pin evaluation harness/model revisions and hardware; retain complete telemetry; reproduce reported baseline and compare paired conditions."
+    ],
+    "limitations": "Threat models differ from skill lifecycle; malicious test fixtures only in isolated harness.",
+    "nse_experiment": "Measure action-level permission violations, privacy breach attempts and false-negative scanners."
+  },
+  {
+    "id": "P32",
+    "paper_url": "https://arxiv.org/abs/2302.12173",
+    "code_or_project_url": null,
+    "dataset_url": null,
+    "source_review": "Abstract.",
+    "artifact_pin": null,
+    "artifact_integrity_check": "NOT_RUN",
+    "reproduction_status": "NOT_RUN",
+    "paid_api_permitted": false,
+    "reproduction_prerequisites": [
+      "Canonical source artifact unresolved; verify with paper authors/project.",
+      "Resolve dataset and split, or document unavailable artifact.",
+      "Pin evaluation harness/model revisions and hardware; retain complete telemetry; reproduce reported baseline and compare paired conditions."
+    ],
+    "limitations": "Security demonstrations not evidence of NSE compromise; do not operationalize attack payloads.",
+    "nse_experiment": "Enforce capability policy outside model; untrusted source cannot alter authority."
+  }
+]

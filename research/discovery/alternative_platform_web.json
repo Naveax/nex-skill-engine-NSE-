@@ -1,0 +1,212 @@
+{
+  "results": [
+    {
+      "title": "Agent Skills | Kaggle",
+      "url": "https://www.kaggle.com/whitepaper-agent-skills",
+      "query": "site:kaggle.com/datasets agent skills software engineering",
+      "status": "DISCOVERED_WEB_RESULT",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "GitSkills: A Dataset of Agent Skills on GitHub",
+      "url": "https://zenodo.org/records/21875637",
+      "query": "site:zenodo.org agent skills dataset",
+      "status": "DISCOVERED_WEB_RESULT",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "Agent Skills | GitLab Docs",
+      "url": "https://docs.gitlab.com/user/duo_agent_platform/customize/agent_skills/",
+      "query": "site:gitlab.com agent skill SKILL.md code generation",
+      "status": "DISCOVERED_WEB_RESULT",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "High-Coverage Unified Skills Library: Centralizing 228 Agent Skills | Kaggle",
+      "url": "https://www.kaggle.com/competitions/skill-lift/writeups/high-coverage-unified-skills-library-centralizing",
+      "query": "site:kaggle.com/datasets agent skills software engineering",
+      "status": "DISCOVERED_WEB_RESULT",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "How to customize GitLab Duo Agent Platform",
+      "url": "https://about.gitlab.com/blog/customizing-gitlab-duo-chat-rules-prompts-workflows/",
+      "query": "site:gitlab.com agent skill SKILL.md code generation",
+      "status": "DISCOVERED_WEB_RESULT",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "[New Dataset & Benchmark] 50 Multi-Turn SWE-bench Trajectories for Google Gemma 4 | Kaggle",
+      "url": "https://www.kaggle.com/general/744538",
+      "query": "site:kaggle.com/datasets agent skills software engineering",
+      "status": "DISCOVERED_WEB_RESULT",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "ScaDS.AI Meetup on Agent-Skills incl. a Workshop on: \"Agent-Skills with Opencode\"",
+      "url": "https://zenodo.org/records/19629840",
+      "query": "site:zenodo.org agent skills dataset",
+      "status": "DISCOVERED_WEB_RESULT",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "Find and remove risky agent skills with Skill Analyzer",
+      "url": "https://about.gitlab.com/blog/agent-skill-scanning/",
+      "query": "site:gitlab.com agent skill SKILL.md code generation",
+      "status": "DISCOVERED_WEB_RESULT",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "Safe Cross-Domain Skill Library for Agent Tool Use | Kaggle",
+      "url": "https://www.kaggle.com/competitions/skill-lift/writeups/safe-cross-domain-skill-library-for-agent-tool-use",
+      "query": "site:kaggle.com/datasets agent skills software engineering",
+      "status": "DISCOVERED_WEB_RESULT",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "A Cluster-First Approach to Agent Skill Lift | Kaggle",
+      "url": "https://www.kaggle.com/competitions/skill-lift/writeups/new-writeup-1782113057862",
+      "query": "site:kaggle.com/datasets agent skills software engineering",
+      "status": "DISCOVERED_WEB_RESULT",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "Draft: feat: generate SKILLS.md file (!2809) · Merge requests · GitLab.org / cli · GitLab",
+      "url": "https://gitlab.com/gitlab-org/cli/-/merge_requests/2809/commits",
+      "query": "site:gitlab.com agent skill SKILL.md code generation",
+      "status": "DISCOVERED_WEB_RESULT",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "Adaptive Minimal Skill Architecture for Robust Agent Generalization | Kaggle",
+      "url": "https://www.kaggle.com/competitions/skill-lift/writeups/minimal-adaptive-skill-orchestration-system",
+      "query": "site:kaggle.com/datasets agent skills software engineering",
+      "status": "DISCOVERED_WEB_RESULT",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "Day 2b - Agent Tools Best Practices",
+      "url": "https://www.kaggle.com/code/kaggle5daysofai/day-2b-agent-tools-best-practices",
+      "query": "site:kaggle.com/datasets agent skills software engineering",
+      "status": "DISCOVERED_WEB_RESULT",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "AGENTS.md · main · 自由知識協作平台 Libre Knowledge Collaboration Platform / GitLab 組織範本 GitLab Organization Templates / 主題範本 Subject template · GitLab",
+      "url": "https://gitlab.com/libre-knowledge/gitlab-organization-templates/subject-template/-/blob/main/AGENTS.md?ref_type=heads",
+      "query": "site:gitlab.com agent skill SKILL.md code generation",
+      "status": "DISCOVERED_WEB_RESULT",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "Conversation Records for the ISOLA 2026 Submission `FM Meets AI: Equipping AI Agents with Formal-Methods Tools'",
+      "url": "https://zenodo.org/records/20319312",
+      "query": "site:zenodo.org agent skills dataset",
+      "status": "DISCOVERED_WEB_RESULT",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "Day 2a - Agent Tools",
+      "url": "https://www.kaggle.com/code/kaggle5daysofai/day-2a-agent-tools",
+      "query": "site:kaggle.com/datasets agent skills software engineering",
+      "status": "DISCOVERED_WEB_RESULT",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "开发人工智能 - Gitee.com",
+      "url": "https://gitee.com/organizations/devai/projects?lang=JavaScript",
+      "query": "site:gitee.com Agent Skill 智能体 技能",
+      "status": "DISCOVERED_WEB_RESULT",
+      "date": "2026-12-26"
+    },
+    {
+      "title": ".claude · release-notes-19-1-compliance-framework-templates · GitLab.org / GitLab · GitLab",
+      "url": "https://gitlab.com/gitlab-org/gitlab/-/tree/release-notes-19-1-compliance-framework-templates/.claude",
+      "query": "site:gitlab.com agent skill SKILL.md code generation",
+      "status": "DISCOVERED_WEB_RESULT",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "开发人工智能 - Gitee.com",
+      "url": "https://gitee.com/organizations/devai/projects",
+      "query": "site:gitee.com Agent Skill 智能体 技能",
+      "status": "DISCOVERED_WEB_RESULT",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "Standardized Agent Exams: Zero-setup evaluation for your AI agents | Kaggle",
+      "url": "https://www.kaggle.com/product-announcements/686522",
+      "query": "site:kaggle.com/datasets agent skills software engineering",
+      "status": "DISCOVERED_WEB_RESULT",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "Draft: feat(duo-chat): resolve agent skill content via REST for Web Chat (!6409) · Merge requests · GitLab.org / ModelOps / AI Assisted (formerly Applied ML) / Code Suggestions / AI Gateway · GitLab",
+      "url": "https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/merge_requests/6409/commits",
+      "query": "site:gitlab.com agent skill SKILL.md code generation",
+      "status": "DISCOVERED_WEB_RESULT",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "Add Agent Skills onboarding card to Duo Agent Platform (!242729) · Merge requests · GitLab.org / GitLab · GitLab",
+      "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/242729",
+      "query": "site:gitlab.com agent skill SKILL.md code generation",
+      "status": "DISCOVERED_WEB_RESULT",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "Contract-First: Five Compact Skills for Safe, Verifiable Agent Work | Kaggle",
+      "url": "https://www.kaggle.com/competitions/skill-lift/writeups/contract-first-five-compact-skills-for-safe-veri",
+      "query": "site:kaggle.com/datasets agent skills software engineering",
+      "status": "DISCOVERED_WEB_RESULT",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "Safe, Structured, Evidence-Grounded Agent Skills | Kaggle",
+      "url": "https://www.kaggle.com/competitions/skill-lift/writeups/new-writeup-1781043223005",
+      "query": "site:kaggle.com/datasets agent skills software engineering",
+      "status": "DISCOVERED_WEB_RESULT",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "open-research-skills",
+      "url": "https://zenodo.org/records/20769990",
+      "query": "site:zenodo.org agent skills dataset",
+      "status": "DISCOVERED_WEB_RESULT",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "Track1 Static Skills Submission r95 | Kaggle",
+      "url": "https://www.kaggle.com/competitions/skill-lift/writeups/track1-static-skills-submission-r95",
+      "query": "site:kaggle.com/datasets agent skills software engineering",
+      "status": "DISCOVERED_WEB_RESULT",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "Plan: Docs milestone planning agent/skill (#1699) · Issues · GitLab.org / Technical Writing / TW team tasks · GitLab",
+      "url": "https://gitlab.com/gitlab-org/technical-writing/team-tasks/-/work_items/1699",
+      "query": "site:gitlab.com agent skill SKILL.md code generation",
+      "status": "DISCOVERED_WEB_RESULT",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "Ecir SULGA / ecir-sulga-skill · GitLab",
+      "url": "https://gitlab.com/sulgaecir/ecir-sulga-skill",
+      "query": "site:gitlab.com agent skill SKILL.md code generation",
+      "status": "DISCOVERED_WEB_RESULT",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "Agent Didactic Space",
+      "url": "https://zenodo.org/records/18522759",
+      "query": "site:zenodo.org agent skills dataset",
+      "status": "DISCOVERED_WEB_RESULT",
+      "date": "2026-12-26"
+    }
+  ],
+  "robots_blocked": [
+    "codeberg.org",
+    "sr.ht"
+  ],
+  "note": "Search returned no directly useful result for several requested domains; absence is not proof of absence."
+}

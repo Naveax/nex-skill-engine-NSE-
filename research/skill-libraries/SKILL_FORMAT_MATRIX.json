@@ -1,0 +1,65 @@
+{
+  "formats": [
+    {
+      "name": "Agent Skills directory",
+      "root": "SKILL.md YAML metadata + Markdown body",
+      "companions": [
+        "scripts/",
+        "references/",
+        "assets/",
+        "templates/",
+        "tests/"
+      ],
+      "evidence": "https://agentskills.io/specification",
+      "execution": "Optional scripts; instruction body is untrusted; not automatically executable."
+    },
+    {
+      "name": "Text-only research corpus",
+      "root": "Parquet/JSONL text and source pointers",
+      "companions": [],
+      "evidence": "https://huggingface.co/datasets/FayeZC/SkillMD-138K",
+      "execution": "Requires separately authorized companion fetch."
+    },
+    {
+      "name": "Full-directory archive",
+      "root": "tar/gz or zip package with path and manifest",
+      "companions": [
+        "possibly code",
+        "possibly scripts and references"
+      ],
+      "evidence": "https://huggingface.co/datasets/zhangdw/astra-skills",
+      "execution": "Quarantine, inspect archive metadata, enforce resource caps, then license and capability checks."
+    },
+    {
+      "name": "Search/index bundle",
+      "root": "SQLite FTS / generated source-grounded entries",
+      "companions": [
+        "source URLs",
+        "structured metadata",
+        "ranking signals"
+      ],
+      "evidence": "https://github.com/LabRAI/SkillCenter",
+      "execution": "Retrieval can be local; generated instructions not executable proof."
+    },
+    {
+      "name": "Registry listing",
+      "root": "slug/version/source/metadata",
+      "companions": [
+        "optional versioned archive"
+      ],
+      "evidence": "https://github.com/openclaw/clawhub",
+      "execution": "Do not install directly from search results."
+    },
+    {
+      "name": "MCP server metadata",
+      "root": "server.json package/endpoint/tool schema",
+      "companions": [
+        "server implementation outside metadata"
+      ],
+      "evidence": "https://modelcontextprotocol.io/registry/about",
+      "execution": "Tool interface, not SKILL.md; separate authorization and sandboxing."
+    }
+  ],
+  "verified_git_tree_metrics": "research/evidence/skill_tree_counts.json",
+  "count_limits": "with_scripts/templates/tests count only folder names immediately under closest skill directory, not actual executable/test pass rates."
+}

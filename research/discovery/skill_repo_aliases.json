@@ -1,0 +1,48 @@
+{
+  "aliases": [
+    {
+      "canonical": "VoltAgent/claude-code-skills",
+      "aliases": [
+        "VoltAgent/awesome-agent-skills"
+      ]
+    },
+    {
+      "canonical": "sickn33/agentic-awesome-skills",
+      "aliases": [
+        "sickn33/agentic-awesome-skills",
+        "sickn33/antigravity-awesome-skills"
+      ]
+    },
+    {
+      "canonical": "affaan-m/ECC",
+      "aliases": [
+        "affaan-m/everything-claude-code"
+      ]
+    }
+  ],
+  "failed": [
+    {
+      "name": "openclaw/skills",
+      "response": {
+        "error": "GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/repos#get-a-repository\",\"status\":\"404\"}",
+        "error_code": "NOT_FOUND",
+        "error_data": {
+          "message": "Not Found",
+          "documentation_url": "https://docs.github.com/rest/repos/repos#get-a-repository",
+          "status": "404"
+        }
+      }
+    }
+  ],
+  "metadata_failures": [
+    {
+      "name": "jwierzba/awesome-skills",
+      "error": [
+        {
+          "type": "text",
+          "text": "GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/repos#get-a-repository\",\"status\":\"404\"}"
+        }
+      ]
+    }
+  ]
+}

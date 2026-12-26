@@ -1,0 +1,428 @@
+[
+  {
+    "date": "2026-12-26",
+    "method": "web_search",
+    "query": "RepoPrompt official github open source repository RepoPrompt code context",
+    "status": "RESULTS",
+    "results": [
+      {
+        "title": "Repo Prompt Community Edition is Live! – Repo Prompt Blog",
+        "url": "https://repoprompt.com/blog/repo-prompt-community-edition",
+        "query": "RepoPrompt official github open source repository RepoPrompt code context"
+      },
+      {
+        "title": "RepoPrompt — context for coding agents | RepoPrompt",
+        "url": "https://repoprompt.com/?trk=public_profile__posts-text",
+        "query": "RepoPrompt official github open source repository RepoPrompt code context"
+      },
+      {
+        "title": "Introduction | RepoPrompt",
+        "url": "https://repoprompt.com/docs/",
+        "query": "RepoPrompt official github open source repository RepoPrompt code context"
+      },
+      {
+        "title": "GitHub - repoprompt/repoprompt-classic: Archived educational snapshot of the Repo Prompt app · GitHub",
+        "url": "https://github.com/repoprompt/repoprompt-classic",
+        "query": "RepoPrompt official github open source repository RepoPrompt code context"
+      },
+      {
+        "title": "GitHub - repoprompt/repoprompt-ce: Community edition of RepoPrompt: a native macOS context engineering app for AI coding agents, with an MCP CLI. · GitHub",
+        "url": "https://github.com/repoprompt/repoprompt-ce",
+        "query": "RepoPrompt official github open source repository RepoPrompt code context"
+      },
+      {
+        "title": "Repo Prompt · GitHub",
+        "url": "https://github.com/repoprompt",
+        "query": "RepoPrompt official github open source repository RepoPrompt code context"
+      },
+      {
+        "title": "CE Version 1 | RepoPrompt",
+        "url": "https://repoprompt.com/docs/1.6.0/changelog/ce-version-1-0/",
+        "query": "RepoPrompt official github open source repository RepoPrompt code context"
+      },
+      {
+        "title": "How can I build the application? | RepoPrompt",
+        "url": "https://repoprompt.com/docs/1.8.0/faq/how-to-build/",
+        "query": "RepoPrompt official github open source repository RepoPrompt code context"
+      },
+      {
+        "title": "GitHub - repoprompt/repoprompt-ce: Community edition of RepoPrompt: a native macOS context engineering app for AI coding agents, with an MCP CLI. · GitHub",
+        "url": "https://github.lanni.me/repoprompt/repoprompt-ce",
+        "query": "RepoPrompt official github open source repository RepoPrompt code context"
+      }
+    ],
+    "robots_blocked": null
+  },
+  {
+    "date": "2026-12-26",
+    "method": "web_search",
+    "query": "GitLab public agent skill repository coding agent project source GitLab agent skills",
+    "status": "RESULTS",
+    "results": [
+      {
+        "title": "GitLab CI Skill · GitLab Well Architected",
+        "url": "https://about.gitlab.com/resources/well-architected/cookbook/skills/gitlab-ci-skill/",
+        "query": "GitLab public agent skill repository coding agent project source GitLab agent skills"
+      },
+      {
+        "title": "Find and remove risky agent skills with Skill Analyzer",
+        "url": "https://about.gitlab.com/blog/agent-skill-scanning/",
+        "query": "GitLab public agent skill repository coding agent project source GitLab agent skills"
+      }
+    ],
+    "robots_blocked": null
+  },
+  {
+    "date": "2026-12-26",
+    "method": "web_search",
+    "query": "Gitee 智能体 技能 SKILL.md agent skill 开源 skills 技能库 coding agent",
+    "status": "RESULTS",
+    "results": [
+      {
+        "title": "mcp-gitee-skills/README_CN.md · 开源中国/Gitee agent skills - Gitee.com",
+        "url": "https://gitee.com/oschina/gitee-agent-skills/blob/main/mcp-gitee-skills/README_CN.md",
+        "query": "Gitee 智能体 技能 SKILL.md agent skill 开源 skills 技能库 coding agent"
+      }
+    ],
+    "robots_blocked": null
+  },
+  {
+    "date": "2026-12-26",
+    "method": "web_search",
+    "query": "Codeberg agent skill coding assistant project agent llm",
+    "status": "INCONCLUSIVE",
+    "results": [],
+    "robots_blocked": null
+  },
+  {
+    "date": "2026-12-26",
+    "method": "web_search",
+    "query": "SourceHut sr.ht AI coding agent LLM repository",
+    "status": "RESULTS",
+    "results": [
+      {
+        "title": "sourcehut - the hacker's forge",
+        "url": "https://sourcehut.org/",
+        "query": "SourceHut sr.ht AI coding agent LLM repository"
+      },
+      {
+        "title": "SourceHut - Never Complete Only Abandoned - Obsidian Publish",
+        "url": "https://publish.obsidian.md/xybre/permalink/f8de1d83-09da-49fa-8bf9-1bde24a6ab38",
+        "query": "SourceHut sr.ht AI coding agent LLM repository"
+      },
+      {
+        "title": "Automating deployments | sourcehut pages",
+        "url": "https://srht.site/automating-deployments/",
+        "query": "SourceHut sr.ht AI coding agent LLM repository"
+      },
+      {
+        "title": "SourceHut · Talira",
+        "url": "https://talira.ai/catalog/sourcehut-3cwgcrz5",
+        "query": "SourceHut sr.ht AI coding agent LLM repository"
+      },
+      {
+        "title": "SourceHut by Drew DeVault | Developer tools · wares.gg",
+        "url": "https://www.wares.gg/apps/sourcehut",
+        "query": "SourceHut sr.ht AI coding agent LLM repository"
+      },
+      {
+        "title": "sourcehut - the hacker's forge",
+        "url": "https://sourcehut.org/?trk=public_post_share-update_update-text",
+        "query": "SourceHut sr.ht AI coding agent LLM repository"
+      },
+      {
+        "title": "Self-Host Weekly (2026-09-04) SourceHut LLM Ban, File Browser",
+        "url": "https://selfh.st/weekly/2026-09-04/",
+        "query": "SourceHut sr.ht AI coding agent LLM repository"
+      }
+    ],
+    "robots_blocked": null
+  },
+  {
+    "date": "2026-12-26",
+    "method": "web_search",
+    "query": "Bitbucket public agent skills repository agent AI coding",
+    "status": "RESULTS",
+    "results": [
+      {
+        "title": "Connect your AI coding tools to Bitbucket Cloud | Bitbucket Cloud | Atlassian Support",
+        "url": "https://support.atlassian.com/bitbucket-cloud/docs/connect-your-ai-coding-tools-to-bitbucket-cloud",
+        "query": "Bitbucket public agent skills repository agent AI coding"
+      },
+      {
+        "title": "Connect your AI coding tools to Bitbucket Cloud | Bitbucket Cloud | Atlassian Support",
+        "url": "https://support.atlassian.com/bitbucket-cloud/docs/connect-your-ai-coding-tools-to-bitbucket-cloud/",
+        "query": "Bitbucket public agent skills repository agent AI coding"
+      },
+      {
+        "title": "bitbucket by @OpenHands — Agent Skill | Agent Skills",
+        "url": "https://www.agentskills.in/marketplace/%40OpenHands/bitbucket",
+        "query": "Bitbucket public agent skills repository agent AI coding"
+      },
+      {
+        "title": "On-demand agent sessions | Bitbucket Cloud | Atlassian Support",
+        "url": "https://support.atlassian.com/bitbucket-cloud/docs/start-an-on-demand-agent-session-in-your-repository/",
+        "query": "Bitbucket public agent skills repository agent AI coding"
+      },
+      {
+        "title": "Agent configuration | Bitbucket Cloud | Atlassian Support",
+        "url": "https://support.atlassian.com/bitbucket-cloud/docs/agent-configuration-files/",
+        "query": "Bitbucket public agent skills repository agent AI coding"
+      }
+    ],
+    "robots_blocked": null
+  },
+  {
+    "date": "2026-12-26",
+    "method": "web_search",
+    "query": "site:semanticscholar.org Agent Skills coding agents retrieval skillsbench",
+    "status": "INCONCLUSIVE",
+    "results": [],
+    "robots_blocked": null
+  },
+  {
+    "date": "2026-12-26",
+    "method": "web_search",
+    "query": "site:paperswithcode.com agent code retrieval agentic skill",
+    "status": "INCONCLUSIVE",
+    "results": [],
+    "robots_blocked": null
+  },
+  {
+    "date": "2026-12-26",
+    "method": "web_search",
+    "query": "site:openreview.net agent skills retrieval coding agent",
+    "status": "RESULTS",
+    "results": [
+      {
+        "title": "SkillFlow: Scalable and Efficient Agent Skill Retrieval",
+        "url": "https://openreview.net/pdf?id=YAmjaosTLh#page=1",
+        "query": "site:openreview.net agent skills retrieval coding agent"
+      },
+      {
+        "title": "CUA-Skill: Developing Computer Using Agents with a Skill Framework",
+        "url": "https://openreview.net/pdf?id=ltKBkEEa4e#page=2",
+        "query": "site:openreview.net agent skills retrieval coding agent"
+      },
+      {
+        "title": "SkillSeek: Plug-and-Play Skill Retrieval for",
+        "url": "https://openreview.net/attachment?id=KiscKsbqeW&name=pdf#page=1",
+        "query": "site:openreview.net agent skills retrieval coding agent"
+      },
+      {
+        "title": "Don't Retrieve, Navigate: Distilling Enterprise Knowledge into Navigable Agent Skills for QA and RAG",
+        "url": "https://openreview.net/pdf?id=iFPjQzjIy8#page=2",
+        "query": "site:openreview.net agent skills retrieval coding agent"
+      },
+      {
+        "title": "Self-Improving Agents in the Era of Experience: A Survey of Self- to Meta-Evolution",
+        "url": "https://openreview.net/notes/edits/attachment?id=iVk631umnj&name=pdf#page=15",
+        "query": "site:openreview.net agent skills retrieval coding agent"
+      },
+      {
+        "title": "Graph-of-Skills: Dependency-Aware Structural Retrieval for Massive Agent Skills",
+        "url": "https://openreview.net/pdf/a3e410ca905d793ba56d47cbfe98d35b42e4c0a9.pdf#page=8",
+        "query": "site:openreview.net agent skills retrieval coding agent"
+      },
+      {
+        "title": "CUA-Skill: Developing Computer Using Agents with a Skill Framework",
+        "url": "https://openreview.net/pdf?id=ltKBkEEa4e#page=5",
+        "query": "site:openreview.net agent skills retrieval coding agent"
+      },
+      {
+        "title": "Agent Systems with Harness Engineering",
+        "url": "https://openreview.net/pdf?id=nM5tDHrQsx#page=15",
+        "query": "site:openreview.net agent skills retrieval coding agent"
+      },
+      {
+        "title": "Search | OpenReview",
+        "url": "https://openreview.net/search?content=authors&group=all&sort=cdate%3Adesc&source=forum&term=~Jinghui_Chen1",
+        "query": "site:openreview.net agent skills retrieval coding agent"
+      },
+      {
+        "title": "Search | OpenReview",
+        "url": "https://openreview.net/search?content=authors&group=all&sort=cdate%3Adesc&source=forum&term=~Kevin_S_Dela_Rosa1",
+        "query": "site:openreview.net agent skills retrieval coding agent"
+      },
+      {
+        "title": "Search | OpenReview",
+        "url": "https://openreview.net/search?content=authors&group=all&sort=cdate%3Adesc&source=forum&term=~Ziyu_Ma1",
+        "query": "site:openreview.net agent skills retrieval coding agent"
+      }
+    ],
+    "robots_blocked": null
+  },
+  {
+    "date": "2026-12-26",
+    "method": "web_search",
+    "query": "site:dl.acm.org efficient retrieval code generation large language model software engineering",
+    "status": "INCONCLUSIVE",
+    "results": [],
+    "robots_blocked": null
+  },
+  {
+    "date": "2026-12-26",
+    "method": "web_search",
+    "query": "site:ieeexplore.ieee.org retrieval augmented code generation large language models",
+    "status": "RESULTS",
+    "results": [
+      {
+        "title": "Code Search Is All You Need? Improving Code Suggestions with Code Search | IEEE Conference Publication | IEEE Xplore",
+        "url": "https://ieeexplore.ieee.org/abstract/document/10548560",
+        "query": "site:ieeexplore.ieee.org retrieval augmented code generation large language models"
+      },
+      {
+        "title": "AutoML-Pipeline: A RAG-Enhanced Code Generation Framework With Pre-Validation for Cloud-Native Machine Learning Workflows | IEEE Journals & Magazine | IEEE Xplore",
+        "url": "https://ieeexplore.ieee.org/abstract/document/11433654",
+        "query": "site:ieeexplore.ieee.org retrieval augmented code generation large language models"
+      }
+    ],
+    "robots_blocked": null
+  },
+  {
+    "date": "2026-12-26",
+    "method": "web_search",
+    "query": "Google Scholar agent skills retrieval agent coding SkillReducer",
+    "status": "RESULTS",
+    "results": [
+      {
+        "title": "SkillReducer: Optimizing LLM Agent Skills for Token Efficiency",
+        "url": "https://arxiv.org/abs/2603.29919",
+        "query": "Google Scholar agent skills retrieval agent coding SkillReducer"
+      },
+      {
+        "title": "skillreducer/docs/skillreducer/BEGINNER.md at main · zealgoswami-lab/skillreducer · GitHub",
+        "url": "https://github.com/zealgoswami-lab/skillreducer/blob/main/docs/skillreducer/BEGINNER.md",
+        "query": "Google Scholar agent skills retrieval agent coding SkillReducer"
+      },
+      {
+        "title": "Daily Papers - Hugging Face",
+        "url": "https://huggingface.co/papers?q=model-conditioned+skill+rewriter",
+        "query": "Google Scholar agent skills retrieval agent coding SkillReducer"
+      },
+      {
+        "title": "Paper page - SkillReducer: Optimizing LLM Agent Skills for Token Efficiency",
+        "url": "https://huggingface.co/papers/2603.29919",
+        "query": "Google Scholar agent skills retrieval agent coding SkillReducer"
+      },
+      {
+        "title": "Daily Papers - Hugging Face",
+        "url": "https://huggingface.co/papers?q=LLM-powered+coding+agents",
+        "query": "Google Scholar agent skills retrieval agent coding SkillReducer"
+      },
+      {
+        "title": "Daily Papers - Hugging Face",
+        "url": "https://huggingface.co/papers?q=skill+updater",
+        "query": "Google Scholar agent skills retrieval agent coding SkillReducer"
+      },
+      {
+        "title": "Daily Papers - Hugging Face",
+        "url": "https://huggingface.co/papers?q=skill+repository",
+        "query": "Google Scholar agent skills retrieval agent coding SkillReducer"
+      },
+      {
+        "title": "skillreducer/README.md at main · zealgoswami-lab/skillreducer · GitHub",
+        "url": "https://github.com/zealgoswami-lab/skillreducer/blob/main/README.md",
+        "query": "Google Scholar agent skills retrieval agent coding SkillReducer"
+      },
+      {
+        "title": "skillreducer/docs/skillreducer/PAPER.md at main · zealgoswami-lab/skillreducer · GitHub",
+        "url": "https://github.com/zealgoswami-lab/skillreducer/blob/main/docs/skillreducer/PAPER.md",
+        "query": "Google Scholar agent skills retrieval agent coding SkillReducer"
+      },
+      {
+        "title": "Daily Papers - Hugging Face",
+        "url": "https://huggingface.co/papers?q=skill+embeddings",
+        "query": "Google Scholar agent skills retrieval agent coding SkillReducer"
+      }
+    ],
+    "robots_blocked": null
+  },
+  {
+    "date": "2026-12-26",
+    "method": "web_search",
+    "query": "site:kaggle.com/datasets agent trajectory software engineering SWE-bench",
+    "status": "RESULTS",
+    "results": [
+      {
+        "title": "[New Dataset & Benchmark] 50 Multi-Turn SWE-bench Trajectories for Google Gemma 4 | Kaggle",
+        "url": "https://www.kaggle.com/general/744538",
+        "query": "site:kaggle.com/datasets agent trajectory software engineering SWE-bench"
+      },
+      {
+        "title": "TFD-Agent: Autonomous SWE-bench Lite Resolution Trajectories & Benchmark Dataset for Gemma 4 | Kaggle",
+        "url": "https://www.kaggle.com/discussions/general/744553",
+        "query": "site:kaggle.com/datasets agent trajectory software engineering SWE-bench"
+      }
+    ],
+    "robots_blocked": null
+  },
+  {
+    "date": "2026-12-26",
+    "method": "web_search",
+    "query": "GitHub Archive GH Archive public events repository API datasets skill corpus",
+    "status": "RESULTS",
+    "results": [
+      {
+        "title": "GH Archive",
+        "url": "https://www.gharchive.org/",
+        "query": "GitHub Archive GH Archive public events repository API datasets skill corpus"
+      },
+      {
+        "title": "GH Archive",
+        "url": "https://www.gharchive.org/?trk=public_post_reshare-text",
+        "query": "GitHub Archive GH Archive public events repository API datasets skill corpus"
+      },
+      {
+        "title": "GH Archive",
+        "url": "https://www.gharchive.org/?trk=public_profile__posts-text",
+        "query": "GitHub Archive GH Archive public events repository API datasets skill corpus"
+      },
+      {
+        "title": "GitHub - igrigorik/gharchive.org: GH Archive is a project to record the public GitHub timeline, archive it, and make it easily accessible for further analysis. · GitHub",
+        "url": "https://github.com/igrigorik/gharchive.org",
+        "query": "GitHub Archive GH Archive public events repository API datasets skill corpus"
+      },
+      {
+        "title": "gharchive.org/README.md at master · igrigorik/gharchive.org · GitHub",
+        "url": "https://github.com/igrigorik/gharchive.org/blob/master/README.md",
+        "query": "GitHub Archive GH Archive public events repository API datasets skill corpus"
+      },
+      {
+        "title": "GitHub - giridhar1103/GithubAnalyticsPipeline · GitHub",
+        "url": "https://github.com/giridhar1103/GithubAnalyticsPipeline",
+        "query": "GitHub Archive GH Archive public events repository API datasets skill corpus"
+      },
+      {
+        "title": "GH Archive",
+        "url": "https://dev.clauneck.workers.dev/blog/list-https-www.gharchive.org/",
+        "query": "GitHub Archive GH Archive public events repository API datasets skill corpus"
+      },
+      {
+        "title": "GH Archive",
+        "url": "https://dev.mooncrescent.workers.dev/orbit/help-https-www.gharchive.org",
+        "query": "GitHub Archive GH Archive public events repository API datasets skill corpus"
+      },
+      {
+        "title": "GH Archive · Archivarix Echo",
+        "url": "https://echo.archivarix.net/archive/gh-archive",
+        "query": "GitHub Archive GH Archive public events repository API datasets skill corpus"
+      }
+    ],
+    "robots_blocked": null
+  },
+  {
+    "date": "2026-12-26",
+    "method": "web_search",
+    "query": "independent public source repository AI agent software codeberg sr.ht git repository coding",
+    "status": "RESULTS",
+    "results": [
+      {
+        "title": "open-agentic-coding-tools/README.md at main · johnmugabe/open-agentic-coding-tools · GitHub",
+        "url": "https://github.com/johnmugabe/open-agentic-coding-tools/blob/main/README.md",
+        "query": "independent public source repository AI agent software codeberg sr.ht git repository coding"
+      }
+    ],
+    "robots_blocked": null
+  }
+]

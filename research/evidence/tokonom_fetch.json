@@ -1,0 +1,441 @@
+[
+  {
+    "path": "tokonom-copilot-istegi/reference-v9/00_ORTAK.md",
+    "blob_sha": "6c8a42fac36ad1b8a16a4ed91834579668e3f240",
+    "expected_bytes": 5860,
+    "status": "FETCHED",
+    "url": "https://raw.githubusercontent.com/Naveax/nex-skill-engine-NSE-/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/reference-v9/00_ORTAK.md",
+    "bytes": 5440,
+    "actual_bytes": 5860,
+    "blob_match": true
+  },
+  {
+    "path": "tokonom-copilot-istegi/reference-v9/nex/BENCHMARK.json",
+    "blob_sha": "2ba2598794849eb03c3611997f0a76cec0c62970",
+    "status": "FETCHED_RETRY",
+    "bytes": 208366,
+    "url": "https://raw.githubusercontent.com/Naveax/nex-skill-engine-NSE-/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/reference-v9/nex/BENCHMARK.json",
+    "actual_bytes": 208366,
+    "blob_match": true
+  },
+  {
+    "path": "tokonom-copilot-istegi/reference-v9/nex/FEATURES.json",
+    "blob_sha": "4805702cb42c1bde840487a465e6d908c5489b77",
+    "expected_bytes": 15290,
+    "status": "FETCHED",
+    "url": "https://raw.githubusercontent.com/Naveax/nex-skill-engine-NSE-/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/reference-v9/nex/FEATURES.json",
+    "bytes": 15290,
+    "actual_bytes": 15290,
+    "blob_match": true
+  },
+  {
+    "path": "tokonom-copilot-istegi/reference-v9/nex/AGENT_REPORT.md",
+    "blob_sha": "8e892d8a443f5b85b235cf06df4e5da6d8b9dbcc",
+    "expected_bytes": 21767,
+    "status": "FETCHED",
+    "url": "https://raw.githubusercontent.com/Naveax/nex-skill-engine-NSE-/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/reference-v9/nex/AGENT_REPORT.md",
+    "bytes": 20766,
+    "actual_bytes": 21767,
+    "blob_match": true
+  },
+  {
+    "path": "tokonom-copilot-istegi/reference-v9/nex/SOURCE_IDENTITY.json",
+    "blob_sha": "665fc5d1ef2f204338c0cd00ac63b0b9fbe1959e",
+    "expected_bytes": 15099,
+    "status": "FETCHED",
+    "url": "https://raw.githubusercontent.com/Naveax/nex-skill-engine-NSE-/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/reference-v9/nex/SOURCE_IDENTITY.json",
+    "bytes": 15099,
+    "actual_bytes": 15099,
+    "blob_match": true
+  },
+  {
+    "path": "tokonom-copilot-istegi/reference-v9/router/SOURCE_IDENTITY.json",
+    "blob_sha": "04f84a9ed735e17399a4a582096418642c99f15d",
+    "expected_bytes": 31236,
+    "status": "FETCHED",
+    "url": "https://raw.githubusercontent.com/Naveax/nex-skill-engine-NSE-/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/reference-v9/router/SOURCE_IDENTITY.json",
+    "bytes": 31236,
+    "actual_bytes": 31236,
+    "blob_match": true
+  },
+  {
+    "path": "tokonom-copilot-istegi/reference-v9/nex/TEST_RESULTS.json",
+    "blob_sha": "46ef2b1badeaf9efb300f57c8316f6ea2c591b56",
+    "expected_bytes": 10819,
+    "status": "FETCHED",
+    "url": "https://raw.githubusercontent.com/Naveax/nex-skill-engine-NSE-/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/reference-v9/nex/TEST_RESULTS.json",
+    "bytes": 10819,
+    "actual_bytes": 10819,
+    "blob_match": true
+  },
+  {
+    "path": "tokonom-copilot-istegi/reference-v9/router/BENCHMARK.json",
+    "blob_sha": "3e481bcbe1473a7ee9b9d304b1cc0e31c1ab5b6a",
+    "expected_bytes": 106477,
+    "status": "FETCHED",
+    "url": "https://raw.githubusercontent.com/Naveax/nex-skill-engine-NSE-/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/reference-v9/router/BENCHMARK.json",
+    "bytes": 106477,
+    "actual_bytes": 106477,
+    "blob_match": true
+  },
+  {
+    "path": "tokonom-copilot-istegi/reference-v9/router/AGENT_REPORT.md",
+    "blob_sha": "93138306f1d2268392f28694197ba5c563edad1c",
+    "expected_bytes": 20335,
+    "status": "FETCHED",
+    "url": "https://raw.githubusercontent.com/Naveax/nex-skill-engine-NSE-/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/reference-v9/router/AGENT_REPORT.md",
+    "bytes": 19535,
+    "actual_bytes": 20335,
+    "blob_match": true
+  },
+  {
+    "path": "tokonom-copilot-istegi/reference-v9/router/FEATURES.json",
+    "blob_sha": "3130586c3145a8562950488bebc4c95df63634e9",
+    "expected_bytes": 27823,
+    "status": "FETCHED",
+    "url": "https://raw.githubusercontent.com/Naveax/nex-skill-engine-NSE-/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/reference-v9/router/FEATURES.json",
+    "bytes": 27823,
+    "actual_bytes": 27823,
+    "blob_match": true
+  },
+  {
+    "path": "tokonom-copilot-istegi/tokonom/model-router/src/core/costLedger.ts",
+    "blob_sha": "ae2896197be2d4c7312d6a9ce2b69974f2c744bb",
+    "expected_bytes": 18859,
+    "status": "FETCHED",
+    "url": "https://raw.githubusercontent.com/Naveax/nex-skill-engine-NSE-/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/model-router/src/core/costLedger.ts",
+    "bytes": 18859,
+    "actual_bytes": 18859,
+    "blob_match": true
+  },
+  {
+    "path": "tokonom-copilot-istegi/tokonom/model-router/src/core/adaptive.ts",
+    "blob_sha": "145d34415421d1d870f1595d4255f01e2375759b",
+    "expected_bytes": 17523,
+    "status": "FETCHED",
+    "url": "https://raw.githubusercontent.com/Naveax/nex-skill-engine-NSE-/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/model-router/src/core/adaptive.ts",
+    "bytes": 17523,
+    "actual_bytes": 17523,
+    "blob_match": true
+  },
+  {
+    "path": "tokonom-copilot-istegi/tokonom/model-router/src/core/contextEngine.ts",
+    "blob_sha": "63889f85d8926c271d084333f29b0263b5e83962",
+    "expected_bytes": 11277,
+    "status": "FETCHED",
+    "url": "https://raw.githubusercontent.com/Naveax/nex-skill-engine-NSE-/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/model-router/src/core/contextEngine.ts",
+    "bytes": 11277,
+    "actual_bytes": 11277,
+    "blob_match": true
+  },
+  {
+    "path": "tokonom-copilot-istegi/tokonom/model-router/src/core/featureFlags.ts",
+    "blob_sha": "24243790f16fc7889b7f8725ed714b93085c0248",
+    "expected_bytes": 6387,
+    "status": "FETCHED",
+    "url": "https://raw.githubusercontent.com/Naveax/nex-skill-engine-NSE-/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/model-router/src/core/featureFlags.ts",
+    "bytes": 6387,
+    "actual_bytes": 6387,
+    "blob_match": true
+  },
+  {
+    "path": "tokonom-copilot-istegi/reference-v9/router/TEST_RESULTS.json",
+    "blob_sha": "0daf540f678784bc5bf0a0e047d685d4db6248d0",
+    "expected_bytes": 17197,
+    "status": "FETCHED",
+    "url": "https://raw.githubusercontent.com/Naveax/nex-skill-engine-NSE-/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/reference-v9/router/TEST_RESULTS.json",
+    "bytes": 17197,
+    "actual_bytes": 17197,
+    "blob_match": true
+  },
+  {
+    "path": "tokonom-copilot-istegi/tokonom/model-router/src/core/v9/nextStepBudget.ts",
+    "blob_sha": "cfa0346ff003d33d6aab735c45a64a8660719df6",
+    "expected_bytes": 30924,
+    "status": "FETCHED",
+    "url": "https://raw.githubusercontent.com/Naveax/nex-skill-engine-NSE-/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/model-router/src/core/v9/nextStepBudget.ts",
+    "bytes": 30924,
+    "actual_bytes": 30924,
+    "blob_match": true
+  },
+  {
+    "path": "tokonom-copilot-istegi/tokonom/model-router/src/core/hybridRetrieval.ts",
+    "blob_sha": "abe6cc386b4b1ae35209df41513765322902fd76",
+    "expected_bytes": 28016,
+    "status": "FETCHED",
+    "url": "https://raw.githubusercontent.com/Naveax/nex-skill-engine-NSE-/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/model-router/src/core/hybridRetrieval.ts",
+    "bytes": 28016,
+    "actual_bytes": 28016,
+    "blob_match": true
+  },
+  {
+    "path": "tokonom-copilot-istegi/tokonom/model-router/src/core/v9/mechanicalFix.ts",
+    "blob_sha": "19badbce9b7e1e626fae3f2263e54059ccc72d7a",
+    "expected_bytes": 26298,
+    "status": "FETCHED",
+    "url": "https://raw.githubusercontent.com/Naveax/nex-skill-engine-NSE-/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/model-router/src/core/v9/mechanicalFix.ts",
+    "bytes": 26298,
+    "actual_bytes": 26298,
+    "blob_match": true
+  },
+  {
+    "path": "tokonom-copilot-istegi/tokonom/model-router/src/core/v9/generator.ts",
+    "blob_sha": "feafd060556069c85ea860d87eecbbce05833ae5",
+    "expected_bytes": 29458,
+    "status": "FETCHED",
+    "url": "https://raw.githubusercontent.com/Naveax/nex-skill-engine-NSE-/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/model-router/src/core/v9/generator.ts",
+    "bytes": 29454,
+    "actual_bytes": 29458,
+    "blob_match": true
+  },
+  {
+    "path": "tokonom-copilot-istegi/tokonom/model-router/src/core/router.ts",
+    "blob_sha": "8b24504c64826028426544025ebd59f711d436cd",
+    "expected_bytes": 35352,
+    "status": "FETCHED",
+    "url": "https://raw.githubusercontent.com/Naveax/nex-skill-engine-NSE-/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/model-router/src/core/router.ts",
+    "bytes": 35352,
+    "actual_bytes": 35352,
+    "blob_match": true
+  },
+  {
+    "path": "tokonom-copilot-istegi/tokonom/nex/sidecar/src/context-selection.mjs",
+    "blob_sha": "39b11efbc3f2b5db15b3b1ee7cd0ee789fa64918",
+    "expected_bytes": 10301,
+    "status": "FETCHED",
+    "url": "https://raw.githubusercontent.com/Naveax/nex-skill-engine-NSE-/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/nex/sidecar/src/context-selection.mjs",
+    "bytes": 10299,
+    "actual_bytes": 10301,
+    "blob_match": true
+  },
+  {
+    "path": "tokonom-copilot-istegi/tokonom/nex/sidecar/src/local-decision.mjs",
+    "blob_sha": "c60a2bfde719feb1fbdd876af77b46a2e0375345",
+    "expected_bytes": 12210,
+    "status": "FETCHED",
+    "url": "https://raw.githubusercontent.com/Naveax/nex-skill-engine-NSE-/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/nex/sidecar/src/local-decision.mjs",
+    "bytes": 12204,
+    "actual_bytes": 12210,
+    "blob_match": true
+  },
+  {
+    "path": "tokonom-copilot-istegi/tokonom/nex/sidecar/src/failure-memory.mjs",
+    "blob_sha": "6743841e541a7d85a05d4aed12c0b612b68007b0",
+    "expected_bytes": 16582,
+    "status": "FETCHED",
+    "url": "https://raw.githubusercontent.com/Naveax/nex-skill-engine-NSE-/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/nex/sidecar/src/failure-memory.mjs",
+    "bytes": 16580,
+    "actual_bytes": 16582,
+    "blob_match": true
+  },
+  {
+    "path": "tokonom-copilot-istegi/tokonom/nex/sidecar/src/idempotency-store.mjs",
+    "blob_sha": "d11a94ee07e715fe2b5598e04ab7e908e28a452f",
+    "expected_bytes": 17349,
+    "status": "FETCHED",
+    "url": "https://raw.githubusercontent.com/Naveax/nex-skill-engine-NSE-/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/nex/sidecar/src/idempotency-store.mjs",
+    "bytes": 17349,
+    "actual_bytes": 17349,
+    "blob_match": true
+  },
+  {
+    "path": "tokonom-copilot-istegi/tokonom/model-router/src/core/v9/policy.ts",
+    "blob_sha": "1bc3819eee3af1a33f151a49f2a55ee70df0e36e",
+    "expected_bytes": 7372,
+    "status": "FETCHED",
+    "url": "https://raw.githubusercontent.com/Naveax/nex-skill-engine-NSE-/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/model-router/src/core/v9/policy.ts",
+    "bytes": 7361,
+    "actual_bytes": 7372,
+    "blob_match": true
+  },
+  {
+    "path": "tokonom-copilot-istegi/tokonom/nex/sidecar/src/targeted-read.mjs",
+    "blob_sha": "ca783c22dc06834990a63af921eb06e2922a645f",
+    "expected_bytes": 17452,
+    "status": "FETCHED",
+    "url": "https://raw.githubusercontent.com/Naveax/nex-skill-engine-NSE-/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/nex/sidecar/src/targeted-read.mjs",
+    "bytes": 17450,
+    "actual_bytes": 17452,
+    "blob_match": true
+  },
+  {
+    "path": "tokonom-copilot-istegi/tokonom/nex/sidecar/src/recipe-exchange.mjs",
+    "blob_sha": "c59dbe5c4314e793e1fe398c2812cbdc9ce46be0",
+    "expected_bytes": 17788,
+    "status": "FETCHED",
+    "url": "https://raw.githubusercontent.com/Naveax/nex-skill-engine-NSE-/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/nex/sidecar/src/recipe-exchange.mjs",
+    "bytes": 17784,
+    "actual_bytes": 17788,
+    "blob_match": true
+  },
+  {
+    "path": "tokonom-copilot-istegi/tokonom/nex/sidecar/src/task-lifecycle.mjs",
+    "blob_sha": "9fe7c3c68b6888b756e70d3ef9e71da2cdcbc610",
+    "expected_bytes": 20109,
+    "status": "FETCHED",
+    "url": "https://raw.githubusercontent.com/Naveax/nex-skill-engine-NSE-/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/nex/sidecar/src/task-lifecycle.mjs",
+    "bytes": 20107,
+    "actual_bytes": 20109,
+    "blob_match": true
+  },
+  {
+    "path": "tokonom-copilot-istegi/tokonom/nex/sidecar/src/read-coalescer.mjs",
+    "blob_sha": "55b2446de7d6f55661f3bc981e10867dd43c0906",
+    "expected_bytes": 9234,
+    "status": "FETCHED",
+    "url": "https://raw.githubusercontent.com/Naveax/nex-skill-engine-NSE-/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/nex/sidecar/src/read-coalescer.mjs",
+    "bytes": 9232,
+    "actual_bytes": 9234,
+    "blob_match": true
+  },
+  {
+    "path": "tokonom-copilot-istegi/tokonom/nex/sidecar/src/read-recipes.mjs",
+    "blob_sha": "1da1e8f3834b70dc3c5998a0d66619155f3bcce5",
+    "expected_bytes": 13559,
+    "status": "FETCHED",
+    "url": "https://raw.githubusercontent.com/Naveax/nex-skill-engine-NSE-/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/nex/sidecar/src/read-recipes.mjs",
+    "bytes": 13557,
+    "actual_bytes": 13559,
+    "blob_match": true
+  },
+  {
+    "path": "tokonom-copilot-istegi/tokonom/nex/sidecar/src/v6-tool-output.mjs",
+    "blob_sha": "a6b6159b6b9f6f5beebdfda4745778250836b407",
+    "expected_bytes": 2641,
+    "status": "FETCHED",
+    "url": "https://raw.githubusercontent.com/Naveax/nex-skill-engine-NSE-/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/nex/sidecar/src/v6-tool-output.mjs",
+    "bytes": 2617,
+    "actual_bytes": 2641,
+    "blob_match": true
+  },
+  {
+    "path": "tokonom-copilot-istegi/tokonom/nex/sidecar/src/v9-control.mjs",
+    "blob_sha": "d9d3353971c122ac29bff67f63f11e8170359180",
+    "expected_bytes": 17471,
+    "status": "FETCHED",
+    "url": "https://raw.githubusercontent.com/Naveax/nex-skill-engine-NSE-/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/nex/sidecar/src/v9-control.mjs",
+    "bytes": 17409,
+    "actual_bytes": 17471,
+    "blob_match": true
+  },
+  {
+    "path": "tokonom-copilot-istegi/tokonom/nex/sidecar/src/v7-runtime.mjs",
+    "blob_sha": "e3bb02cfa2db3fb00d2cce7afcec2705fd28f3ba",
+    "expected_bytes": 26544,
+    "status": "FETCHED",
+    "url": "https://raw.githubusercontent.com/Naveax/nex-skill-engine-NSE-/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/nex/sidecar/src/v7-runtime.mjs",
+    "bytes": 26529,
+    "actual_bytes": 26544,
+    "blob_match": true
+  },
+  {
+    "path": "tokonom-copilot-istegi/tokonom/nex/sidecar/src/v8-memory.mjs",
+    "blob_sha": "c3132c3870fef2133dd9cd1c02723ce8013319a7",
+    "expected_bytes": 14783,
+    "status": "FETCHED",
+    "url": "https://raw.githubusercontent.com/Naveax/nex-skill-engine-NSE-/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/nex/sidecar/src/v8-memory.mjs",
+    "bytes": 14781,
+    "actual_bytes": 14783,
+    "blob_match": true
+  },
+  {
+    "path": "tokonom-copilot-istegi/tokonom/nex/sidecar/src/v8-policy.mjs",
+    "blob_sha": "e59eb4dc73f523fdcf27009abb1743c0c10570bb",
+    "expected_bytes": 5313,
+    "status": "FETCHED",
+    "url": "https://raw.githubusercontent.com/Naveax/nex-skill-engine-NSE-/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/nex/sidecar/src/v8-policy.mjs",
+    "bytes": 5311,
+    "actual_bytes": 5313,
+    "blob_match": true
+  },
+  {
+    "path": "tokonom-copilot-istegi/tokonom/plugin/solution-library.js",
+    "blob_sha": "ee6d3ac63d46321e6758cd33becc3dbaeb5607c5",
+    "expected_bytes": 12686,
+    "status": "FETCHED",
+    "url": "https://raw.githubusercontent.com/Naveax/nex-skill-engine-NSE-/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/plugin/solution-library.js",
+    "bytes": 12686,
+    "actual_bytes": 12686,
+    "blob_match": true
+  },
+  {
+    "path": "tokonom-copilot-istegi/tokonom/nex/sidecar/src/v9-templates.mjs",
+    "blob_sha": "f42d8c10a2231d03ac73a276501bd03ab65408e5",
+    "expected_bytes": 19745,
+    "status": "FETCHED",
+    "url": "https://raw.githubusercontent.com/Naveax/nex-skill-engine-NSE-/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/nex/sidecar/src/v9-templates.mjs",
+    "bytes": 19739,
+    "actual_bytes": 19745,
+    "blob_match": true
+  },
+  {
+    "path": "tokonom-copilot-istegi/tokonom/nex/sidecar/src/v9-runtime.mjs",
+    "blob_sha": "b5a030ef4a538eb39d418de04a0699026acfcc4c",
+    "expected_bytes": 31756,
+    "status": "FETCHED",
+    "url": "https://raw.githubusercontent.com/Naveax/nex-skill-engine-NSE-/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/nex/sidecar/src/v9-runtime.mjs",
+    "bytes": 31739,
+    "actual_bytes": 31756,
+    "blob_match": true
+  },
+  {
+    "path": "tokonom-copilot-istegi/tokonom/plugin/adaptive-core.js",
+    "blob_sha": "5e666e201a0122cea663337497820d758057dfab",
+    "expected_bytes": 38383,
+    "status": "FETCHED",
+    "url": "https://raw.githubusercontent.com/Naveax/nex-skill-engine-NSE-/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/plugin/adaptive-core.js",
+    "bytes": 38343,
+    "actual_bytes": 38383,
+    "blob_match": true
+  },
+  {
+    "path": "tokonom-copilot-istegi/tokonom/plugin/parametric-templates.js",
+    "blob_sha": "44d1ea7507e4dfa7db6fb4c9814b7991c87ae00a",
+    "expected_bytes": 10065,
+    "status": "FETCHED",
+    "url": "https://raw.githubusercontent.com/Naveax/nex-skill-engine-NSE-/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/plugin/parametric-templates.js",
+    "bytes": 10065,
+    "actual_bytes": 10065,
+    "blob_match": true
+  },
+  {
+    "path": "tokonom-copilot-istegi/tokonom/plugin/v8-policy.js",
+    "blob_sha": "8b04dee0d21680e153a9b526eff0484d538d806e",
+    "expected_bytes": 12876,
+    "status": "FETCHED",
+    "url": "https://raw.githubusercontent.com/Naveax/nex-skill-engine-NSE-/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/plugin/v8-policy.js",
+    "bytes": 12876,
+    "actual_bytes": 12876,
+    "blob_match": true
+  },
+  {
+    "path": "tokonom-copilot-istegi/tokonom/plugin/v6-retrieval.js",
+    "blob_sha": "3d6dbe88666da21fcfa3bdb1e81a909383bd7a96",
+    "expected_bytes": 13352,
+    "status": "FETCHED",
+    "url": "https://raw.githubusercontent.com/Naveax/nex-skill-engine-NSE-/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/plugin/v6-retrieval.js",
+    "bytes": 13352,
+    "actual_bytes": 13352,
+    "blob_match": true
+  },
+  {
+    "path": "tokonom-copilot-istegi/tokonom/plugin/v9-policy.js",
+    "blob_sha": "ff195e79d52e92f1698f224e9d2bcfee5299a2c1",
+    "expected_bytes": 11827,
+    "status": "FETCHED",
+    "url": "https://raw.githubusercontent.com/Naveax/nex-skill-engine-NSE-/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/plugin/v9-policy.js",
+    "bytes": 11824,
+    "actual_bytes": 11827,
+    "blob_match": true
+  },
+  {
+    "path": "tokonom-copilot-istegi/tokonom/plugin/v7-core.js",
+    "blob_sha": "3449b84e6fb7710b8f5f334aa9c220f342e843a3",
+    "expected_bytes": 43797,
+    "status": "FETCHED",
+    "url": "https://raw.githubusercontent.com/Naveax/nex-skill-engine-NSE-/41f662796f8e295d01503eb083c4781390fd233e/tokonom-copilot-istegi/tokonom/plugin/v7-core.js",
+    "bytes": 43797,
+    "actual_bytes": 43797,
+    "blob_match": true
+  }
+]
