@@ -1,0 +1,186 @@
+{
+  "status": "METADATA_PINNED_FULL_DOWNLOAD_NOT_RUN",
+  "as_of": "2026-12-26",
+  "rules": [
+    "No paid API, bulk dataset download, installer, script execution or production incorporation was performed.",
+    "First resolve an immutable Hugging Face dataset revision SHA from dataset_info, record list_repo_files at that SHA, file sizes and source license; do not use HEAD/main for final custody.",
+    "Select explicitly approved metadata files or one corpus subset; record hash/size for every download. A source URL is not permission to redistribute.",
+    "Never fetch or execute a package until license, provenance and metadata policy approve. Full archives with unknown embedded rights stay local/quarantined under authorized access; public repository stores metadata only.",
+    "Before extraction list entries; reject absolute/traversal paths, symlink/hardlink/device records or suspicious counts, and enforce storage/time/file-size limits. Do not blindly run upstream unzip/tar commands.",
+    "Respect origin rate limits, authorization, robots restrictions and removal requests.",
+    "Current service metadata pin is not proof of local archive contents. For ASTRA, the earlier card revision differs from the current API revision; keep both in evidence and verify desired revision before acquisition.",
+    "Hub card license label other or absent requires primary terms and per-source rights resolution. No gated/public access flag conveys rights."
+  ],
+  "entries": [
+    {
+      "id": "SL01",
+      "source": "https://doi.org/10.5281/zenodo.25458212",
+      "hf_dataset": "mvaccargiu/gitskills",
+      "revision": "8eea51573fbc6064ac48164417a262017ce68d0c",
+      "version": "v1.1 December 2026",
+      "requested_stage": "repos and mining_runs metadata first; no embedded contents",
+      "size_claim": "13.4 GB HF whole dataset",
+      "status": "BLOCKED_FOR_FULL_DOWNLOAD_LICENSE_AND_STORAGE_REVIEW",
+      "hub_metadata": {
+        "status": "METADATA_VERIFIED",
+        "api_url": "https://huggingface.co/api/datasets/mvaccargiu/gitskills?blobs=true",
+        "current_revision": "8eea51573fbc6064ac48164417a262017ce68d0c",
+        "api_license_label": "cc-by-4.0",
+        "listed_file_count": 83,
+        "listed_file_bytes": 13424901659,
+        "lfs_expected_hash_count": 78,
+        "hash_scope": "Server LFS expected object hashes, local file content NOT downloaded or verified.",
+        "last_modified": "2026-12-20T20:19:05.000Z",
+        "file_details": "manifests/HF_FILE_METADATA.json"
+      },
+      "download_status": "NOT_RUN"
+    },
+    {
+      "id": "SL04",
+      "source": "https://huggingface.co/datasets/inclusionAI/Skill-Venus-Data",
+      "hf_dataset": "inclusionAI/Skill-Venus-Data",
+      "revision": "42117aea3043e89e83ee2f6db958067f9329931b",
+      "requested_stage": "benchmark documentation, 50k metadata or text-only subset only after review",
+      "size_claim": "97.7 GB complete repository",
+      "status": "BLOCKED_FOR_FULL_DOWNLOAD_LICENSE_AND_STORAGE_REVIEW",
+      "hub_metadata": {
+        "status": "METADATA_VERIFIED",
+        "api_url": "https://huggingface.co/api/datasets/inclusionAI/Skill-Venus-Data?blobs=true",
+        "current_revision": "42117aea3043e89e83ee2f6db958067f9329931b",
+        "api_license_label": "other",
+        "listed_file_count": 1091,
+        "listed_file_bytes": 97651048244,
+        "lfs_expected_hash_count": 1076,
+        "hash_scope": "Server LFS expected object hashes, local file content NOT downloaded or verified.",
+        "last_modified": "2026-12-10T03:54:17.000Z",
+        "file_details": "manifests/HF_FILE_METADATA.json"
+      },
+      "download_status": "NOT_RUN"
+    },
+    {
+      "id": "SL05",
+      "source": "https://doi.org/10.57967/hf/8399",
+      "hf_dataset": "zhangdw/astra-skills",
+      "revision": "d371e884df0c7d554560c902d5380ee5973d49f4",
+      "archive_parts": "astra-skills-part-0001.tar.gz through astra-skills-part-0019.tar.gz (dataset card reported)",
+      "size_claim": "3.65 GiB compressed",
+      "requested_stage": "manifest metadata first; no archive extraction",
+      "status": "BLOCKED_FOR_FULL_DOWNLOAD_LICENSE_AND_STORAGE_REVIEW",
+      "hub_metadata": {
+        "status": "METADATA_VERIFIED",
+        "api_url": "https://huggingface.co/api/datasets/zhangdw/astra-skills?blobs=true",
+        "current_revision": "d371e884df0c7d554560c902d5380ee5973d49f4",
+        "api_license_label": "apache-2.0",
+        "listed_file_count": 21,
+        "listed_file_bytes": 3920717735,
+        "lfs_expected_hash_count": 19,
+        "hash_scope": "Server LFS expected object hashes, local file content NOT downloaded or verified.",
+        "last_modified": "2026-11-01T08:10:48.000Z",
+        "file_details": "manifests/HF_FILE_METADATA.json"
+      },
+      "previous_archive_card_revision": "28d1f7810f3c0c2d3b6897382dca4ba6c839e76f",
+      "download_status": "NOT_RUN"
+    },
+    {
+      "id": "SL06",
+      "source": "https://huggingface.co/datasets/FayeZC/SkillMD-138K",
+      "hf_dataset": "FayeZC/SkillMD-138K",
+      "revision": "0d73048abf2fb6ee91f6f9f5ac598d5be8d6bdd7",
+      "requested_stage": "dataset_info, file manifest, license; full content only approved research use",
+      "size_claim": "560 MB",
+      "status": "BLOCKED_FOR_FULL_DOWNLOAD_LICENSE_AND_STORAGE_REVIEW",
+      "hub_metadata": {
+        "status": "METADATA_VERIFIED",
+        "api_url": "https://huggingface.co/api/datasets/FayeZC/SkillMD-138K?blobs=true",
+        "current_revision": "0d73048abf2fb6ee91f6f9f5ac598d5be8d6bdd7",
+        "api_license_label": "cc-by-4.0",
+        "listed_file_count": 3,
+        "listed_file_bytes": 560434351,
+        "lfs_expected_hash_count": 1,
+        "hash_scope": "Server LFS expected object hashes, local file content NOT downloaded or verified.",
+        "last_modified": "2026-04-08T22:32:31.000Z",
+        "file_details": "manifests/HF_FILE_METADATA.json"
+      },
+      "download_status": "NOT_RUN"
+    },
+    {
+      "id": "SL09",
+      "source": "https://github.com/lawrence3699/agent-skills-corpus",
+      "git_sha": "5b5b4df597b0474c01f6a28f2061c109d3ad9d72",
+      "metadata_path": "data/metadata.public.jsonl.gz",
+      "manifest_path": "data/build_report.json",
+      "requested_stage": "metadata-only; no recursive clone by default",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "SL10",
+      "source": "https://huggingface.co/datasets/Shiyu-Lab/Skill-Usage",
+      "hf_dataset": "Shiyu-Lab/Skill-Usage",
+      "revision": "bc2a24d21a013cf30596dc758dbf44750e7211f6",
+      "archive": "skills-34k/skills.zip",
+      "requested_stage": "pin and size check; package license and extraction gate",
+      "status": "BLOCKED_FOR_FULL_DOWNLOAD_LICENSE_AND_STORAGE_REVIEW",
+      "hub_metadata": {
+        "status": "REVISION_ONLY_VERIFIED_FULL_FILE_METADATA_BLOCKED",
+        "api_url": "https://huggingface.co/api/datasets/Shiyu-Lab/Skill-Usage?expand%5B%5D=sha&expand%5B%5D=cardData",
+        "current_revision": "bc2a24d21a013cf30596dc758dbf44750e7211f6",
+        "api_license_label": null,
+        "listed_file_count": null,
+        "listed_file_bytes": null,
+        "lfs_expected_hash_count": null,
+        "reason": "metadata over cap",
+        "file_details": "manifests/HF_FILE_METADATA.json"
+      },
+      "download_status": "NOT_RUN"
+    },
+    {
+      "id": "SL11",
+      "source": "https://huggingface.co/datasets/agentskillspro/skills-corpus",
+      "hf_dataset": "agentskillspro/skills-corpus",
+      "revision": "1ac0b7067fd4196dcf651cea85e9c2dcd281e48f",
+      "metadata_path": "data/metadata.parquet",
+      "requested_stage": "metadata only; row license gate",
+      "status": "BLOCKED_FOR_FULL_DOWNLOAD_LICENSE_AND_STORAGE_REVIEW",
+      "hub_metadata": {
+        "status": "METADATA_VERIFIED",
+        "api_url": "https://huggingface.co/api/datasets/agentskillspro/skills-corpus?blobs=true",
+        "current_revision": "1ac0b7067fd4196dcf651cea85e9c2dcd281e48f",
+        "api_license_label": "other",
+        "listed_file_count": 7,
+        "listed_file_bytes": 68028987,
+        "lfs_expected_hash_count": 5,
+        "hash_scope": "Server LFS expected object hashes, local file content NOT downloaded or verified.",
+        "last_modified": "2026-12-10T12:32:34.000Z",
+        "file_details": "manifests/HF_FILE_METADATA.json"
+      },
+      "download_status": "NOT_RUN"
+    },
+    {
+      "id": "SL03",
+      "source": "https://huggingface.co/datasets/0xQuez/skill-atlas",
+      "hf_dataset": "0xQuez/skill-atlas",
+      "revision": "d7a9c1be9febaaf691e582d1a78c54478294d922",
+      "requested_stage": "metadata and license review only; raw content held",
+      "status": "BLOCKED_FOR_FULL_DOWNLOAD_LICENSE_AND_STORAGE_REVIEW",
+      "hub_metadata": {
+        "status": "METADATA_VERIFIED",
+        "api_url": "https://huggingface.co/api/datasets/0xQuez/skill-atlas?blobs=true",
+        "current_revision": "d7a9c1be9febaaf691e582d1a78c54478294d922",
+        "api_license_label": "cc-by-4.0",
+        "listed_file_count": 17,
+        "listed_file_bytes": 1203277730,
+        "lfs_expected_hash_count": 4,
+        "hash_scope": "Server LFS expected object hashes, local file content NOT downloaded or verified.",
+        "last_modified": "2026-11-13T21:24:41.000Z",
+        "file_details": "manifests/HF_FILE_METADATA.json"
+      },
+      "download_status": "NOT_RUN"
+    }
+  ],
+  "reproducible_metadata_example": {
+    "command": "python -c \"from huggingface_hub import HfApi; import json; r='mvaccargiu/gitskills'; a=HfApi(); s=a.dataset_info(r,files_metadata=True); print(json.dumps({'repo':r,'revision':s.sha,'files':[{'path':x.rfilename,'bytes':x.size} for x in s.siblings]},indent=2))\"",
+    "download_command_after_approval": "hf download REPO_ID APPROVED_FILENAME --repo-type dataset --revision PINNED_40_HEX_SHA --local-dir LOCAL_QUARANTINE",
+    "hash_command_after_download": "sha256sum LOCAL_QUARANTINE/APPROVED_FILENAME",
+    "execution_status": "NOT_RUN; CLI versions and exact approved filenames must be checked before use."
+  }
+}

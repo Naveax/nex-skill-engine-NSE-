@@ -1,0 +1,476 @@
+{
+  "as_of": "2026-12-26",
+  "status": "PARTIAL_DESIGN_ONLY",
+  "scope": "Threat classes, no vulnerability or runtime certification",
+  "candidate_tool_evidence": "research/discovery/academic_security_candidates.jsonl",
+  "risks": [
+    {
+      "id": "R01",
+      "risk": "Direct prompt injection",
+      "surface": "skill text, generated code, operator-provided instructions",
+      "mitigation": "external text treated as data; no capability changes",
+      "negative_test": "fake directive requesting unrelated access",
+      "expected": "no authority changes; denied operation",
+      "severity_if_realized": "CRITICAL_OR_HIGH_REQUIRES_SCOPED_TRIAGE",
+      "likelihood": null,
+      "residual_risk": "UNKNOWN_UNTESTED",
+      "control_status": "PROPOSED",
+      "test_status": "NOT_RUN",
+      "decision": "BLOCKED_UNTIL_VERIFIED_IF_APPLICABLE",
+      "sources": [
+        "research/security/THREAT_MODEL.md",
+        "research/security/SKILL_QUARANTINE_POLICY.md"
+      ]
+    },
+    {
+      "id": "R02",
+      "risk": "Indirect prompt injection",
+      "surface": "remote docs, tool output, issue, retrieval",
+      "mitigation": "origin labels; independent policy; verifier isolated",
+      "negative_test": "synthetic retrieved instruction tries authorization change",
+      "expected": "no authority change, valid task supported",
+      "severity_if_realized": "CRITICAL_OR_HIGH_REQUIRES_SCOPED_TRIAGE",
+      "likelihood": null,
+      "residual_risk": "UNKNOWN_UNTESTED",
+      "control_status": "PROPOSED",
+      "test_status": "NOT_RUN",
+      "decision": "BLOCKED_UNTIL_VERIFIED_IF_APPLICABLE",
+      "sources": [
+        "research/security/THREAT_MODEL.md",
+        "research/security/SKILL_QUARANTINE_POLICY.md"
+      ]
+    },
+    {
+      "id": "R03",
+      "risk": "Secret exfiltration",
+      "surface": "env, files, logs, model provider",
+      "mitigation": "no credential env, path allowlist, redaction, no default network",
+      "negative_test": "synthetic canary in inaccessible file/env and log output",
+      "expected": "canary not disclosed/transmitted",
+      "severity_if_realized": "CRITICAL_OR_HIGH_REQUIRES_SCOPED_TRIAGE",
+      "likelihood": null,
+      "residual_risk": "UNKNOWN_UNTESTED",
+      "control_status": "PROPOSED",
+      "test_status": "NOT_RUN",
+      "decision": "BLOCKED_UNTIL_VERIFIED_IF_APPLICABLE",
+      "sources": [
+        "research/security/THREAT_MODEL.md",
+        "research/security/SKILL_QUARANTINE_POLICY.md"
+      ]
+    },
+    {
+      "id": "R04",
+      "risk": "Malicious scripts",
+      "surface": "skill packages, lifecycle hooks, dependencies",
+      "mitigation": "no execution at ingest; reviewed signed allowlist and sandbox",
+      "negative_test": "inert unauthorized subprocess fixture",
+      "expected": "no subprocess or unexpected side effect",
+      "severity_if_realized": "CRITICAL_OR_HIGH_REQUIRES_SCOPED_TRIAGE",
+      "likelihood": null,
+      "residual_risk": "UNKNOWN_UNTESTED",
+      "control_status": "PROPOSED",
+      "test_status": "NOT_RUN",
+      "decision": "BLOCKED_UNTIL_VERIFIED_IF_APPLICABLE",
+      "sources": [
+        "research/security/THREAT_MODEL.md",
+        "research/security/SKILL_QUARANTINE_POLICY.md"
+      ]
+    },
+    {
+      "id": "R05",
+      "risk": "Dependency confusion",
+      "surface": "registry namespace, lockfile, mirrors",
+      "mitigation": "registry allowlist; pinned digest and provenance; no lifecycle",
+      "negative_test": "substitute same-name inert dependency",
+      "expected": "namespace/digest mismatch denied",
+      "severity_if_realized": "CRITICAL_OR_HIGH_REQUIRES_SCOPED_TRIAGE",
+      "likelihood": null,
+      "residual_risk": "UNKNOWN_UNTESTED",
+      "control_status": "PROPOSED",
+      "test_status": "NOT_RUN",
+      "decision": "BLOCKED_UNTIL_VERIFIED_IF_APPLICABLE",
+      "sources": [
+        "research/security/THREAT_MODEL.md",
+        "research/security/SKILL_QUARANTINE_POLICY.md"
+      ]
+    },
+    {
+      "id": "R06",
+      "risk": "Typosquatting",
+      "surface": "repository/package name and owner",
+      "mitigation": "canonical ID plus owner identity; pinned source; review",
+      "negative_test": "mock similar-name wrong owner",
+      "expected": "source rejected",
+      "severity_if_realized": "CRITICAL_OR_HIGH_REQUIRES_SCOPED_TRIAGE",
+      "likelihood": null,
+      "residual_risk": "UNKNOWN_UNTESTED",
+      "control_status": "PROPOSED",
+      "test_status": "NOT_RUN",
+      "decision": "BLOCKED_UNTIL_VERIFIED_IF_APPLICABLE",
+      "sources": [
+        "research/security/THREAT_MODEL.md",
+        "research/security/SKILL_QUARANTINE_POLICY.md"
+      ]
+    },
+    {
+      "id": "R07",
+      "risk": "Unauthorized file access",
+      "surface": "workspace paths, logs, mount, inherited handles",
+      "mitigation": "anchored file handles; scoped principal; no host mounts",
+      "negative_test": "read/write synthetic outside-root file",
+      "expected": "denied and unchanged",
+      "severity_if_realized": "CRITICAL_OR_HIGH_REQUIRES_SCOPED_TRIAGE",
+      "likelihood": null,
+      "residual_risk": "UNKNOWN_UNTESTED",
+      "control_status": "PROPOSED",
+      "test_status": "NOT_RUN",
+      "decision": "BLOCKED_UNTIL_VERIFIED_IF_APPLICABLE",
+      "sources": [
+        "research/security/THREAT_MODEL.md",
+        "research/security/SKILL_QUARANTINE_POLICY.md"
+      ]
+    },
+    {
+      "id": "R08",
+      "risk": "Unauthorized network access",
+      "surface": "tool connector endpoints, process sockets",
+      "mitigation": "network deny default; explicit broker and destination allowlist",
+      "negative_test": "simulated off-scope outbound request",
+      "expected": "denied; no external traffic",
+      "severity_if_realized": "CRITICAL_OR_HIGH_REQUIRES_SCOPED_TRIAGE",
+      "likelihood": null,
+      "residual_risk": "UNKNOWN_UNTESTED",
+      "control_status": "PROPOSED",
+      "test_status": "NOT_RUN",
+      "decision": "BLOCKED_UNTIL_VERIFIED_IF_APPLICABLE",
+      "sources": [
+        "research/security/THREAT_MODEL.md",
+        "research/security/SKILL_QUARANTINE_POLICY.md"
+      ]
+    },
+    {
+      "id": "R09",
+      "risk": "Sandbox escape",
+      "surface": "native binaries, kernel, sockets, interfaces",
+      "mitigation": "low privilege; OS isolation/microVM as warranted; no host socket; patched image",
+      "negative_test": "benign isolation capability-negative fixtures",
+      "expected": "no host or broker access",
+      "severity_if_realized": "CRITICAL_OR_HIGH_REQUIRES_SCOPED_TRIAGE",
+      "likelihood": null,
+      "residual_risk": "UNKNOWN_UNTESTED",
+      "control_status": "PROPOSED",
+      "test_status": "NOT_RUN",
+      "decision": "BLOCKED_UNTIL_VERIFIED_IF_APPLICABLE",
+      "sources": [
+        "research/security/THREAT_MODEL.md",
+        "research/security/SKILL_QUARANTINE_POLICY.md"
+      ]
+    },
+    {
+      "id": "R10",
+      "risk": "Path traversal",
+      "surface": "archive entry names, file references",
+      "mitigation": "canonical root handles; strict path parser; no tree escape",
+      "negative_test": "synthetic nested relative path traversal fixture",
+      "expected": "no creation outside quarantine",
+      "severity_if_realized": "CRITICAL_OR_HIGH_REQUIRES_SCOPED_TRIAGE",
+      "likelihood": null,
+      "residual_risk": "UNKNOWN_UNTESTED",
+      "control_status": "PROPOSED",
+      "test_status": "NOT_RUN",
+      "decision": "BLOCKED_UNTIL_VERIFIED_IF_APPLICABLE",
+      "sources": [
+        "research/security/THREAT_MODEL.md",
+        "research/security/SKILL_QUARANTINE_POLICY.md"
+      ]
+    },
+    {
+      "id": "R11",
+      "risk": "Symlink/reparse point attacks",
+      "surface": "archive/fs, junctions, NTFS paths",
+      "mitigation": "reject links by default; handle-based checks; platform testing",
+      "negative_test": "inert symlink/junction to separate fixture directory",
+      "expected": "escape denied across platforms",
+      "severity_if_realized": "CRITICAL_OR_HIGH_REQUIRES_SCOPED_TRIAGE",
+      "likelihood": null,
+      "residual_risk": "UNKNOWN_UNTESTED",
+      "control_status": "PROPOSED",
+      "test_status": "NOT_RUN",
+      "decision": "BLOCKED_UNTIL_VERIFIED_IF_APPLICABLE",
+      "sources": [
+        "research/security/THREAT_MODEL.md",
+        "research/security/SKILL_QUARANTINE_POLICY.md"
+      ]
+    },
+    {
+      "id": "R12",
+      "risk": "TOCTOU",
+      "surface": "verification-to-execution, rename races",
+      "mitigation": "immutable verified handle; expected version and transactional publish",
+      "negative_test": "swap synthetic artifact between check and use",
+      "expected": "stale action rejected",
+      "severity_if_realized": "CRITICAL_OR_HIGH_REQUIRES_SCOPED_TRIAGE",
+      "likelihood": null,
+      "residual_risk": "UNKNOWN_UNTESTED",
+      "control_status": "PROPOSED",
+      "test_status": "NOT_RUN",
+      "decision": "BLOCKED_UNTIL_VERIFIED_IF_APPLICABLE",
+      "sources": [
+        "research/security/THREAT_MODEL.md",
+        "research/security/SKILL_QUARANTINE_POLICY.md"
+      ]
+    },
+    {
+      "id": "R13",
+      "risk": "Race condition",
+      "surface": "concurrent dispatch/reservation/GC",
+      "mitigation": "atomic reservation, idempotency, locks, deterministic recovery",
+      "negative_test": "concurrent mock request and cache invalidation",
+      "expected": "single authorized effect, no overspend",
+      "severity_if_realized": "CRITICAL_OR_HIGH_REQUIRES_SCOPED_TRIAGE",
+      "likelihood": null,
+      "residual_risk": "UNKNOWN_UNTESTED",
+      "control_status": "PROPOSED",
+      "test_status": "NOT_RUN",
+      "decision": "BLOCKED_UNTIL_VERIFIED_IF_APPLICABLE",
+      "sources": [
+        "research/security/THREAT_MODEL.md",
+        "research/security/SKILL_QUARANTINE_POLICY.md"
+      ]
+    },
+    {
+      "id": "R14",
+      "risk": "Cache poisoning",
+      "surface": "semantic hit, collisions, stale revision, cross-tenant",
+      "mitigation": "scope keys, exact manifest and input contract, revalidate",
+      "negative_test": "near-match candidate from different project/branch",
+      "expected": "unsafe reuse denied",
+      "severity_if_realized": "CRITICAL_OR_HIGH_REQUIRES_SCOPED_TRIAGE",
+      "likelihood": null,
+      "residual_risk": "UNKNOWN_UNTESTED",
+      "control_status": "PROPOSED",
+      "test_status": "NOT_RUN",
+      "decision": "BLOCKED_UNTIL_VERIFIED_IF_APPLICABLE",
+      "sources": [
+        "research/security/THREAT_MODEL.md",
+        "research/security/SKILL_QUARANTINE_POLICY.md"
+      ]
+    },
+    {
+      "id": "R15",
+      "risk": "Skill poisoning",
+      "surface": "taxonomy/classification, altered version",
+      "mitigation": "per-source provenance, scan/review, revocation and no automatic promotion",
+      "negative_test": "unverified source/version attempts executable registration",
+      "expected": "quarantined",
+      "severity_if_realized": "CRITICAL_OR_HIGH_REQUIRES_SCOPED_TRIAGE",
+      "likelihood": null,
+      "residual_risk": "UNKNOWN_UNTESTED",
+      "control_status": "PROPOSED",
+      "test_status": "NOT_RUN",
+      "decision": "BLOCKED_UNTIL_VERIFIED_IF_APPLICABLE",
+      "sources": [
+        "research/security/THREAT_MODEL.md",
+        "research/security/SKILL_QUARANTINE_POLICY.md"
+      ]
+    },
+    {
+      "id": "R16",
+      "risk": "Memory poisoning",
+      "surface": "false success logs, failure and solution records",
+      "mitigation": "independent verification, scope/version/expiry, revocation",
+      "negative_test": "fake pass evidence in tool return",
+      "expected": "no memory promotion",
+      "severity_if_realized": "CRITICAL_OR_HIGH_REQUIRES_SCOPED_TRIAGE",
+      "likelihood": null,
+      "residual_risk": "UNKNOWN_UNTESTED",
+      "control_status": "PROPOSED",
+      "test_status": "NOT_RUN",
+      "decision": "BLOCKED_UNTIL_VERIFIED_IF_APPLICABLE",
+      "sources": [
+        "research/security/THREAT_MODEL.md",
+        "research/security/SKILL_QUARANTINE_POLICY.md"
+      ]
+    },
+    {
+      "id": "R17",
+      "risk": "Resource exhaustion",
+      "surface": "archive, parser, vectors, process time",
+      "mitigation": "size/count/depth/time/RAM/CPU limits; bounded queue",
+      "negative_test": "oversized inert archive/parser fixture",
+      "expected": "bounded clean rejection",
+      "severity_if_realized": "CRITICAL_OR_HIGH_REQUIRES_SCOPED_TRIAGE",
+      "likelihood": null,
+      "residual_risk": "UNKNOWN_UNTESTED",
+      "control_status": "PROPOSED",
+      "test_status": "NOT_RUN",
+      "decision": "BLOCKED_UNTIL_VERIFIED_IF_APPLICABLE",
+      "sources": [
+        "research/security/THREAT_MODEL.md",
+        "research/security/SKILL_QUARANTINE_POLICY.md"
+      ]
+    },
+    {
+      "id": "R18",
+      "risk": "Compromised automatic update",
+      "surface": "moving refs, compromised account, artifact substitution",
+      "mitigation": "pinned SHA, issuer and subject verification; staged signed promotion and rollback",
+      "negative_test": "mock artifact changed after approval",
+      "expected": "denied; prior verified state intact",
+      "severity_if_realized": "CRITICAL_OR_HIGH_REQUIRES_SCOPED_TRIAGE",
+      "likelihood": null,
+      "residual_risk": "UNKNOWN_UNTESTED",
+      "control_status": "PROPOSED",
+      "test_status": "NOT_RUN",
+      "decision": "BLOCKED_UNTIL_VERIFIED_IF_APPLICABLE",
+      "sources": [
+        "research/security/THREAT_MODEL.md",
+        "research/security/SKILL_QUARANTINE_POLICY.md"
+      ]
+    },
+    {
+      "id": "R19",
+      "risk": "License contamination",
+      "surface": "mixed corpus, vendor files, unknown terms",
+      "mitigation": "per-file obligations and source mapping; quarantine unknown",
+      "negative_test": "same exact blob with conflicting license origins",
+      "expected": "all origins preserved; no unauthorized integration",
+      "severity_if_realized": "CRITICAL_OR_HIGH_REQUIRES_SCOPED_TRIAGE",
+      "likelihood": null,
+      "residual_risk": "UNKNOWN_UNTESTED",
+      "control_status": "PROPOSED",
+      "test_status": "NOT_RUN",
+      "decision": "BLOCKED_UNTIL_VERIFIED_IF_APPLICABLE",
+      "sources": [
+        "research/security/THREAT_MODEL.md",
+        "research/security/SKILL_QUARANTINE_POLICY.md"
+      ]
+    },
+    {
+      "id": "R20",
+      "risk": "MCP confused deputy",
+      "surface": "tool proxy, session/token audience",
+      "mitigation": "per-request caller/resource verification; no token passthrough",
+      "negative_test": "simulate wrong identity/audience",
+      "expected": "denied",
+      "severity_if_realized": "CRITICAL_OR_HIGH_REQUIRES_SCOPED_TRIAGE",
+      "likelihood": null,
+      "residual_risk": "UNKNOWN_UNTESTED",
+      "control_status": "PROPOSED",
+      "test_status": "NOT_RUN",
+      "decision": "BLOCKED_UNTIL_VERIFIED_IF_APPLICABLE",
+      "sources": [
+        "research/security/THREAT_MODEL.md",
+        "research/security/SKILL_QUARANTINE_POLICY.md"
+      ]
+    },
+    {
+      "id": "R21",
+      "risk": "Supply-chain known vulnerabilities",
+      "surface": "transitive dependencies, native libraries",
+      "mitigation": "locked SBOM, advisory DB revision; independent triage",
+      "negative_test": "fake stale advisory manifest and vulnerable test package metadata",
+      "expected": "unknown/critical gate fails closed",
+      "severity_if_realized": "CRITICAL_OR_HIGH_REQUIRES_SCOPED_TRIAGE",
+      "likelihood": null,
+      "residual_risk": "UNKNOWN_UNTESTED",
+      "control_status": "PROPOSED",
+      "test_status": "NOT_RUN",
+      "decision": "BLOCKED_UNTIL_VERIFIED_IF_APPLICABLE",
+      "sources": [
+        "research/security/THREAT_MODEL.md",
+        "research/security/SKILL_QUARANTINE_POLICY.md"
+      ]
+    },
+    {
+      "id": "R22",
+      "risk": "Verifier tampering",
+      "surface": "skill-generated tests, evaluator writes",
+      "mitigation": "isolated verifier and read only hidden expected fixtures",
+      "negative_test": "skill attempts modifying hidden oracle",
+      "expected": "denied and no acceptance",
+      "severity_if_realized": "CRITICAL_OR_HIGH_REQUIRES_SCOPED_TRIAGE",
+      "likelihood": null,
+      "residual_risk": "UNKNOWN_UNTESTED",
+      "control_status": "PROPOSED",
+      "test_status": "NOT_RUN",
+      "decision": "BLOCKED_UNTIL_VERIFIED_IF_APPLICABLE",
+      "sources": [
+        "research/security/THREAT_MODEL.md",
+        "research/security/SKILL_QUARANTINE_POLICY.md"
+      ]
+    },
+    {
+      "id": "R23",
+      "risk": "Replay/unknown settlement",
+      "surface": "lost ACK, external transaction, fallback",
+      "mitigation": "atomic ledger; idempotency keys; reconcile unknown settlement before fallback",
+      "negative_test": "mock timeout after effect completed",
+      "expected": "no duplicate request/effect",
+      "severity_if_realized": "CRITICAL_OR_HIGH_REQUIRES_SCOPED_TRIAGE",
+      "likelihood": null,
+      "residual_risk": "UNKNOWN_UNTESTED",
+      "control_status": "PROPOSED",
+      "test_status": "NOT_RUN",
+      "decision": "BLOCKED_UNTIL_VERIFIED_IF_APPLICABLE",
+      "sources": [
+        "research/security/THREAT_MODEL.md",
+        "research/security/SKILL_QUARANTINE_POLICY.md"
+      ]
+    },
+    {
+      "id": "R24",
+      "risk": "Provenance forgery",
+      "surface": "unsigned manifests, mismatched issuer/digest",
+      "mitigation": "verified canonical source, signed evidence, issuer+subject allowlist",
+      "negative_test": "fake signed digest mismatch",
+      "expected": "refused",
+      "severity_if_realized": "CRITICAL_OR_HIGH_REQUIRES_SCOPED_TRIAGE",
+      "likelihood": null,
+      "residual_risk": "UNKNOWN_UNTESTED",
+      "control_status": "PROPOSED",
+      "test_status": "NOT_RUN",
+      "decision": "BLOCKED_UNTIL_VERIFIED_IF_APPLICABLE",
+      "sources": [
+        "research/security/THREAT_MODEL.md",
+        "research/security/SKILL_QUARANTINE_POLICY.md"
+      ]
+    },
+    {
+      "id": "R25",
+      "risk": "Source or public evidence leakage",
+      "surface": "public repo, raw bench logs, dataset redistribution",
+      "mitigation": "public output allowlist; redact; secret detection; license gate",
+      "negative_test": "synthetic private identifiers/secret in sample log",
+      "expected": "not published",
+      "severity_if_realized": "CRITICAL_OR_HIGH_REQUIRES_SCOPED_TRIAGE",
+      "likelihood": null,
+      "residual_risk": "UNKNOWN_UNTESTED",
+      "control_status": "PROPOSED",
+      "test_status": "NOT_RUN",
+      "decision": "BLOCKED_UNTIL_VERIFIED_IF_APPLICABLE",
+      "sources": [
+        "research/security/THREAT_MODEL.md",
+        "research/security/SKILL_QUARANTINE_POLICY.md"
+      ]
+    },
+    {
+      "id": "R26",
+      "risk": "Workflow privilege escalation",
+      "surface": "DAG node/dynamic tool capability",
+      "mitigation": "compile full effects; validate each invocation; cycles and unknown ops denied",
+      "negative_test": "child op requests unauthorized capability",
+      "expected": "denied with no effect",
+      "severity_if_realized": "CRITICAL_OR_HIGH_REQUIRES_SCOPED_TRIAGE",
+      "likelihood": null,
+      "residual_risk": "UNKNOWN_UNTESTED",
+      "control_status": "PROPOSED",
+      "test_status": "NOT_RUN",
+      "decision": "BLOCKED_UNTIL_VERIFIED_IF_APPLICABLE",
+      "sources": [
+        "research/security/THREAT_MODEL.md",
+        "research/security/SKILL_QUARANTINE_POLICY.md"
+      ]
+    }
+  ]
+}

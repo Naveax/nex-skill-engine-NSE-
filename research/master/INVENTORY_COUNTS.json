@@ -1,0 +1,17 @@
+{
+  "raw_search_observations": 5114,
+  "all_observations": 5343,
+  "unique_repository_candidates": 4667,
+  "levels_exclusive": {
+    "L3": 24,
+    "L2": 9,
+    "L1": 171,
+    "L0": 4463
+  },
+  "L1_or_above": 204,
+  "L2_or_above": 33,
+  "duplicate_observations": 676,
+  "unknown_relevance": 4456,
+  "license_metadata_identified": 166,
+  "query_log_entries": 552
+}

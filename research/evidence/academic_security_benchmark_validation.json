@@ -1,0 +1,21 @@
+{
+  "status": "PASS_FORMAT_AND_RELATIONSHIP_ONLY",
+  "paper_count": 32,
+  "reproducibility_rows": 32,
+  "unique_matching_ids": true,
+  "paper_reproductions_run": 0,
+  "security_candidate_count": 15,
+  "academic_search_log_records": 72,
+  "security_threat_classes": 26,
+  "workloads": 26,
+  "baseline_count": 9,
+  "acceptance_gates": 19,
+  "planned_metric_count": 35,
+  "security_runtime_tests_run": 0,
+  "benchmark_runs": 0,
+  "limitations": [
+    "Paper inventory source review levels mixed; no experiment reproduced.",
+    "Security threat controls and all benchmarks design-only.",
+    "No independent source correctness or vulnerability certification inferred from format validation."
+  ]
+}

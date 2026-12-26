@@ -1,0 +1,710 @@
+{
+  "by_level": {
+    "L3": 24,
+    "L2": 9,
+    "L1": 171,
+    "L0": 4463
+  },
+  "by_platform": {
+    "github.com": 4611,
+    "gitlab.com": 56
+  },
+  "reviewed_by_category": {
+    "1": [
+      "microsoft/skills",
+      "openai/skills",
+      "openclaw/openclaw"
+    ],
+    "2": [
+      "microsoft/skills",
+      "openai/skills"
+    ],
+    "3": [],
+    "4": [],
+    "5": [
+      "cloudflare/agents",
+      "modelcontextprotocol/modelcontextprotocol",
+      "openclaw/openclaw"
+    ],
+    "6": [],
+    "7": [
+      "astral-sh/uv"
+    ],
+    "8": [
+      "yusufkaraaslan/Skill_Seekers"
+    ],
+    "9": [],
+    "10": [
+      "yusufkaraaslan/Skill_Seekers"
+    ],
+    "11": [],
+    "12": [
+      "zealgoswami-lab/skillreducer"
+    ],
+    "13": [
+      "zealgoswami-lab/skillreducer",
+      "lz4/lz4",
+      "meta/zstd"
+    ],
+    "14": [],
+    "15": [
+      "BLAKE3-team/BLAKE3",
+      "restic/restic",
+      "sqlite/sqlite",
+      "borgbackup/borg",
+      "duckdb/duckdb"
+    ],
+    "16": [
+      "zealgoswami-lab/skillreducer"
+    ],
+    "17": [],
+    "18": [],
+    "19": [
+      "git/git"
+    ],
+    "20": [
+      "DougTrajano/pydantic-ai-skills",
+      "astral-sh/uv",
+      "bazelbuild/bazel",
+      "devcontainers/features"
+    ],
+    "21": [
+      "zhuang-HE/skill-semantic-router"
+    ],
+    "22": [
+      "zhengyanzhao1997/SkillRouter",
+      "tsvelovskiysv/claude-skill-router"
+    ],
+    "23": [],
+    "24": [
+      "zhengyanzhao1997/SkillRouter"
+    ],
+    "25": [
+      "zhengyanzhao1997/SkillRouter",
+      "tsvelovskiysv/claude-skill-router"
+    ],
+    "26": [
+      "zhuang-HE/skill-semantic-router"
+    ],
+    "27": [
+      "zhuang-HE/skill-semantic-router"
+    ],
+    "28": [
+      "zhuang-HE/skill-semantic-router"
+    ],
+    "29": [],
+    "30": [],
+    "31": [
+      "cloudflare/agents",
+      "datalayer/agent-codemode",
+      "DougTrajano/pydantic-ai-skills",
+      "huggingface/smolagents",
+      "MineDojo/Voyager",
+      "OSU-NLP-Group/SkillWeaver",
+      "microsoft/TaskWeaver",
+      "modelcontextprotocol/servers",
+      "NousResearch/hermes-agent"
+    ],
+    "32": [
+      "langchain-ai/langgraph",
+      "agno-agi/agno",
+      "bytedance/deer-flow",
+      "google/adk-python",
+      "i-am-bee/beeai-framework",
+      "microsoft/semantic-kernel",
+      "openai/openai-agents-python",
+      "openai/swarm"
+    ],
+    "33": [
+      "huggingface/smolagents",
+      "langchain-ai/langgraph",
+      "agentscope-ai/agentscope",
+      "agno-agi/agno",
+      "bytedance/deer-flow",
+      "crewAIInc/crewAI",
+      "google/adk-python",
+      "huggingface/lerobot",
+      "i-am-bee/beeai-framework",
+      "microsoft/autogen",
+      "microsoft/semantic-kernel",
+      "microsoft/TaskWeaver",
+      "openai/openai-agents-python",
+      "openai/swarm",
+      "OpenBMB/AgentVerse",
+      "pydantic/pydantic-ai"
+    ],
+    "34": [
+      "langchain-ai/langgraph",
+      "agentscope-ai/agentscope",
+      "apache/airflow",
+      "bazelbuild/bazel",
+      "bytedance/deer-flow",
+      "crewAIInc/crewAI",
+      "dagger/dagger",
+      "dagster-io/dagster",
+      "i-am-bee/beeai-framework",
+      "langgenius/dify",
+      "microsoft/autogen",
+      "pydantic/pydantic-ai",
+      "temporalio/temporal"
+    ],
+    "35": [
+      "datalayer/agent-codemode",
+      "bazelbuild/bazel",
+      "dagger/dagger",
+      "stanfordnlp/dspy"
+    ],
+    "36": [
+      "langchain-ai/langgraph",
+      "apache/airflow",
+      "bazelbuild/bazel",
+      "dagger/dagger",
+      "dagster-io/dagster",
+      "temporalio/temporal"
+    ],
+    "37": [
+      "huggingface/smolagents",
+      "bytecodealliance/wasmtime",
+      "cedar-policy/cedar",
+      "dagger/dagger",
+      "open-policy-agent/opa",
+      "temporalio/temporal"
+    ],
+    "38": [
+      "cloudflare/agents",
+      "datalayer/agent-codemode",
+      "DougTrajano/pydantic-ai-skills",
+      "huggingface/smolagents",
+      "agentscope-ai/agentscope",
+      "cloudflare/mcp-server-cloudflare",
+      "crewAIInc/crewAI",
+      "google/adk-python",
+      "langgenius/dify",
+      "microsoft/autogen",
+      "microsoft/semantic-kernel",
+      "modelcontextprotocol/modelcontextprotocol",
+      "modelcontextprotocol/servers",
+      "openai/openai-agents-python",
+      "pydantic/pydantic-ai"
+    ],
+    "39": [
+      "cloudflare/agents",
+      "huggingface/smolagents",
+      "langchain-ai/langgraph",
+      "agentscope-ai/agentscope",
+      "agno-agi/agno",
+      "anomalyco/opencode",
+      "anthropics/claude-code",
+      "bytedance/deer-flow",
+      "cline/cline",
+      "crewAIInc/crewAI",
+      "google-gemini/gemini-cli",
+      "google/adk-python",
+      "i-am-bee/beeai-framework",
+      "langgenius/dify",
+      "microsoft/autogen",
+      "microsoft/semantic-kernel",
+      "microsoft/TaskWeaver",
+      "mistralai/mistral-vibe",
+      "openai/codex",
+      "openai/openai-agents-python",
+      "openai/swarm",
+      "OpenBMB/AgentVerse",
+      "openclaw/openclaw",
+      "OpenHands/OpenHands",
+      "pydantic/pydantic-ai",
+      "QwenLM/qwen-code",
+      "RooCodeInc/Roo-Code",
+      "SWE-agent/mini-swe-agent",
+      "SWE-agent/SWE-agent"
+    ],
+    "40": [
+      "cloudflare/agents",
+      "DougTrajano/pydantic-ai-skills",
+      "huggingface/smolagents",
+      "bytecodealliance/wasmtime",
+      "cloudflare/mcp-server-cloudflare",
+      "containers/bubblewrap",
+      "dagger/dagger",
+      "devcontainers/features",
+      "gvisor/gvisor",
+      "microsoft/TaskWeaver",
+      "openai/codex",
+      "OpenHands/OpenHands"
+    ],
+    "41": [
+      "copier-org/copier",
+      "datalayer/agent-codemode",
+      "cookiecutter/cookiecutter",
+      "mitsuhiko/minijinja",
+      "pallets/jinja",
+      "plopjs/plop",
+      "yeoman/generator"
+    ],
+    "42": [
+      "copier-org/copier",
+      "cookiecutter/cookiecutter",
+      "mitsuhiko/minijinja",
+      "pallets/jinja",
+      "plopjs/plop",
+      "yeoman/generator"
+    ],
+    "43": [
+      "salesforce/CodeT5"
+    ],
+    "44": [
+      "copier-org/copier",
+      "cookiecutter/cookiecutter",
+      "stanfordnlp/dspy"
+    ],
+    "45": [],
+    "46": [
+      "ast-grep/ast-grep",
+      "openrewrite/rewrite"
+    ],
+    "47": [
+      "copier-org/copier",
+      "cookiecutter/cookiecutter",
+      "devcontainers/features",
+      "plopjs/plop",
+      "yeoman/generator"
+    ],
+    "48": [
+      "copier-org/copier",
+      "cookiecutter/cookiecutter",
+      "plopjs/plop",
+      "yeoman/generator"
+    ],
+    "49": [],
+    "50": [
+      "yusufkaraaslan/Skill_Seekers"
+    ],
+    "51": [
+      "ast-grep/ast-grep",
+      "oraios/serena",
+      "jgravelle/jcodemunch-mcp",
+      "microsoft/TypeScript",
+      "openrewrite/rewrite",
+      "rust-lang/rust-analyzer",
+      "tree-sitter/tree-sitter"
+    ],
+    "52": [
+      "oraios/serena",
+      "jgravelle/jcodemunch-mcp",
+      "microsoft/language-server-protocol",
+      "microsoft/TypeScript",
+      "rust-lang/rust-analyzer"
+    ],
+    "53": [
+      "oraios/serena",
+      "microsoft/language-server-protocol",
+      "microsoft/TypeScript",
+      "rust-lang/rust-analyzer"
+    ],
+    "54": [
+      "Aider-AI/aider"
+    ],
+    "55": [
+      "Aider-AI/aider",
+      "continuedev/continue"
+    ],
+    "56": [
+      "Aider-AI/aider",
+      "continuedev/continue",
+      "salesforce/CodeT5"
+    ],
+    "57": [
+      "quickwit-oss/tantivy",
+      "yusufkaraaslan/Skill_Seekers",
+      "tree-sitter/tree-sitter"
+    ],
+    "58": [
+      "ast-grep/ast-grep",
+      "oraios/serena",
+      "openrewrite/rewrite",
+      "tree-sitter/tree-sitter"
+    ],
+    "59": [
+      "Aider-AI/aider",
+      "ast-grep/ast-grep",
+      "oraios/serena",
+      "anomalyco/opencode",
+      "openai/codex",
+      "OpenHands/OpenHands",
+      "openrewrite/rewrite",
+      "SWE-agent/mini-swe-agent",
+      "SWE-agent/SWE-agent"
+    ],
+    "60": [
+      "Aider-AI/aider",
+      "oraios/serena",
+      "yusufkaraaslan/Skill_Seekers",
+      "jgravelle/jcodemunch-mcp",
+      "bytedance/deer-flow",
+      "continuedev/continue",
+      "google-gemini/gemini-cli",
+      "microsoft/language-server-protocol",
+      "openai/codex",
+      "QwenLM/qwen-code",
+      "RooCodeInc/Roo-Code"
+    ],
+    "61": [
+      "mem0ai/mem0",
+      "MineDojo/Voyager",
+      "letta-ai/letta",
+      "NousResearch/hermes-agent"
+    ],
+    "62": [
+      "getzep/zep",
+      "letta-ai/letta"
+    ],
+    "63": [
+      "mem0ai/mem0",
+      "getzep/graphiti",
+      "getzep/zep",
+      "letta-ai/letta"
+    ],
+    "64": [
+      "langchain-ai/langgraph",
+      "mem0ai/mem0",
+      "agno-agi/agno",
+      "getzep/zep",
+      "letta-ai/letta",
+      "NousResearch/hermes-agent"
+    ],
+    "65": [
+      "mem0ai/mem0"
+    ],
+    "66": [
+      "mem0ai/mem0"
+    ],
+    "67": [
+      "MineDojo/Voyager",
+      "OSU-NLP-Group/SkillWeaver",
+      "NousResearch/hermes-agent"
+    ],
+    "68": [],
+    "69": [
+      "MineDojo/Voyager",
+      "huggingface/lerobot"
+    ],
+    "70": [
+      "MineDojo/Voyager",
+      "OSU-NLP-Group/SkillWeaver",
+      "NousResearch/hermes-agent"
+    ],
+    "71": [
+      "mem0ai/mem0",
+      "continuedev/continue",
+      "deepset-ai/haystack",
+      "IntelLabs/fastRAG",
+      "langgenius/dify",
+      "run-llama/llama_index",
+      "Tencent/WeKnora"
+    ],
+    "72": [
+      "mem0ai/mem0",
+      "agno-agi/agno",
+      "deepset-ai/haystack",
+      "HKUDS/LightRAG",
+      "IntelLabs/fastRAG",
+      "langgenius/dify",
+      "microsoft/semantic-kernel",
+      "NVIDIA/NeMo-Retriever",
+      "run-llama/llama_index",
+      "Tencent/WeKnora"
+    ],
+    "73": [
+      "quickwit-oss/tantivy",
+      "sqlite/sqlite"
+    ],
+    "74": [
+      "mem0ai/mem0",
+      "alibaba/MNN",
+      "continuedev/continue",
+      "FlagOpen/FlagEmbedding",
+      "ggml-org/llama.cpp",
+      "microsoft/ai-dev-gallery",
+      "microsoft/onnxruntime",
+      "microsoft/onnxruntime-genai",
+      "ml-explore/mlx",
+      "nomic-ai/contrastors",
+      "NVIDIA/NeMo-Retriever",
+      "tensorflow/tensorflow"
+    ],
+    "75": [
+      "chroma-core/chroma",
+      "facebookresearch/faiss",
+      "lancedb/lancedb",
+      "pgvector/pgvector",
+      "qdrant/qdrant",
+      "unum-cloud/USearch"
+    ],
+    "76": [
+      "HKUDS/LightRAG",
+      "microsoft/graphrag",
+      "run-llama/llama_index",
+      "Tencent/WeKnora"
+    ],
+    "77": [
+      "getzep/graphiti",
+      "HKUDS/LightRAG",
+      "microsoft/graphrag",
+      "run-llama/llama_index",
+      "Tencent/WeKnora"
+    ],
+    "78": [
+      "deepset-ai/haystack",
+      "getzep/graphiti",
+      "microsoft/graphrag",
+      "run-llama/llama_index"
+    ],
+    "79": [
+      "deepset-ai/haystack",
+      "FlagOpen/FlagEmbedding",
+      "IntelLabs/fastRAG",
+      "nomic-ai/contrastors",
+      "NVIDIA/NeMo-Retriever",
+      "run-llama/llama_index",
+      "Tencent/WeKnora"
+    ],
+    "80": [
+      "deepset-ai/haystack",
+      "IntelLabs/fastRAG",
+      "run-llama/llama_index",
+      "Tencent/WeKnora"
+    ],
+    "81": [
+      "microsoft/LLMLingua",
+      "zealgoswami-lab/skillreducer",
+      "huggingface/tokenizers",
+      "openai/tiktoken"
+    ],
+    "82": [
+      "Aider-AI/aider",
+      "microsoft/LLMLingua",
+      "cline/cline",
+      "huggingface/tokenizers",
+      "openai/harmony",
+      "openai/tiktoken",
+      "RooCodeInc/Roo-Code"
+    ],
+    "83": [
+      "yusufkaraaslan/Skill_Seekers",
+      "zealgoswami-lab/skillreducer"
+    ],
+    "84": [
+      "microsoft/LLMLingua",
+      "oraios/serena"
+    ],
+    "85": [
+      "microsoft/LLMLingua",
+      "zealgoswami-lab/skillreducer"
+    ],
+    "86": [],
+    "87": [
+      "rtk-ai/rtk",
+      "Supersynergy/agent-token-saver",
+      "jgravelle/jcodemunch-mcp"
+    ],
+    "88": [
+      "openai/harmony",
+      "stanfordnlp/dspy"
+    ],
+    "89": [
+      "cloudflare/agents",
+      "datalayer/agent-codemode",
+      "cline/cline"
+    ],
+    "90": [],
+    "91": [
+      "zilliztech/GPTCache",
+      "redis/redis"
+    ],
+    "92": [
+      "BerriAI/litellm"
+    ],
+    "93": [
+      "vllm-project/vllm",
+      "ggml-org/llama.cpp",
+      "huggingface/text-generation-inference",
+      "kvcache-ai/ktransformers",
+      "LMCache/LMCache",
+      "NVIDIA/TensorRT-LLM",
+      "sgl-project/sglang"
+    ],
+    "94": [
+      "vllm-project/vllm",
+      "ggml-org/llama.cpp",
+      "huggingface/text-generation-inference",
+      "LMCache/LMCache",
+      "NVIDIA/TensorRT-LLM",
+      "sgl-project/sglang"
+    ],
+    "95": [
+      "rtk-ai/rtk",
+      "sqlite/sqlite",
+      "Supersynergy/agent-token-saver",
+      "zilliztech/GPTCache",
+      "bazelbuild/bazel",
+      "LMDB/lmdb",
+      "meta/rocksdb",
+      "redis/redis",
+      "temporalio/temporal"
+    ],
+    "96": [
+      "redis/redis"
+    ],
+    "97": [
+      "restic/restic",
+      "borgbackup/borg",
+      "redis/redis"
+    ],
+    "98": [
+      "sqlite/sqlite",
+      "apache/arrow",
+      "apache/parquet-format",
+      "duckdb/duckdb",
+      "git/git",
+      "lancedb/lancedb",
+      "LMDB/lmdb",
+      "meta/rocksdb",
+      "qdrant/qdrant"
+    ],
+    "99": [
+      "BLAKE3-team/BLAKE3",
+      "restic/restic",
+      "borgbackup/borg",
+      "git/git"
+    ],
+    "100": [
+      "apache/arrow",
+      "apache/parquet-format",
+      "borgbackup/borg",
+      "git/git",
+      "lz4/lz4",
+      "meta/zstd"
+    ],
+    "101": [
+      "cisco-ai-defense/skill-scanner",
+      "semgrep/semgrep"
+    ],
+    "102": [
+      "cisco-ai-defense/skill-scanner"
+    ],
+    "103": [
+      "cisco-ai-defense/skill-scanner",
+      "anchore/grype",
+      "anchore/syft",
+      "astral-sh/uv",
+      "bridgecrewio/checkov",
+      "CycloneDX/cyclonedx-cli",
+      "oss-review-toolkit/ort",
+      "ossf/scorecard",
+      "sigstore/cosign",
+      "slsa-framework/slsa"
+    ],
+    "104": [
+      "bytecodealliance/wasmtime",
+      "cedar-policy/cedar",
+      "containers/bubblewrap",
+      "gvisor/gvisor",
+      "modelcontextprotocol/modelcontextprotocol",
+      "open-policy-agent/opa"
+    ],
+    "105": [
+      "anchore/syft",
+      "CycloneDX/cyclonedx-cli",
+      "sigstore/cosign",
+      "slsa-framework/slsa"
+    ],
+    "106": [
+      "anchore/syft",
+      "CycloneDX/cyclonedx-cli",
+      "open-policy-agent/opa",
+      "oss-review-toolkit/ort"
+    ],
+    "107": [
+      "cisco-ai-defense/skill-scanner",
+      "anchore/grype",
+      "bridgecrewio/checkov",
+      "j178/prek",
+      "microsoft/TypeScript",
+      "ossf/scorecard",
+      "semgrep/semgrep"
+    ],
+    "108": [],
+    "109": [
+      "OSU-NLP-Group/SkillWeaver",
+      "anomalyco/opencode",
+      "j178/prek"
+    ],
+    "110": [],
+    "111": [
+      "alibaba/MNN",
+      "anomalyco/opencode",
+      "ByteDance-Seed/VeOmni",
+      "deepseek-ai/DeepSeek-V3",
+      "ggml-org/llama.cpp",
+      "huggingface/text-generation-inference",
+      "kvcache-ai/ktransformers",
+      "microsoft/ai-dev-gallery",
+      "microsoft/onnxruntime",
+      "microsoft/onnxruntime-genai",
+      "ml-explore/mlx",
+      "NVIDIA/TensorRT-LLM",
+      "ollama/ollama",
+      "tensorflow/tensorflow"
+    ],
+    "112": [
+      "anomalyco/opencode",
+      "anthropics/claude-code",
+      "cline/cline",
+      "cloudflare/mcp-server-cloudflare",
+      "continuedev/continue",
+      "google-gemini/gemini-cli",
+      "microsoft/autogen",
+      "mistralai/mistral-vibe",
+      "modelcontextprotocol/modelcontextprotocol",
+      "modelcontextprotocol/servers",
+      "openai/codex",
+      "openai/openai-agents-python",
+      "openclaw/openclaw",
+      "pydantic/pydantic-ai",
+      "QwenLM/qwen-code",
+      "RooCodeInc/Roo-Code",
+      "sgl-project/sglang"
+    ],
+    "113": [
+      "anomalyco/opencode",
+      "BerriAI/litellm"
+    ],
+    "114": [
+      "BerriAI/litellm",
+      "cline/cline"
+    ],
+    "115": [
+      "langchain-ai/langgraph",
+      "BerriAI/litellm",
+      "temporalio/temporal"
+    ],
+    "116": [
+      "temporalio/temporal"
+    ],
+    "117": [
+      "stanfordnlp/dspy"
+    ],
+    "118": [
+      "zhengyanzhao1997/SkillRouter",
+      "OpenHands/OpenHands",
+      "SWE-agent/mini-swe-agent",
+      "SWE-agent/SWE-agent"
+    ],
+    "119": [
+      "huggingface/tokenizers",
+      "openai/tiktoken"
+    ],
+    "120": []
+  },
+  "warning": "Search candidates are unreviewed relevance, not a count of verified relevant repositories. L2 means source evidence, not full L3. L1 may reflect unknown license; adoption forbidden until adequate evidence."
+}

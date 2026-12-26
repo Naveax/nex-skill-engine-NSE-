@@ -1,0 +1,394 @@
+{
+  "scope": "raw candidate ID novelty only, not independently judged relevant discovery saturation",
+  "rows": [
+    {
+      "query": "agent skill library",
+      "page": 1,
+      "returned": 100,
+      "new_ids": 100,
+      "new_id_rate": 1.0,
+      "cumulative_ids": 100
+    },
+    {
+      "query": "agent skill library stars:0..10",
+      "page": 1,
+      "returned": 100,
+      "new_ids": 94,
+      "new_id_rate": 0.94,
+      "cumulative_ids": 194
+    },
+    {
+      "query": "agent skill library stars:11..100",
+      "page": 1,
+      "returned": 100,
+      "new_ids": 52,
+      "new_id_rate": 0.52,
+      "cumulative_ids": 246
+    },
+    {
+      "query": "agent skill library stars:>100",
+      "page": 1,
+      "returned": 48,
+      "new_ids": 2,
+      "new_id_rate": 0.041666666666666664,
+      "cumulative_ids": 248
+    },
+    {
+      "query": "agent skill registry",
+      "page": 1,
+      "returned": 100,
+      "new_ids": 98,
+      "new_id_rate": 0.98,
+      "cumulative_ids": 346
+    },
+    {
+      "query": "agent skill marketplace",
+      "page": 1,
+      "returned": 100,
+      "new_ids": 98,
+      "new_id_rate": 0.98,
+      "cumulative_ids": 444
+    },
+    {
+      "query": "agent skill compiler",
+      "page": 1,
+      "returned": 100,
+      "new_ids": 97,
+      "new_id_rate": 0.97,
+      "cumulative_ids": 541
+    },
+    {
+      "query": "agent skill router",
+      "page": 1,
+      "returned": 100,
+      "new_ids": 93,
+      "new_id_rate": 0.93,
+      "cumulative_ids": 634
+    },
+    {
+      "query": "executable agent skills",
+      "page": 1,
+      "returned": 100,
+      "new_ids": 94,
+      "new_id_rate": 0.94,
+      "cumulative_ids": 728
+    },
+    {
+      "query": "skill catalog SKILL.md",
+      "page": 1,
+      "returned": 100,
+      "new_ids": 98,
+      "new_id_rate": 0.98,
+      "cumulative_ids": 826
+    },
+    {
+      "query": "agent skill corpus",
+      "page": 1,
+      "returned": 100,
+      "new_ids": 99,
+      "new_id_rate": 0.99,
+      "cumulative_ids": 925
+    },
+    {
+      "query": "agent skill dataset",
+      "page": 1,
+      "returned": 100,
+      "new_ids": 98,
+      "new_id_rate": 0.98,
+      "cumulative_ids": 1023
+    },
+    {
+      "query": "skill extraction agent",
+      "page": 1,
+      "returned": 100,
+      "new_ids": 100,
+      "new_id_rate": 1.0,
+      "cumulative_ids": 1123
+    },
+    {
+      "query": "agent procedural memory",
+      "page": 1,
+      "returned": 100,
+      "new_ids": 100,
+      "new_id_rate": 1.0,
+      "cumulative_ids": 1223
+    },
+    {
+      "query": "token efficient coding agent",
+      "page": 1,
+      "returned": 100,
+      "new_ids": 100,
+      "new_id_rate": 1.0,
+      "cumulative_ids": 1323
+    },
+    {
+      "query": "agent context optimization",
+      "page": 1,
+      "returned": 100,
+      "new_ids": 99,
+      "new_id_rate": 0.99,
+      "cumulative_ids": 1422
+    },
+    {
+      "query": "prompt compression LLM",
+      "page": 1,
+      "returned": 100,
+      "new_ids": 100,
+      "new_id_rate": 1.0,
+      "cumulative_ids": 1522
+    },
+    {
+      "query": "agent token optimization",
+      "page": 1,
+      "returned": 100,
+      "new_ids": 79,
+      "new_id_rate": 0.79,
+      "cumulative_ids": 1601
+    },
+    {
+      "query": "LLM code retrieval AST",
+      "page": 1,
+      "returned": 76,
+      "new_ids": 76,
+      "new_id_rate": 1.0,
+      "cumulative_ids": 1677
+    },
+    {
+      "query": "local coding agent",
+      "page": 1,
+      "returned": 100,
+      "new_ids": 99,
+      "new_id_rate": 0.99,
+      "cumulative_ids": 1776
+    },
+    {
+      "query": "LLM workflow orchestration",
+      "page": 1,
+      "returned": 100,
+      "new_ids": 98,
+      "new_id_rate": 0.98,
+      "cumulative_ids": 1874
+    },
+    {
+      "query": "agent semantic cache",
+      "page": 1,
+      "returned": 100,
+      "new_ids": 99,
+      "new_id_rate": 0.99,
+      "cumulative_ids": 1973
+    },
+    {
+      "query": "AI code generation templates",
+      "page": 1,
+      "returned": 100,
+      "new_ids": 100,
+      "new_id_rate": 1.0,
+      "cumulative_ids": 2073
+    },
+    {
+      "query": "agent tool sandbox security",
+      "page": 1,
+      "returned": 100,
+      "new_ids": 99,
+      "new_id_rate": 0.99,
+      "cumulative_ids": 2172
+    },
+    {
+      "query": "agent skill 自动 技能",
+      "page": 1,
+      "returned": 100,
+      "new_ids": 98,
+      "new_id_rate": 0.98,
+      "cumulative_ids": 2270
+    },
+    {
+      "query": "エージェント スキル",
+      "page": 1,
+      "returned": 100,
+      "new_ids": 100,
+      "new_id_rate": 1.0,
+      "cumulative_ids": 2370
+    },
+    {
+      "query": "에이전트 스킬",
+      "page": 1,
+      "returned": 100,
+      "new_ids": 100,
+      "new_id_rate": 1.0,
+      "cumulative_ids": 2470
+    },
+    {
+      "query": "topic:agent-skills",
+      "page": 1,
+      "returned": 100,
+      "new_ids": 91,
+      "new_id_rate": 0.91,
+      "cumulative_ids": 2561
+    },
+    {
+      "query": "topic:llm-agent topic:rag",
+      "page": 1,
+      "returned": 100,
+      "new_ids": 98,
+      "new_id_rate": 0.98,
+      "cumulative_ids": 2659
+    },
+    {
+      "query": "topic:mcp topic:agent",
+      "page": 1,
+      "returned": 100,
+      "new_ids": 89,
+      "new_id_rate": 0.89,
+      "cumulative_ids": 2748
+    },
+    {
+      "query": "skill agent in:readme language:Rust",
+      "page": 1,
+      "returned": 100,
+      "new_ids": 93,
+      "new_id_rate": 0.93,
+      "cumulative_ids": 2841
+    },
+    {
+      "query": "agent skill in:readme language:Python",
+      "page": 1,
+      "returned": 100,
+      "new_ids": 71,
+      "new_id_rate": 0.71,
+      "cumulative_ids": 2912
+    },
+    {
+      "query": "agent skill in:readme language:TypeScript",
+      "page": 1,
+      "returned": 100,
+      "new_ids": 78,
+      "new_id_rate": 0.78,
+      "cumulative_ids": 2990
+    },
+    {
+      "query": "agent skill in:readme language:Go",
+      "page": 1,
+      "returned": 100,
+      "new_ids": 91,
+      "new_id_rate": 0.91,
+      "cumulative_ids": 3081
+    },
+    {
+      "query": "agent skill language:JavaScript",
+      "page": 1,
+      "returned": 100,
+      "new_ids": 92,
+      "new_id_rate": 0.92,
+      "cumulative_ids": 3173
+    },
+    {
+      "query": "skill router agent in:readme",
+      "page": 1,
+      "returned": 100,
+      "new_ids": 25,
+      "new_id_rate": 0.25,
+      "cumulative_ids": 3198
+    },
+    {
+      "query": "token budget agent in:readme",
+      "page": 1,
+      "returned": 100,
+      "new_ids": 66,
+      "new_id_rate": 0.66,
+      "cumulative_ids": 3264
+    },
+    {
+      "query": "agent skill library",
+      "page": 2,
+      "returned": 100,
+      "new_ids": 0,
+      "new_id_rate": 0.0,
+      "cumulative_ids": 3264
+    },
+    {
+      "query": "agent skill registry",
+      "page": 2,
+      "returned": 100,
+      "new_ids": 99,
+      "new_id_rate": 0.99,
+      "cumulative_ids": 3363
+    },
+    {
+      "query": "agent skill marketplace",
+      "page": 2,
+      "returned": 100,
+      "new_ids": 98,
+      "new_id_rate": 0.98,
+      "cumulative_ids": 3461
+    },
+    {
+      "query": "agent skill compiler",
+      "page": 2,
+      "returned": 100,
+      "new_ids": 99,
+      "new_id_rate": 0.99,
+      "cumulative_ids": 3560
+    },
+    {
+      "query": "agent skill router",
+      "page": 2,
+      "returned": 100,
+      "new_ids": 95,
+      "new_id_rate": 0.95,
+      "cumulative_ids": 3655
+    },
+    {
+      "query": "executable agent skills",
+      "page": 2,
+      "returned": 100,
+      "new_ids": 97,
+      "new_id_rate": 0.97,
+      "cumulative_ids": 3752
+    },
+    {
+      "query": "agent skill corpus",
+      "page": 2,
+      "returned": 100,
+      "new_ids": 100,
+      "new_id_rate": 1.0,
+      "cumulative_ids": 3852
+    },
+    {
+      "query": "agent skill dataset",
+      "page": 2,
+      "returned": 100,
+      "new_ids": 96,
+      "new_id_rate": 0.96,
+      "cumulative_ids": 3948
+    },
+    {
+      "query": "token efficient coding agent",
+      "page": 2,
+      "returned": 100,
+      "new_ids": 99,
+      "new_id_rate": 0.99,
+      "cumulative_ids": 4047
+    },
+    {
+      "query": "agent context optimization",
+      "page": 2,
+      "returned": 100,
+      "new_ids": 94,
+      "new_id_rate": 0.94,
+      "cumulative_ids": 4141
+    },
+    {
+      "query": "topic:agent-skills",
+      "page": 2,
+      "returned": 100,
+      "new_ids": 81,
+      "new_id_rate": 0.81,
+      "cumulative_ids": 4222
+    }
+  ],
+  "unique": 4222,
+  "raw_observations": 4724,
+  "first_batch_new_rate": 0.8713080168776371,
+  "last_batch_new_rate": 0.958,
+  "relevant_saturation": "NOT_RUN"
+}

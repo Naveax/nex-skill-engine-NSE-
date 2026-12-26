@@ -1,0 +1,948 @@
+{
+  "as_of": "2026-12-26",
+  "scope": "All directive-named organizations independently queried. Search omissions can be supplemented by independently validated repository metadata, not assumed by name.",
+  "organization_count": 24,
+  "with_web_results": 17,
+  "with_metadata": 24,
+  "rows": [
+    {
+      "organization": "OpenAI",
+      "status": "PARTIAL",
+      "search_query": "site:github.com/openai agent skills coding token optimization",
+      "search_status": "INCONCLUSIVE",
+      "search_results": [],
+      "repositories": [
+        {
+          "name": "openai/skills",
+          "url": "https://github.com/openai/skills",
+          "verified": true,
+          "head_sha": "49f948faa9258a0c61caceaf225e179651397431",
+          "metadata_spdx": null
+        },
+        {
+          "name": "openai/codex",
+          "url": "https://github.com/openai/codex",
+          "verified": true,
+          "head_sha": null,
+          "metadata_spdx": "Apache-2.0"
+        },
+        {
+          "name": "openai/openai-agents-python",
+          "url": "https://github.com/openai/openai-agents-python",
+          "verified": true,
+          "head_sha": null,
+          "metadata_spdx": "MIT"
+        }
+      ],
+      "limitation": "Targeted sources only; no org-wide repository census, no production adoption approval."
+    },
+    {
+      "organization": "Anthropic",
+      "status": "PARTIAL",
+      "search_query": "site:anthropic.com engineering agent skills code execution MCP context optimization",
+      "search_status": "DISCOVERED",
+      "search_results": [
+        {
+          "title": "Equipping agents with Agent Skills \\ Anthropic",
+          "url": "https://www.anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills",
+          "query": "site:anthropic.com engineering agent skills code execution MCP context optimization"
+        },
+        {
+          "title": "Equipping agents with Agent Skills \\ Anthropic",
+          "url": "https://www.anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills?_bhlid=fb54f3ffd4d8cdcde5a43e105d8980dbb53abb65&trk=article-ssr-frontend-pulse_little-text-block",
+          "query": "site:anthropic.com engineering agent skills code execution MCP context optimization"
+        }
+      ],
+      "repositories": [
+        {
+          "name": "anthropics/skills",
+          "url": "https://github.com/anthropics/skills",
+          "verified": true,
+          "head_sha": "719bc4d770751e89b8937629f83a2f87bcdef070",
+          "metadata_spdx": null
+        },
+        {
+          "name": "anthropics/claude-code",
+          "url": "https://github.com/anthropics/claude-code",
+          "verified": true,
+          "head_sha": null,
+          "metadata_spdx": null
+        }
+      ],
+      "limitation": "Targeted sources only; no org-wide repository census, no production adoption approval."
+    },
+    {
+      "organization": "Google",
+      "status": "PARTIAL",
+      "search_query": "site:github.com/google agent skills coding retrieval open source",
+      "search_status": "DISCOVERED",
+      "search_results": [
+        {
+          "title": "GitHub - google-labs-code/stitch-skills at explainx · GitHub",
+          "url": "https://github.com/google-labs-code/stitch-skills?ref=explainx",
+          "query": "site:github.com/google agent skills coding retrieval open source"
+        },
+        {
+          "title": "GitHub - google-gemini/gemini-skills: Skills for the Gemini API, SDK and model/agent interactions · GitHub",
+          "url": "https://github.com/google-gemini/gemini-skills/",
+          "query": "site:github.com/google agent skills coding retrieval open source"
+        },
+        {
+          "title": "GitHub - addyosmani/agent-skills at genaisecretsauce.com · GitHub",
+          "url": "https://github.com/addyosmani/agent-skills?ref=genaisecretsauce.com",
+          "query": "site:github.com/google agent skills coding retrieval open source"
+        }
+      ],
+      "repositories": [
+        {
+          "name": "google/skills",
+          "url": "https://github.com/google/skills",
+          "verified": true,
+          "head_sha": "89b3b354b947a4a19d5f729591f52c4542526eb4",
+          "metadata_spdx": "Apache-2.0"
+        },
+        {
+          "name": "google/skill-reach",
+          "url": "https://github.com/google/skill-reach",
+          "verified": true,
+          "head_sha": "aa9bd3cc847827bc29963320ce227c9ee7c23d72",
+          "metadata_spdx": "Apache-2.0"
+        },
+        {
+          "name": "google-gemini/gemini-skills",
+          "url": "https://github.com/google-gemini/gemini-skills",
+          "verified": true,
+          "head_sha": "f4f25e3c8b55af599231b0a00f97dfd56d031cb2",
+          "metadata_spdx": "Apache-2.0"
+        },
+        {
+          "name": "google-gemini/gemini-cli",
+          "url": "https://github.com/google-gemini/gemini-cli",
+          "verified": true,
+          "head_sha": null,
+          "metadata_spdx": "Apache-2.0"
+        },
+        {
+          "name": "google/adk-python",
+          "url": "https://github.com/google/adk-python",
+          "verified": true,
+          "head_sha": null,
+          "metadata_spdx": "Apache-2.0"
+        }
+      ],
+      "limitation": "Targeted sources only; no org-wide repository census, no production adoption approval."
+    },
+    {
+      "organization": "DeepMind",
+      "status": "PARTIAL",
+      "search_query": "site:github.com/google-deepmind coding agent program synthesis AlphaEvolve",
+      "search_status": "DISCOVERED",
+      "search_results": [
+        {
+          "title": "alphaevolve_results/README.md at main · google-deepmind/alphaevolve_results · GitHub",
+          "url": "https://github.com/google-deepmind/alphaevolve_results/blob/main/README.md",
+          "query": "site:github.com/google-deepmind coding agent program synthesis AlphaEvolve"
+        },
+        {
+          "title": "GitHub - Google-Cloud-AI/alphaevolve-on-googlecloud · GitHub",
+          "url": "https://github.com/Google-Cloud-AI/alphaevolve-on-googlecloud",
+          "query": "site:github.com/google-deepmind coding agent program synthesis AlphaEvolve"
+        },
+        {
+          "title": "hpc-solutions/solutions/alphaevolve/README.md at main · GoogleCloudPlatform/hpc-solutions · GitHub",
+          "url": "https://github.com/GoogleCloudPlatform/hpc-solutions/blob/main/solutions/alphaevolve/README.md",
+          "query": "site:github.com/google-deepmind coding agent program synthesis AlphaEvolve"
+        },
+        {
+          "title": "GitHub - google-deepmind/alphaevolve · GitHub",
+          "url": "https://github.com/google-deepmind/alphaevolve",
+          "query": "site:github.com/google-deepmind coding agent program synthesis AlphaEvolve"
+        },
+        {
+          "title": "alphaevolve-on-googlecloud/README.md at main · Google-Cloud-AI/alphaevolve-on-googlecloud · GitHub",
+          "url": "https://github.com/Google-Cloud-AI/alphaevolve-on-googlecloud/blob/main/README.md",
+          "query": "site:github.com/google-deepmind coding agent program synthesis AlphaEvolve"
+        },
+        {
+          "title": "alphaevolve_repository_of_problems/README.md at main · google-deepmind/alphaevolve_repository_of_problems · GitHub",
+          "url": "https://github.com/google-deepmind/alphaevolve_repository_of_problems/blob/main/README.md",
+          "query": "site:github.com/google-deepmind coding agent program synthesis AlphaEvolve"
+        },
+        {
+          "title": "[RECIPE PROPOSAL] AlphaEvolve-style evolutionary code optimizer agent · Issue #2810 · google/adk-recipes · GitHub",
+          "url": "https://github.com/google/adk-recipes/issues/2810",
+          "query": "site:github.com/google-deepmind coding agent program synthesis AlphaEvolve"
+        }
+      ],
+      "repositories": [
+        {
+          "name": "google-deepmind/alphaevolve",
+          "url": "https://github.com/google-deepmind/alphaevolve",
+          "verified": true,
+          "head_sha": "c42694909d50f92cb01c2d50916f022b1c7e74d1",
+          "metadata_spdx": "Apache-2.0"
+        },
+        {
+          "name": "google-deepmind/alphaevolve_results",
+          "url": "https://github.com/google-deepmind/alphaevolve_results",
+          "verified": true,
+          "head_sha": "4226acbf237ff9ad10ba7673a2af127a2d8a5971",
+          "metadata_spdx": "Apache-2.0"
+        }
+      ],
+      "limitation": "Targeted sources only; no org-wide repository census, no production adoption approval."
+    },
+    {
+      "organization": "Microsoft",
+      "status": "PARTIAL",
+      "search_query": "site:github.com/microsoft agent token optimization LLMLingua GraphRAG",
+      "search_status": "INCONCLUSIVE",
+      "search_results": [],
+      "repositories": [
+        {
+          "name": "microsoft/skills",
+          "url": "https://github.com/microsoft/skills",
+          "verified": true,
+          "head_sha": "a50fc3f32c922763fef923d8ce4623fd5badbf73",
+          "metadata_spdx": "MIT"
+        },
+        {
+          "name": "microsoft/LLMLingua",
+          "url": "https://github.com/microsoft/LLMLingua",
+          "verified": true,
+          "head_sha": null,
+          "metadata_spdx": "MIT"
+        },
+        {
+          "name": "microsoft/graphrag",
+          "url": "https://github.com/microsoft/graphrag",
+          "verified": true,
+          "head_sha": null,
+          "metadata_spdx": "MIT"
+        },
+        {
+          "name": "microsoft/semantic-kernel",
+          "url": "https://github.com/microsoft/semantic-kernel",
+          "verified": true,
+          "head_sha": null,
+          "metadata_spdx": "MIT"
+        },
+        {
+          "name": "microsoft/onnxruntime",
+          "url": "https://github.com/microsoft/onnxruntime",
+          "verified": true,
+          "head_sha": null,
+          "metadata_spdx": "MIT"
+        }
+      ],
+      "limitation": "Targeted sources only; no org-wide repository census, no production adoption approval."
+    },
+    {
+      "organization": "Meta",
+      "status": "PARTIAL",
+      "search_query": "site:github.com/facebookresearch agent retrieval code FAISS",
+      "search_status": "DISCOVERED",
+      "search_results": [
+        {
+          "title": "faiss/AGENTS.md at main · facebookresearch/faiss · GitHub",
+          "url": "https://github.com/facebookresearch/faiss/blob/main/AGENTS.md",
+          "query": "site:github.com/facebookresearch agent retrieval code FAISS"
+        }
+      ],
+      "repositories": [
+        {
+          "name": "facebookresearch/faiss",
+          "url": "https://github.com/facebookresearch/faiss",
+          "verified": true,
+          "head_sha": null,
+          "metadata_spdx": "MIT"
+        },
+        {
+          "name": "meta/zstd",
+          "url": "https://github.com/meta/zstd",
+          "verified": true,
+          "head_sha": null,
+          "metadata_spdx": "NOASSERTION"
+        },
+        {
+          "name": "meta/rocksdb",
+          "url": "https://github.com/meta/rocksdb",
+          "verified": true,
+          "head_sha": null,
+          "metadata_spdx": "GPL-2.0"
+        }
+      ],
+      "limitation": "Targeted sources only; no org-wide repository census, no production adoption approval."
+    },
+    {
+      "organization": "NVIDIA",
+      "status": "PARTIAL",
+      "search_query": "site:github.com/NVIDIA token caching inference agent NeMo",
+      "search_status": "INCONCLUSIVE",
+      "search_results": [],
+      "repositories": [
+        {
+          "name": "NVIDIA/TensorRT-LLM",
+          "url": "https://github.com/NVIDIA/TensorRT-LLM",
+          "verified": true,
+          "head_sha": null,
+          "metadata_spdx": "NOASSERTION"
+        },
+        {
+          "name": "NVIDIA/NeMo-Retriever",
+          "url": "https://github.com/NVIDIA/NeMo-Retriever",
+          "verified": true,
+          "head_sha": null,
+          "metadata_spdx": "Apache-2.0"
+        }
+      ],
+      "limitation": "Targeted sources only; no org-wide repository census, no production adoption approval."
+    },
+    {
+      "organization": "IBM",
+      "status": "PARTIAL",
+      "search_query": "IBM research beeai agent framework open source github",
+      "search_status": "DISCOVERED",
+      "search_results": [
+        {
+          "title": "BeeAI Framework - IBM Research",
+          "url": "https://research.ibm.com/projects/bee-ai-framework",
+          "query": "IBM research beeai agent framework open source github"
+        },
+        {
+          "title": "BeeAI Platform - IBM Research",
+          "url": "https://research.ibm.com/projects/bee-ai-platform",
+          "query": "IBM research beeai agent framework open source github"
+        },
+        {
+          "title": "BeeAI - IBM Developer",
+          "url": "https://developer.ibm.com/components/beeai/",
+          "query": "IBM research beeai agent framework open source github"
+        },
+        {
+          "title": "GitHub - i-am-bee/beeai-framework: Build production-ready AI agents in both Python and Typescript. · GitHub",
+          "url": "https://github.com/i-am-bee/beeai-framework?update=2026-03-03",
+          "query": "IBM research beeai agent framework open source github"
+        },
+        {
+          "title": "Set up and run the BeeAI Agent Framework",
+          "url": "https://developer.ibm.com/tutorials/set-up-bee-ai-agent-framework/",
+          "query": "IBM research beeai agent framework open source github"
+        },
+        {
+          "title": "What Is BeeAI? | IBM",
+          "url": "https://www.ibm.com/think/topics/beeai/jcr%3Acontent",
+          "query": "IBM research beeai agent framework open source github"
+        },
+        {
+          "title": "Overview - BeeAI Workshop",
+          "url": "https://ibm.github.io/beeai-workshop/",
+          "query": "IBM research beeai agent framework open source github"
+        },
+        {
+          "title": "Introducing multiagent BeeAI - IBM Research",
+          "url": "https://research.ibm.com/blog/multiagent-bee-ai?linkId=13530968",
+          "query": "IBM research beeai agent framework open source github"
+        },
+        {
+          "title": "Multi-agent contract management with BeeAI | IBM",
+          "url": "https://www.ibm.com/think/tutorials/build-multi-agent-contract-management-system-beeai-framework/jcr%3Acontent",
+          "query": "IBM research beeai agent framework open source github"
+        },
+        {
+          "title": "GitHub - Agentopia/AgentFramework: The framework for building scalable agentic applications. · GitHub",
+          "url": "https://github.com/Agentopia/AgentFramework",
+          "query": "IBM research beeai agent framework open source github"
+        },
+        {
+          "title": "IBM is testing how BeeAI can save workers time - IBM Research",
+          "url": "https://research.ibm.com/blog/bee-ai-app",
+          "query": "IBM research beeai agent framework open source github"
+        }
+      ],
+      "repositories": [
+        {
+          "name": "i-am-bee/beeai-framework",
+          "url": "https://github.com/i-am-bee/beeai-framework",
+          "verified": true,
+          "head_sha": null,
+          "metadata_spdx": "Apache-2.0"
+        }
+      ],
+      "limitation": "Targeted sources only; no org-wide repository census, no production adoption approval."
+    },
+    {
+      "organization": "Intel",
+      "status": "PARTIAL",
+      "search_query": "site:github.com/IntelLabs local retrieval RAG fastRAG",
+      "search_status": "DISCOVERED",
+      "search_results": [
+        {
+          "title": "GitHub - IntelLabs/fastRAG: Efficient Retrieval Augmentation and Generation Framework · GitHub",
+          "url": "https://github.com/intellabs/FastRAG",
+          "query": "site:github.com/IntelLabs local retrieval RAG fastRAG"
+        },
+        {
+          "title": "GitHub - IntelLabs/fastRAG: Efficient Retrieval Augmentation and Generation Framework · GitHub",
+          "url": "https://github.com/IntelLabs/fastRAG",
+          "query": "site:github.com/IntelLabs local retrieval RAG fastRAG"
+        },
+        {
+          "title": "fastRAG/README.md at main · IntelLabs/fastRAG · GitHub",
+          "url": "https://github.com/IntelLabs/fastRAG/blob/main/README.md",
+          "query": "site:github.com/IntelLabs local retrieval RAG fastRAG"
+        }
+      ],
+      "repositories": [
+        {
+          "name": "IntelLabs/fastRAG",
+          "url": "https://github.com/IntelLabs/fastRAG",
+          "verified": true,
+          "head_sha": null,
+          "metadata_spdx": "Apache-2.0"
+        }
+      ],
+      "limitation": "Targeted sources only; no org-wide repository census, no production adoption approval."
+    },
+    {
+      "organization": "Apple",
+      "status": "PARTIAL",
+      "search_query": "site:github.com/ml-explore MLX local inference",
+      "search_status": "DISCOVERED",
+      "search_results": [
+        {
+          "title": "mlx/docs/src/index.rst at main · ml-explore/mlx · GitHub",
+          "url": "https://github.com/ml-explore/mlx/blob/main/docs/src/index.rst",
+          "query": "site:github.com/ml-explore MLX local inference"
+        },
+        {
+          "title": "GitHub - ml-explore/mlx: MLX: An array framework for Apple silicon · GitHub",
+          "url": "https://github.com/ml-explore/mlx?from_theconsensus=1",
+          "query": "site:github.com/ml-explore MLX local inference"
+        },
+        {
+          "title": "ml-explore · GitHub",
+          "url": "https://github.com/ml-explore",
+          "query": "site:github.com/ml-explore MLX local inference"
+        },
+        {
+          "title": "Is it possible to export a custom MLX model to run anywhere else than Apple Silicon? · ml-explore mlx · Discussion #1730 · GitHub",
+          "url": "https://github.com/ml-explore/mlx/discussions/1730",
+          "query": "site:github.com/ml-explore MLX local inference"
+        },
+        {
+          "title": "mlx/docs/src/install.rst at main · ml-explore/mlx · GitHub",
+          "url": "https://github.com/ml-explore/mlx/blob/main/docs/src/install.rst",
+          "query": "site:github.com/ml-explore MLX local inference"
+        },
+        {
+          "title": "GitHub - ml-explore/mlx: MLX: An array framework for Apple silicon · GitHub",
+          "url": "https://github.com/ml-explore/mlx/",
+          "query": "site:github.com/ml-explore MLX local inference"
+        }
+      ],
+      "repositories": [
+        {
+          "name": "ml-explore/mlx",
+          "url": "https://github.com/ml-explore/mlx",
+          "verified": true,
+          "head_sha": null,
+          "metadata_spdx": "MIT"
+        }
+      ],
+      "limitation": "Targeted sources only; no org-wide repository census, no production adoption approval."
+    },
+    {
+      "organization": "Amazon",
+      "status": "PARTIAL",
+      "search_query": "site:github.com/awslabs agent coding local tool Amazon Q agent skills",
+      "search_status": "DISCOVERED",
+      "search_results": [
+        {
+          "title": "GitHub - awslabs/agent-plugins: Agent Plugins for AWS equip AI coding agents with the skills to help you architect, deploy, and operate on AWS. · GitHub",
+          "url": "https://github.com/awslabs/agent-plugins",
+          "query": "site:github.com/awslabs agent coding local tool Amazon Q agent skills"
+        }
+      ],
+      "repositories": [
+        {
+          "name": "awslabs/agent-plugins",
+          "url": "https://github.com/awslabs/agent-plugins",
+          "verified": true,
+          "head_sha": "166915af63c9d3eb7e966c810845cb14e599eb3b",
+          "metadata_spdx": "Apache-2.0"
+        }
+      ],
+      "limitation": "Targeted sources only; no org-wide repository census, no production adoption approval."
+    },
+    {
+      "organization": "Cloudflare",
+      "status": "PARTIAL",
+      "search_query": "site:blog.cloudflare.com code mode MCP token agents",
+      "search_status": "DISCOVERED",
+      "search_results": [
+        {
+          "title": "Code Mode: give agents an entire API in 1,000 tokens | Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/code-mode-mcp/",
+          "query": "site:blog.cloudflare.com code mode MCP token agents"
+        },
+        {
+          "title": "Code Mode: give agents an entire API in 1,000 tokens | Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/code-mode-mcp/?utm_campaign=listing&utm_medium=referral&utm_source=claudeers.com",
+          "query": "site:blog.cloudflare.com code mode MCP token agents"
+        }
+      ],
+      "repositories": [
+        {
+          "name": "cloudflare/agents",
+          "url": "https://github.com/cloudflare/agents",
+          "verified": true,
+          "head_sha": "1e22659ab14a52762165c66f8b21deb13259fdd1",
+          "metadata_spdx": "MIT"
+        },
+        {
+          "name": "cloudflare/mcp-server-cloudflare",
+          "url": "https://github.com/cloudflare/mcp-server-cloudflare",
+          "verified": true,
+          "head_sha": null,
+          "metadata_spdx": "Apache-2.0"
+        }
+      ],
+      "limitation": "Targeted sources only; no org-wide repository census, no production adoption approval."
+    },
+    {
+      "organization": "Vercel",
+      "status": "PARTIAL",
+      "search_query": "site:github.com/vercel-labs skills agent skill discovery",
+      "search_status": "DISCOVERED",
+      "search_results": [
+        {
+          "title": "skills/docs/creating-skills.md at main · vercel-labs/skills · GitHub",
+          "url": "https://github.com/vercel-labs/skills/blob/main/docs/creating-skills.md",
+          "query": "site:github.com/vercel-labs skills agent skill discovery"
+        },
+        {
+          "title": "GitHub - vercel-labs/skills at implicator.ai · GitHub",
+          "url": "https://github.com/vercel-labs/skills?ref=implicator.ai",
+          "query": "site:github.com/vercel-labs skills agent skill discovery"
+        },
+        {
+          "title": "GitHub - vercel-labs/agent-skills at bitsexplorer · GitHub",
+          "url": "https://github.com/vercel-labs/agent-skills?ref=bitsexplorer",
+          "query": "site:github.com/vercel-labs skills agent skill discovery"
+        },
+        {
+          "title": "GitHub - vercel-labs/skills: The open agent skills tool - npx skills · GitHub",
+          "url": "https://github.com/vercel-labs/skills",
+          "query": "site:github.com/vercel-labs skills agent skill discovery"
+        },
+        {
+          "title": "skills-handler/README.md at main · vercel-labs/skills-handler · GitHub",
+          "url": "https://github.com/vercel-labs/skills-handler/blob/main/README.md",
+          "query": "site:github.com/vercel-labs skills agent skill discovery"
+        }
+      ],
+      "repositories": [
+        {
+          "name": "vercel-labs/skills",
+          "url": "https://github.com/vercel-labs/skills",
+          "verified": true,
+          "head_sha": "cf40f6eb937e8ec9212250622e95d59b276f6802",
+          "metadata_spdx": "MIT"
+        },
+        {
+          "name": "vercel-labs/agent-skills",
+          "url": "https://github.com/vercel-labs/agent-skills",
+          "verified": true,
+          "head_sha": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+          "metadata_spdx": null
+        },
+        {
+          "name": "vercel-labs/skills-handler",
+          "url": "https://github.com/vercel-labs/skills-handler",
+          "verified": true,
+          "head_sha": "e546b7fef03edff0174298007247a61c54f38851",
+          "metadata_spdx": null
+        }
+      ],
+      "limitation": "Targeted sources only; no org-wide repository census, no production adoption approval."
+    },
+    {
+      "organization": "Hugging Face",
+      "status": "PARTIAL",
+      "search_query": "site:github.com/huggingface smolagents tool code agents",
+      "search_status": "DISCOVERED",
+      "search_results": [
+        {
+          "title": "GitHub - huggingface/smolagents: 🤗 smolagents: a barebones library for agents that think in code. · GitHub",
+          "url": "https://github.com/huggingface/smolagents",
+          "query": "site:github.com/huggingface smolagents tool code agents"
+        },
+        {
+          "title": "smolagents/README.md at main · huggingface/smolagents · GitHub",
+          "url": "https://github.com/huggingface/smolagents/blob/main/README.md",
+          "query": "site:github.com/huggingface smolagents tool code agents"
+        },
+        {
+          "title": "smolagents/docs/source/en/index.md at main · huggingface/smolagents · GitHub",
+          "url": "https://github.com/huggingface/smolagents/blob/main/docs/source/en/index.md",
+          "query": "site:github.com/huggingface smolagents tool code agents"
+        },
+        {
+          "title": "smolagents/docs/source/en/reference/agents.md at main · huggingface/smolagents · GitHub",
+          "url": "https://github.com/huggingface/smolagents/blob/main/docs/source/en/reference/agents.md",
+          "query": "site:github.com/huggingface smolagents tool code agents"
+        }
+      ],
+      "repositories": [
+        {
+          "name": "huggingface/smolagents",
+          "url": "https://github.com/huggingface/smolagents",
+          "verified": true,
+          "head_sha": null,
+          "metadata_spdx": "Apache-2.0"
+        },
+        {
+          "name": "huggingface/text-generation-inference",
+          "url": "https://github.com/huggingface/text-generation-inference",
+          "verified": true,
+          "head_sha": null,
+          "metadata_spdx": "Apache-2.0"
+        }
+      ],
+      "limitation": "Targeted sources only; no org-wide repository census, no production adoption approval."
+    },
+    {
+      "organization": "Alibaba",
+      "status": "PARTIAL",
+      "search_query": "Alibaba AgentScope github agent skill retrieval",
+      "search_status": "INCONCLUSIVE",
+      "search_results": [],
+      "repositories": [
+        {
+          "name": "alibaba/MNN",
+          "url": "https://github.com/alibaba/MNN",
+          "verified": true,
+          "head_sha": null,
+          "metadata_spdx": "Apache-2.0"
+        },
+        {
+          "name": "agentscope-ai/agentscope",
+          "url": "https://github.com/agentscope-ai/agentscope",
+          "verified": true,
+          "head_sha": null,
+          "metadata_spdx": "Apache-2.0"
+        }
+      ],
+      "limitation": "Targeted sources only; no org-wide repository census, no production adoption approval."
+    },
+    {
+      "organization": "Tencent",
+      "status": "PARTIAL",
+      "search_query": "site:github.com/Tencent skillhub agent skills",
+      "search_status": "DISCOVERED",
+      "search_results": [
+        {
+          "title": "GitHub - Tencent/skillhub: SkillHub Open API documentation, examples, and DeepSeek Harness plugin · GitHub",
+          "url": "https://github.com/Tencent/skillhub",
+          "query": "site:github.com/Tencent skillhub agent skills"
+        },
+        {
+          "title": "skillhub/README_EN.md at main · Tencent/skillhub · GitHub",
+          "url": "https://github.com/Tencent/skillhub/blob/main/README_EN.md",
+          "query": "site:github.com/Tencent skillhub agent skills"
+        },
+        {
+          "title": "skillhub/README.md at main · Tencent/skillhub · GitHub",
+          "url": "https://github.com/Tencent/skillhub/blob/main/README.md",
+          "query": "site:github.com/Tencent skillhub agent skills"
+        }
+      ],
+      "repositories": [
+        {
+          "name": "Tencent/skillhub",
+          "url": "https://github.com/Tencent/skillhub",
+          "verified": true,
+          "head_sha": "1331ee1a55917c9d5d1363232037b7ac0f2c96e8",
+          "metadata_spdx": "NOASSERTION"
+        },
+        {
+          "name": "Tencent/WeKnora",
+          "url": "https://github.com/Tencent/WeKnora",
+          "verified": true,
+          "head_sha": null,
+          "metadata_spdx": "NOASSERTION"
+        }
+      ],
+      "limitation": "Targeted sources only; no org-wide repository census, no production adoption approval."
+    },
+    {
+      "organization": "ByteDance",
+      "status": "PARTIAL",
+      "search_query": "site:github.com/bytedance agent workflow deer-flow",
+      "search_status": "DISCOVERED",
+      "search_results": [
+        {
+          "title": "GitHub - bytedance/deer-flow: An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours. · GitHub",
+          "url": "https://github.com/bytedance/deer-flow",
+          "query": "site:github.com/bytedance agent workflow deer-flow"
+        },
+        {
+          "title": "GitHub - bytedance/deer-flow: An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours. · GitHub",
+          "url": "https://github.com/ByteDance/deer-flow",
+          "query": "site:github.com/bytedance agent workflow deer-flow"
+        },
+        {
+          "title": "deer-flow/frontend/src/content/en/introduction/index.mdx at main · bytedance/deer-flow · GitHub",
+          "url": "https://github.com/bytedance/deer-flow/blob/main/frontend/src/content/en/introduction/index.mdx",
+          "query": "site:github.com/bytedance agent workflow deer-flow"
+        },
+        {
+          "title": "GitHub - bytedance/deer-flow at toolcenter · GitHub",
+          "url": "https://github.com/bytedance/deer-flow?ref=toolcenter",
+          "query": "site:github.com/bytedance agent workflow deer-flow"
+        },
+        {
+          "title": "GitHub - bytedance/deer-flow at soobase · GitHub",
+          "url": "https://github.com/bytedance/deer-flow?ref=soobase",
+          "query": "site:github.com/bytedance agent workflow deer-flow"
+        }
+      ],
+      "repositories": [
+        {
+          "name": "bytedance/deer-flow",
+          "url": "https://github.com/bytedance/deer-flow",
+          "verified": true,
+          "head_sha": null,
+          "metadata_spdx": "MIT"
+        },
+        {
+          "name": "ByteDance-Seed/VeOmni",
+          "url": "https://github.com/ByteDance-Seed/VeOmni",
+          "verified": true,
+          "head_sha": null,
+          "metadata_spdx": "Apache-2.0"
+        }
+      ],
+      "limitation": "Targeted sources only; no org-wide repository census, no production adoption approval."
+    },
+    {
+      "organization": "DeepSeek",
+      "status": "PARTIAL",
+      "search_query": "site:github.com/deepseek-ai coding inference agent models",
+      "search_status": "INCONCLUSIVE",
+      "search_results": [],
+      "repositories": [
+        {
+          "name": "deepseek-ai/DeepSeek-V3",
+          "url": "https://github.com/deepseek-ai/DeepSeek-V3",
+          "verified": true,
+          "head_sha": null,
+          "metadata_spdx": "MIT"
+        }
+      ],
+      "limitation": "Targeted sources only; no org-wide repository census, no production adoption approval."
+    },
+    {
+      "organization": "Mistral AI",
+      "status": "PARTIAL",
+      "search_query": "site:github.com/mistralai mistral-vibe code agent",
+      "search_status": "DISCOVERED",
+      "search_results": [
+        {
+          "title": "GitHub - mistralai/mistral-vibe: Minimal CLI coding agent by Mistral · GitHub",
+          "url": "https://github.com/mistralai/mistral-vibe",
+          "query": "site:github.com/mistralai mistral-vibe code agent"
+        },
+        {
+          "title": "mistral-vibe/README.md at main · mistralai/mistral-vibe · GitHub",
+          "url": "https://github.com/mistralai/mistral-vibe/blob/main/README.md",
+          "query": "site:github.com/mistralai mistral-vibe code agent"
+        },
+        {
+          "title": "GitHub - mistralai/mistral-vibe at winstall · GitHub",
+          "url": "https://github.com/mistralai/mistral-vibe?ref=winstall",
+          "query": "site:github.com/mistralai mistral-vibe code agent"
+        },
+        {
+          "title": "Vibe CLI 3.0.0 · Issue #1301 · mistralai/mistral-vibe · GitHub",
+          "url": "https://github.com/mistralai/mistral-vibe/issues/1301",
+          "query": "site:github.com/mistralai mistral-vibe code agent"
+        },
+        {
+          "title": "mistral-vibe/pyproject.toml at main · mistralai/mistral-vibe · GitHub",
+          "url": "https://github.com/mistralai/mistral-vibe/blob/main/pyproject.toml",
+          "query": "site:github.com/mistralai mistral-vibe code agent"
+        }
+      ],
+      "repositories": [
+        {
+          "name": "mistralai/mistral-vibe",
+          "url": "https://github.com/mistralai/mistral-vibe",
+          "verified": true,
+          "head_sha": null,
+          "metadata_spdx": "Apache-2.0"
+        }
+      ],
+      "limitation": "Targeted sources only; no org-wide repository census, no production adoption approval."
+    },
+    {
+      "organization": "Qwen",
+      "status": "PARTIAL",
+      "search_query": "site:github.com/QwenLM qwen-code agent coding",
+      "search_status": "DISCOVERED",
+      "search_results": [
+        {
+          "title": "GitHub - QwenLM/qwen-code: An open-source AI coding agent that lives in your terminal. · GitHub",
+          "url": "https://github.com/QwenLM/qwen-code?spm=a2c6h.13046898.publish-article.15.78d16ffaSs3qay",
+          "query": "site:github.com/QwenLM qwen-code agent coding"
+        },
+        {
+          "title": "qwen-code/docs/developers/architecture.md at main · QwenLM/qwen-code · GitHub",
+          "url": "https://github.com/QwenLM/qwen-code/blob/main/docs/developers/architecture.md",
+          "query": "site:github.com/QwenLM qwen-code agent coding"
+        }
+      ],
+      "repositories": [
+        {
+          "name": "QwenLM/qwen-code",
+          "url": "https://github.com/QwenLM/qwen-code",
+          "verified": true,
+          "head_sha": null,
+          "metadata_spdx": "Apache-2.0"
+        }
+      ],
+      "limitation": "Targeted sources only; no org-wide repository census, no production adoption approval."
+    },
+    {
+      "organization": "Zhipu AI",
+      "status": "PARTIAL",
+      "search_query": "Zhipu AI github AutoGLM agent open source coding OpenHands",
+      "search_status": "INCONCLUSIVE",
+      "search_results": [],
+      "repositories": [
+        {
+          "name": "zai-org/Open-AutoGLM",
+          "url": "https://github.com/zai-org/Open-AutoGLM",
+          "verified": true,
+          "head_sha": "86f55382982fb054e8fc98ca80609dff8a2cdc3c",
+          "metadata_spdx": "Apache-2.0"
+        }
+      ],
+      "limitation": "Targeted sources only; no org-wide repository census, no production adoption approval."
+    },
+    {
+      "organization": "Moonshot AI",
+      "status": "PARTIAL",
+      "search_query": "site:github.com/MoonshotAI agent coding Kimi CLI tool",
+      "search_status": "DISCOVERED",
+      "search_results": [
+        {
+          "title": "GitHub - MoonshotAI/kimi-code: Kimi Code CLI — The Starting Point for Next-Gen Agents · GitHub",
+          "url": "https://github.com/moonshotai/kimi-code",
+          "query": "site:github.com/MoonshotAI agent coding Kimi CLI tool"
+        },
+        {
+          "title": "kimi-code/apps/kimi-code/README.md at main · MoonshotAI/kimi-code · GitHub",
+          "url": "https://github.com/MoonshotAI/kimi-code/blob/main/apps/kimi-code/README.md",
+          "query": "site:github.com/MoonshotAI agent coding Kimi CLI tool"
+        },
+        {
+          "title": "GitHub - MoonshotAI/kimi-cli: [Archived] Legacy Python Kimi CLI, no longer maintained. Please use Kimi Code CLI: https://github.com/MoonshotAI/kimi-code · GitHub",
+          "url": "https://github.com/MoonshotAI/kimi-cli/",
+          "query": "site:github.com/MoonshotAI agent coding Kimi CLI tool"
+        },
+        {
+          "title": "kimi-cli/docs/en/guides/getting-started.md at main · MoonshotAI/kimi-cli · GitHub",
+          "url": "https://github.com/MoonshotAI/kimi-cli/blob/main/docs/en/guides/getting-started.md",
+          "query": "site:github.com/MoonshotAI agent coding Kimi CLI tool"
+        }
+      ],
+      "repositories": [
+        {
+          "name": "MoonshotAI/kimi-code",
+          "url": "https://github.com/MoonshotAI/kimi-code",
+          "verified": true,
+          "head_sha": "b097f5bf815ce53c37d3ff57287bf2c8044b1dff",
+          "metadata_spdx": "MIT"
+        }
+      ],
+      "limitation": "Targeted sources only; no org-wide repository census, no production adoption approval."
+    },
+    {
+      "organization": "Cisco",
+      "status": "PARTIAL",
+      "search_query": "site:github.com/cisco-ai-defense skill scanner AI security",
+      "search_status": "DISCOVERED",
+      "search_results": [
+        {
+          "title": "skill-scanner/docs-site/index.mdx at main · cisco-ai-defense/skill-scanner · GitHub",
+          "url": "https://github.com/cisco-ai-defense/skill-scanner/blob/main/docs-site/index.mdx",
+          "query": "site:github.com/cisco-ai-defense skill scanner AI security"
+        },
+        {
+          "title": "GitHub - cisco-ai-defense/skill-scanner: Security Scanner for Agent Skills · GitHub",
+          "url": "https://github.com/cisco-ai-defense/skill-scanner",
+          "query": "site:github.com/cisco-ai-defense skill scanner AI security"
+        },
+        {
+          "title": "skill-scanner/FEATURE.md at main · cisco-ai-defense/skill-scanner · GitHub",
+          "url": "https://github.com/cisco-ai-defense/skill-scanner/blob/main/FEATURE.md",
+          "query": "site:github.com/cisco-ai-defense skill scanner AI security"
+        },
+        {
+          "title": "skill-scanner/docs/architecture/analyzers/aidefense-analyzer.md at main · cisco-ai-defense/skill-scanner · GitHub",
+          "url": "https://github.com/cisco-ai-defense/skill-scanner/blob/main/docs/architecture/analyzers/aidefense-analyzer.md",
+          "query": "site:github.com/cisco-ai-defense skill scanner AI security"
+        },
+        {
+          "title": "skill-scanner/docs/features/index.md at main · cisco-ai-defense/skill-scanner · GitHub",
+          "url": "https://github.com/cisco-ai-defense/skill-scanner/blob/main/docs/features/index.md",
+          "query": "site:github.com/cisco-ai-defense skill scanner AI security"
+        },
+        {
+          "title": "skill-scanner/docs/architecture/index.md at main · cisco-ai-defense/skill-scanner · GitHub",
+          "url": "https://github.com/cisco-ai-defense/skill-scanner/blob/main/docs/architecture/index.md",
+          "query": "site:github.com/cisco-ai-defense skill scanner AI security"
+        },
+        {
+          "title": "skill-scanner/docs/README.md at main · cisco-ai-defense/skill-scanner · GitHub",
+          "url": "https://github.com/cisco-ai-defense/skill-scanner/blob/main/docs/README.md",
+          "query": "site:github.com/cisco-ai-defense skill scanner AI security"
+        },
+        {
+          "title": "skill-scanner/docs-site/features.mdx at main · cisco-ai-defense/skill-scanner · GitHub",
+          "url": "https://github.com/cisco-ai-defense/skill-scanner/blob/main/docs-site/features.mdx",
+          "query": "site:github.com/cisco-ai-defense skill scanner AI security"
+        }
+      ],
+      "repositories": [
+        {
+          "name": "cisco-ai-defense/skill-scanner",
+          "url": "https://github.com/cisco-ai-defense/skill-scanner",
+          "verified": true,
+          "head_sha": "8ca4e5a880ac2b284870ea0470a352650c274d2c",
+          "metadata_spdx": "NOASSERTION"
+        }
+      ],
+      "limitation": "Targeted sources only; no org-wide repository census, no production adoption approval."
+    },
+    {
+      "organization": "Salesforce",
+      "status": "PARTIAL",
+      "search_query": "site:github.com/salesforce CodeT5 software agent retrieval",
+      "search_status": "INCONCLUSIVE",
+      "search_results": [],
+      "repositories": [
+        {
+          "name": "salesforce/CodeT5",
+          "url": "https://github.com/salesforce/CodeT5",
+          "verified": true,
+          "head_sha": null,
+          "metadata_spdx": "BSD-3-Clause"
+        }
+      ],
+      "limitation": "Targeted sources only; no org-wide repository census, no production adoption approval."
+    }
+  ]
+}

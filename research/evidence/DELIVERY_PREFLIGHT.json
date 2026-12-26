@@ -1,0 +1,13 @@
+{
+  "secret_pattern_scan": "NO_MATCH",
+  "pattern_hits": [],
+  "limitations": "Common patterns only, not exhaustive secret detection; research logs contain public URLs and metadata. No raw source archive included.",
+  "sample_tree_path_count": 2751,
+  "sample_unique_git_blobs": 2501,
+  "sample_repositories": 16,
+  "collector_unit_tests": {
+    "run": 4,
+    "passed": 4
+  },
+  "independent_runtime_benchmarks": 0
+}

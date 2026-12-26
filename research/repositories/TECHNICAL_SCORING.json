@@ -1,0 +1,1850 @@
+[
+  {
+    "repo": "Aider-AI/aider",
+    "criteria": {
+      "functional_correctness": {
+        "score": null,
+        "reason": "Tests not run; source tests only.",
+        "evidence": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/repomap.py#L365-L610"
+      },
+      "token_savings_potential": {
+        "score": null,
+        "reason": "No comparable accepted-task benchmark.",
+        "evidence": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/repomap.py#L365-L610"
+      },
+      "measured_performance_evidence": {
+        "score": null,
+        "reason": "No same workload measured performance.",
+        "evidence": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/repomap.py#L365-L610"
+      },
+      "security": {
+        "score": null,
+        "reason": "No independent threat-model regression.",
+        "evidence": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/repomap.py#L365-L610"
+      },
+      "local_capability": {
+        "score": null,
+        "reason": "Not verified offline runtime.",
+        "evidence": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/repomap.py#L365-L610"
+      },
+      "architecture": {
+        "score": 5,
+        "reason": "Pinned bounded donor mechanism and stated dependency boundary; whole architecture unreviewed.",
+        "evidence": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/repomap.py#L365-L610"
+      },
+      "nse_fit": {
+        "score": 7,
+        "reason": "Mechanism fit from donor-specific integration opportunity; no integration executed.",
+        "evidence": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/repomap.py#L365-L610"
+      },
+      "test_quality": {
+        "score": 2,
+        "reason": "Relevant source test read, not executed; coverage unknown.",
+        "evidence": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/repomap.py#L365-L610"
+      },
+      "license_fit": {
+        "score": 3,
+        "reason": "Pinned source license evidence; full transitive review remains required.",
+        "evidence": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/repomap.py#L365-L610"
+      },
+      "sustainability": {
+        "score": null,
+        "reason": "Metadata recency is not verified maintainer sustainability.",
+        "evidence": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/repomap.py#L365-L610"
+      }
+    },
+    "weights": {
+      "functional_correctness": 15,
+      "token_savings_potential": 15,
+      "measured_performance_evidence": 10,
+      "security": 15,
+      "local_capability": 10,
+      "architecture": 10,
+      "nse_fit": 10,
+      "test_quality": 5,
+      "license_fit": 5,
+      "sustainability": 5
+    },
+    "verified_static_subtotal": 17,
+    "maximum_with_unknowns": 87,
+    "final_score_100": null,
+    "status": "INCONCLUSIVE",
+    "stars": 50604,
+    "forks": 5205,
+    "created_at": "2023-05-09T18:57:49Z",
+    "updated_at": "2026-05-22T14:02:20Z",
+    "license_gate": "PENDING",
+    "decision": "Do not rank final until benchmark and independent acceptance."
+  },
+  {
+    "repo": "ast-grep/ast-grep",
+    "criteria": {
+      "functional_correctness": {
+        "score": null,
+        "reason": "Tests not run; source tests only.",
+        "evidence": "https://github.com/ast-grep/ast-grep/blob/30681ec7ae6896352781672dc6fa6129ab5d5d97/crates/core/src/replacer/template.rs#L1-L100"
+      },
+      "token_savings_potential": {
+        "score": null,
+        "reason": "No comparable accepted-task benchmark.",
+        "evidence": "https://github.com/ast-grep/ast-grep/blob/30681ec7ae6896352781672dc6fa6129ab5d5d97/crates/core/src/replacer/template.rs#L1-L100"
+      },
+      "measured_performance_evidence": {
+        "score": null,
+        "reason": "No same workload measured performance.",
+        "evidence": "https://github.com/ast-grep/ast-grep/blob/30681ec7ae6896352781672dc6fa6129ab5d5d97/crates/core/src/replacer/template.rs#L1-L100"
+      },
+      "security": {
+        "score": null,
+        "reason": "No independent threat-model regression.",
+        "evidence": "https://github.com/ast-grep/ast-grep/blob/30681ec7ae6896352781672dc6fa6129ab5d5d97/crates/core/src/replacer/template.rs#L1-L100"
+      },
+      "local_capability": {
+        "score": null,
+        "reason": "Not verified offline runtime.",
+        "evidence": "https://github.com/ast-grep/ast-grep/blob/30681ec7ae6896352781672dc6fa6129ab5d5d97/crates/core/src/replacer/template.rs#L1-L100"
+      },
+      "architecture": {
+        "score": 5,
+        "reason": "Pinned bounded donor mechanism and stated dependency boundary; whole architecture unreviewed.",
+        "evidence": "https://github.com/ast-grep/ast-grep/blob/30681ec7ae6896352781672dc6fa6129ab5d5d97/crates/core/src/replacer/template.rs#L1-L100"
+      },
+      "nse_fit": {
+        "score": 4,
+        "reason": "Mechanism fit from donor-specific integration opportunity; no integration executed.",
+        "evidence": "https://github.com/ast-grep/ast-grep/blob/30681ec7ae6896352781672dc6fa6129ab5d5d97/crates/core/src/replacer/template.rs#L1-L100"
+      },
+      "test_quality": {
+        "score": 2,
+        "reason": "Relevant source test read, not executed; coverage unknown.",
+        "evidence": "https://github.com/ast-grep/ast-grep/blob/30681ec7ae6896352781672dc6fa6129ab5d5d97/crates/core/src/replacer/template.rs#L1-L100"
+      },
+      "license_fit": {
+        "score": 3,
+        "reason": "Pinned source license evidence; full transitive review remains required.",
+        "evidence": "https://github.com/ast-grep/ast-grep/blob/30681ec7ae6896352781672dc6fa6129ab5d5d97/crates/core/src/replacer/template.rs#L1-L100"
+      },
+      "sustainability": {
+        "score": null,
+        "reason": "Metadata recency is not verified maintainer sustainability.",
+        "evidence": "https://github.com/ast-grep/ast-grep/blob/30681ec7ae6896352781672dc6fa6129ab5d5d97/crates/core/src/replacer/template.rs#L1-L100"
+      }
+    },
+    "weights": {
+      "functional_correctness": 15,
+      "token_savings_potential": 15,
+      "measured_performance_evidence": 10,
+      "security": 15,
+      "local_capability": 10,
+      "architecture": 10,
+      "nse_fit": 10,
+      "test_quality": 5,
+      "license_fit": 5,
+      "sustainability": 5
+    },
+    "verified_static_subtotal": 14,
+    "maximum_with_unknowns": 84,
+    "final_score_100": null,
+    "status": "INCONCLUSIVE",
+    "stars": 17221,
+    "forks": 562,
+    "created_at": "2022-07-01T19:21:00Z",
+    "updated_at": "2026-12-26T05:58:41Z",
+    "license_gate": "PENDING",
+    "decision": "Do not rank final until benchmark and independent acceptance."
+  },
+  {
+    "repo": "BLAKE3-team/BLAKE3",
+    "criteria": {
+      "functional_correctness": {
+        "score": null,
+        "reason": "Tests not run; source tests only.",
+        "evidence": "https://github.com/BLAKE3-team/BLAKE3/blob/5598db50296ffeb363f7fe37e81c99fa5eb35121/src/lib.rs#L1251-L1517"
+      },
+      "token_savings_potential": {
+        "score": null,
+        "reason": "No comparable accepted-task benchmark.",
+        "evidence": "https://github.com/BLAKE3-team/BLAKE3/blob/5598db50296ffeb363f7fe37e81c99fa5eb35121/src/lib.rs#L1251-L1517"
+      },
+      "measured_performance_evidence": {
+        "score": null,
+        "reason": "No same workload measured performance.",
+        "evidence": "https://github.com/BLAKE3-team/BLAKE3/blob/5598db50296ffeb363f7fe37e81c99fa5eb35121/src/lib.rs#L1251-L1517"
+      },
+      "security": {
+        "score": null,
+        "reason": "No independent threat-model regression.",
+        "evidence": "https://github.com/BLAKE3-team/BLAKE3/blob/5598db50296ffeb363f7fe37e81c99fa5eb35121/src/lib.rs#L1251-L1517"
+      },
+      "local_capability": {
+        "score": null,
+        "reason": "Not verified offline runtime.",
+        "evidence": "https://github.com/BLAKE3-team/BLAKE3/blob/5598db50296ffeb363f7fe37e81c99fa5eb35121/src/lib.rs#L1251-L1517"
+      },
+      "architecture": {
+        "score": 5,
+        "reason": "Pinned bounded donor mechanism and stated dependency boundary; whole architecture unreviewed.",
+        "evidence": "https://github.com/BLAKE3-team/BLAKE3/blob/5598db50296ffeb363f7fe37e81c99fa5eb35121/src/lib.rs#L1251-L1517"
+      },
+      "nse_fit": {
+        "score": 7,
+        "reason": "Mechanism fit from donor-specific integration opportunity; no integration executed.",
+        "evidence": "https://github.com/BLAKE3-team/BLAKE3/blob/5598db50296ffeb363f7fe37e81c99fa5eb35121/src/lib.rs#L1251-L1517"
+      },
+      "test_quality": {
+        "score": 2,
+        "reason": "Relevant source test read, not executed; coverage unknown.",
+        "evidence": "https://github.com/BLAKE3-team/BLAKE3/blob/5598db50296ffeb363f7fe37e81c99fa5eb35121/src/lib.rs#L1251-L1517"
+      },
+      "license_fit": {
+        "score": null,
+        "reason": "Component/multi-license/special terms require audit or reference only.",
+        "evidence": "https://github.com/BLAKE3-team/BLAKE3/blob/5598db50296ffeb363f7fe37e81c99fa5eb35121/src/lib.rs#L1251-L1517"
+      },
+      "sustainability": {
+        "score": null,
+        "reason": "Metadata recency is not verified maintainer sustainability.",
+        "evidence": "https://github.com/BLAKE3-team/BLAKE3/blob/5598db50296ffeb363f7fe37e81c99fa5eb35121/src/lib.rs#L1251-L1517"
+      }
+    },
+    "weights": {
+      "functional_correctness": 15,
+      "token_savings_potential": 15,
+      "measured_performance_evidence": 10,
+      "security": 15,
+      "local_capability": 10,
+      "architecture": 10,
+      "nse_fit": 10,
+      "test_quality": 5,
+      "license_fit": 5,
+      "sustainability": 5
+    },
+    "verified_static_subtotal": 14,
+    "maximum_with_unknowns": 89,
+    "final_score_100": null,
+    "status": "INCONCLUSIVE",
+    "stars": 6589,
+    "forks": 510,
+    "created_at": "2019-11-10T11:15:44Z",
+    "updated_at": "2026-12-25T20:28:24Z",
+    "license_gate": "PENDING",
+    "decision": "Do not rank final until benchmark and independent acceptance."
+  },
+  {
+    "repo": "cisco-ai-defense/skill-scanner",
+    "criteria": {
+      "functional_correctness": {
+        "score": null,
+        "reason": "Tests not run; source tests only.",
+        "evidence": "https://github.com/cisco-ai-defense/skill-scanner/blob/8ca4e5a880ac2b284870ea0470a352650c274d2c/skill_scanner/core/analyzers/cross_skill_scanner.py#L34-L150"
+      },
+      "token_savings_potential": {
+        "score": null,
+        "reason": "No comparable accepted-task benchmark.",
+        "evidence": "https://github.com/cisco-ai-defense/skill-scanner/blob/8ca4e5a880ac2b284870ea0470a352650c274d2c/skill_scanner/core/analyzers/cross_skill_scanner.py#L34-L150"
+      },
+      "measured_performance_evidence": {
+        "score": null,
+        "reason": "No same workload measured performance.",
+        "evidence": "https://github.com/cisco-ai-defense/skill-scanner/blob/8ca4e5a880ac2b284870ea0470a352650c274d2c/skill_scanner/core/analyzers/cross_skill_scanner.py#L34-L150"
+      },
+      "security": {
+        "score": null,
+        "reason": "No independent threat-model regression.",
+        "evidence": "https://github.com/cisco-ai-defense/skill-scanner/blob/8ca4e5a880ac2b284870ea0470a352650c274d2c/skill_scanner/core/analyzers/cross_skill_scanner.py#L34-L150"
+      },
+      "local_capability": {
+        "score": null,
+        "reason": "Not verified offline runtime.",
+        "evidence": "https://github.com/cisco-ai-defense/skill-scanner/blob/8ca4e5a880ac2b284870ea0470a352650c274d2c/skill_scanner/core/analyzers/cross_skill_scanner.py#L34-L150"
+      },
+      "architecture": {
+        "score": 5,
+        "reason": "Pinned bounded donor mechanism and stated dependency boundary; whole architecture unreviewed.",
+        "evidence": "https://github.com/cisco-ai-defense/skill-scanner/blob/8ca4e5a880ac2b284870ea0470a352650c274d2c/skill_scanner/core/analyzers/cross_skill_scanner.py#L34-L150"
+      },
+      "nse_fit": {
+        "score": 7,
+        "reason": "Mechanism fit from donor-specific integration opportunity; no integration executed.",
+        "evidence": "https://github.com/cisco-ai-defense/skill-scanner/blob/8ca4e5a880ac2b284870ea0470a352650c274d2c/skill_scanner/core/analyzers/cross_skill_scanner.py#L34-L150"
+      },
+      "test_quality": {
+        "score": 2,
+        "reason": "Relevant source test read, not executed; coverage unknown.",
+        "evidence": "https://github.com/cisco-ai-defense/skill-scanner/blob/8ca4e5a880ac2b284870ea0470a352650c274d2c/skill_scanner/core/analyzers/cross_skill_scanner.py#L34-L150"
+      },
+      "license_fit": {
+        "score": null,
+        "reason": "Component/multi-license/special terms require audit or reference only.",
+        "evidence": "https://github.com/cisco-ai-defense/skill-scanner/blob/8ca4e5a880ac2b284870ea0470a352650c274d2c/skill_scanner/core/analyzers/cross_skill_scanner.py#L34-L150"
+      },
+      "sustainability": {
+        "score": null,
+        "reason": "Metadata recency is not verified maintainer sustainability.",
+        "evidence": "https://github.com/cisco-ai-defense/skill-scanner/blob/8ca4e5a880ac2b284870ea0470a352650c274d2c/skill_scanner/core/analyzers/cross_skill_scanner.py#L34-L150"
+      }
+    },
+    "weights": {
+      "functional_correctness": 15,
+      "token_savings_potential": 15,
+      "measured_performance_evidence": 10,
+      "security": 15,
+      "local_capability": 10,
+      "architecture": 10,
+      "nse_fit": 10,
+      "test_quality": 5,
+      "license_fit": 5,
+      "sustainability": 5
+    },
+    "verified_static_subtotal": 14,
+    "maximum_with_unknowns": 89,
+    "final_score_100": null,
+    "status": "INCONCLUSIVE",
+    "stars": 2913,
+    "forks": 393,
+    "created_at": "2026-01-29T01:31:32Z",
+    "updated_at": "2026-12-26T03:38:30Z",
+    "license_gate": "PENDING",
+    "decision": "Do not rank final until benchmark and independent acceptance."
+  },
+  {
+    "repo": "cloudflare/agents",
+    "criteria": {
+      "functional_correctness": {
+        "score": null,
+        "reason": "Tests not run; source tests only.",
+        "evidence": "https://github.com/cloudflare/agents/blob/1e22659ab14a52762165c66f8b21deb13259fdd1/packages/agents/src/skills/catalog.ts#L167-L310"
+      },
+      "token_savings_potential": {
+        "score": null,
+        "reason": "No comparable accepted-task benchmark.",
+        "evidence": "https://github.com/cloudflare/agents/blob/1e22659ab14a52762165c66f8b21deb13259fdd1/packages/agents/src/skills/catalog.ts#L167-L310"
+      },
+      "measured_performance_evidence": {
+        "score": null,
+        "reason": "No same workload measured performance.",
+        "evidence": "https://github.com/cloudflare/agents/blob/1e22659ab14a52762165c66f8b21deb13259fdd1/packages/agents/src/skills/catalog.ts#L167-L310"
+      },
+      "security": {
+        "score": null,
+        "reason": "No independent threat-model regression.",
+        "evidence": "https://github.com/cloudflare/agents/blob/1e22659ab14a52762165c66f8b21deb13259fdd1/packages/agents/src/skills/catalog.ts#L167-L310"
+      },
+      "local_capability": {
+        "score": null,
+        "reason": "Not verified offline runtime.",
+        "evidence": "https://github.com/cloudflare/agents/blob/1e22659ab14a52762165c66f8b21deb13259fdd1/packages/agents/src/skills/catalog.ts#L167-L310"
+      },
+      "architecture": {
+        "score": 5,
+        "reason": "Pinned bounded donor mechanism and stated dependency boundary; whole architecture unreviewed.",
+        "evidence": "https://github.com/cloudflare/agents/blob/1e22659ab14a52762165c66f8b21deb13259fdd1/packages/agents/src/skills/catalog.ts#L167-L310"
+      },
+      "nse_fit": {
+        "score": 7,
+        "reason": "Mechanism fit from donor-specific integration opportunity; no integration executed.",
+        "evidence": "https://github.com/cloudflare/agents/blob/1e22659ab14a52762165c66f8b21deb13259fdd1/packages/agents/src/skills/catalog.ts#L167-L310"
+      },
+      "test_quality": {
+        "score": 2,
+        "reason": "Relevant source test read, not executed; coverage unknown.",
+        "evidence": "https://github.com/cloudflare/agents/blob/1e22659ab14a52762165c66f8b21deb13259fdd1/packages/agents/src/skills/catalog.ts#L167-L310"
+      },
+      "license_fit": {
+        "score": 3,
+        "reason": "Pinned source license evidence; full transitive review remains required.",
+        "evidence": "https://github.com/cloudflare/agents/blob/1e22659ab14a52762165c66f8b21deb13259fdd1/packages/agents/src/skills/catalog.ts#L167-L310"
+      },
+      "sustainability": {
+        "score": null,
+        "reason": "Metadata recency is not verified maintainer sustainability.",
+        "evidence": "https://github.com/cloudflare/agents/blob/1e22659ab14a52762165c66f8b21deb13259fdd1/packages/agents/src/skills/catalog.ts#L167-L310"
+      }
+    },
+    "weights": {
+      "functional_correctness": 15,
+      "token_savings_potential": 15,
+      "measured_performance_evidence": 10,
+      "security": 15,
+      "local_capability": 10,
+      "architecture": 10,
+      "nse_fit": 10,
+      "test_quality": 5,
+      "license_fit": 5,
+      "sustainability": 5
+    },
+    "verified_static_subtotal": 17,
+    "maximum_with_unknowns": 87,
+    "final_score_100": null,
+    "status": "INCONCLUSIVE",
+    "stars": 6328,
+    "forks": 923,
+    "created_at": "2025-01-29T23:14:04Z",
+    "updated_at": "2026-12-25T09:26:18Z",
+    "license_gate": "PENDING",
+    "decision": "Do not rank final until benchmark and independent acceptance."
+  },
+  {
+    "repo": "copier-org/copier",
+    "criteria": {
+      "functional_correctness": {
+        "score": null,
+        "reason": "Tests not run; source tests only.",
+        "evidence": "https://github.com/copier-org/copier/blob/1511dd10af65826396c78ef32ac3fb4faa1944fa/copier/_main.py#L1291-L1518"
+      },
+      "token_savings_potential": {
+        "score": null,
+        "reason": "No comparable accepted-task benchmark.",
+        "evidence": "https://github.com/copier-org/copier/blob/1511dd10af65826396c78ef32ac3fb4faa1944fa/copier/_main.py#L1291-L1518"
+      },
+      "measured_performance_evidence": {
+        "score": null,
+        "reason": "No same workload measured performance.",
+        "evidence": "https://github.com/copier-org/copier/blob/1511dd10af65826396c78ef32ac3fb4faa1944fa/copier/_main.py#L1291-L1518"
+      },
+      "security": {
+        "score": null,
+        "reason": "No independent threat-model regression.",
+        "evidence": "https://github.com/copier-org/copier/blob/1511dd10af65826396c78ef32ac3fb4faa1944fa/copier/_main.py#L1291-L1518"
+      },
+      "local_capability": {
+        "score": null,
+        "reason": "Not verified offline runtime.",
+        "evidence": "https://github.com/copier-org/copier/blob/1511dd10af65826396c78ef32ac3fb4faa1944fa/copier/_main.py#L1291-L1518"
+      },
+      "architecture": {
+        "score": 5,
+        "reason": "Pinned bounded donor mechanism and stated dependency boundary; whole architecture unreviewed.",
+        "evidence": "https://github.com/copier-org/copier/blob/1511dd10af65826396c78ef32ac3fb4faa1944fa/copier/_main.py#L1291-L1518"
+      },
+      "nse_fit": {
+        "score": 7,
+        "reason": "Mechanism fit from donor-specific integration opportunity; no integration executed.",
+        "evidence": "https://github.com/copier-org/copier/blob/1511dd10af65826396c78ef32ac3fb4faa1944fa/copier/_main.py#L1291-L1518"
+      },
+      "test_quality": {
+        "score": 2,
+        "reason": "Relevant source test read, not executed; coverage unknown.",
+        "evidence": "https://github.com/copier-org/copier/blob/1511dd10af65826396c78ef32ac3fb4faa1944fa/copier/_main.py#L1291-L1518"
+      },
+      "license_fit": {
+        "score": 3,
+        "reason": "Pinned source license evidence; full transitive review remains required.",
+        "evidence": "https://github.com/copier-org/copier/blob/1511dd10af65826396c78ef32ac3fb4faa1944fa/copier/_main.py#L1291-L1518"
+      },
+      "sustainability": {
+        "score": null,
+        "reason": "Metadata recency is not verified maintainer sustainability.",
+        "evidence": "https://github.com/copier-org/copier/blob/1511dd10af65826396c78ef32ac3fb4faa1944fa/copier/_main.py#L1291-L1518"
+      }
+    },
+    "weights": {
+      "functional_correctness": 15,
+      "token_savings_potential": 15,
+      "measured_performance_evidence": 10,
+      "security": 15,
+      "local_capability": 10,
+      "architecture": 10,
+      "nse_fit": 10,
+      "test_quality": 5,
+      "license_fit": 5,
+      "sustainability": 5
+    },
+    "verified_static_subtotal": 17,
+    "maximum_with_unknowns": 87,
+    "final_score_100": null,
+    "status": "INCONCLUSIVE",
+    "stars": 3802,
+    "forks": 287,
+    "created_at": "2011-11-01T19:22:44Z",
+    "updated_at": "2026-12-25T15:00:54Z",
+    "license_gate": "PENDING",
+    "decision": "Do not rank final until benchmark and independent acceptance."
+  },
+  {
+    "repo": "datalayer/agent-codemode",
+    "criteria": {
+      "functional_correctness": {
+        "score": null,
+        "reason": "Tests not run; source tests only.",
+        "evidence": "https://github.com/datalayer/agent-codemode/blob/74033470b4f5021e62a9be4ba7a41b6f336be502/agent_codemode/discovery/codegen.py#L45-L81"
+      },
+      "token_savings_potential": {
+        "score": null,
+        "reason": "No comparable accepted-task benchmark.",
+        "evidence": "https://github.com/datalayer/agent-codemode/blob/74033470b4f5021e62a9be4ba7a41b6f336be502/agent_codemode/discovery/codegen.py#L45-L81"
+      },
+      "measured_performance_evidence": {
+        "score": null,
+        "reason": "No same workload measured performance.",
+        "evidence": "https://github.com/datalayer/agent-codemode/blob/74033470b4f5021e62a9be4ba7a41b6f336be502/agent_codemode/discovery/codegen.py#L45-L81"
+      },
+      "security": {
+        "score": null,
+        "reason": "No independent threat-model regression.",
+        "evidence": "https://github.com/datalayer/agent-codemode/blob/74033470b4f5021e62a9be4ba7a41b6f336be502/agent_codemode/discovery/codegen.py#L45-L81"
+      },
+      "local_capability": {
+        "score": null,
+        "reason": "Not verified offline runtime.",
+        "evidence": "https://github.com/datalayer/agent-codemode/blob/74033470b4f5021e62a9be4ba7a41b6f336be502/agent_codemode/discovery/codegen.py#L45-L81"
+      },
+      "architecture": {
+        "score": 5,
+        "reason": "Pinned bounded donor mechanism and stated dependency boundary; whole architecture unreviewed.",
+        "evidence": "https://github.com/datalayer/agent-codemode/blob/74033470b4f5021e62a9be4ba7a41b6f336be502/agent_codemode/discovery/codegen.py#L45-L81"
+      },
+      "nse_fit": {
+        "score": 7,
+        "reason": "Mechanism fit from donor-specific integration opportunity; no integration executed.",
+        "evidence": "https://github.com/datalayer/agent-codemode/blob/74033470b4f5021e62a9be4ba7a41b6f336be502/agent_codemode/discovery/codegen.py#L45-L81"
+      },
+      "test_quality": {
+        "score": 2,
+        "reason": "Relevant source test read, not executed; coverage unknown.",
+        "evidence": "https://github.com/datalayer/agent-codemode/blob/74033470b4f5021e62a9be4ba7a41b6f336be502/agent_codemode/discovery/codegen.py#L45-L81"
+      },
+      "license_fit": {
+        "score": 3,
+        "reason": "Pinned source license evidence; full transitive review remains required.",
+        "evidence": "https://github.com/datalayer/agent-codemode/blob/74033470b4f5021e62a9be4ba7a41b6f336be502/agent_codemode/discovery/codegen.py#L45-L81"
+      },
+      "sustainability": {
+        "score": null,
+        "reason": "Metadata recency is not verified maintainer sustainability.",
+        "evidence": "https://github.com/datalayer/agent-codemode/blob/74033470b4f5021e62a9be4ba7a41b6f336be502/agent_codemode/discovery/codegen.py#L45-L81"
+      }
+    },
+    "weights": {
+      "functional_correctness": 15,
+      "token_savings_potential": 15,
+      "measured_performance_evidence": 10,
+      "security": 15,
+      "local_capability": 10,
+      "architecture": 10,
+      "nse_fit": 10,
+      "test_quality": 5,
+      "license_fit": 5,
+      "sustainability": 5
+    },
+    "verified_static_subtotal": 17,
+    "maximum_with_unknowns": 87,
+    "final_score_100": null,
+    "status": "INCONCLUSIVE",
+    "stars": 9,
+    "forks": 2,
+    "created_at": "2025-11-15T01:13:24Z",
+    "updated_at": "2026-11-23T19:10:52Z",
+    "license_gate": "PENDING",
+    "decision": "Do not rank final until benchmark and independent acceptance."
+  },
+  {
+    "repo": "DougTrajano/pydantic-ai-skills",
+    "criteria": {
+      "functional_correctness": {
+        "score": null,
+        "reason": "Tests not run; source tests only.",
+        "evidence": "https://github.com/DougTrajano/pydantic-ai-skills/blob/d56e30f0ae5bd0eacaaacdc6b2ae35b380fe4c46/pydantic_ai_skills/_toolset.py#L142-L262"
+      },
+      "token_savings_potential": {
+        "score": null,
+        "reason": "No comparable accepted-task benchmark.",
+        "evidence": "https://github.com/DougTrajano/pydantic-ai-skills/blob/d56e30f0ae5bd0eacaaacdc6b2ae35b380fe4c46/pydantic_ai_skills/_toolset.py#L142-L262"
+      },
+      "measured_performance_evidence": {
+        "score": null,
+        "reason": "No same workload measured performance.",
+        "evidence": "https://github.com/DougTrajano/pydantic-ai-skills/blob/d56e30f0ae5bd0eacaaacdc6b2ae35b380fe4c46/pydantic_ai_skills/_toolset.py#L142-L262"
+      },
+      "security": {
+        "score": null,
+        "reason": "No independent threat-model regression.",
+        "evidence": "https://github.com/DougTrajano/pydantic-ai-skills/blob/d56e30f0ae5bd0eacaaacdc6b2ae35b380fe4c46/pydantic_ai_skills/_toolset.py#L142-L262"
+      },
+      "local_capability": {
+        "score": null,
+        "reason": "Not verified offline runtime.",
+        "evidence": "https://github.com/DougTrajano/pydantic-ai-skills/blob/d56e30f0ae5bd0eacaaacdc6b2ae35b380fe4c46/pydantic_ai_skills/_toolset.py#L142-L262"
+      },
+      "architecture": {
+        "score": 5,
+        "reason": "Pinned bounded donor mechanism and stated dependency boundary; whole architecture unreviewed.",
+        "evidence": "https://github.com/DougTrajano/pydantic-ai-skills/blob/d56e30f0ae5bd0eacaaacdc6b2ae35b380fe4c46/pydantic_ai_skills/_toolset.py#L142-L262"
+      },
+      "nse_fit": {
+        "score": 7,
+        "reason": "Mechanism fit from donor-specific integration opportunity; no integration executed.",
+        "evidence": "https://github.com/DougTrajano/pydantic-ai-skills/blob/d56e30f0ae5bd0eacaaacdc6b2ae35b380fe4c46/pydantic_ai_skills/_toolset.py#L142-L262"
+      },
+      "test_quality": {
+        "score": 2,
+        "reason": "Relevant source test read, not executed; coverage unknown.",
+        "evidence": "https://github.com/DougTrajano/pydantic-ai-skills/blob/d56e30f0ae5bd0eacaaacdc6b2ae35b380fe4c46/pydantic_ai_skills/_toolset.py#L142-L262"
+      },
+      "license_fit": {
+        "score": 3,
+        "reason": "Pinned source license evidence; full transitive review remains required.",
+        "evidence": "https://github.com/DougTrajano/pydantic-ai-skills/blob/d56e30f0ae5bd0eacaaacdc6b2ae35b380fe4c46/pydantic_ai_skills/_toolset.py#L142-L262"
+      },
+      "sustainability": {
+        "score": null,
+        "reason": "Metadata recency is not verified maintainer sustainability.",
+        "evidence": "https://github.com/DougTrajano/pydantic-ai-skills/blob/d56e30f0ae5bd0eacaaacdc6b2ae35b380fe4c46/pydantic_ai_skills/_toolset.py#L142-L262"
+      }
+    },
+    "weights": {
+      "functional_correctness": 15,
+      "token_savings_potential": 15,
+      "measured_performance_evidence": 10,
+      "security": 15,
+      "local_capability": 10,
+      "architecture": 10,
+      "nse_fit": 10,
+      "test_quality": 5,
+      "license_fit": 5,
+      "sustainability": 5
+    },
+    "verified_static_subtotal": 17,
+    "maximum_with_unknowns": 87,
+    "final_score_100": null,
+    "status": "INCONCLUSIVE",
+    "stars": 386,
+    "forks": 30,
+    "created_at": "2025-12-18T00:05:56Z",
+    "updated_at": "2026-12-23T21:09:29Z",
+    "license_gate": "PENDING",
+    "decision": "Do not rank final until benchmark and independent acceptance."
+  },
+  {
+    "repo": "huggingface/smolagents",
+    "criteria": {
+      "functional_correctness": {
+        "score": null,
+        "reason": "Tests not run; source tests only.",
+        "evidence": "https://github.com/huggingface/smolagents/blob/e31bf18292d54d7708759a6b026f88f7cf06b6cc/src/smolagents/local_python_executor.py#L1646-L1785"
+      },
+      "token_savings_potential": {
+        "score": null,
+        "reason": "No comparable accepted-task benchmark.",
+        "evidence": "https://github.com/huggingface/smolagents/blob/e31bf18292d54d7708759a6b026f88f7cf06b6cc/src/smolagents/local_python_executor.py#L1646-L1785"
+      },
+      "measured_performance_evidence": {
+        "score": null,
+        "reason": "No same workload measured performance.",
+        "evidence": "https://github.com/huggingface/smolagents/blob/e31bf18292d54d7708759a6b026f88f7cf06b6cc/src/smolagents/local_python_executor.py#L1646-L1785"
+      },
+      "security": {
+        "score": null,
+        "reason": "No independent threat-model regression.",
+        "evidence": "https://github.com/huggingface/smolagents/blob/e31bf18292d54d7708759a6b026f88f7cf06b6cc/src/smolagents/local_python_executor.py#L1646-L1785"
+      },
+      "local_capability": {
+        "score": null,
+        "reason": "Not verified offline runtime.",
+        "evidence": "https://github.com/huggingface/smolagents/blob/e31bf18292d54d7708759a6b026f88f7cf06b6cc/src/smolagents/local_python_executor.py#L1646-L1785"
+      },
+      "architecture": {
+        "score": 5,
+        "reason": "Pinned bounded donor mechanism and stated dependency boundary; whole architecture unreviewed.",
+        "evidence": "https://github.com/huggingface/smolagents/blob/e31bf18292d54d7708759a6b026f88f7cf06b6cc/src/smolagents/local_python_executor.py#L1646-L1785"
+      },
+      "nse_fit": {
+        "score": 4,
+        "reason": "Mechanism fit from donor-specific integration opportunity; no integration executed.",
+        "evidence": "https://github.com/huggingface/smolagents/blob/e31bf18292d54d7708759a6b026f88f7cf06b6cc/src/smolagents/local_python_executor.py#L1646-L1785"
+      },
+      "test_quality": {
+        "score": 2,
+        "reason": "Relevant source test read, not executed; coverage unknown.",
+        "evidence": "https://github.com/huggingface/smolagents/blob/e31bf18292d54d7708759a6b026f88f7cf06b6cc/src/smolagents/local_python_executor.py#L1646-L1785"
+      },
+      "license_fit": {
+        "score": 3,
+        "reason": "Pinned source license evidence; full transitive review remains required.",
+        "evidence": "https://github.com/huggingface/smolagents/blob/e31bf18292d54d7708759a6b026f88f7cf06b6cc/src/smolagents/local_python_executor.py#L1646-L1785"
+      },
+      "sustainability": {
+        "score": null,
+        "reason": "Metadata recency is not verified maintainer sustainability.",
+        "evidence": "https://github.com/huggingface/smolagents/blob/e31bf18292d54d7708759a6b026f88f7cf06b6cc/src/smolagents/local_python_executor.py#L1646-L1785"
+      }
+    },
+    "weights": {
+      "functional_correctness": 15,
+      "token_savings_potential": 15,
+      "measured_performance_evidence": 10,
+      "security": 15,
+      "local_capability": 10,
+      "architecture": 10,
+      "nse_fit": 10,
+      "test_quality": 5,
+      "license_fit": 5,
+      "sustainability": 5
+    },
+    "verified_static_subtotal": 14,
+    "maximum_with_unknowns": 84,
+    "final_score_100": null,
+    "status": "INCONCLUSIVE",
+    "stars": 30988,
+    "forks": 3394,
+    "created_at": "2024-12-05T11:28:04Z",
+    "updated_at": "2026-12-26T05:35:48Z",
+    "license_gate": "PENDING",
+    "decision": "Do not rank final until benchmark and independent acceptance."
+  },
+  {
+    "repo": "langchain-ai/langgraph",
+    "criteria": {
+      "functional_correctness": {
+        "score": null,
+        "reason": "Tests not run; source tests only.",
+        "evidence": "https://github.com/langchain-ai/langgraph/blob/2d0dc8c66c5b11e74e58dbe7fa01a09b28158d26/libs/langgraph/langgraph/pregel/_algo.py#L348-L760"
+      },
+      "token_savings_potential": {
+        "score": null,
+        "reason": "No comparable accepted-task benchmark.",
+        "evidence": "https://github.com/langchain-ai/langgraph/blob/2d0dc8c66c5b11e74e58dbe7fa01a09b28158d26/libs/langgraph/langgraph/pregel/_algo.py#L348-L760"
+      },
+      "measured_performance_evidence": {
+        "score": null,
+        "reason": "No same workload measured performance.",
+        "evidence": "https://github.com/langchain-ai/langgraph/blob/2d0dc8c66c5b11e74e58dbe7fa01a09b28158d26/libs/langgraph/langgraph/pregel/_algo.py#L348-L760"
+      },
+      "security": {
+        "score": null,
+        "reason": "No independent threat-model regression.",
+        "evidence": "https://github.com/langchain-ai/langgraph/blob/2d0dc8c66c5b11e74e58dbe7fa01a09b28158d26/libs/langgraph/langgraph/pregel/_algo.py#L348-L760"
+      },
+      "local_capability": {
+        "score": null,
+        "reason": "Not verified offline runtime.",
+        "evidence": "https://github.com/langchain-ai/langgraph/blob/2d0dc8c66c5b11e74e58dbe7fa01a09b28158d26/libs/langgraph/langgraph/pregel/_algo.py#L348-L760"
+      },
+      "architecture": {
+        "score": 5,
+        "reason": "Pinned bounded donor mechanism and stated dependency boundary; whole architecture unreviewed.",
+        "evidence": "https://github.com/langchain-ai/langgraph/blob/2d0dc8c66c5b11e74e58dbe7fa01a09b28158d26/libs/langgraph/langgraph/pregel/_algo.py#L348-L760"
+      },
+      "nse_fit": {
+        "score": 4,
+        "reason": "Mechanism fit from donor-specific integration opportunity; no integration executed.",
+        "evidence": "https://github.com/langchain-ai/langgraph/blob/2d0dc8c66c5b11e74e58dbe7fa01a09b28158d26/libs/langgraph/langgraph/pregel/_algo.py#L348-L760"
+      },
+      "test_quality": {
+        "score": 2,
+        "reason": "Relevant source test read, not executed; coverage unknown.",
+        "evidence": "https://github.com/langchain-ai/langgraph/blob/2d0dc8c66c5b11e74e58dbe7fa01a09b28158d26/libs/langgraph/langgraph/pregel/_algo.py#L348-L760"
+      },
+      "license_fit": {
+        "score": 3,
+        "reason": "Pinned source license evidence; full transitive review remains required.",
+        "evidence": "https://github.com/langchain-ai/langgraph/blob/2d0dc8c66c5b11e74e58dbe7fa01a09b28158d26/libs/langgraph/langgraph/pregel/_algo.py#L348-L760"
+      },
+      "sustainability": {
+        "score": null,
+        "reason": "Metadata recency is not verified maintainer sustainability.",
+        "evidence": "https://github.com/langchain-ai/langgraph/blob/2d0dc8c66c5b11e74e58dbe7fa01a09b28158d26/libs/langgraph/langgraph/pregel/_algo.py#L348-L760"
+      }
+    },
+    "weights": {
+      "functional_correctness": 15,
+      "token_savings_potential": 15,
+      "measured_performance_evidence": 10,
+      "security": 15,
+      "local_capability": 10,
+      "architecture": 10,
+      "nse_fit": 10,
+      "test_quality": 5,
+      "license_fit": 5,
+      "sustainability": 5
+    },
+    "verified_static_subtotal": 14,
+    "maximum_with_unknowns": 84,
+    "final_score_100": null,
+    "status": "INCONCLUSIVE",
+    "stars": 46817,
+    "forks": 8165,
+    "created_at": "2023-08-09T18:33:12Z",
+    "updated_at": "2026-12-26T06:28:14Z",
+    "license_gate": "PENDING",
+    "decision": "Do not rank final until benchmark and independent acceptance."
+  },
+  {
+    "repo": "mem0ai/mem0",
+    "criteria": {
+      "functional_correctness": {
+        "score": null,
+        "reason": "Tests not run; source tests only.",
+        "evidence": "https://github.com/mem0ai/mem0/blob/01e71093f862b7a76d83384433f7be3a955da06e/mem0/memory/main.py#L314-L412"
+      },
+      "token_savings_potential": {
+        "score": null,
+        "reason": "No comparable accepted-task benchmark.",
+        "evidence": "https://github.com/mem0ai/mem0/blob/01e71093f862b7a76d83384433f7be3a955da06e/mem0/memory/main.py#L314-L412"
+      },
+      "measured_performance_evidence": {
+        "score": null,
+        "reason": "No same workload measured performance.",
+        "evidence": "https://github.com/mem0ai/mem0/blob/01e71093f862b7a76d83384433f7be3a955da06e/mem0/memory/main.py#L314-L412"
+      },
+      "security": {
+        "score": null,
+        "reason": "No independent threat-model regression.",
+        "evidence": "https://github.com/mem0ai/mem0/blob/01e71093f862b7a76d83384433f7be3a955da06e/mem0/memory/main.py#L314-L412"
+      },
+      "local_capability": {
+        "score": null,
+        "reason": "Not verified offline runtime.",
+        "evidence": "https://github.com/mem0ai/mem0/blob/01e71093f862b7a76d83384433f7be3a955da06e/mem0/memory/main.py#L314-L412"
+      },
+      "architecture": {
+        "score": 5,
+        "reason": "Pinned bounded donor mechanism and stated dependency boundary; whole architecture unreviewed.",
+        "evidence": "https://github.com/mem0ai/mem0/blob/01e71093f862b7a76d83384433f7be3a955da06e/mem0/memory/main.py#L314-L412"
+      },
+      "nse_fit": {
+        "score": 7,
+        "reason": "Mechanism fit from donor-specific integration opportunity; no integration executed.",
+        "evidence": "https://github.com/mem0ai/mem0/blob/01e71093f862b7a76d83384433f7be3a955da06e/mem0/memory/main.py#L314-L412"
+      },
+      "test_quality": {
+        "score": 2,
+        "reason": "Relevant source test read, not executed; coverage unknown.",
+        "evidence": "https://github.com/mem0ai/mem0/blob/01e71093f862b7a76d83384433f7be3a955da06e/mem0/memory/main.py#L314-L412"
+      },
+      "license_fit": {
+        "score": 3,
+        "reason": "Pinned source license evidence; full transitive review remains required.",
+        "evidence": "https://github.com/mem0ai/mem0/blob/01e71093f862b7a76d83384433f7be3a955da06e/mem0/memory/main.py#L314-L412"
+      },
+      "sustainability": {
+        "score": null,
+        "reason": "Metadata recency is not verified maintainer sustainability.",
+        "evidence": "https://github.com/mem0ai/mem0/blob/01e71093f862b7a76d83384433f7be3a955da06e/mem0/memory/main.py#L314-L412"
+      }
+    },
+    "weights": {
+      "functional_correctness": 15,
+      "token_savings_potential": 15,
+      "measured_performance_evidence": 10,
+      "security": 15,
+      "local_capability": 10,
+      "architecture": 10,
+      "nse_fit": 10,
+      "test_quality": 5,
+      "license_fit": 5,
+      "sustainability": 5
+    },
+    "verified_static_subtotal": 17,
+    "maximum_with_unknowns": 87,
+    "final_score_100": null,
+    "status": "INCONCLUSIVE",
+    "stars": 70985,
+    "forks": 8503,
+    "created_at": "2023-06-20T08:58:36Z",
+    "updated_at": "2026-12-16T11:30:24Z",
+    "license_gate": "PENDING",
+    "decision": "Do not rank final until benchmark and independent acceptance."
+  },
+  {
+    "repo": "microsoft/LLMLingua",
+    "criteria": {
+      "functional_correctness": {
+        "score": null,
+        "reason": "Tests not run; source tests only.",
+        "evidence": "https://github.com/microsoft/LLMLingua/blob/2c6af3f84b9a8f85d6b0903ec13dbed26b7dccf8/llmlingua/prompt_compressor.py#L459-L1007"
+      },
+      "token_savings_potential": {
+        "score": null,
+        "reason": "No comparable accepted-task benchmark.",
+        "evidence": "https://github.com/microsoft/LLMLingua/blob/2c6af3f84b9a8f85d6b0903ec13dbed26b7dccf8/llmlingua/prompt_compressor.py#L459-L1007"
+      },
+      "measured_performance_evidence": {
+        "score": null,
+        "reason": "No same workload measured performance.",
+        "evidence": "https://github.com/microsoft/LLMLingua/blob/2c6af3f84b9a8f85d6b0903ec13dbed26b7dccf8/llmlingua/prompt_compressor.py#L459-L1007"
+      },
+      "security": {
+        "score": null,
+        "reason": "No independent threat-model regression.",
+        "evidence": "https://github.com/microsoft/LLMLingua/blob/2c6af3f84b9a8f85d6b0903ec13dbed26b7dccf8/llmlingua/prompt_compressor.py#L459-L1007"
+      },
+      "local_capability": {
+        "score": null,
+        "reason": "Not verified offline runtime.",
+        "evidence": "https://github.com/microsoft/LLMLingua/blob/2c6af3f84b9a8f85d6b0903ec13dbed26b7dccf8/llmlingua/prompt_compressor.py#L459-L1007"
+      },
+      "architecture": {
+        "score": 5,
+        "reason": "Pinned bounded donor mechanism and stated dependency boundary; whole architecture unreviewed.",
+        "evidence": "https://github.com/microsoft/LLMLingua/blob/2c6af3f84b9a8f85d6b0903ec13dbed26b7dccf8/llmlingua/prompt_compressor.py#L459-L1007"
+      },
+      "nse_fit": {
+        "score": 4,
+        "reason": "Mechanism fit from donor-specific integration opportunity; no integration executed.",
+        "evidence": "https://github.com/microsoft/LLMLingua/blob/2c6af3f84b9a8f85d6b0903ec13dbed26b7dccf8/llmlingua/prompt_compressor.py#L459-L1007"
+      },
+      "test_quality": {
+        "score": 2,
+        "reason": "Relevant source test read, not executed; coverage unknown.",
+        "evidence": "https://github.com/microsoft/LLMLingua/blob/2c6af3f84b9a8f85d6b0903ec13dbed26b7dccf8/llmlingua/prompt_compressor.py#L459-L1007"
+      },
+      "license_fit": {
+        "score": 3,
+        "reason": "Pinned source license evidence; full transitive review remains required.",
+        "evidence": "https://github.com/microsoft/LLMLingua/blob/2c6af3f84b9a8f85d6b0903ec13dbed26b7dccf8/llmlingua/prompt_compressor.py#L459-L1007"
+      },
+      "sustainability": {
+        "score": null,
+        "reason": "Metadata recency is not verified maintainer sustainability.",
+        "evidence": "https://github.com/microsoft/LLMLingua/blob/2c6af3f84b9a8f85d6b0903ec13dbed26b7dccf8/llmlingua/prompt_compressor.py#L459-L1007"
+      }
+    },
+    "weights": {
+      "functional_correctness": 15,
+      "token_savings_potential": 15,
+      "measured_performance_evidence": 10,
+      "security": 15,
+      "local_capability": 10,
+      "architecture": 10,
+      "nse_fit": 10,
+      "test_quality": 5,
+      "license_fit": 5,
+      "sustainability": 5
+    },
+    "verified_static_subtotal": 14,
+    "maximum_with_unknowns": 84,
+    "final_score_100": null,
+    "status": "INCONCLUSIVE",
+    "stars": 7150,
+    "forks": 486,
+    "created_at": "2023-07-07T06:26:00Z",
+    "updated_at": "2026-12-26T06:09:58Z",
+    "license_gate": "PENDING",
+    "decision": "Do not rank final until benchmark and independent acceptance."
+  },
+  {
+    "repo": "oraios/serena",
+    "criteria": {
+      "functional_correctness": {
+        "score": null,
+        "reason": "Tests not run; source tests only.",
+        "evidence": "https://github.com/oraios/serena/blob/4ae5e870e05804d7c05f296f199848061670bbcf/src/serena/tools/symbol_tools.py#L45-L140"
+      },
+      "token_savings_potential": {
+        "score": null,
+        "reason": "No comparable accepted-task benchmark.",
+        "evidence": "https://github.com/oraios/serena/blob/4ae5e870e05804d7c05f296f199848061670bbcf/src/serena/tools/symbol_tools.py#L45-L140"
+      },
+      "measured_performance_evidence": {
+        "score": null,
+        "reason": "No same workload measured performance.",
+        "evidence": "https://github.com/oraios/serena/blob/4ae5e870e05804d7c05f296f199848061670bbcf/src/serena/tools/symbol_tools.py#L45-L140"
+      },
+      "security": {
+        "score": null,
+        "reason": "No independent threat-model regression.",
+        "evidence": "https://github.com/oraios/serena/blob/4ae5e870e05804d7c05f296f199848061670bbcf/src/serena/tools/symbol_tools.py#L45-L140"
+      },
+      "local_capability": {
+        "score": null,
+        "reason": "Not verified offline runtime.",
+        "evidence": "https://github.com/oraios/serena/blob/4ae5e870e05804d7c05f296f199848061670bbcf/src/serena/tools/symbol_tools.py#L45-L140"
+      },
+      "architecture": {
+        "score": 5,
+        "reason": "Pinned bounded donor mechanism and stated dependency boundary; whole architecture unreviewed.",
+        "evidence": "https://github.com/oraios/serena/blob/4ae5e870e05804d7c05f296f199848061670bbcf/src/serena/tools/symbol_tools.py#L45-L140"
+      },
+      "nse_fit": {
+        "score": 4,
+        "reason": "Mechanism fit from donor-specific integration opportunity; no integration executed.",
+        "evidence": "https://github.com/oraios/serena/blob/4ae5e870e05804d7c05f296f199848061670bbcf/src/serena/tools/symbol_tools.py#L45-L140"
+      },
+      "test_quality": {
+        "score": 2,
+        "reason": "Relevant source test read, not executed; coverage unknown.",
+        "evidence": "https://github.com/oraios/serena/blob/4ae5e870e05804d7c05f296f199848061670bbcf/src/serena/tools/symbol_tools.py#L45-L140"
+      },
+      "license_fit": {
+        "score": null,
+        "reason": "Component/multi-license/special terms require audit or reference only.",
+        "evidence": "https://github.com/oraios/serena/blob/4ae5e870e05804d7c05f296f199848061670bbcf/src/serena/tools/symbol_tools.py#L45-L140"
+      },
+      "sustainability": {
+        "score": null,
+        "reason": "Metadata recency is not verified maintainer sustainability.",
+        "evidence": "https://github.com/oraios/serena/blob/4ae5e870e05804d7c05f296f199848061670bbcf/src/serena/tools/symbol_tools.py#L45-L140"
+      }
+    },
+    "weights": {
+      "functional_correctness": 15,
+      "token_savings_potential": 15,
+      "measured_performance_evidence": 10,
+      "security": 15,
+      "local_capability": 10,
+      "architecture": 10,
+      "nse_fit": 10,
+      "test_quality": 5,
+      "license_fit": 5,
+      "sustainability": 5
+    },
+    "verified_static_subtotal": 11,
+    "maximum_with_unknowns": 86,
+    "final_score_100": null,
+    "status": "INCONCLUSIVE",
+    "stars": 32527,
+    "forks": 2246,
+    "created_at": "2025-03-23T22:35:24Z",
+    "updated_at": "2026-12-23T10:13:25Z",
+    "license_gate": "PENDING",
+    "decision": "Do not rank final until benchmark and independent acceptance."
+  },
+  {
+    "repo": "quickwit-oss/tantivy",
+    "criteria": {
+      "functional_correctness": {
+        "score": null,
+        "reason": "Tests not run; source tests only.",
+        "evidence": "https://github.com/quickwit-oss/tantivy/blob/472077abd060cb38b266de61a5aa7cafc793617e/src/query/bm25.rs#L52-L193"
+      },
+      "token_savings_potential": {
+        "score": null,
+        "reason": "No comparable accepted-task benchmark.",
+        "evidence": "https://github.com/quickwit-oss/tantivy/blob/472077abd060cb38b266de61a5aa7cafc793617e/src/query/bm25.rs#L52-L193"
+      },
+      "measured_performance_evidence": {
+        "score": null,
+        "reason": "No same workload measured performance.",
+        "evidence": "https://github.com/quickwit-oss/tantivy/blob/472077abd060cb38b266de61a5aa7cafc793617e/src/query/bm25.rs#L52-L193"
+      },
+      "security": {
+        "score": null,
+        "reason": "No independent threat-model regression.",
+        "evidence": "https://github.com/quickwit-oss/tantivy/blob/472077abd060cb38b266de61a5aa7cafc793617e/src/query/bm25.rs#L52-L193"
+      },
+      "local_capability": {
+        "score": null,
+        "reason": "Not verified offline runtime.",
+        "evidence": "https://github.com/quickwit-oss/tantivy/blob/472077abd060cb38b266de61a5aa7cafc793617e/src/query/bm25.rs#L52-L193"
+      },
+      "architecture": {
+        "score": 5,
+        "reason": "Pinned bounded donor mechanism and stated dependency boundary; whole architecture unreviewed.",
+        "evidence": "https://github.com/quickwit-oss/tantivy/blob/472077abd060cb38b266de61a5aa7cafc793617e/src/query/bm25.rs#L52-L193"
+      },
+      "nse_fit": {
+        "score": 4,
+        "reason": "Mechanism fit from donor-specific integration opportunity; no integration executed.",
+        "evidence": "https://github.com/quickwit-oss/tantivy/blob/472077abd060cb38b266de61a5aa7cafc793617e/src/query/bm25.rs#L52-L193"
+      },
+      "test_quality": {
+        "score": 2,
+        "reason": "Relevant source test read, not executed; coverage unknown.",
+        "evidence": "https://github.com/quickwit-oss/tantivy/blob/472077abd060cb38b266de61a5aa7cafc793617e/src/query/bm25.rs#L52-L193"
+      },
+      "license_fit": {
+        "score": 3,
+        "reason": "Pinned source license evidence; full transitive review remains required.",
+        "evidence": "https://github.com/quickwit-oss/tantivy/blob/472077abd060cb38b266de61a5aa7cafc793617e/src/query/bm25.rs#L52-L193"
+      },
+      "sustainability": {
+        "score": null,
+        "reason": "Metadata recency is not verified maintainer sustainability.",
+        "evidence": "https://github.com/quickwit-oss/tantivy/blob/472077abd060cb38b266de61a5aa7cafc793617e/src/query/bm25.rs#L52-L193"
+      }
+    },
+    "weights": {
+      "functional_correctness": 15,
+      "token_savings_potential": 15,
+      "measured_performance_evidence": 10,
+      "security": 15,
+      "local_capability": 10,
+      "architecture": 10,
+      "nse_fit": 10,
+      "test_quality": 5,
+      "license_fit": 5,
+      "sustainability": 5
+    },
+    "verified_static_subtotal": 14,
+    "maximum_with_unknowns": 84,
+    "final_score_100": null,
+    "status": "INCONCLUSIVE",
+    "stars": 16644,
+    "forks": 1103,
+    "created_at": "2016-01-11T08:32:16Z",
+    "updated_at": "2026-12-26T06:00:45Z",
+    "license_gate": "PENDING",
+    "decision": "Do not rank final until benchmark and independent acceptance."
+  },
+  {
+    "repo": "restic/restic",
+    "criteria": {
+      "functional_correctness": {
+        "score": null,
+        "reason": "Tests not run; source tests only.",
+        "evidence": "https://github.com/restic/restic/blob/c1812b9fb6f13c8ca8ba9edc47af12fb32da57ca/internal/repository/index/master_index.go#L16-L97"
+      },
+      "token_savings_potential": {
+        "score": null,
+        "reason": "No comparable accepted-task benchmark.",
+        "evidence": "https://github.com/restic/restic/blob/c1812b9fb6f13c8ca8ba9edc47af12fb32da57ca/internal/repository/index/master_index.go#L16-L97"
+      },
+      "measured_performance_evidence": {
+        "score": null,
+        "reason": "No same workload measured performance.",
+        "evidence": "https://github.com/restic/restic/blob/c1812b9fb6f13c8ca8ba9edc47af12fb32da57ca/internal/repository/index/master_index.go#L16-L97"
+      },
+      "security": {
+        "score": null,
+        "reason": "No independent threat-model regression.",
+        "evidence": "https://github.com/restic/restic/blob/c1812b9fb6f13c8ca8ba9edc47af12fb32da57ca/internal/repository/index/master_index.go#L16-L97"
+      },
+      "local_capability": {
+        "score": null,
+        "reason": "Not verified offline runtime.",
+        "evidence": "https://github.com/restic/restic/blob/c1812b9fb6f13c8ca8ba9edc47af12fb32da57ca/internal/repository/index/master_index.go#L16-L97"
+      },
+      "architecture": {
+        "score": 5,
+        "reason": "Pinned bounded donor mechanism and stated dependency boundary; whole architecture unreviewed.",
+        "evidence": "https://github.com/restic/restic/blob/c1812b9fb6f13c8ca8ba9edc47af12fb32da57ca/internal/repository/index/master_index.go#L16-L97"
+      },
+      "nse_fit": {
+        "score": 4,
+        "reason": "Mechanism fit from donor-specific integration opportunity; no integration executed.",
+        "evidence": "https://github.com/restic/restic/blob/c1812b9fb6f13c8ca8ba9edc47af12fb32da57ca/internal/repository/index/master_index.go#L16-L97"
+      },
+      "test_quality": {
+        "score": 2,
+        "reason": "Relevant source test read, not executed; coverage unknown.",
+        "evidence": "https://github.com/restic/restic/blob/c1812b9fb6f13c8ca8ba9edc47af12fb32da57ca/internal/repository/index/master_index.go#L16-L97"
+      },
+      "license_fit": {
+        "score": null,
+        "reason": "Component/multi-license/special terms require audit or reference only.",
+        "evidence": "https://github.com/restic/restic/blob/c1812b9fb6f13c8ca8ba9edc47af12fb32da57ca/internal/repository/index/master_index.go#L16-L97"
+      },
+      "sustainability": {
+        "score": null,
+        "reason": "Metadata recency is not verified maintainer sustainability.",
+        "evidence": "https://github.com/restic/restic/blob/c1812b9fb6f13c8ca8ba9edc47af12fb32da57ca/internal/repository/index/master_index.go#L16-L97"
+      }
+    },
+    "weights": {
+      "functional_correctness": 15,
+      "token_savings_potential": 15,
+      "measured_performance_evidence": 10,
+      "security": 15,
+      "local_capability": 10,
+      "architecture": 10,
+      "nse_fit": 10,
+      "test_quality": 5,
+      "license_fit": 5,
+      "sustainability": 5
+    },
+    "verified_static_subtotal": 11,
+    "maximum_with_unknowns": 86,
+    "final_score_100": null,
+    "status": "INCONCLUSIVE",
+    "stars": 38214,
+    "forks": 2072,
+    "created_at": "2014-04-27T14:07:58Z",
+    "updated_at": "2026-12-26T06:41:26Z",
+    "license_gate": "PENDING",
+    "decision": "Do not rank final until benchmark and independent acceptance."
+  },
+  {
+    "repo": "rtk-ai/rtk",
+    "criteria": {
+      "functional_correctness": {
+        "score": null,
+        "reason": "Tests not run; source tests only.",
+        "evidence": "https://github.com/rtk-ai/rtk/blob/bfdbcec4153fbd69da7845c66802ebdac757c631/src/core/runner.rs#L18-L84"
+      },
+      "token_savings_potential": {
+        "score": null,
+        "reason": "No comparable accepted-task benchmark.",
+        "evidence": "https://github.com/rtk-ai/rtk/blob/bfdbcec4153fbd69da7845c66802ebdac757c631/src/core/runner.rs#L18-L84"
+      },
+      "measured_performance_evidence": {
+        "score": null,
+        "reason": "No same workload measured performance.",
+        "evidence": "https://github.com/rtk-ai/rtk/blob/bfdbcec4153fbd69da7845c66802ebdac757c631/src/core/runner.rs#L18-L84"
+      },
+      "security": {
+        "score": null,
+        "reason": "No independent threat-model regression.",
+        "evidence": "https://github.com/rtk-ai/rtk/blob/bfdbcec4153fbd69da7845c66802ebdac757c631/src/core/runner.rs#L18-L84"
+      },
+      "local_capability": {
+        "score": null,
+        "reason": "Not verified offline runtime.",
+        "evidence": "https://github.com/rtk-ai/rtk/blob/bfdbcec4153fbd69da7845c66802ebdac757c631/src/core/runner.rs#L18-L84"
+      },
+      "architecture": {
+        "score": 5,
+        "reason": "Pinned bounded donor mechanism and stated dependency boundary; whole architecture unreviewed.",
+        "evidence": "https://github.com/rtk-ai/rtk/blob/bfdbcec4153fbd69da7845c66802ebdac757c631/src/core/runner.rs#L18-L84"
+      },
+      "nse_fit": {
+        "score": 7,
+        "reason": "Mechanism fit from donor-specific integration opportunity; no integration executed.",
+        "evidence": "https://github.com/rtk-ai/rtk/blob/bfdbcec4153fbd69da7845c66802ebdac757c631/src/core/runner.rs#L18-L84"
+      },
+      "test_quality": {
+        "score": 2,
+        "reason": "Relevant source test read, not executed; coverage unknown.",
+        "evidence": "https://github.com/rtk-ai/rtk/blob/bfdbcec4153fbd69da7845c66802ebdac757c631/src/core/runner.rs#L18-L84"
+      },
+      "license_fit": {
+        "score": 3,
+        "reason": "Pinned source license evidence; full transitive review remains required.",
+        "evidence": "https://github.com/rtk-ai/rtk/blob/bfdbcec4153fbd69da7845c66802ebdac757c631/src/core/runner.rs#L18-L84"
+      },
+      "sustainability": {
+        "score": null,
+        "reason": "Metadata recency is not verified maintainer sustainability.",
+        "evidence": "https://github.com/rtk-ai/rtk/blob/bfdbcec4153fbd69da7845c66802ebdac757c631/src/core/runner.rs#L18-L84"
+      }
+    },
+    "weights": {
+      "functional_correctness": 15,
+      "token_savings_potential": 15,
+      "measured_performance_evidence": 10,
+      "security": 15,
+      "local_capability": 10,
+      "architecture": 10,
+      "nse_fit": 10,
+      "test_quality": 5,
+      "license_fit": 5,
+      "sustainability": 5
+    },
+    "verified_static_subtotal": 17,
+    "maximum_with_unknowns": 87,
+    "final_score_100": null,
+    "status": "INCONCLUSIVE",
+    "stars": 91161,
+    "forks": 5929,
+    "created_at": "2026-01-22T16:54:16Z",
+    "updated_at": "2026-12-25T14:04:43Z",
+    "license_gate": "PENDING",
+    "decision": "Do not rank final until benchmark and independent acceptance."
+  },
+  {
+    "repo": "sqlite/sqlite",
+    "criteria": {
+      "functional_correctness": {
+        "score": null,
+        "reason": "Tests not run; source tests only.",
+        "evidence": "https://github.com/sqlite/sqlite/blob/534d945ddbd5f51d67d070be11fae55804546566/ext/fts5/fts5_aux.c#L665-L790"
+      },
+      "token_savings_potential": {
+        "score": null,
+        "reason": "No comparable accepted-task benchmark.",
+        "evidence": "https://github.com/sqlite/sqlite/blob/534d945ddbd5f51d67d070be11fae55804546566/ext/fts5/fts5_aux.c#L665-L790"
+      },
+      "measured_performance_evidence": {
+        "score": null,
+        "reason": "No same workload measured performance.",
+        "evidence": "https://github.com/sqlite/sqlite/blob/534d945ddbd5f51d67d070be11fae55804546566/ext/fts5/fts5_aux.c#L665-L790"
+      },
+      "security": {
+        "score": null,
+        "reason": "No independent threat-model regression.",
+        "evidence": "https://github.com/sqlite/sqlite/blob/534d945ddbd5f51d67d070be11fae55804546566/ext/fts5/fts5_aux.c#L665-L790"
+      },
+      "local_capability": {
+        "score": null,
+        "reason": "Not verified offline runtime.",
+        "evidence": "https://github.com/sqlite/sqlite/blob/534d945ddbd5f51d67d070be11fae55804546566/ext/fts5/fts5_aux.c#L665-L790"
+      },
+      "architecture": {
+        "score": 5,
+        "reason": "Pinned bounded donor mechanism and stated dependency boundary; whole architecture unreviewed.",
+        "evidence": "https://github.com/sqlite/sqlite/blob/534d945ddbd5f51d67d070be11fae55804546566/ext/fts5/fts5_aux.c#L665-L790"
+      },
+      "nse_fit": {
+        "score": 7,
+        "reason": "Mechanism fit from donor-specific integration opportunity; no integration executed.",
+        "evidence": "https://github.com/sqlite/sqlite/blob/534d945ddbd5f51d67d070be11fae55804546566/ext/fts5/fts5_aux.c#L665-L790"
+      },
+      "test_quality": {
+        "score": 2,
+        "reason": "Relevant source test read, not executed; coverage unknown.",
+        "evidence": "https://github.com/sqlite/sqlite/blob/534d945ddbd5f51d67d070be11fae55804546566/ext/fts5/fts5_aux.c#L665-L790"
+      },
+      "license_fit": {
+        "score": null,
+        "reason": "Component/multi-license/special terms require audit or reference only.",
+        "evidence": "https://github.com/sqlite/sqlite/blob/534d945ddbd5f51d67d070be11fae55804546566/ext/fts5/fts5_aux.c#L665-L790"
+      },
+      "sustainability": {
+        "score": null,
+        "reason": "Metadata recency is not verified maintainer sustainability.",
+        "evidence": "https://github.com/sqlite/sqlite/blob/534d945ddbd5f51d67d070be11fae55804546566/ext/fts5/fts5_aux.c#L665-L790"
+      }
+    },
+    "weights": {
+      "functional_correctness": 15,
+      "token_savings_potential": 15,
+      "measured_performance_evidence": 10,
+      "security": 15,
+      "local_capability": 10,
+      "architecture": 10,
+      "nse_fit": 10,
+      "test_quality": 5,
+      "license_fit": 5,
+      "sustainability": 5
+    },
+    "verified_static_subtotal": 14,
+    "maximum_with_unknowns": 89,
+    "final_score_100": null,
+    "status": "INCONCLUSIVE",
+    "stars": 11460,
+    "forks": 1772,
+    "created_at": "2019-03-18T12:21:01Z",
+    "updated_at": "2026-12-26T05:43:54Z",
+    "license_gate": "PENDING",
+    "decision": "Do not rank final until benchmark and independent acceptance."
+  },
+  {
+    "repo": "Supersynergy/agent-token-saver",
+    "criteria": {
+      "functional_correctness": {
+        "score": null,
+        "reason": "Tests not run; source tests only.",
+        "evidence": "https://github.com/Supersynergy/agent-token-saver/blob/9251dab988ed09585cb69fe140386e68bd709c42/src/rtk.ts#L15-L48"
+      },
+      "token_savings_potential": {
+        "score": null,
+        "reason": "No comparable accepted-task benchmark.",
+        "evidence": "https://github.com/Supersynergy/agent-token-saver/blob/9251dab988ed09585cb69fe140386e68bd709c42/src/rtk.ts#L15-L48"
+      },
+      "measured_performance_evidence": {
+        "score": null,
+        "reason": "No same workload measured performance.",
+        "evidence": "https://github.com/Supersynergy/agent-token-saver/blob/9251dab988ed09585cb69fe140386e68bd709c42/src/rtk.ts#L15-L48"
+      },
+      "security": {
+        "score": null,
+        "reason": "No independent threat-model regression.",
+        "evidence": "https://github.com/Supersynergy/agent-token-saver/blob/9251dab988ed09585cb69fe140386e68bd709c42/src/rtk.ts#L15-L48"
+      },
+      "local_capability": {
+        "score": null,
+        "reason": "Not verified offline runtime.",
+        "evidence": "https://github.com/Supersynergy/agent-token-saver/blob/9251dab988ed09585cb69fe140386e68bd709c42/src/rtk.ts#L15-L48"
+      },
+      "architecture": {
+        "score": 5,
+        "reason": "Pinned bounded donor mechanism and stated dependency boundary; whole architecture unreviewed.",
+        "evidence": "https://github.com/Supersynergy/agent-token-saver/blob/9251dab988ed09585cb69fe140386e68bd709c42/src/rtk.ts#L15-L48"
+      },
+      "nse_fit": {
+        "score": 7,
+        "reason": "Mechanism fit from donor-specific integration opportunity; no integration executed.",
+        "evidence": "https://github.com/Supersynergy/agent-token-saver/blob/9251dab988ed09585cb69fe140386e68bd709c42/src/rtk.ts#L15-L48"
+      },
+      "test_quality": {
+        "score": 2,
+        "reason": "Relevant source test read, not executed; coverage unknown.",
+        "evidence": "https://github.com/Supersynergy/agent-token-saver/blob/9251dab988ed09585cb69fe140386e68bd709c42/src/rtk.ts#L15-L48"
+      },
+      "license_fit": {
+        "score": 3,
+        "reason": "Pinned source license evidence; full transitive review remains required.",
+        "evidence": "https://github.com/Supersynergy/agent-token-saver/blob/9251dab988ed09585cb69fe140386e68bd709c42/src/rtk.ts#L15-L48"
+      },
+      "sustainability": {
+        "score": null,
+        "reason": "Metadata recency is not verified maintainer sustainability.",
+        "evidence": "https://github.com/Supersynergy/agent-token-saver/blob/9251dab988ed09585cb69fe140386e68bd709c42/src/rtk.ts#L15-L48"
+      }
+    },
+    "weights": {
+      "functional_correctness": 15,
+      "token_savings_potential": 15,
+      "measured_performance_evidence": 10,
+      "security": 15,
+      "local_capability": 10,
+      "architecture": 10,
+      "nse_fit": 10,
+      "test_quality": 5,
+      "license_fit": 5,
+      "sustainability": 5
+    },
+    "verified_static_subtotal": 17,
+    "maximum_with_unknowns": 87,
+    "final_score_100": null,
+    "status": "INCONCLUSIVE",
+    "stars": 9,
+    "forks": 1,
+    "created_at": "2026-03-31T18:08:25Z",
+    "updated_at": "2026-12-09T11:03:54Z",
+    "license_gate": "PENDING",
+    "decision": "Do not rank final until benchmark and independent acceptance."
+  },
+  {
+    "repo": "vllm-project/vllm",
+    "criteria": {
+      "functional_correctness": {
+        "score": null,
+        "reason": "Tests not run; source tests only.",
+        "evidence": "https://github.com/vllm-project/vllm/blob/0e94d321cae600b177156c72d74fcf8dc887780a/vllm/v1/core/block_pool.py#L40-L212"
+      },
+      "token_savings_potential": {
+        "score": null,
+        "reason": "No comparable accepted-task benchmark.",
+        "evidence": "https://github.com/vllm-project/vllm/blob/0e94d321cae600b177156c72d74fcf8dc887780a/vllm/v1/core/block_pool.py#L40-L212"
+      },
+      "measured_performance_evidence": {
+        "score": null,
+        "reason": "No same workload measured performance.",
+        "evidence": "https://github.com/vllm-project/vllm/blob/0e94d321cae600b177156c72d74fcf8dc887780a/vllm/v1/core/block_pool.py#L40-L212"
+      },
+      "security": {
+        "score": null,
+        "reason": "No independent threat-model regression.",
+        "evidence": "https://github.com/vllm-project/vllm/blob/0e94d321cae600b177156c72d74fcf8dc887780a/vllm/v1/core/block_pool.py#L40-L212"
+      },
+      "local_capability": {
+        "score": null,
+        "reason": "Not verified offline runtime.",
+        "evidence": "https://github.com/vllm-project/vllm/blob/0e94d321cae600b177156c72d74fcf8dc887780a/vllm/v1/core/block_pool.py#L40-L212"
+      },
+      "architecture": {
+        "score": 5,
+        "reason": "Pinned bounded donor mechanism and stated dependency boundary; whole architecture unreviewed.",
+        "evidence": "https://github.com/vllm-project/vllm/blob/0e94d321cae600b177156c72d74fcf8dc887780a/vllm/v1/core/block_pool.py#L40-L212"
+      },
+      "nse_fit": {
+        "score": 4,
+        "reason": "Mechanism fit from donor-specific integration opportunity; no integration executed.",
+        "evidence": "https://github.com/vllm-project/vllm/blob/0e94d321cae600b177156c72d74fcf8dc887780a/vllm/v1/core/block_pool.py#L40-L212"
+      },
+      "test_quality": {
+        "score": 2,
+        "reason": "Relevant source test read, not executed; coverage unknown.",
+        "evidence": "https://github.com/vllm-project/vllm/blob/0e94d321cae600b177156c72d74fcf8dc887780a/vllm/v1/core/block_pool.py#L40-L212"
+      },
+      "license_fit": {
+        "score": 3,
+        "reason": "Pinned source license evidence; full transitive review remains required.",
+        "evidence": "https://github.com/vllm-project/vllm/blob/0e94d321cae600b177156c72d74fcf8dc887780a/vllm/v1/core/block_pool.py#L40-L212"
+      },
+      "sustainability": {
+        "score": null,
+        "reason": "Metadata recency is not verified maintainer sustainability.",
+        "evidence": "https://github.com/vllm-project/vllm/blob/0e94d321cae600b177156c72d74fcf8dc887780a/vllm/v1/core/block_pool.py#L40-L212"
+      }
+    },
+    "weights": {
+      "functional_correctness": 15,
+      "token_savings_potential": 15,
+      "measured_performance_evidence": 10,
+      "security": 15,
+      "local_capability": 10,
+      "architecture": 10,
+      "nse_fit": 10,
+      "test_quality": 5,
+      "license_fit": 5,
+      "sustainability": 5
+    },
+    "verified_static_subtotal": 14,
+    "maximum_with_unknowns": 84,
+    "final_score_100": null,
+    "status": "INCONCLUSIVE",
+    "stars": 99616,
+    "forks": 26835,
+    "created_at": "2023-02-09T11:23:20Z",
+    "updated_at": "2026-12-26T06:32:37Z",
+    "license_gate": "PENDING",
+    "decision": "Do not rank final until benchmark and independent acceptance."
+  },
+  {
+    "repo": "yusufkaraaslan/Skill_Seekers",
+    "criteria": {
+      "functional_correctness": {
+        "score": null,
+        "reason": "Tests not run; source tests only.",
+        "evidence": "https://github.com/yusufkaraaslan/Skill_Seekers/blob/64140df0668dc5bfe2409ae68b74701248247c99/src/skill_seekers/cli/skill_indexer.py#L54-L86"
+      },
+      "token_savings_potential": {
+        "score": null,
+        "reason": "No comparable accepted-task benchmark.",
+        "evidence": "https://github.com/yusufkaraaslan/Skill_Seekers/blob/64140df0668dc5bfe2409ae68b74701248247c99/src/skill_seekers/cli/skill_indexer.py#L54-L86"
+      },
+      "measured_performance_evidence": {
+        "score": null,
+        "reason": "No same workload measured performance.",
+        "evidence": "https://github.com/yusufkaraaslan/Skill_Seekers/blob/64140df0668dc5bfe2409ae68b74701248247c99/src/skill_seekers/cli/skill_indexer.py#L54-L86"
+      },
+      "security": {
+        "score": null,
+        "reason": "No independent threat-model regression.",
+        "evidence": "https://github.com/yusufkaraaslan/Skill_Seekers/blob/64140df0668dc5bfe2409ae68b74701248247c99/src/skill_seekers/cli/skill_indexer.py#L54-L86"
+      },
+      "local_capability": {
+        "score": null,
+        "reason": "Not verified offline runtime.",
+        "evidence": "https://github.com/yusufkaraaslan/Skill_Seekers/blob/64140df0668dc5bfe2409ae68b74701248247c99/src/skill_seekers/cli/skill_indexer.py#L54-L86"
+      },
+      "architecture": {
+        "score": 5,
+        "reason": "Pinned bounded donor mechanism and stated dependency boundary; whole architecture unreviewed.",
+        "evidence": "https://github.com/yusufkaraaslan/Skill_Seekers/blob/64140df0668dc5bfe2409ae68b74701248247c99/src/skill_seekers/cli/skill_indexer.py#L54-L86"
+      },
+      "nse_fit": {
+        "score": 7,
+        "reason": "Mechanism fit from donor-specific integration opportunity; no integration executed.",
+        "evidence": "https://github.com/yusufkaraaslan/Skill_Seekers/blob/64140df0668dc5bfe2409ae68b74701248247c99/src/skill_seekers/cli/skill_indexer.py#L54-L86"
+      },
+      "test_quality": {
+        "score": 2,
+        "reason": "Relevant source test read, not executed; coverage unknown.",
+        "evidence": "https://github.com/yusufkaraaslan/Skill_Seekers/blob/64140df0668dc5bfe2409ae68b74701248247c99/src/skill_seekers/cli/skill_indexer.py#L54-L86"
+      },
+      "license_fit": {
+        "score": 3,
+        "reason": "Pinned source license evidence; full transitive review remains required.",
+        "evidence": "https://github.com/yusufkaraaslan/Skill_Seekers/blob/64140df0668dc5bfe2409ae68b74701248247c99/src/skill_seekers/cli/skill_indexer.py#L54-L86"
+      },
+      "sustainability": {
+        "score": null,
+        "reason": "Metadata recency is not verified maintainer sustainability.",
+        "evidence": "https://github.com/yusufkaraaslan/Skill_Seekers/blob/64140df0668dc5bfe2409ae68b74701248247c99/src/skill_seekers/cli/skill_indexer.py#L54-L86"
+      }
+    },
+    "weights": {
+      "functional_correctness": 15,
+      "token_savings_potential": 15,
+      "measured_performance_evidence": 10,
+      "security": 15,
+      "local_capability": 10,
+      "architecture": 10,
+      "nse_fit": 10,
+      "test_quality": 5,
+      "license_fit": 5,
+      "sustainability": 5
+    },
+    "verified_static_subtotal": 17,
+    "maximum_with_unknowns": 87,
+    "final_score_100": null,
+    "status": "INCONCLUSIVE",
+    "stars": 15553,
+    "forks": 1616,
+    "created_at": "2025-10-17T14:43:48Z",
+    "updated_at": "2026-12-26T03:34:59Z",
+    "license_gate": "PENDING",
+    "decision": "Do not rank final until benchmark and independent acceptance."
+  },
+  {
+    "repo": "zealgoswami-lab/skillreducer",
+    "criteria": {
+      "functional_correctness": {
+        "score": null,
+        "reason": "Tests not run; source tests only.",
+        "evidence": "https://github.com/zealgoswami-lab/skillreducer/blob/1c183b5b9f7ea814c40e9c9580a78b83aa71a783/skillreducer/stage1/ddmin.py#L8-L45"
+      },
+      "token_savings_potential": {
+        "score": null,
+        "reason": "No comparable accepted-task benchmark.",
+        "evidence": "https://github.com/zealgoswami-lab/skillreducer/blob/1c183b5b9f7ea814c40e9c9580a78b83aa71a783/skillreducer/stage1/ddmin.py#L8-L45"
+      },
+      "measured_performance_evidence": {
+        "score": null,
+        "reason": "No same workload measured performance.",
+        "evidence": "https://github.com/zealgoswami-lab/skillreducer/blob/1c183b5b9f7ea814c40e9c9580a78b83aa71a783/skillreducer/stage1/ddmin.py#L8-L45"
+      },
+      "security": {
+        "score": null,
+        "reason": "No independent threat-model regression.",
+        "evidence": "https://github.com/zealgoswami-lab/skillreducer/blob/1c183b5b9f7ea814c40e9c9580a78b83aa71a783/skillreducer/stage1/ddmin.py#L8-L45"
+      },
+      "local_capability": {
+        "score": null,
+        "reason": "Not verified offline runtime.",
+        "evidence": "https://github.com/zealgoswami-lab/skillreducer/blob/1c183b5b9f7ea814c40e9c9580a78b83aa71a783/skillreducer/stage1/ddmin.py#L8-L45"
+      },
+      "architecture": {
+        "score": 5,
+        "reason": "Pinned bounded donor mechanism and stated dependency boundary; whole architecture unreviewed.",
+        "evidence": "https://github.com/zealgoswami-lab/skillreducer/blob/1c183b5b9f7ea814c40e9c9580a78b83aa71a783/skillreducer/stage1/ddmin.py#L8-L45"
+      },
+      "nse_fit": {
+        "score": 7,
+        "reason": "Mechanism fit from donor-specific integration opportunity; no integration executed.",
+        "evidence": "https://github.com/zealgoswami-lab/skillreducer/blob/1c183b5b9f7ea814c40e9c9580a78b83aa71a783/skillreducer/stage1/ddmin.py#L8-L45"
+      },
+      "test_quality": {
+        "score": 2,
+        "reason": "Relevant source test read, not executed; coverage unknown.",
+        "evidence": "https://github.com/zealgoswami-lab/skillreducer/blob/1c183b5b9f7ea814c40e9c9580a78b83aa71a783/skillreducer/stage1/ddmin.py#L8-L45"
+      },
+      "license_fit": {
+        "score": 3,
+        "reason": "Pinned source license evidence; full transitive review remains required.",
+        "evidence": "https://github.com/zealgoswami-lab/skillreducer/blob/1c183b5b9f7ea814c40e9c9580a78b83aa71a783/skillreducer/stage1/ddmin.py#L8-L45"
+      },
+      "sustainability": {
+        "score": null,
+        "reason": "Metadata recency is not verified maintainer sustainability.",
+        "evidence": "https://github.com/zealgoswami-lab/skillreducer/blob/1c183b5b9f7ea814c40e9c9580a78b83aa71a783/skillreducer/stage1/ddmin.py#L8-L45"
+      }
+    },
+    "weights": {
+      "functional_correctness": 15,
+      "token_savings_potential": 15,
+      "measured_performance_evidence": 10,
+      "security": 15,
+      "local_capability": 10,
+      "architecture": 10,
+      "nse_fit": 10,
+      "test_quality": 5,
+      "license_fit": 5,
+      "sustainability": 5
+    },
+    "verified_static_subtotal": 17,
+    "maximum_with_unknowns": 87,
+    "final_score_100": null,
+    "status": "INCONCLUSIVE",
+    "stars": 9,
+    "forks": 3,
+    "created_at": "2026-06-30T11:58:55Z",
+    "updated_at": "2026-11-22T04:14:09Z",
+    "license_gate": "PENDING",
+    "decision": "Do not rank final until benchmark and independent acceptance."
+  },
+  {
+    "repo": "zhengyanzhao1997/SkillRouter",
+    "criteria": {
+      "functional_correctness": {
+        "score": null,
+        "reason": "Tests not run; source tests only.",
+        "evidence": "https://github.com/zhengyanzhao1997/SkillRouter/blob/2f0c69fe6786bfee6312a1ab5d5f69abdc6bd245/src/export_retrieval.py#L19-L59"
+      },
+      "token_savings_potential": {
+        "score": null,
+        "reason": "No comparable accepted-task benchmark.",
+        "evidence": "https://github.com/zhengyanzhao1997/SkillRouter/blob/2f0c69fe6786bfee6312a1ab5d5f69abdc6bd245/src/export_retrieval.py#L19-L59"
+      },
+      "measured_performance_evidence": {
+        "score": null,
+        "reason": "No same workload measured performance.",
+        "evidence": "https://github.com/zhengyanzhao1997/SkillRouter/blob/2f0c69fe6786bfee6312a1ab5d5f69abdc6bd245/src/export_retrieval.py#L19-L59"
+      },
+      "security": {
+        "score": null,
+        "reason": "No independent threat-model regression.",
+        "evidence": "https://github.com/zhengyanzhao1997/SkillRouter/blob/2f0c69fe6786bfee6312a1ab5d5f69abdc6bd245/src/export_retrieval.py#L19-L59"
+      },
+      "local_capability": {
+        "score": null,
+        "reason": "Not verified offline runtime.",
+        "evidence": "https://github.com/zhengyanzhao1997/SkillRouter/blob/2f0c69fe6786bfee6312a1ab5d5f69abdc6bd245/src/export_retrieval.py#L19-L59"
+      },
+      "architecture": {
+        "score": 5,
+        "reason": "Pinned bounded donor mechanism and stated dependency boundary; whole architecture unreviewed.",
+        "evidence": "https://github.com/zhengyanzhao1997/SkillRouter/blob/2f0c69fe6786bfee6312a1ab5d5f69abdc6bd245/src/export_retrieval.py#L19-L59"
+      },
+      "nse_fit": {
+        "score": 4,
+        "reason": "Mechanism fit from donor-specific integration opportunity; no integration executed.",
+        "evidence": "https://github.com/zhengyanzhao1997/SkillRouter/blob/2f0c69fe6786bfee6312a1ab5d5f69abdc6bd245/src/export_retrieval.py#L19-L59"
+      },
+      "test_quality": {
+        "score": 2,
+        "reason": "Relevant source test read, not executed; coverage unknown.",
+        "evidence": "https://github.com/zhengyanzhao1997/SkillRouter/blob/2f0c69fe6786bfee6312a1ab5d5f69abdc6bd245/src/export_retrieval.py#L19-L59"
+      },
+      "license_fit": {
+        "score": 3,
+        "reason": "Pinned source license evidence; full transitive review remains required.",
+        "evidence": "https://github.com/zhengyanzhao1997/SkillRouter/blob/2f0c69fe6786bfee6312a1ab5d5f69abdc6bd245/src/export_retrieval.py#L19-L59"
+      },
+      "sustainability": {
+        "score": null,
+        "reason": "Metadata recency is not verified maintainer sustainability.",
+        "evidence": "https://github.com/zhengyanzhao1997/SkillRouter/blob/2f0c69fe6786bfee6312a1ab5d5f69abdc6bd245/src/export_retrieval.py#L19-L59"
+      }
+    },
+    "weights": {
+      "functional_correctness": 15,
+      "token_savings_potential": 15,
+      "measured_performance_evidence": 10,
+      "security": 15,
+      "local_capability": 10,
+      "architecture": 10,
+      "nse_fit": 10,
+      "test_quality": 5,
+      "license_fit": 5,
+      "sustainability": 5
+    },
+    "verified_static_subtotal": 14,
+    "maximum_with_unknowns": 84,
+    "final_score_100": null,
+    "status": "INCONCLUSIVE",
+    "stars": 284,
+    "forks": 29,
+    "created_at": "2026-03-26T03:05:46Z",
+    "updated_at": "2026-12-26T02:35:22Z",
+    "license_gate": "PENDING",
+    "decision": "Do not rank final until benchmark and independent acceptance."
+  },
+  {
+    "repo": "zhuang-HE/skill-semantic-router",
+    "criteria": {
+      "functional_correctness": {
+        "score": null,
+        "reason": "Tests not run; source tests only.",
+        "evidence": "https://github.com/zhuang-HE/skill-semantic-router/blob/828ead8b62a493a50aecc53690ab4e120771d80d/skill_router.py#L57-L287"
+      },
+      "token_savings_potential": {
+        "score": null,
+        "reason": "No comparable accepted-task benchmark.",
+        "evidence": "https://github.com/zhuang-HE/skill-semantic-router/blob/828ead8b62a493a50aecc53690ab4e120771d80d/skill_router.py#L57-L287"
+      },
+      "measured_performance_evidence": {
+        "score": null,
+        "reason": "No same workload measured performance.",
+        "evidence": "https://github.com/zhuang-HE/skill-semantic-router/blob/828ead8b62a493a50aecc53690ab4e120771d80d/skill_router.py#L57-L287"
+      },
+      "security": {
+        "score": null,
+        "reason": "No independent threat-model regression.",
+        "evidence": "https://github.com/zhuang-HE/skill-semantic-router/blob/828ead8b62a493a50aecc53690ab4e120771d80d/skill_router.py#L57-L287"
+      },
+      "local_capability": {
+        "score": null,
+        "reason": "Not verified offline runtime.",
+        "evidence": "https://github.com/zhuang-HE/skill-semantic-router/blob/828ead8b62a493a50aecc53690ab4e120771d80d/skill_router.py#L57-L287"
+      },
+      "architecture": {
+        "score": 5,
+        "reason": "Pinned bounded donor mechanism and stated dependency boundary; whole architecture unreviewed.",
+        "evidence": "https://github.com/zhuang-HE/skill-semantic-router/blob/828ead8b62a493a50aecc53690ab4e120771d80d/skill_router.py#L57-L287"
+      },
+      "nse_fit": {
+        "score": 4,
+        "reason": "Mechanism fit from donor-specific integration opportunity; no integration executed.",
+        "evidence": "https://github.com/zhuang-HE/skill-semantic-router/blob/828ead8b62a493a50aecc53690ab4e120771d80d/skill_router.py#L57-L287"
+      },
+      "test_quality": {
+        "score": 2,
+        "reason": "Relevant source test read, not executed; coverage unknown.",
+        "evidence": "https://github.com/zhuang-HE/skill-semantic-router/blob/828ead8b62a493a50aecc53690ab4e120771d80d/skill_router.py#L57-L287"
+      },
+      "license_fit": {
+        "score": 3,
+        "reason": "Pinned source license evidence; full transitive review remains required.",
+        "evidence": "https://github.com/zhuang-HE/skill-semantic-router/blob/828ead8b62a493a50aecc53690ab4e120771d80d/skill_router.py#L57-L287"
+      },
+      "sustainability": {
+        "score": null,
+        "reason": "Metadata recency is not verified maintainer sustainability.",
+        "evidence": "https://github.com/zhuang-HE/skill-semantic-router/blob/828ead8b62a493a50aecc53690ab4e120771d80d/skill_router.py#L57-L287"
+      }
+    },
+    "weights": {
+      "functional_correctness": 15,
+      "token_savings_potential": 15,
+      "measured_performance_evidence": 10,
+      "security": 15,
+      "local_capability": 10,
+      "architecture": 10,
+      "nse_fit": 10,
+      "test_quality": 5,
+      "license_fit": 5,
+      "sustainability": 5
+    },
+    "verified_static_subtotal": 14,
+    "maximum_with_unknowns": 84,
+    "final_score_100": null,
+    "status": "INCONCLUSIVE",
+    "stars": 4,
+    "forks": 0,
+    "created_at": "2025-02-01T05:28:37Z",
+    "updated_at": "2026-12-15T21:50:58Z",
+    "license_gate": "PENDING",
+    "decision": "Do not rank final until benchmark and independent acceptance."
+  },
+  {
+    "repo": "zilliztech/GPTCache",
+    "criteria": {
+      "functional_correctness": {
+        "score": null,
+        "reason": "Tests not run; source tests only.",
+        "evidence": "https://github.com/zilliztech/GPTCache/blob/a74ac654473f7bf4109118e8576945161616e17a/gptcache/adapter/adapter.py#L12-L290"
+      },
+      "token_savings_potential": {
+        "score": null,
+        "reason": "No comparable accepted-task benchmark.",
+        "evidence": "https://github.com/zilliztech/GPTCache/blob/a74ac654473f7bf4109118e8576945161616e17a/gptcache/adapter/adapter.py#L12-L290"
+      },
+      "measured_performance_evidence": {
+        "score": null,
+        "reason": "No same workload measured performance.",
+        "evidence": "https://github.com/zilliztech/GPTCache/blob/a74ac654473f7bf4109118e8576945161616e17a/gptcache/adapter/adapter.py#L12-L290"
+      },
+      "security": {
+        "score": null,
+        "reason": "No independent threat-model regression.",
+        "evidence": "https://github.com/zilliztech/GPTCache/blob/a74ac654473f7bf4109118e8576945161616e17a/gptcache/adapter/adapter.py#L12-L290"
+      },
+      "local_capability": {
+        "score": null,
+        "reason": "Not verified offline runtime.",
+        "evidence": "https://github.com/zilliztech/GPTCache/blob/a74ac654473f7bf4109118e8576945161616e17a/gptcache/adapter/adapter.py#L12-L290"
+      },
+      "architecture": {
+        "score": 5,
+        "reason": "Pinned bounded donor mechanism and stated dependency boundary; whole architecture unreviewed.",
+        "evidence": "https://github.com/zilliztech/GPTCache/blob/a74ac654473f7bf4109118e8576945161616e17a/gptcache/adapter/adapter.py#L12-L290"
+      },
+      "nse_fit": {
+        "score": 7,
+        "reason": "Mechanism fit from donor-specific integration opportunity; no integration executed.",
+        "evidence": "https://github.com/zilliztech/GPTCache/blob/a74ac654473f7bf4109118e8576945161616e17a/gptcache/adapter/adapter.py#L12-L290"
+      },
+      "test_quality": {
+        "score": 2,
+        "reason": "Relevant source test read, not executed; coverage unknown.",
+        "evidence": "https://github.com/zilliztech/GPTCache/blob/a74ac654473f7bf4109118e8576945161616e17a/gptcache/adapter/adapter.py#L12-L290"
+      },
+      "license_fit": {
+        "score": 3,
+        "reason": "Pinned source license evidence; full transitive review remains required.",
+        "evidence": "https://github.com/zilliztech/GPTCache/blob/a74ac654473f7bf4109118e8576945161616e17a/gptcache/adapter/adapter.py#L12-L290"
+      },
+      "sustainability": {
+        "score": null,
+        "reason": "Metadata recency is not verified maintainer sustainability.",
+        "evidence": "https://github.com/zilliztech/GPTCache/blob/a74ac654473f7bf4109118e8576945161616e17a/gptcache/adapter/adapter.py#L12-L290"
+      }
+    },
+    "weights": {
+      "functional_correctness": 15,
+      "token_savings_potential": 15,
+      "measured_performance_evidence": 10,
+      "security": 15,
+      "local_capability": 10,
+      "architecture": 10,
+      "nse_fit": 10,
+      "test_quality": 5,
+      "license_fit": 5,
+      "sustainability": 5
+    },
+    "verified_static_subtotal": 17,
+    "maximum_with_unknowns": 87,
+    "final_score_100": null,
+    "status": "INCONCLUSIVE",
+    "stars": 8245,
+    "forks": 612,
+    "created_at": "2023-03-24T05:51:16Z",
+    "updated_at": "2026-12-26T04:16:39Z",
+    "license_gate": "PENDING",
+    "decision": "Do not rank final until benchmark and independent acceptance."
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "directive":"NEX SKILL ENGINE — MASTER GLOBAL RESEARCH DIRECTIVE V2.0",
+  "project":"NEX Skill Engine (NSE)",
+  "repository":"https://github.com/Naveax/nex-skill-engine-NSE-",
+  "baseline_commit":"41f662796f8e295d01503eb083c4781390fd233e",
+  "baseline_tree":"5a8e0f634d8ef8eb99c248b8f0358b1080db757c",
+  "research_branch":"research/global-research-v2",
+  "date":"2026-12-26",
+  "mode":"RESEARCH_ONLY",
+  "paid_api_experiment_authorized":false,
+  "incremental_daily_cost_target_usd":0.30,
+  "categories":120,
+  "work_packages":["A01","A02","A03","A04","A05","A06","A07","A08","A09","A10","A11","A12","A13","A14","A15","A16","A17","A18","A19","A20"],
+  "levels":{"L0":"discovered only; source and relevance unreviewed","L1":"metadata reviewed; license may remain unknown","L2":"targeted technical source review","L3":"deep targeted source, algorithm, tests and dependency review; not whole-repository correctness"},
+  "completion_gate":"all categories evaluated or blocked with reason; seed/platform/reference coverage; real relevant discovery saturation; important donors deep review; evidence and files verified",
+  "restrictions":["no production implementation","no automatic installation","no untrusted execution","no private data or licensed archive publication","no direct merge/deploy/release","no paid experiments"]
+}

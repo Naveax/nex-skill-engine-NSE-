@@ -1,0 +1,2776 @@
+{
+  "as_of": "2026-12-26",
+  "scope": "Exact directive seed labels, aliases, technology families and relevant distinct candidate repositories. Metadata verification alone is not deep review. Repositories counted by canonical ID, not seed labels.",
+  "counts": {
+    "METADATA_VERIFIED": 87,
+    "DATASET_CARD_VERIFIED": 1
+  },
+  "seed_count": 88,
+  "rows": [
+    {
+      "seed_id": "SEED-001",
+      "seed": "AgentSkillOS",
+      "group": "large_skill_library",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "ynulihao/AgentSkillOS",
+          "canonical_name": "ynulihao/AgentSkillOS",
+          "url": "https://github.com/ynulihao/AgentSkillOS",
+          "repository_id": "1141918448",
+          "head_sha": "c3cfae10ea34a13973c461273ad9c5cc4aa907fe",
+          "source_review_commits": [],
+          "purpose": "Build your agent from 200,000+ skills via skill RETRIEVAL & ORCHESTRATION",
+          "metadata_spdx": null,
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 5,
+          "evidence": "https://api.github.com/repos/ynulihao/AgentSkillOS",
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-002",
+      "seed": "SkillCenter",
+      "group": "large_skill_library",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "LabRAI/SkillCenter",
+          "canonical_name": "LabRAI/SkillCenter",
+          "url": "https://github.com/LabRAI/SkillCenter",
+          "repository_id": "1200684271",
+          "head_sha": "055e29ee68630e8659015be2ff7a49878c5dd8a0",
+          "source_review_commits": [],
+          "purpose": null,
+          "metadata_spdx": "MIT",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 6,
+          "evidence": "https://api.github.com/repos/LabRAI/SkillCenter",
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-003",
+      "seed": "SkillMD-138K",
+      "group": "large_skill_library",
+      "check_status": "DATASET_CARD_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [],
+      "source_links": [
+        "https://huggingface.co/datasets/FayeZC/SkillMD-138K"
+      ],
+      "note": "Dataset card, not a source-code repository; counts publisher claims.",
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-004",
+      "seed": "Agent Skills Corpus",
+      "group": "large_skill_library",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "lawrence3699/agent-skills-corpus",
+          "canonical_name": "lawrence3699/agent-skills-corpus",
+          "url": "https://github.com/lawrence3699/agent-skills-corpus",
+          "repository_id": "1304603357",
+          "head_sha": "5b5b4df597b0474c01f6a28f2061c109d3ad9d72",
+          "source_review_commits": [],
+          "purpose": "Reproducible dataset of 55,698 public Agent Skills (SKILL.md) across GitHub/GitLab/Gitee — deduped, two-axis classified, license-gated. 2026-07-18 snapshot.",
+          "metadata_spdx": "NOASSERTION",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 2,
+          "evidence": "https://api.github.com/repos/lawrence3699/agent-skills-corpus",
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-005",
+      "seed": "Skill-Usage",
+      "group": "large_skill_library",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "UCSB-NLP-Chang/Skill-Usage",
+          "canonical_name": "UCSB-NLP-Chang/Skill-Usage",
+          "url": "https://github.com/UCSB-NLP-Chang/Skill-Usage",
+          "repository_id": "1199905065",
+          "head_sha": "03446d16f7b659ccc93ac5bd512f62e9b7fabb45",
+          "source_review_commits": [],
+          "purpose": null,
+          "metadata_spdx": null,
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 2,
+          "evidence": "https://api.github.com/repos/UCSB-NLP-Chang/Skill-Usage",
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-006",
+      "seed": "DSH Awesome Skills",
+      "group": "large_skill_library",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "ryasrk/dsh-awesome-skills",
+          "canonical_name": "ryasrk/dsh-awesome-skills",
+          "url": "https://github.com/ryasrk/dsh-awesome-skills",
+          "repository_id": "1352158929",
+          "head_sha": "145af52e50207cca4d30c10c356dfb222d65270f",
+          "source_review_commits": [],
+          "purpose": "Plugin Skills for agents",
+          "metadata_spdx": null,
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": "https://api.github.com/repos/ryasrk/dsh-awesome-skills",
+          "license_admission": "NOT_APPROVED"
+        },
+        {
+          "candidate": "yzfly/awesome-dsh-skills",
+          "canonical_name": "yzfly/awesome-dsh-skills",
+          "url": "https://github.com/yzfly/awesome-dsh-skills",
+          "repository_id": "1344363123",
+          "head_sha": "1f4ee62c16cbbf81887af26166a6964ea803d327",
+          "source_review_commits": [],
+          "purpose": "Awesome DeepSeek Harness (DSH) Skills - auto-discovered, verified & categorized · DSH 技能自动发现与实测榜单，每日更新 ",
+          "metadata_spdx": "CC0-1.0",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": "https://api.github.com/repos/yzfly/awesome-dsh-skills",
+          "license_admission": "NOT_APPROVED"
+        },
+        {
+          "candidate": "zhiwehu/awesome_dsh_skills",
+          "canonical_name": "zhiwehu/awesome_dsh_skills",
+          "url": "https://github.com/zhiwehu/awesome_dsh_skills",
+          "repository_id": "1385163066",
+          "head_sha": "d5ddb1c227fef0d3d1ccc79274a93ff59852aa62",
+          "source_review_commits": [],
+          "purpose": "A collection of DSH (DeepSeek Harness) agent skills — reusable, task-specific instructions that teach an agent to finish a whole job.",
+          "metadata_spdx": "MIT",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": "https://api.github.com/repos/zhiwehu/awesome_dsh_skills",
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": "Ambiguous name; three distinct projects, not assumed identical.",
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-007",
+      "seed": "Agentic Awesome Skills",
+      "group": "large_skill_library",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "sickn33/agentic-awesome-skills",
+          "canonical_name": "sickn33/agentic-awesome-skills",
+          "url": "https://github.com/sickn33/agentic-awesome-skills",
+          "repository_id": "1134426800",
+          "head_sha": "52ba43324506791ece6c93a3dbe6d335635eecb6",
+          "source_review_commits": [],
+          "purpose": "3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+          "metadata_spdx": "MIT",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": "https://api.github.com/repos/sickn33/agentic-awesome-skills",
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-008",
+      "seed": "Antigravity Awesome Skills",
+      "group": "large_skill_library",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "sickn33/agentic-awesome-skills",
+          "canonical_name": "sickn33/agentic-awesome-skills",
+          "url": "https://github.com/sickn33/agentic-awesome-skills",
+          "repository_id": "1134426800",
+          "head_sha": "52ba43324506791ece6c93a3dbe6d335635eecb6",
+          "source_review_commits": [],
+          "purpose": "3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+          "metadata_spdx": "MIT",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": "https://api.github.com/repos/sickn33/agentic-awesome-skills",
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": "Alias sickn33/antigravity-awesome-skills; same ID as Agentic Awesome Skills.",
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-009",
+      "seed": "VoltAgent Awesome Agent Skills",
+      "group": "large_skill_library",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "VoltAgent/claude-code-skills",
+          "canonical_name": "VoltAgent/claude-code-skills",
+          "url": "https://github.com/VoltAgent/claude-code-skills",
+          "repository_id": "1084853233",
+          "head_sha": "ce4763dc3ae92b1b6d1afb95ac8fc3d3fcdabdad",
+          "source_review_commits": [],
+          "purpose": "Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
+          "metadata_spdx": "MIT",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": "https://api.github.com/repos/VoltAgent/claude-code-skills",
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": "Alias VoltAgent/awesome-agent-skills.",
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-010",
+      "seed": "ComposioHQ Awesome Claude Skills",
+      "group": "large_skill_library",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "ComposioHQ/awesome-claude-skills",
+          "canonical_name": "ComposioHQ/awesome-claude-skills",
+          "url": "https://github.com/ComposioHQ/awesome-claude-skills",
+          "repository_id": "1078079172",
+          "head_sha": "be2a406907dbc61b73e6827ded415c96139d13a2",
+          "source_review_commits": [],
+          "purpose": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
+          "metadata_spdx": null,
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": "https://api.github.com/repos/ComposioHQ/awesome-claude-skills",
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-011",
+      "seed": "Anthropic Skills",
+      "group": "large_skill_library",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "anthropics/skills",
+          "canonical_name": "anthropics/skills",
+          "url": "https://github.com/anthropics/skills",
+          "repository_id": "1061953414",
+          "head_sha": "719bc4d770751e89b8937629f83a2f87bcdef070",
+          "source_review_commits": [],
+          "purpose": "Public repository for Agent Skills",
+          "metadata_spdx": null,
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": "https://api.github.com/repos/anthropics/skills",
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-012",
+      "seed": "OpenAI Skills",
+      "group": "large_skill_library",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "openai/skills",
+          "canonical_name": "openai/skills",
+          "url": "https://github.com/openai/skills",
+          "repository_id": "1103643573",
+          "head_sha": "49f948faa9258a0c61caceaf225e179651397431",
+          "source_review_commits": [],
+          "purpose": "Skills Catalog for Codex",
+          "metadata_spdx": null,
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": "https://api.github.com/repos/openai/skills",
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-013",
+      "seed": "Google Skill Reach",
+      "group": "large_skill_library",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "google/skill-reach",
+          "canonical_name": "google/skill-reach",
+          "url": "https://github.com/google/skill-reach",
+          "repository_id": "1357487276",
+          "head_sha": "aa9bd3cc847827bc29963320ce227c9ee7c23d72",
+          "source_review_commits": [],
+          "purpose": "An evaluation suite for AI agent skill triggering and collision detection",
+          "metadata_spdx": "Apache-2.0",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 5,
+          "evidence": "https://api.github.com/repos/google/skill-reach",
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-014",
+      "seed": "Microsoft Agent Skills",
+      "group": "large_skill_library",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "microsoft/skills",
+          "canonical_name": "microsoft/skills",
+          "url": "https://github.com/microsoft/skills",
+          "repository_id": "1135891523",
+          "head_sha": "a50fc3f32c922763fef923d8ce4623fd5badbf73",
+          "source_review_commits": [],
+          "purpose": "Skills, MCP servers, Custom Agents, Agents.md for SDKs to ground Coding Agents",
+          "metadata_spdx": "MIT",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": "https://api.github.com/repos/microsoft/skills",
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-015",
+      "seed": "GitHub Awesome Copilot",
+      "group": "large_skill_library",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "github/awesome-copilot",
+          "canonical_name": "github/awesome-copilot",
+          "url": "https://github.com/github/awesome-copilot",
+          "repository_id": "1000362065",
+          "head_sha": "72b50b3a8e3730d0d4f715cb8202740894414f74",
+          "source_review_commits": [],
+          "purpose": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
+          "metadata_spdx": "MIT",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": "https://api.github.com/repos/github/awesome-copilot",
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-016",
+      "seed": "Vercel Agent Skills",
+      "group": "large_skill_library",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "vercel-labs/agent-skills",
+          "canonical_name": "vercel-labs/agent-skills",
+          "url": "https://github.com/vercel-labs/agent-skills",
+          "repository_id": "1112540808",
+          "head_sha": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+          "source_review_commits": [],
+          "purpose": "Vercel's official collection of agent skills",
+          "metadata_spdx": null,
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": "https://api.github.com/repos/vercel-labs/agent-skills",
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-017",
+      "seed": "OpenHands Extensions",
+      "group": "large_skill_library",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "OpenHands/extensions",
+          "canonical_name": "OpenHands/extensions",
+          "url": "https://github.com/OpenHands/extensions",
+          "repository_id": "1103178683",
+          "head_sha": "249254e38baf8246f673b7191e6617a3be44ac94",
+          "source_review_commits": [],
+          "purpose": "Public registry for OpenHands extensions.",
+          "metadata_spdx": "MIT",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": "https://api.github.com/repos/OpenHands/extensions",
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-018",
+      "seed": "Hermes Agent Skills",
+      "group": "large_skill_library",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "NousResearch/hermes-agent",
+          "canonical_name": "NousResearch/hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "repository_id": "1024554267",
+          "head_sha": "feb22434098baa14ec7e7b6d2fb2d453d457ff1c",
+          "source_review_commits": [],
+          "purpose": "The agent that grows with you",
+          "metadata_spdx": "NOASSERTION",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": "https://api.github.com/repos/NousResearch/hermes-agent",
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-019",
+      "seed": "OpenClaw Skills",
+      "group": "large_skill_library",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "openclaw/agent-skills",
+          "canonical_name": "openclaw/agent-skills",
+          "url": "https://github.com/openclaw/agent-skills",
+          "repository_id": "1246722622",
+          "head_sha": "d8a6b692d34ab413e21eb8e33c87abe7fc7ffcd8",
+          "source_review_commits": [],
+          "purpose": "Useful skills for agents and claws.",
+          "metadata_spdx": "MIT",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": "https://api.github.com/repos/openclaw/agent-skills",
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": "openclaw/skills returned 404; actual canonical candidate identified.",
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-020",
+      "seed": "Babysitter",
+      "group": "large_skill_library",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "a5c-ai/babysitter",
+          "canonical_name": "a5c-ai/babysitter",
+          "url": "https://github.com/a5c-ai/babysitter",
+          "repository_id": "1128400700",
+          "head_sha": "feb68abe397acc14f32b34984975c48fedba2b33",
+          "source_review_commits": [],
+          "purpose": "Babysitter enforces obedience on agentic workforces and enables them to manage extremely complex tasks and workflows through deterministic, hallucination-free self-orchestration",
+          "metadata_spdx": "MIT",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": "https://api.github.com/repos/a5c-ai/babysitter",
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-021",
+      "seed": "Superpowers",
+      "group": "large_skill_library",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "obra/superpowers",
+          "canonical_name": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "repository_id": "1073224795",
+          "head_sha": "522986dabe61efd8bee711a6ffe30df679cf6195",
+          "source_review_commits": [],
+          "purpose": "An agentic skills framework & software development methodology that works.",
+          "metadata_spdx": "MIT",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": "https://api.github.com/repos/obra/superpowers",
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-022",
+      "seed": "Everything Claude Code",
+      "group": "large_skill_library",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "affaan-m/ECC",
+          "canonical_name": "affaan-m/ECC",
+          "url": "https://github.com/affaan-m/ECC",
+          "repository_id": "1136590548",
+          "head_sha": "88e768f5966094ce7ee163d205ce61c0a566ae31",
+          "source_review_commits": [],
+          "purpose": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+          "metadata_spdx": "MIT",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": "https://api.github.com/repos/affaan-m/ECC",
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": "Alias affaan-m/everything-claude-code.",
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-023",
+      "seed": "BMAD Method",
+      "group": "large_skill_library",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "bmad-code-org/BMAD-METHOD",
+          "canonical_name": "bmad-code-org/BMAD-METHOD",
+          "url": "https://github.com/bmad-code-org/BMAD-METHOD",
+          "repository_id": "965615190",
+          "head_sha": "2047f07bc848a1f92fa28790237092cf3d260427",
+          "source_review_commits": [],
+          "purpose": "Breakthrough Method for Agile Ai Driven Development",
+          "metadata_spdx": "NOASSERTION",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": "https://api.github.com/repos/bmad-code-org/BMAD-METHOD",
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-024",
+      "seed": "Skill Seekers",
+      "group": "skill_technology",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "yusufkaraaslan/Skill_Seekers",
+          "canonical_name": "yusufkaraaslan/Skill_Seekers",
+          "url": "https://github.com/yusufkaraaslan/Skill_Seekers",
+          "repository_id": "1078319457",
+          "head_sha": "64140df0668dc5bfe2409ae68b74701248247c99",
+          "source_review_commits": [
+            "64140df0668dc5bfe2409ae68b74701248247c99"
+          ],
+          "purpose": "Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection",
+          "metadata_spdx": "MIT",
+          "metadata_status": "VERIFIED",
+          "review_level": "L3",
+          "pinned_source_files": 0,
+          "evidence": "https://api.github.com/repos/yusufkaraaslan/Skill_Seekers",
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-025",
+      "seed": "SkillReducer",
+      "group": "skill_technology",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "zealgoswami-lab/skillreducer",
+          "canonical_name": "zealgoswami-lab/skillreducer",
+          "url": "https://github.com/zealgoswami-lab/skillreducer",
+          "repository_id": "1285014283",
+          "head_sha": "1c183b5b9f7ea814c40e9c9580a78b83aa71a783",
+          "source_review_commits": [
+            "1c183b5b9f7ea814c40e9c9580a78b83aa71a783"
+          ],
+          "purpose": null,
+          "metadata_spdx": "MIT",
+          "metadata_status": "VERIFIED",
+          "review_level": "L3",
+          "pinned_source_files": 0,
+          "evidence": "https://api.github.com/repos/zealgoswami-lab/skillreducer",
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [
+        "https://arxiv.org/abs/2603.29919"
+      ],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-026",
+      "seed": "Skill Router",
+      "group": "skill_technology",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "jax-agent/skill-router",
+          "canonical_name": "jax-agent/skill-router",
+          "url": "https://github.com/jax-agent/skill-router",
+          "repository_id": "1174328872",
+          "head_sha": "fc0d038fb66787eaf983eeb8f05e1907fda46820",
+          "source_review_commits": [],
+          "purpose": "One skill to route them all — meta-skill that gives AI agents unlimited skills without burning context tokens",
+          "metadata_spdx": "MIT",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": "https://api.github.com/repos/jax-agent/skill-router",
+          "license_admission": "NOT_APPROVED"
+        },
+        {
+          "candidate": "coderdoctor97/Skill-Router",
+          "canonical_name": "coderdoctor97/Skill-Router",
+          "url": "https://github.com/coderdoctor97/Skill-Router",
+          "repository_id": "1347068857",
+          "head_sha": "38920dd867a50f13596c3582a1da3b7cd70cf331",
+          "source_review_commits": [],
+          "purpose": "Deterministic skill discovery and routing for AI coding agents. Indexes SKILL.md libraries to cheaply filter, rank, and recommend the minimal relevant skill set for tasks using structured intent, boundary rules, and ambiguity detection.",
+          "metadata_spdx": "MIT",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": "https://api.github.com/repos/coderdoctor97/Skill-Router",
+          "license_admission": "NOT_APPROVED"
+        },
+        {
+          "candidate": "ClintMoody/skill-router",
+          "canonical_name": "ClintMoody/skill-router",
+          "url": "https://github.com/ClintMoody/skill-router",
+          "repository_id": "1229094115",
+          "head_sha": "272609608e193b2b709dee33a15feecc55f0c6a7",
+          "source_review_commits": [],
+          "purpose": "Surface ambiguous skill matches before AI coding agents auto-route. Hook for Claude Code, plugin for Hermes Agent.",
+          "metadata_spdx": "MIT",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": "https://api.github.com/repos/ClintMoody/skill-router",
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": "Multiple independent candidates; no claim of common upstream.",
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-027",
+      "seed": "Skill Runner",
+      "group": "skill_technology",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "leike0813/Skill-Runner",
+          "canonical_name": "leike0813/Skill-Runner",
+          "url": "https://github.com/leike0813/Skill-Runner",
+          "repository_id": "1141729973",
+          "head_sha": "c79d77477c76451ada2ca8a49bfb7e8306e45bf1",
+          "source_review_commits": [],
+          "purpose": "A unified execution framework for AI agent skills",
+          "metadata_spdx": "MIT",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": "https://api.github.com/repos/leike0813/Skill-Runner",
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-028",
+      "seed": "Skill Mining",
+      "group": "skill_technology",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "voodootikigod/skill-mining",
+          "canonical_name": "voodootikigod/skill-mining",
+          "url": "https://github.com/voodootikigod/skill-mining",
+          "repository_id": "1258430046",
+          "head_sha": "b5ec53d684c35d7a14eedced0e79668b2e19fdec",
+          "source_review_commits": [],
+          "purpose": null,
+          "metadata_spdx": "MIT",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": "https://api.github.com/repos/voodootikigod/skill-mining",
+          "license_admission": "NOT_APPROVED"
+        },
+        {
+          "candidate": "Sagart-cactus/skill-miner",
+          "canonical_name": "Sagart-cactus/skill-miner",
+          "url": "https://github.com/Sagart-cactus/skill-miner",
+          "repository_id": "1299434494",
+          "head_sha": "b88bdb712806053c73a12d206608f72126f2a759",
+          "source_review_commits": [],
+          "purpose": "Mine your coding-agent session history (Claude Code, Codex, opencode, pi) to discover and build the skills you or your team should create",
+          "metadata_spdx": "MIT",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": "https://api.github.com/repos/Sagart-cactus/skill-miner",
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-029",
+      "seed": "Skill Shrinker",
+      "group": "skill_technology",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "uniqaiapp/skill-shrinker",
+          "canonical_name": "uniqaiapp/skill-shrinker",
+          "url": "https://github.com/uniqaiapp/skill-shrinker",
+          "repository_id": "1436771999",
+          "head_sha": "4a3642046a5c01785ff0a5100f8b67674aff37eb",
+          "source_review_commits": [],
+          "purpose": "Skill shrinker: compresses SKILL.md, AGENTS.md, CLAUDE.md and .cursor/rules files so agents load fewer tokens per turn. Finds duplicate rules, long examples, dead sections; reports tokens before/after (stdlib Python, no deps). Keeps every instruction, drops the padding. Claude Code skill + Codex/Cursor rules. By UniqAI.",
+          "metadata_spdx": "MIT",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": "https://api.github.com/repos/uniqaiapp/skill-shrinker",
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-030",
+      "seed": "Progressive Skill",
+      "group": "skill_technology",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "freehul/progressive-skill",
+          "canonical_name": "freehul/progressive-skill",
+          "url": "https://github.com/freehul/progressive-skill",
+          "repository_id": "1322161560",
+          "head_sha": "0c84335966ea95833494a9b7791d3d58ef32fa0e",
+          "source_review_commits": [],
+          "purpose": "Smart skill index compaction for Hermes Agent — progressive disclosure with budget control and usage-frequency learning. Cuts skills index ~70% tokens (issue #22620).",
+          "metadata_spdx": "MIT",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": "https://api.github.com/repos/freehul/progressive-skill",
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-031",
+      "seed": "Repo-to-Skill",
+      "group": "skill_technology",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "AbinashBalaraman/repo-to-skill",
+          "canonical_name": "AbinashBalaraman/repo-to-skill",
+          "url": "https://github.com/AbinashBalaraman/repo-to-skill",
+          "repository_id": "1385123523",
+          "head_sha": "b75df2a9285a1164948e2eeac369877eda58ba25",
+          "source_review_commits": [],
+          "purpose": "Convert any repository into a portable agent skill",
+          "metadata_spdx": "MIT",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": "https://api.github.com/repos/AbinashBalaraman/repo-to-skill",
+          "license_admission": "NOT_APPROVED"
+        },
+        {
+          "candidate": "louiswang524/repo-to-skill",
+          "canonical_name": "louiswang524/repo-to-skill",
+          "url": "https://github.com/louiswang524/repo-to-skill",
+          "repository_id": "1189292723",
+          "head_sha": "6a05536d5e60fcd4830d3e0d61e9a9ddf7d2fc7a",
+          "source_review_commits": [],
+          "purpose": "A Claude Code skill that converts any GitHub repo into a runnable Claude Code skill",
+          "metadata_spdx": null,
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": "https://api.github.com/repos/louiswang524/repo-to-skill",
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-032",
+      "seed": "Datalayer Agent Skills",
+      "group": "skill_technology",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "datalayer/agent-skills",
+          "canonical_name": "datalayer/agent-skills",
+          "url": "https://github.com/datalayer/agent-skills",
+          "repository_id": "1096260670",
+          "head_sha": "0d5601569d9b721d833344339292a5721eabbea5",
+          "source_review_commits": [],
+          "purpose": "🤖 🧰 Agent Skills — Create, manage, and execute reusable code-based tool compositions for AI agents.",
+          "metadata_spdx": "BSD-3-Clause",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": "https://api.github.com/repos/datalayer/agent-skills",
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-033",
+      "seed": "Agent Token Saver",
+      "group": "skill_technology",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "Supersynergy/agent-token-saver",
+          "canonical_name": "Supersynergy/agent-token-saver",
+          "url": "https://github.com/Supersynergy/agent-token-saver",
+          "repository_id": "1197605537",
+          "head_sha": "9251dab988ed09585cb69fe140386e68bd709c42",
+          "source_review_commits": [
+            "9251dab988ed09585cb69fe140386e68bd709c42"
+          ],
+          "purpose": "TypeScript/Bun tools for coding agents. Run checks once, keep complete evidence, and test output filters against task-specific requirements. No runtime packages.",
+          "metadata_spdx": "MIT",
+          "metadata_status": "VERIFIED",
+          "review_level": "L3",
+          "pinned_source_files": 0,
+          "evidence": "https://api.github.com/repos/Supersynergy/agent-token-saver",
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-034",
+      "seed": "Cisco Skill Scanner",
+      "group": "skill_technology",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "cisco-ai-defense/skill-scanner",
+          "canonical_name": "cisco-ai-defense/skill-scanner",
+          "url": "https://github.com/cisco-ai-defense/skill-scanner",
+          "repository_id": "1144727401",
+          "head_sha": "8ca4e5a880ac2b284870ea0470a352650c274d2c",
+          "source_review_commits": [
+            "8ca4e5a880ac2b284870ea0470a352650c274d2c"
+          ],
+          "purpose": "Security Scanner for Agent Skills",
+          "metadata_spdx": "NOASSERTION",
+          "metadata_status": "VERIFIED",
+          "review_level": "L3",
+          "pinned_source_files": 0,
+          "evidence": "https://api.github.com/repos/cisco-ai-defense/skill-scanner",
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-035",
+      "seed": "Voyager",
+      "group": "skill_technology",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "MineDojo/Voyager",
+          "canonical_name": "MineDojo/Voyager",
+          "url": "https://github.com/MineDojo/Voyager",
+          "repository_id": "645471238",
+          "head_sha": "55e45a880755d0c8c66ca7fb5fe7962ac8974f89",
+          "source_review_commits": [
+            "55e45a880755d0c8c66ca7fb5fe7962ac8974f89"
+          ],
+          "purpose": "An Open-Ended Embodied Agent with Large Language Models",
+          "metadata_spdx": "MIT",
+          "metadata_status": "VERIFIED",
+          "review_level": "L2",
+          "pinned_source_files": 0,
+          "evidence": "https://api.github.com/repos/MineDojo/Voyager",
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": "Minecraft skills benchmark; software engineering transfer unproven.",
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-036",
+      "seed": "SkillWeaver",
+      "group": "skill_technology",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "OSU-NLP-Group/SkillWeaver",
+          "canonical_name": "OSU-NLP-Group/SkillWeaver",
+          "url": "https://github.com/OSU-NLP-Group/SkillWeaver",
+          "repository_id": "963623365",
+          "head_sha": "f2a63d65d0f6ff46ac30e817cede8797f8f25b97",
+          "source_review_commits": [
+            "f2a63d65d0f6ff46ac30e817cede8797f8f25b97"
+          ],
+          "purpose": "SkillWeaver is a framework to enable web agent self-improvement through environment exploration and skill synthesis.",
+          "metadata_spdx": "MIT",
+          "metadata_status": "VERIFIED",
+          "review_level": "L2",
+          "pinned_source_files": 0,
+          "evidence": "https://api.github.com/repos/OSU-NLP-Group/SkillWeaver",
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-037",
+      "seed": "SkillsBench",
+      "group": "skill_technology",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "benchflow-ai/skillsbench",
+          "canonical_name": "benchflow-ai/skillsbench",
+          "url": "https://github.com/benchflow-ai/skillsbench",
+          "repository_id": "1124479538",
+          "head_sha": "c4fd665ad7221c9071263668fd77adf6ad3703d7",
+          "source_review_commits": [],
+          "purpose": "SkillsBench evaluates how well skills work and how effective agents are at using them.",
+          "metadata_spdx": "Apache-2.0",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": "https://api.github.com/repos/benchflow-ai/skillsbench",
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [
+        "https://arxiv.org/abs/2602.12670"
+      ],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-038",
+      "seed": "Serena",
+      "group": "code_access",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "oraios/serena",
+          "canonical_name": "oraios/serena",
+          "url": "https://github.com/oraios/serena",
+          "repository_id": "953683578",
+          "head_sha": "4ae5e870e05804d7c05f296f199848061670bbcf",
+          "source_review_commits": [
+            "4ae5e870e05804d7c05f296f199848061670bbcf"
+          ],
+          "purpose": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
+          "metadata_spdx": "NOASSERTION",
+          "metadata_status": "VERIFIED",
+          "review_level": "L3",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/oraios/serena",
+            "https://api.github.com/repos/oraios/serena/commits/main",
+            "https://api.github.com/repos/oraios/serena/git/trees/507b4d4f22ee90b58a7cab0199dd1e8d89c0b722?recursive=1",
+            "https://github.com/oraios/serena/blob/4ae5e870e05804d7c05f296f199848061670bbcf/src/serena/tools/symbol_tools.py#L45-L140",
+            "https://github.com/oraios/serena/blob/4ae5e870e05804d7c05f296f199848061670bbcf/LICENSE",
+            "https://github.com/oraios/serena/blob/4ae5e870e05804d7c05f296f199848061670bbcf/test/serena/test_symbol.py"
+          ],
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-039",
+      "seed": "RTK",
+      "group": "code_access",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "rtk-ai/rtk",
+          "canonical_name": "rtk-ai/rtk",
+          "url": "https://github.com/rtk-ai/rtk",
+          "repository_id": "1139971460",
+          "head_sha": "bfdbcec4153fbd69da7845c66802ebdac757c631",
+          "source_review_commits": [
+            "bfdbcec4153fbd69da7845c66802ebdac757c631"
+          ],
+          "purpose": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
+          "metadata_spdx": "Apache-2.0",
+          "metadata_status": "VERIFIED",
+          "review_level": "L3",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/rtk-ai/rtk",
+            "https://api.github.com/repos/rtk-ai/rtk/commits/develop",
+            "https://api.github.com/repos/rtk-ai/rtk/git/trees/e047164de4ddb7d6f8f3bab0f99aab0f2eef4926?recursive=1",
+            "https://github.com/rtk-ai/rtk/blob/bfdbcec4153fbd69da7845c66802ebdac757c631/src/core/runner.rs#L18-L84",
+            "https://github.com/rtk-ai/rtk/blob/bfdbcec4153fbd69da7845c66802ebdac757c631/src/core/filter.rs#L149-L235",
+            "https://github.com/rtk-ai/rtk/blob/bfdbcec4153fbd69da7845c66802ebdac757c631/LICENSE",
+            "https://github.com/rtk-ai/rtk/blob/bfdbcec4153fbd69da7845c66802ebdac757c631/src/core/runner.rs",
+            "https://github.com/rtk-ai/rtk/blob/bfdbcec4153fbd69da7845c66802ebdac757c631/src/core/filter.rs"
+          ],
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-040",
+      "seed": "Tree-sitter",
+      "group": "code_access",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "tree-sitter/tree-sitter",
+          "canonical_name": "tree-sitter/tree-sitter",
+          "url": "https://github.com/tree-sitter/tree-sitter",
+          "repository_id": "14164618",
+          "head_sha": "d9abfc61a2858cd160c6cd64c7f365ba5050791d",
+          "source_review_commits": [],
+          "purpose": "An incremental parsing system for programming tools",
+          "metadata_spdx": "MIT",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/tree-sitter/tree-sitter",
+            "https://api.github.com/repos/tree-sitter/tree-sitter/commits/master",
+            "https://api.github.com/repos/tree-sitter/tree-sitter/git/trees/e714ab78ec494a2b3968a785ba7faaaed967eb47?recursive=1"
+          ],
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-041",
+      "seed": "Aider",
+      "group": "code_access",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "Aider-AI/aider",
+          "canonical_name": "Aider-AI/aider",
+          "url": "https://github.com/Aider-AI/aider",
+          "repository_id": "638629097",
+          "head_sha": "5dc9490bb35f9729ef2c95d00a19ccd30c26339c",
+          "source_review_commits": [
+            "5dc9490bb35f9729ef2c95d00a19ccd30c26339c"
+          ],
+          "purpose": "aider is AI pair programming in your terminal",
+          "metadata_spdx": "Apache-2.0",
+          "metadata_status": "VERIFIED",
+          "review_level": "L3",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/Aider-AI/aider",
+            "https://api.github.com/repos/Aider-AI/aider/commits/main",
+            "https://api.github.com/repos/Aider-AI/aider/git/trees/3a8257195db51e5c5cd3680dfd2022027f9c7904?recursive=1",
+            "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/repomap.py#L365-L610",
+            "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/LICENSE.txt",
+            "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/tests/basic/test_repomap.py"
+          ],
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-042",
+      "seed": "jCodeMunch",
+      "group": "code_access",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "jgravelle/jcodemunch-mcp",
+          "canonical_name": "jgravelle/jcodemunch-mcp",
+          "url": "https://github.com/jgravelle/jcodemunch-mcp",
+          "repository_id": "1153178500",
+          "head_sha": "5e440d1f7658bc76bc28a0a30131063a111b1340",
+          "source_review_commits": [
+            "5e440d1f7658bc76bc28a0a30131063a111b1340"
+          ],
+          "purpose": "Symbol-level code retrieval for AI agents: fetch the function you need, not the whole file. Runs locally. 96.2% fewer tokens per lookup on average than grep-and-read on our 15-lookup benchmark. Works with Claude Code, Cursor, Codex and any MCP client. Free for non-commercial use; commercial use needs a one-time license.",
+          "metadata_spdx": "NOASSERTION",
+          "metadata_status": "VERIFIED",
+          "review_level": "L2",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/jgravelle/jcodemunch-mcp",
+            "https://api.github.com/repos/jgravelle/jcodemunch-mcp/commits/main",
+            "https://api.github.com/repos/jgravelle/jcodemunch-mcp/git/trees/3be09903888e4d58e8da80dbb64b812a5454fff5?recursive=1",
+            "https://github.com/jgravelle/jcodemunch-mcp/blob/5e440d1f7658bc76bc28a0a30131063a111b1340/src/jcodemunch_mcp/tools/get_ranked_context.py#L102-L160",
+            "https://github.com/jgravelle/jcodemunch-mcp/blob/5e440d1f7658bc76bc28a0a30131063a111b1340/LICENSE"
+          ],
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-043",
+      "seed": "Code Mode",
+      "group": "code_access",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "datalayer/agent-codemode",
+          "canonical_name": "datalayer/agent-codemode",
+          "url": "https://github.com/datalayer/agent-codemode",
+          "repository_id": "1096801501",
+          "head_sha": null,
+          "source_review_commits": [
+            "74033470b4f5021e62a9be4ba7a41b6f336be502"
+          ],
+          "purpose": "🤖 👨‍💻 Agent Codemode — Generate programmatic tools from MCP Servers and Skills.",
+          "metadata_spdx": "BSD-3-Clause",
+          "metadata_status": "VERIFIED",
+          "review_level": "L3",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/datalayer/agent-codemode",
+            "https://github.com/datalayer/agent-codemode/blob/74033470b4f5021e62a9be4ba7a41b6f336be502/agent_codemode/discovery/codegen.py#L45-L81",
+            "https://github.com/datalayer/agent-codemode/blob/74033470b4f5021e62a9be4ba7a41b6f336be502/LICENSE",
+            "https://github.com/datalayer/agent-codemode/blob/74033470b4f5021e62a9be4ba7a41b6f336be502/tests/test_executor_async.py"
+          ],
+          "license_admission": "NOT_APPROVED"
+        },
+        {
+          "candidate": "cloudflare/agents",
+          "canonical_name": "cloudflare/agents",
+          "url": "https://github.com/cloudflare/agents",
+          "repository_id": "924394244",
+          "head_sha": "1e22659ab14a52762165c66f8b21deb13259fdd1",
+          "source_review_commits": [
+            "1e22659ab14a52762165c66f8b21deb13259fdd1"
+          ],
+          "purpose": "Build and deploy AI Agents on Cloudflare ",
+          "metadata_spdx": "MIT",
+          "metadata_status": "VERIFIED",
+          "review_level": "L3",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/cloudflare/agents",
+            "https://api.github.com/repos/cloudflare/agents/commits/main",
+            "https://api.github.com/repos/cloudflare/agents/git/trees/f4552b6302dd0f9dc845d4aca1004ec36fc57030?recursive=1",
+            "https://github.com/cloudflare/agents/blob/1e22659ab14a52762165c66f8b21deb13259fdd1/packages/agents/src/skills/catalog.ts#L167-L310",
+            "https://github.com/cloudflare/agents/blob/1e22659ab14a52762165c66f8b21deb13259fdd1/packages/agents/src/skills/runner.ts#L72-L136",
+            "https://github.com/cloudflare/agents/blob/1e22659ab14a52762165c66f8b21deb13259fdd1/LICENSE",
+            "https://github.com/cloudflare/agents/blob/1e22659ab14a52762165c66f8b21deb13259fdd1/packages/agents/src/tests/skills.test.ts",
+            "https://github.com/cloudflare/agents/blob/1e22659ab14a52762165c66f8b21deb13259fdd1/packages/agents/src/tests/skill-runner.test.ts"
+          ],
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [
+        "https://blog.cloudflare.com/code-mode-mcp/"
+      ],
+      "note": "Technique family; distinguish Cloudflare and Datalayer projects.",
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-044",
+      "seed": "Cloudflare Agents SDK",
+      "group": "code_access",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "cloudflare/agents",
+          "canonical_name": "cloudflare/agents",
+          "url": "https://github.com/cloudflare/agents",
+          "repository_id": "924394244",
+          "head_sha": "1e22659ab14a52762165c66f8b21deb13259fdd1",
+          "source_review_commits": [
+            "1e22659ab14a52762165c66f8b21deb13259fdd1"
+          ],
+          "purpose": "Build and deploy AI Agents on Cloudflare ",
+          "metadata_spdx": "MIT",
+          "metadata_status": "VERIFIED",
+          "review_level": "L3",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/cloudflare/agents",
+            "https://api.github.com/repos/cloudflare/agents/commits/main",
+            "https://api.github.com/repos/cloudflare/agents/git/trees/f4552b6302dd0f9dc845d4aca1004ec36fc57030?recursive=1",
+            "https://github.com/cloudflare/agents/blob/1e22659ab14a52762165c66f8b21deb13259fdd1/packages/agents/src/skills/catalog.ts#L167-L310",
+            "https://github.com/cloudflare/agents/blob/1e22659ab14a52762165c66f8b21deb13259fdd1/packages/agents/src/skills/runner.ts#L72-L136",
+            "https://github.com/cloudflare/agents/blob/1e22659ab14a52762165c66f8b21deb13259fdd1/LICENSE",
+            "https://github.com/cloudflare/agents/blob/1e22659ab14a52762165c66f8b21deb13259fdd1/packages/agents/src/tests/skills.test.ts",
+            "https://github.com/cloudflare/agents/blob/1e22659ab14a52762165c66f8b21deb13259fdd1/packages/agents/src/tests/skill-runner.test.ts"
+          ],
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-045",
+      "seed": "OpenCode",
+      "group": "code_access",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "anomalyco/opencode",
+          "canonical_name": "anomalyco/opencode",
+          "url": "https://github.com/anomalyco/opencode",
+          "repository_id": "975734319",
+          "head_sha": null,
+          "source_review_commits": [],
+          "purpose": "The open source coding agent.",
+          "metadata_spdx": "MIT",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/anomalyco/opencode"
+          ],
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-046",
+      "seed": "OpenHands",
+      "group": "code_access",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "OpenHands/OpenHands",
+          "canonical_name": "OpenHands/OpenHands",
+          "url": "https://github.com/OpenHands/OpenHands",
+          "repository_id": "771302083",
+          "head_sha": null,
+          "source_review_commits": [],
+          "purpose": "🙌 OpenHands: AI-Driven Development",
+          "metadata_spdx": "MIT",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/OpenHands/OpenHands"
+          ],
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": "All-Hands-AI/OpenHands moved; canonical source metadata verified.",
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-047",
+      "seed": "Continue",
+      "group": "code_access",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "continuedev/continue",
+          "canonical_name": "continuedev/continue",
+          "url": "https://github.com/continuedev/continue",
+          "repository_id": "644686905",
+          "head_sha": null,
+          "source_review_commits": [],
+          "purpose": "open-source coding agent",
+          "metadata_spdx": "Apache-2.0",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/continuedev/continue"
+          ],
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-048",
+      "seed": "Cline",
+      "group": "code_access",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "cline/cline",
+          "canonical_name": "cline/cline",
+          "url": "https://github.com/cline/cline",
+          "repository_id": "824874689",
+          "head_sha": null,
+          "source_review_commits": [],
+          "purpose": "Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
+          "metadata_spdx": "Apache-2.0",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/cline/cline"
+          ],
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-049",
+      "seed": "Roo Code",
+      "group": "code_access",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "RooCodeInc/Roo-Code",
+          "canonical_name": "RooCodeInc/Roo-Code",
+          "url": "https://github.com/RooCodeInc/Roo-Code",
+          "repository_id": "881506708",
+          "head_sha": null,
+          "source_review_commits": [],
+          "purpose": "Roo Code gives you a whole dev team of AI agents in your code editor.",
+          "metadata_spdx": "Apache-2.0",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/RooCodeInc/Roo-Code"
+          ],
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-050",
+      "seed": "SWE-agent",
+      "group": "code_access",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "SWE-agent/SWE-agent",
+          "canonical_name": "SWE-agent/SWE-agent",
+          "url": "https://github.com/SWE-agent/SWE-agent",
+          "repository_id": "780737106",
+          "head_sha": null,
+          "source_review_commits": [],
+          "purpose": "SWE-agent takes a GitHub issue and tries to automatically fix it, using your LM of choice. It can also be employed for offensive cybersecurity or competitive coding challenges. [NeurIPS 2024] ",
+          "metadata_spdx": "MIT",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/SWE-agent/SWE-agent"
+          ],
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": "princeton-nlp/SWE-agent moved.",
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-051",
+      "seed": "Mini-SWE-agent",
+      "group": "code_access",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "SWE-agent/mini-swe-agent",
+          "canonical_name": "SWE-agent/mini-swe-agent",
+          "url": "https://github.com/SWE-agent/mini-swe-agent",
+          "repository_id": "1010318950",
+          "head_sha": null,
+          "source_review_commits": [],
+          "purpose": "The 100 line AI agent that solves GitHub issues or helps you in your command line. Radically simple, no huge configs, no giant monorepo—but scores >74% on SWE-bench verified!",
+          "metadata_spdx": "MIT",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/SWE-agent/mini-swe-agent"
+          ],
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-052",
+      "seed": "RepoPrompt",
+      "group": "code_access",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "repoprompt/repoprompt-ce",
+          "canonical_name": "repoprompt/repoprompt-ce",
+          "url": "https://github.com/repoprompt/repoprompt-ce",
+          "repository_id": "1237013741",
+          "head_sha": "a93d9faf1a63bd5e48a14ab34f5eb8d7889c3791",
+          "source_review_commits": [],
+          "purpose": "Community edition of RepoPrompt: a native macOS context engineering app for AI coding agents, with an MCP CLI.",
+          "metadata_spdx": "Apache-2.0",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": "https://api.github.com/repos/repoprompt/repoprompt-ce",
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [
+        "https://repoprompt.com/blog/repo-prompt-community-edition/"
+      ],
+      "note": "Active Community Edition announced 2026-06-13; legacy version separate.",
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-053",
+      "seed": "Mem0",
+      "group": "memory_rag_agent",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "mem0ai/mem0",
+          "canonical_name": "mem0ai/mem0",
+          "url": "https://github.com/mem0ai/mem0",
+          "repository_id": "656099147",
+          "head_sha": "01e71093f862b7a76d83384433f7be3a955da06e",
+          "source_review_commits": [
+            "01e71093f862b7a76d83384433f7be3a955da06e"
+          ],
+          "purpose": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
+          "metadata_spdx": "Apache-2.0",
+          "metadata_status": "VERIFIED",
+          "review_level": "L3",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/mem0ai/mem0",
+            "https://api.github.com/repos/mem0ai/mem0/commits/main",
+            "https://api.github.com/repos/mem0ai/mem0/git/trees/32a621c4b0cbad3ffbe1366928e370372736789c?recursive=1",
+            "https://github.com/mem0ai/mem0/blob/01e71093f862b7a76d83384433f7be3a955da06e/mem0/memory/main.py#L314-L412",
+            "https://github.com/mem0ai/mem0/blob/01e71093f862b7a76d83384433f7be3a955da06e/LICENSE",
+            "https://github.com/mem0ai/mem0/blob/01e71093f862b7a76d83384433f7be3a955da06e/tests/test_memory.py"
+          ],
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-054",
+      "seed": "Letta",
+      "group": "memory_rag_agent",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "letta-ai/letta",
+          "canonical_name": "letta-ai/letta",
+          "url": "https://github.com/letta-ai/letta",
+          "repository_id": "703411624",
+          "head_sha": null,
+          "source_review_commits": [],
+          "purpose": "Platform for stateful agents: AI with advanced memory that can learn and self-improve over time.",
+          "metadata_spdx": "Apache-2.0",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/letta-ai/letta"
+          ],
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-055",
+      "seed": "Zep",
+      "group": "memory_rag_agent",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "getzep/zep",
+          "canonical_name": "getzep/zep",
+          "url": "https://github.com/getzep/zep",
+          "repository_id": "634244448",
+          "head_sha": null,
+          "source_review_commits": [],
+          "purpose": "Zep | Examples, Integrations, & More",
+          "metadata_spdx": "Apache-2.0",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/getzep/zep"
+          ],
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-056",
+      "seed": "Graphiti",
+      "group": "memory_rag_agent",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "getzep/graphiti",
+          "canonical_name": "getzep/graphiti",
+          "url": "https://github.com/getzep/graphiti",
+          "repository_id": "840056306",
+          "head_sha": "6a2a9daa06ea75c8e6f3aec362aba04273db78a9",
+          "source_review_commits": [],
+          "purpose": "Build Real-Time Knowledge Graphs for AI Agents",
+          "metadata_spdx": "Apache-2.0",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/getzep/graphiti",
+            "https://api.github.com/repos/getzep/graphiti/commits/main",
+            "https://api.github.com/repos/getzep/graphiti/git/trees/b0c4a59d1588ebef03db4564695a8bc9c8ef8c92?recursive=1"
+          ],
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-057",
+      "seed": "GraphRAG",
+      "group": "memory_rag_agent",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "microsoft/graphrag",
+          "canonical_name": "microsoft/graphrag",
+          "url": "https://github.com/microsoft/graphrag",
+          "repository_id": "778431525",
+          "head_sha": null,
+          "source_review_commits": [],
+          "purpose": "A modular graph-based Retrieval-Augmented Generation (RAG) system",
+          "metadata_spdx": "MIT",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/microsoft/graphrag"
+          ],
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-058",
+      "seed": "LightRAG",
+      "group": "memory_rag_agent",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "HKUDS/LightRAG",
+          "canonical_name": "HKUDS/LightRAG",
+          "url": "https://github.com/HKUDS/LightRAG",
+          "repository_id": "866513204",
+          "head_sha": null,
+          "source_review_commits": [],
+          "purpose": "[EMNLP2025] LightRAG: Simple and Fast Retrieval-Augmented Generation",
+          "metadata_spdx": "MIT",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/HKUDS/LightRAG"
+          ],
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-059",
+      "seed": "LlamaIndex",
+      "group": "memory_rag_agent",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "run-llama/llama_index",
+          "canonical_name": "run-llama/llama_index",
+          "url": "https://github.com/run-llama/llama_index",
+          "repository_id": "560704231",
+          "head_sha": null,
+          "source_review_commits": [],
+          "purpose": "LlamaIndex is the document processing platform for AI",
+          "metadata_spdx": "MIT",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/run-llama/llama_index"
+          ],
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-060",
+      "seed": "LangGraph",
+      "group": "memory_rag_agent",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "langchain-ai/langgraph",
+          "canonical_name": "langchain-ai/langgraph",
+          "url": "https://github.com/langchain-ai/langgraph",
+          "repository_id": "676672661",
+          "head_sha": null,
+          "source_review_commits": [
+            "2d0dc8c66c5b11e74e58dbe7fa01a09b28158d26"
+          ],
+          "purpose": "Build resilient agents.",
+          "metadata_spdx": "MIT",
+          "metadata_status": "VERIFIED",
+          "review_level": "L3",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/langchain-ai/langgraph",
+            "https://github.com/langchain-ai/langgraph/blob/2d0dc8c66c5b11e74e58dbe7fa01a09b28158d26/libs/langgraph/langgraph/pregel/_algo.py#L348-L760",
+            "https://github.com/langchain-ai/langgraph/blob/2d0dc8c66c5b11e74e58dbe7fa01a09b28158d26/libs/langgraph/LICENSE",
+            "https://github.com/langchain-ai/langgraph/blob/2d0dc8c66c5b11e74e58dbe7fa01a09b28158d26/libs/langgraph/tests/test_pregel.py"
+          ],
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-061",
+      "seed": "DSPy",
+      "group": "memory_rag_agent",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "stanfordnlp/dspy",
+          "canonical_name": "stanfordnlp/dspy",
+          "url": "https://github.com/stanfordnlp/dspy",
+          "repository_id": "587050620",
+          "head_sha": null,
+          "source_review_commits": [],
+          "purpose": "DSPy: The framework for programming—not prompting—language models",
+          "metadata_spdx": "MIT",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/stanfordnlp/dspy"
+          ],
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-062",
+      "seed": "Pydantic AI",
+      "group": "memory_rag_agent",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "pydantic/pydantic-ai",
+          "canonical_name": "pydantic/pydantic-ai",
+          "url": "https://github.com/pydantic/pydantic-ai",
+          "repository_id": "818331198",
+          "head_sha": null,
+          "source_review_commits": [],
+          "purpose": "How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end.",
+          "metadata_spdx": "MIT",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/pydantic/pydantic-ai"
+          ],
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-063",
+      "seed": "Semantic Kernel",
+      "group": "memory_rag_agent",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "microsoft/semantic-kernel",
+          "canonical_name": "microsoft/semantic-kernel",
+          "url": "https://github.com/microsoft/semantic-kernel",
+          "repository_id": "607289185",
+          "head_sha": null,
+          "source_review_commits": [],
+          "purpose": "Integrate cutting-edge LLM technology quickly and easily into your apps",
+          "metadata_spdx": "MIT",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/microsoft/semantic-kernel"
+          ],
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-064",
+      "seed": "AutoGen",
+      "group": "memory_rag_agent",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "microsoft/autogen",
+          "canonical_name": "microsoft/autogen",
+          "url": "https://github.com/microsoft/autogen",
+          "repository_id": "680120071",
+          "head_sha": null,
+          "source_review_commits": [],
+          "purpose": "A programming framework for agentic AI",
+          "metadata_spdx": "CC-BY-4.0",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/microsoft/autogen"
+          ],
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-065",
+      "seed": "CrewAI",
+      "group": "memory_rag_agent",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "crewAIInc/crewAI",
+          "canonical_name": "crewAIInc/crewAI",
+          "url": "https://github.com/crewAIInc/crewAI",
+          "repository_id": "710601088",
+          "head_sha": null,
+          "source_review_commits": [],
+          "purpose": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.",
+          "metadata_spdx": "MIT",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/crewAIInc/crewAI"
+          ],
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-066",
+      "seed": "smolagents",
+      "group": "memory_rag_agent",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "huggingface/smolagents",
+          "canonical_name": "huggingface/smolagents",
+          "url": "https://github.com/huggingface/smolagents",
+          "repository_id": "898968194",
+          "head_sha": null,
+          "source_review_commits": [
+            "e31bf18292d54d7708759a6b026f88f7cf06b6cc"
+          ],
+          "purpose": "🤗 smolagents: a barebones library for agents that think in code.",
+          "metadata_spdx": "Apache-2.0",
+          "metadata_status": "VERIFIED",
+          "review_level": "L3",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/huggingface/smolagents",
+            "https://github.com/huggingface/smolagents/blob/e31bf18292d54d7708759a6b026f88f7cf06b6cc/src/smolagents/local_python_executor.py#L1646-L1785",
+            "https://github.com/huggingface/smolagents/blob/e31bf18292d54d7708759a6b026f88f7cf06b6cc/LICENSE",
+            "https://github.com/huggingface/smolagents/blob/e31bf18292d54d7708759a6b026f88f7cf06b6cc/tests/test_local_python_executor.py"
+          ],
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-067",
+      "seed": "AgentScope",
+      "group": "memory_rag_agent",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "agentscope-ai/agentscope",
+          "canonical_name": "agentscope-ai/agentscope",
+          "url": "https://github.com/agentscope-ai/agentscope",
+          "repository_id": "742244656",
+          "head_sha": null,
+          "source_review_commits": [],
+          "purpose": "Build and run agents you can see, understand and trust.",
+          "metadata_spdx": "Apache-2.0",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/agentscope-ai/agentscope"
+          ],
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-068",
+      "seed": "Dify",
+      "group": "memory_rag_agent",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "langgenius/dify",
+          "canonical_name": "langgenius/dify",
+          "url": "https://github.com/langgenius/dify",
+          "repository_id": "626805178",
+          "head_sha": null,
+          "source_review_commits": [],
+          "purpose": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+          "metadata_spdx": "NOASSERTION",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/langgenius/dify"
+          ],
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-069",
+      "seed": "Haystack",
+      "group": "memory_rag_agent",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "deepset-ai/haystack",
+          "canonical_name": "deepset-ai/haystack",
+          "url": "https://github.com/deepset-ai/haystack",
+          "repository_id": "221654678",
+          "head_sha": null,
+          "source_review_commits": [],
+          "purpose": "Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agent workflows with explicit control over retrieval, routing, memory, and generation. Built for scalable agents, RAG, multimodal applications, semantic search, and conversational systems.",
+          "metadata_spdx": "Apache-2.0",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/deepset-ai/haystack"
+          ],
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-070",
+      "seed": "LLMLingua",
+      "group": "token_compression_inference",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "microsoft/LLMLingua",
+          "canonical_name": "microsoft/LLMLingua",
+          "url": "https://github.com/microsoft/LLMLingua",
+          "repository_id": "663368311",
+          "head_sha": null,
+          "source_review_commits": [
+            "2c6af3f84b9a8f85d6b0903ec13dbed26b7dccf8"
+          ],
+          "purpose": "[EMNLP'23, ACL'24] To speed up LLMs' inference and enhance LLM's perceive of key information, compress the prompt and KV-Cache, which achieves up to 20x compression with minimal performance loss. ",
+          "metadata_spdx": "MIT",
+          "metadata_status": "VERIFIED",
+          "review_level": "L3",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/microsoft/LLMLingua",
+            "https://github.com/microsoft/LLMLingua/blob/2c6af3f84b9a8f85d6b0903ec13dbed26b7dccf8/llmlingua/prompt_compressor.py#L459-L1007",
+            "https://github.com/microsoft/LLMLingua/blob/2c6af3f84b9a8f85d6b0903ec13dbed26b7dccf8/LICENSE",
+            "https://github.com/microsoft/LLMLingua/blob/2c6af3f84b9a8f85d6b0903ec13dbed26b7dccf8/tests/test_llmlingua2.py"
+          ],
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-071",
+      "seed": "LongLLMLingua",
+      "group": "token_compression_inference",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "microsoft/LLMLingua",
+          "canonical_name": "microsoft/LLMLingua",
+          "url": "https://github.com/microsoft/LLMLingua",
+          "repository_id": "663368311",
+          "head_sha": null,
+          "source_review_commits": [
+            "2c6af3f84b9a8f85d6b0903ec13dbed26b7dccf8"
+          ],
+          "purpose": "[EMNLP'23, ACL'24] To speed up LLMs' inference and enhance LLM's perceive of key information, compress the prompt and KV-Cache, which achieves up to 20x compression with minimal performance loss. ",
+          "metadata_spdx": "MIT",
+          "metadata_status": "VERIFIED",
+          "review_level": "L3",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/microsoft/LLMLingua",
+            "https://github.com/microsoft/LLMLingua/blob/2c6af3f84b9a8f85d6b0903ec13dbed26b7dccf8/llmlingua/prompt_compressor.py#L459-L1007",
+            "https://github.com/microsoft/LLMLingua/blob/2c6af3f84b9a8f85d6b0903ec13dbed26b7dccf8/LICENSE",
+            "https://github.com/microsoft/LLMLingua/blob/2c6af3f84b9a8f85d6b0903ec13dbed26b7dccf8/tests/test_llmlingua2.py"
+          ],
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [
+        "https://www.llmlingua.com/"
+      ],
+      "note": "Variant within same codebase, not separate repo.",
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-072",
+      "seed": "LLMLingua-2",
+      "group": "token_compression_inference",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "microsoft/LLMLingua",
+          "canonical_name": "microsoft/LLMLingua",
+          "url": "https://github.com/microsoft/LLMLingua",
+          "repository_id": "663368311",
+          "head_sha": null,
+          "source_review_commits": [
+            "2c6af3f84b9a8f85d6b0903ec13dbed26b7dccf8"
+          ],
+          "purpose": "[EMNLP'23, ACL'24] To speed up LLMs' inference and enhance LLM's perceive of key information, compress the prompt and KV-Cache, which achieves up to 20x compression with minimal performance loss. ",
+          "metadata_spdx": "MIT",
+          "metadata_status": "VERIFIED",
+          "review_level": "L3",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/microsoft/LLMLingua",
+            "https://github.com/microsoft/LLMLingua/blob/2c6af3f84b9a8f85d6b0903ec13dbed26b7dccf8/llmlingua/prompt_compressor.py#L459-L1007",
+            "https://github.com/microsoft/LLMLingua/blob/2c6af3f84b9a8f85d6b0903ec13dbed26b7dccf8/LICENSE",
+            "https://github.com/microsoft/LLMLingua/blob/2c6af3f84b9a8f85d6b0903ec13dbed26b7dccf8/tests/test_llmlingua2.py"
+          ],
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [
+        "https://arxiv.org/abs/2403.12968"
+      ],
+      "note": "Variant within same codebase, not separate repo.",
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-073",
+      "seed": "Prompt compression research",
+      "group": "token_compression_inference",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "microsoft/LLMLingua",
+          "canonical_name": "microsoft/LLMLingua",
+          "url": "https://github.com/microsoft/LLMLingua",
+          "repository_id": "663368311",
+          "head_sha": null,
+          "source_review_commits": [
+            "2c6af3f84b9a8f85d6b0903ec13dbed26b7dccf8"
+          ],
+          "purpose": "[EMNLP'23, ACL'24] To speed up LLMs' inference and enhance LLM's perceive of key information, compress the prompt and KV-Cache, which achieves up to 20x compression with minimal performance loss. ",
+          "metadata_spdx": "MIT",
+          "metadata_status": "VERIFIED",
+          "review_level": "L3",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/microsoft/LLMLingua",
+            "https://github.com/microsoft/LLMLingua/blob/2c6af3f84b9a8f85d6b0903ec13dbed26b7dccf8/llmlingua/prompt_compressor.py#L459-L1007",
+            "https://github.com/microsoft/LLMLingua/blob/2c6af3f84b9a8f85d6b0903ec13dbed26b7dccf8/LICENSE",
+            "https://github.com/microsoft/LLMLingua/blob/2c6af3f84b9a8f85d6b0903ec13dbed26b7dccf8/tests/test_llmlingua2.py"
+          ],
+          "license_admission": "NOT_APPROVED"
+        },
+        {
+          "candidate": "zealgoswami-lab/skillreducer",
+          "canonical_name": "zealgoswami-lab/skillreducer",
+          "url": "https://github.com/zealgoswami-lab/skillreducer",
+          "repository_id": "1285014283",
+          "head_sha": "1c183b5b9f7ea814c40e9c9580a78b83aa71a783",
+          "source_review_commits": [
+            "1c183b5b9f7ea814c40e9c9580a78b83aa71a783"
+          ],
+          "purpose": null,
+          "metadata_spdx": "MIT",
+          "metadata_status": "VERIFIED",
+          "review_level": "L3",
+          "pinned_source_files": 0,
+          "evidence": "https://api.github.com/repos/zealgoswami-lab/skillreducer",
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": "Research category; see papers/PAPER_INVENTORY.json.",
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-074",
+      "seed": "llama.cpp",
+      "group": "token_compression_inference",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "ggml-org/llama.cpp",
+          "canonical_name": "ggml-org/llama.cpp",
+          "url": "https://github.com/ggml-org/llama.cpp",
+          "repository_id": "612354784",
+          "head_sha": null,
+          "source_review_commits": [],
+          "purpose": "LLM inference in C/C++",
+          "metadata_spdx": "MIT",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/ggml-org/llama.cpp"
+          ],
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-075",
+      "seed": "SGLang",
+      "group": "token_compression_inference",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "sgl-project/sglang",
+          "canonical_name": "sgl-project/sglang",
+          "url": "https://github.com/sgl-project/sglang",
+          "repository_id": "740303686",
+          "head_sha": null,
+          "source_review_commits": [],
+          "purpose": "SGLang is a high-performance serving framework for large language models and multimodal models.",
+          "metadata_spdx": "Apache-2.0",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/sgl-project/sglang"
+          ],
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-076",
+      "seed": "vLLM",
+      "group": "token_compression_inference",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "vllm-project/vllm",
+          "canonical_name": "vllm-project/vllm",
+          "url": "https://github.com/vllm-project/vllm",
+          "repository_id": "599547518",
+          "head_sha": null,
+          "source_review_commits": [
+            "0e94d321cae600b177156c72d74fcf8dc887780a"
+          ],
+          "purpose": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+          "metadata_spdx": "Apache-2.0",
+          "metadata_status": "VERIFIED",
+          "review_level": "L3",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/vllm-project/vllm",
+            "https://github.com/vllm-project/vllm/blob/0e94d321cae600b177156c72d74fcf8dc887780a/vllm/v1/core/block_pool.py#L40-L212",
+            "https://github.com/vllm-project/vllm/blob/0e94d321cae600b177156c72d74fcf8dc887780a/LICENSE",
+            "https://github.com/vllm-project/vllm/blob/0e94d321cae600b177156c72d74fcf8dc887780a/tests/v1/core/test_kv_cache_utils.py"
+          ],
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-077",
+      "seed": "LMCache",
+      "group": "token_compression_inference",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "LMCache/LMCache",
+          "canonical_name": "LMCache/LMCache",
+          "url": "https://github.com/LMCache/LMCache",
+          "repository_id": "807305060",
+          "head_sha": null,
+          "source_review_commits": [],
+          "purpose": "LMCache: Supercharge Your LLM with the Fastest KV Cache Layer",
+          "metadata_spdx": "Apache-2.0",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/LMCache/LMCache"
+          ],
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-078",
+      "seed": "ONNX Runtime",
+      "group": "token_compression_inference",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "microsoft/onnxruntime",
+          "canonical_name": "microsoft/onnxruntime",
+          "url": "https://github.com/microsoft/onnxruntime",
+          "repository_id": "156939672",
+          "head_sha": null,
+          "source_review_commits": [],
+          "purpose": "ONNX Runtime: cross-platform, high performance ML inferencing and training accelerator",
+          "metadata_spdx": "MIT",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/microsoft/onnxruntime"
+          ],
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-079",
+      "seed": "Tantivy",
+      "group": "storage_index",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "quickwit-oss/tantivy",
+          "canonical_name": "quickwit-oss/tantivy",
+          "url": "https://github.com/quickwit-oss/tantivy",
+          "repository_id": "49412556",
+          "head_sha": null,
+          "source_review_commits": [
+            "472077abd060cb38b266de61a5aa7cafc793617e"
+          ],
+          "purpose": "Tantivy is a full-text search engine library inspired by Apache Lucene and written in Rust",
+          "metadata_spdx": "MIT",
+          "metadata_status": "VERIFIED",
+          "review_level": "L3",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/quickwit-oss/tantivy",
+            "https://github.com/quickwit-oss/tantivy/blob/472077abd060cb38b266de61a5aa7cafc793617e/src/query/bm25.rs#L52-L193",
+            "https://github.com/quickwit-oss/tantivy/blob/472077abd060cb38b266de61a5aa7cafc793617e/LICENSE",
+            "https://github.com/quickwit-oss/tantivy/blob/472077abd060cb38b266de61a5aa7cafc793617e/src/query/bm25.rs"
+          ],
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-080",
+      "seed": "SQLite FTS5",
+      "group": "storage_index",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "sqlite/sqlite",
+          "canonical_name": "sqlite/sqlite",
+          "url": "https://github.com/sqlite/sqlite",
+          "repository_id": "176278485",
+          "head_sha": null,
+          "source_review_commits": [
+            "534d945ddbd5f51d67d070be11fae55804546566"
+          ],
+          "purpose": "Official Git mirror of the SQLite source tree",
+          "metadata_spdx": "NOASSERTION",
+          "metadata_status": "VERIFIED",
+          "review_level": "L3",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/sqlite/sqlite",
+            "https://github.com/sqlite/sqlite/blob/534d945ddbd5f51d67d070be11fae55804546566/ext/fts5/fts5_aux.c#L665-L790",
+            "https://github.com/sqlite/sqlite/blob/534d945ddbd5f51d67d070be11fae55804546566/LICENSE.md",
+            "https://github.com/sqlite/sqlite/blob/534d945ddbd5f51d67d070be11fae55804546566/ext/fts5/test/fts5rank.test"
+          ],
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [
+        "https://sqlite.org/src/doc/trunk/README.md",
+        "https://sqlite.org/fts5.html"
+      ],
+      "note": "Official Fossil repository; GitHub mirror IDs differ from Fossil check-in IDs.",
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-081",
+      "seed": "Qdrant",
+      "group": "storage_index",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "qdrant/qdrant",
+          "canonical_name": "qdrant/qdrant",
+          "url": "https://github.com/qdrant/qdrant",
+          "repository_id": "268163609",
+          "head_sha": null,
+          "source_review_commits": [],
+          "purpose": "Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI. Also available in the cloud https://cloud.qdrant.io/",
+          "metadata_spdx": "Apache-2.0",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/qdrant/qdrant"
+          ],
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-082",
+      "seed": "LanceDB",
+      "group": "storage_index",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "lancedb/lancedb",
+          "canonical_name": "lancedb/lancedb",
+          "url": "https://github.com/lancedb/lancedb",
+          "repository_id": "607441698",
+          "head_sha": null,
+          "source_review_commits": [],
+          "purpose": "Developer-friendly OSS embedded retrieval library for multimodal AI. Search More; Manage Less.",
+          "metadata_spdx": "Apache-2.0",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/lancedb/lancedb"
+          ],
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-083",
+      "seed": "FAISS",
+      "group": "storage_index",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "facebookresearch/faiss",
+          "canonical_name": "facebookresearch/faiss",
+          "url": "https://github.com/facebookresearch/faiss",
+          "repository_id": "81227005",
+          "head_sha": null,
+          "source_review_commits": [],
+          "purpose": "A library for efficient similarity search and clustering of dense vectors.",
+          "metadata_spdx": "MIT",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/facebookresearch/faiss"
+          ],
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-084",
+      "seed": "Chroma",
+      "group": "storage_index",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "chroma-core/chroma",
+          "canonical_name": "chroma-core/chroma",
+          "url": "https://github.com/chroma-core/chroma",
+          "repository_id": "546206616",
+          "head_sha": null,
+          "source_review_commits": [],
+          "purpose": "Search infrastructure for AI",
+          "metadata_spdx": "Apache-2.0",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/chroma-core/chroma"
+          ],
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-085",
+      "seed": "USearch",
+      "group": "storage_index",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "unum-cloud/usearch",
+          "canonical_name": "unum-cloud/USearch",
+          "url": "https://github.com/unum-cloud/USearch",
+          "repository_id": "605020435",
+          "head_sha": null,
+          "source_review_commits": [],
+          "purpose": "One proximity graph for vector search, sparse products & attention across RAM, VRAM & NVMe, over dense vectors, sequences, shapes & geospatial sets in 14 languages 🔍",
+          "metadata_spdx": "Apache-2.0",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/unum-cloud/USearch"
+          ],
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-086",
+      "seed": "BLAKE3",
+      "group": "storage_index",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "BLAKE3-team/BLAKE3",
+          "canonical_name": "BLAKE3-team/BLAKE3",
+          "url": "https://github.com/BLAKE3-team/BLAKE3",
+          "repository_id": "220778874",
+          "head_sha": null,
+          "source_review_commits": [
+            "5598db50296ffeb363f7fe37e81c99fa5eb35121"
+          ],
+          "purpose": "the official Rust and C implementations of the BLAKE3 cryptographic hash function",
+          "metadata_spdx": "Apache-2.0",
+          "metadata_status": "VERIFIED",
+          "review_level": "L3",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/BLAKE3-team/BLAKE3",
+            "https://github.com/BLAKE3-team/BLAKE3/blob/5598db50296ffeb363f7fe37e81c99fa5eb35121/src/lib.rs#L1251-L1517",
+            "https://github.com/BLAKE3-team/BLAKE3/blob/5598db50296ffeb363f7fe37e81c99fa5eb35121/LICENSE_A2",
+            "https://github.com/BLAKE3-team/BLAKE3/blob/5598db50296ffeb363f7fe37e81c99fa5eb35121/src/test.rs"
+          ],
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": null,
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-087",
+      "seed": "Zstandard",
+      "group": "storage_index",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "meta/zstd",
+          "canonical_name": "meta/zstd",
+          "url": "https://github.com/meta/zstd",
+          "repository_id": "29759715",
+          "head_sha": null,
+          "source_review_commits": [],
+          "purpose": "Zstandard - Fast real-time compression algorithm",
+          "metadata_spdx": "NOASSERTION",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/meta/zstd"
+          ],
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": "Canonical ID 29759715; old facebook/zstd moved.",
+      "code_or_archive_reuse_approved": false
+    },
+    {
+      "seed_id": "SEED-088",
+      "seed": "Content-addressable storage systems",
+      "group": "storage_index",
+      "check_status": "METADATA_VERIFIED",
+      "acceptance": "PARTIAL",
+      "candidates": [
+        {
+          "candidate": "git/git",
+          "canonical_name": "git/git",
+          "url": "https://github.com/git/git",
+          "repository_id": "36502",
+          "head_sha": null,
+          "source_review_commits": [],
+          "purpose": "Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.",
+          "metadata_spdx": "NOASSERTION",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/git/git"
+          ],
+          "license_admission": "NOT_APPROVED"
+        },
+        {
+          "candidate": "restic/restic",
+          "canonical_name": "restic/restic",
+          "url": "https://github.com/restic/restic",
+          "repository_id": "19205896",
+          "head_sha": null,
+          "source_review_commits": [
+            "c1812b9fb6f13c8ca8ba9edc47af12fb32da57ca"
+          ],
+          "purpose": "Fast, secure, efficient backup program",
+          "metadata_spdx": "BSD-2-Clause",
+          "metadata_status": "VERIFIED",
+          "review_level": "L3",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/restic/restic",
+            "https://github.com/restic/restic/blob/c1812b9fb6f13c8ca8ba9edc47af12fb32da57ca/internal/repository/index/master_index.go#L16-L97",
+            "https://github.com/restic/restic/blob/c1812b9fb6f13c8ca8ba9edc47af12fb32da57ca/LICENSE",
+            "https://github.com/restic/restic/blob/c1812b9fb6f13c8ca8ba9edc47af12fb32da57ca/internal/repository/index/master_index_test.go"
+          ],
+          "license_admission": "NOT_APPROVED"
+        },
+        {
+          "candidate": "borgbackup/borg",
+          "canonical_name": "borgbackup/borg",
+          "url": "https://github.com/borgbackup/borg",
+          "repository_id": "35517126",
+          "head_sha": null,
+          "source_review_commits": [],
+          "purpose": "Deduplicating archiver with compression and authenticated encryption.",
+          "metadata_spdx": "NOASSERTION",
+          "metadata_status": "VERIFIED",
+          "review_level": "L1",
+          "pinned_source_files": 0,
+          "evidence": [
+            "https://api.github.com/repos/borgbackup/borg"
+          ],
+          "license_admission": "NOT_APPROVED"
+        }
+      ],
+      "source_links": [],
+      "note": "Technique family; distinct examples, no single official project.",
+      "code_or_archive_reuse_approved": false
+    }
+  ]
+}

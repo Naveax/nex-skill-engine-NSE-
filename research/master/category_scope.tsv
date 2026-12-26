@@ -1,0 +1,120 @@
+1|Agent skill libraries|Catalog data; distinguish instruction from scripts; license per item.
+2|Agent skill collections|Canonical source IDs and forks, aliases, exact content hashes.
+3|Large-scale skill datasets|Record announced vs counted; sample provenance and compression.
+4|Skill marketplaces|Metadata only until rights and source refs resolved.
+5|Skill registries|Registry identity and immutable revision; do not execute download.
+6|Skill catalogs|Progressive metadata retrieval; do not equate indexed items with unique.
+7|Skill package managers|Version and lock digest; supply-chain allowlist.
+8|Skill discovery|Query families, pages, source graph and relevance rate.
+9|Skill crawling|Bounded rate, checkpoint, no direct archive download.
+10|Skill metadata extraction|Safe YAML parser, schemas and size limits.
+11|Skill compiler|Typed IR, classify safely; not automatic prose execution.
+12|Skill minification|Preserve literal commands and security instructions, fidelity tests.
+13|Skill compression|Separate lossless disk compression and lossy prompt.
+14|Skill normalization|Derived normalized version; immutable original.
+15|Exact deduplication|Hash plus origin graph; compare full byte identity.
+16|Semantic deduplication|LSH/ANN candidate grouping; adjudication.
+17|Skill clustering|Cluster by purpose/requirements; precision and recall.
+18|Skill merging|No semantic auto merge; version provenance and tests.
+19|Skill versioning|Pinned source, versioned IR, revocation.
+20|Skill dependency resolution|Lock digest, cycle and platform checks.
+21|Deterministic skill routing|Rules and typed capability filters; abstention.
+22|Semantic skill routing|Local rerank and uncertainty; no automatic grants.
+23|Hierarchical skill retrieval|Category → metadata → body; measure loss.
+24|Multi-stage retrieval|Hard policy filter→BM25→optional ANN rerank.
+25|Skill ranking|Test set, relevance/error rate, no stars-as-quality.
+26|Skill selection without LLM|Exact task labels and local classification; fallback.
+27|Task classification|Typed intents, calibrated abstention.
+28|Intent recognition|Classify needs/effects separately; user scope authoritative.
+29|Skill graph|Versioned dependencies and capability edges.
+30|Capability graph|Reachability and effects; avoid privilege transitivity.
+31|Executable skills|Independent capability manifest, review and sandbox.
+32|Skill composition|Typed outputs as inputs; dependency and effect checks.
+33|Skill orchestration|Bounded execution graph and admission.
+34|Workflow execution|Durable state, idempotent reads; reconcile writes.
+35|Workflow compilation|Validate IR, DAG, budgets and tools.
+36|DAG-based execution|Cycle detection, deterministic scheduling limits.
+37|Deterministic execution|Reproducible output and external dependencies scoped.
+38|Tool composition|Small API schemas and typed handles.
+39|Agent runtime|Provider-independent protocol, actual dispatch count.
+40|Sandboxed execution|OS sandbox, path handles, network denied.
+41|Code template engines|Typed escaping, template version and tests.
+42|Parametric code generation|Safe typed inputs and deterministic output.
+43|Program synthesis|Search small constrained programs; independent verifier.
+44|Code generation without LLM|Known scaffolds/AST transforms; novel semantics abstain.
+45|Reusable software components|Dependency locks and license, tests per component.
+46|Program transformation|AST-aware edits with source hash; differential tests.
+47|Software scaffolding|Versioned templates and project contracts.
+48|Project generators|Generate fixtures and reproducible build.
+49|Repository reuse|Pin licensed source, compare expected interface/behavior.
+50|Repository-to-skill conversion|Extract capabilities and tests; no ingestion execution.
+51|AST indexing|Parser grammars, incremental invalidation.
+52|Symbol indexing|Scoped symbol identity and language version.
+53|Language Server Protocol|Multi-language semantic navigation; timeout/cache.
+54|Code dependency graphs|Imports/links; dynamic edges marked unknown.
+55|Call graphs|Static approximate call edges; dynamic behavior caveat.
+56|Semantic code search|Hybrid retrieval with judged query relevance.
+57|Incremental repository indexing|Commit/generation keyed; crash and stale tests.
+58|Structural code search|AST pattern matching, exact source spans.
+59|Minimal diff generation|Mechanical rewrite only with context and tests.
+60|Targeted code retrieval|Symbol/file slices and dependency context.
+61|Procedural memory|Verified workflow version, not blanket instruction.
+62|Episodic memory|Project scoped event history with retention.
+63|Semantic memory|Facts with provenance, confidence and revocation.
+64|Persistent agent memory|Durable state, no cross-project leakage.
+65|Failure memory|Typed failure reasons, TTL and verification.
+66|Solution memory|Verified reusable result; exact scope and input contract.
+67|Skill mining|Trajectory extraction and distillation; no promotion without tests.
+68|Experience replay|Replay fixtures/counterfactual not live proof.
+69|Lifelong learning agents|Versioned promotion, human or verifier gate.
+70|Self-improving skill libraries|Quarantine updates, regression before promotion.
+71|Local RAG|Local index and optional embeddings; exact data provenance.
+72|Hybrid retrieval|Lexical + vector rank fusion; evaluate over baseline.
+73|BM25|Lexical ranking; multilingual analyzer study.
+74|Local embedding models|Pinned model/version, CPU/GPU resource cost.
+75|Vector databases|Exact vs ANN recall and storage/latency.
+76|GraphRAG|Graph expansion only if measured incremental utility.
+77|Knowledge graphs|Canonical nodes/edge provenance; no graph hype.
+78|Contextual retrieval|Context enrichment cost counted.
+79|Re-ranking|Local candidate rerank, measure P95 and recall.
+80|Query routing|Task-specific lexical/semantic or exact classifier.
+81|Prompt compression|Preserve exact semantics, measure prompt vs output.
+82|Context window optimization|Limit budget, preserve evidence and instructions.
+83|Progressive disclosure|Metadata → relevant body → exact refs only.
+84|Context pruning|Scope/revision/dependency filters; avoid hiding errors.
+85|Context distillation|Fidelity benchmark; preprocessing/API cost.
+86|Context deduplication|Exact dedup and scoped cache; stale invalidation.
+87|Tool output compression|Retain failures, relevant fields and raw reference.
+88|Reasoning token optimization|Deterministic branches; provider reasoning unknown where absent.
+89|Model call elimination|Exact verified local workflows and dispatch counters.
+90|Zero-API-token execution|Zero provider calls plus no hidden remote dependency.
+91|Semantic cache|Candidate reuse only with exact contract and verification.
+92|Prompt cache|Provider-specific billed/cache fields; not zero tokens.
+93|KV cache|Inference memory and throughput; local computation not free.
+94|Prefix caching|Stable prefix, eviction and real usage report.
+95|Result cache|Content and policy scoped, revocation.
+96|Negative cache|Typed absence/failure with TTL; no suppress required test.
+97|Read coalescing|Merge inflight read-only requests; principal/revision key.
+98|Incremental processing|Digest diff and stable generations.
+99|Content-addressable storage|Immutable blobs, verified hash and refs.
+100|Delta encoding|Compression tradeoff, chain integrity/rebuild.
+101|Skill security scanning|Rules/scanners + manual review; not security guarantee.
+102|Prompt injection detection|Treat text as data; no privileged instruction adoption.
+103|Supply-chain security|Pinned dependencies and provenance; inventory/SBOM.
+104|Capability-based permissions|Deny default, effect-level authorization.
+105|Provenance verification|Source identity, authenticity and manifests separate.
+106|License compatibility|Per-file license; attribution and redistribution constraints.
+107|Static analysis|Parser, SAST, unsafe effects and uncertainty.
+108|Automated test generation|Independent hidden acceptance; generated tests not proof.
+109|Independent verification|Separate acceptance authority/source evidence.
+110|Adversarial testing|Malicious corpus, race, traversal, injection and resource limits.
+111|Local LLM routing|Optional local dispatch; measure compute and quality.
+112|Model-independent execution|Stable adapter protocol, typed local runtime.
+113|API cost optimization|Count invoices and total successful-task cost separately.
+114|Budget enforcement|Atomic reserve/settle, fail closed unknown tariff.
+115|Retry optimization|Classified failures, bounded retries, reconcile side effects.
+116|Duplicate request prevention|Idempotency and request digest.
+117|Adaptive reasoning effort|Task class and measured quality; no silent lowering.
+118|Agent benchmark systems|Matched workloads, held-out test and reproducibility.
+119|Successful-task-per-token optimization|All consumed tokens divide by successful tasks.
+120|Successful-task-per-dollar optimization|Include retries/failures, settled real cost; local compute separately.

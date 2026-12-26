@@ -1,0 +1,2296 @@
+[
+  {
+    "category_id": 1,
+    "technical_candidate_count": 3,
+    "candidate_ids": [
+      1135891523,
+      1103643573,
+      1103012935
+    ],
+    "candidate_names": [
+      "microsoft/skills",
+      "openai/skills",
+      "openclaw/openclaw"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 2,
+    "technical_candidate_count": 2,
+    "candidate_ids": [
+      1135891523,
+      1103643573
+    ],
+    "candidate_names": [
+      "microsoft/skills",
+      "openai/skills"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 3,
+    "technical_candidate_count": 0,
+    "candidate_ids": [],
+    "candidate_names": [],
+    "pinned_donors": [],
+    "status": "NOT_RUN",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 4,
+    "technical_candidate_count": 0,
+    "candidate_ids": [],
+    "candidate_names": [],
+    "pinned_donors": [],
+    "status": "NOT_RUN",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 5,
+    "technical_candidate_count": 3,
+    "candidate_ids": [
+      924394244,
+      862570523,
+      1103012935
+    ],
+    "candidate_names": [
+      "cloudflare/agents",
+      "modelcontextprotocol/modelcontextprotocol",
+      "openclaw/openclaw"
+    ],
+    "pinned_donors": [
+      "NSE-D016"
+    ],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 6,
+    "technical_candidate_count": 0,
+    "candidate_ids": [],
+    "candidate_names": [],
+    "pinned_donors": [],
+    "status": "NOT_RUN",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 7,
+    "technical_candidate_count": 1,
+    "candidate_ids": [
+      699532645
+    ],
+    "candidate_names": [
+      "astral-sh/uv"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 8,
+    "technical_candidate_count": 1,
+    "candidate_ids": [
+      1078319457
+    ],
+    "candidate_names": [
+      "yusufkaraaslan/Skill_Seekers"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 9,
+    "technical_candidate_count": 0,
+    "candidate_ids": [],
+    "candidate_names": [],
+    "pinned_donors": [],
+    "status": "NOT_RUN",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 10,
+    "technical_candidate_count": 1,
+    "candidate_ids": [
+      1078319457
+    ],
+    "candidate_names": [
+      "yusufkaraaslan/Skill_Seekers"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 11,
+    "technical_candidate_count": 0,
+    "candidate_ids": [],
+    "candidate_names": [],
+    "pinned_donors": [],
+    "status": "NOT_RUN",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 12,
+    "technical_candidate_count": 1,
+    "candidate_ids": [
+      1285014283
+    ],
+    "candidate_names": [
+      "zealgoswami-lab/skillreducer"
+    ],
+    "pinned_donors": [
+      "NSE-D021"
+    ],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 13,
+    "technical_candidate_count": 3,
+    "candidate_ids": [
+      1285014283,
+      18106269,
+      29759715
+    ],
+    "candidate_names": [
+      "zealgoswami-lab/skillreducer",
+      "lz4/lz4",
+      "meta/zstd"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 14,
+    "technical_candidate_count": 0,
+    "candidate_ids": [],
+    "candidate_names": [],
+    "pinned_donors": [],
+    "status": "NOT_RUN",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 15,
+    "technical_candidate_count": 5,
+    "candidate_ids": [
+      220778874,
+      19205896,
+      176278485,
+      35517126,
+      138754790
+    ],
+    "candidate_names": [
+      "BLAKE3-team/BLAKE3",
+      "restic/restic",
+      "sqlite/sqlite",
+      "borgbackup/borg",
+      "duckdb/duckdb"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 16,
+    "technical_candidate_count": 1,
+    "candidate_ids": [
+      1285014283
+    ],
+    "candidate_names": [
+      "zealgoswami-lab/skillreducer"
+    ],
+    "pinned_donors": [
+      "NSE-D023"
+    ],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 17,
+    "technical_candidate_count": 0,
+    "candidate_ids": [],
+    "candidate_names": [],
+    "pinned_donors": [],
+    "status": "NOT_RUN",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 18,
+    "technical_candidate_count": 0,
+    "candidate_ids": [],
+    "candidate_names": [],
+    "pinned_donors": [],
+    "status": "NOT_RUN",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 19,
+    "technical_candidate_count": 1,
+    "candidate_ids": [
+      36502
+    ],
+    "candidate_names": [
+      "git/git"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 20,
+    "technical_candidate_count": 4,
+    "candidate_ids": [
+      1118556483,
+      699532645,
+      20773773,
+      490359003
+    ],
+    "candidate_names": [
+      "DougTrajano/pydantic-ai-skills",
+      "astral-sh/uv",
+      "bazelbuild/bazel",
+      "devcontainers/features"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 21,
+    "technical_candidate_count": 1,
+    "candidate_ids": [
+      925541577
+    ],
+    "candidate_names": [
+      "zhuang-HE/skill-semantic-router"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 22,
+    "technical_candidate_count": 2,
+    "candidate_ids": [
+      1192247272,
+      1294099946
+    ],
+    "candidate_names": [
+      "zhengyanzhao1997/SkillRouter",
+      "tsvelovskiysv/claude-skill-router"
+    ],
+    "pinned_donors": [
+      "NSE-D031"
+    ],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 23,
+    "technical_candidate_count": 0,
+    "candidate_ids": [],
+    "candidate_names": [],
+    "pinned_donors": [],
+    "status": "NOT_RUN",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 24,
+    "technical_candidate_count": 1,
+    "candidate_ids": [
+      1192247272
+    ],
+    "candidate_names": [
+      "zhengyanzhao1997/SkillRouter"
+    ],
+    "pinned_donors": [
+      "NSE-D029"
+    ],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 25,
+    "technical_candidate_count": 2,
+    "candidate_ids": [
+      1192247272,
+      1294099946
+    ],
+    "candidate_names": [
+      "zhengyanzhao1997/SkillRouter",
+      "tsvelovskiysv/claude-skill-router"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 26,
+    "technical_candidate_count": 1,
+    "candidate_ids": [
+      925541577
+    ],
+    "candidate_names": [
+      "zhuang-HE/skill-semantic-router"
+    ],
+    "pinned_donors": [
+      "NSE-D030"
+    ],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 27,
+    "technical_candidate_count": 1,
+    "candidate_ids": [
+      925541577
+    ],
+    "candidate_names": [
+      "zhuang-HE/skill-semantic-router"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 28,
+    "technical_candidate_count": 1,
+    "candidate_ids": [
+      925541577
+    ],
+    "candidate_names": [
+      "zhuang-HE/skill-semantic-router"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 29,
+    "technical_candidate_count": 0,
+    "candidate_ids": [],
+    "candidate_names": [],
+    "pinned_donors": [],
+    "status": "NOT_RUN",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 30,
+    "technical_candidate_count": 0,
+    "candidate_ids": [],
+    "candidate_names": [],
+    "pinned_donors": [],
+    "status": "NOT_RUN",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 31,
+    "technical_candidate_count": 9,
+    "candidate_ids": [
+      924394244,
+      1096801501,
+      1118556483,
+      898968194,
+      645471238,
+      963623365,
+      689849471,
+      890668799,
+      1024554267
+    ],
+    "candidate_names": [
+      "cloudflare/agents",
+      "datalayer/agent-codemode",
+      "DougTrajano/pydantic-ai-skills",
+      "huggingface/smolagents",
+      "MineDojo/Voyager",
+      "OSU-NLP-Group/SkillWeaver",
+      "microsoft/TaskWeaver",
+      "modelcontextprotocol/servers",
+      "NousResearch/hermes-agent"
+    ],
+    "pinned_donors": [
+      "NSE-D017"
+    ],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 32,
+    "technical_candidate_count": 8,
+    "candidate_ids": [
+      676672661,
+      488641606,
+      979115477,
+      958830659,
+      846579774,
+      607289185,
+      946380199,
+      761974775
+    ],
+    "candidate_names": [
+      "langchain-ai/langgraph",
+      "agno-agi/agno",
+      "bytedance/deer-flow",
+      "google/adk-python",
+      "i-am-bee/beeai-framework",
+      "microsoft/semantic-kernel",
+      "openai/openai-agents-python",
+      "openai/swarm"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 33,
+    "technical_candidate_count": 16,
+    "candidate_ids": [
+      898968194,
+      676672661,
+      742244656,
+      488641606,
+      979115477,
+      710601088,
+      958830659,
+      748713144,
+      846579774,
+      680120071,
+      607289185,
+      689849471,
+      946380199,
+      761974775,
+      636922549,
+      818331198
+    ],
+    "candidate_names": [
+      "huggingface/smolagents",
+      "langchain-ai/langgraph",
+      "agentscope-ai/agentscope",
+      "agno-agi/agno",
+      "bytedance/deer-flow",
+      "crewAIInc/crewAI",
+      "google/adk-python",
+      "huggingface/lerobot",
+      "i-am-bee/beeai-framework",
+      "microsoft/autogen",
+      "microsoft/semantic-kernel",
+      "microsoft/TaskWeaver",
+      "openai/openai-agents-python",
+      "openai/swarm",
+      "OpenBMB/AgentVerse",
+      "pydantic/pydantic-ai"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 34,
+    "technical_candidate_count": 13,
+    "candidate_ids": [
+      676672661,
+      742244656,
+      33884891,
+      20773773,
+      979115477,
+      710601088,
+      222824662,
+      131619646,
+      846579774,
+      626805178,
+      680120071,
+      818331198,
+      215654064
+    ],
+    "candidate_names": [
+      "langchain-ai/langgraph",
+      "agentscope-ai/agentscope",
+      "apache/airflow",
+      "bazelbuild/bazel",
+      "bytedance/deer-flow",
+      "crewAIInc/crewAI",
+      "dagger/dagger",
+      "dagster-io/dagster",
+      "i-am-bee/beeai-framework",
+      "langgenius/dify",
+      "microsoft/autogen",
+      "pydantic/pydantic-ai",
+      "temporalio/temporal"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 35,
+    "technical_candidate_count": 4,
+    "candidate_ids": [
+      1096801501,
+      20773773,
+      222824662,
+      587050620
+    ],
+    "candidate_names": [
+      "datalayer/agent-codemode",
+      "bazelbuild/bazel",
+      "dagger/dagger",
+      "stanfordnlp/dspy"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 36,
+    "technical_candidate_count": 6,
+    "candidate_ids": [
+      676672661,
+      33884891,
+      20773773,
+      222824662,
+      131619646,
+      215654064
+    ],
+    "candidate_names": [
+      "langchain-ai/langgraph",
+      "apache/airflow",
+      "bazelbuild/bazel",
+      "dagger/dagger",
+      "dagster-io/dagster",
+      "temporalio/temporal"
+    ],
+    "pinned_donors": [
+      "NSE-D008"
+    ],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 37,
+    "technical_candidate_count": 6,
+    "candidate_ids": [
+      898968194,
+      101767772,
+      632518057,
+      222824662,
+      48714685,
+      215654064
+    ],
+    "candidate_names": [
+      "huggingface/smolagents",
+      "bytecodealliance/wasmtime",
+      "cedar-policy/cedar",
+      "dagger/dagger",
+      "open-policy-agent/opa",
+      "temporalio/temporal"
+    ],
+    "pinned_donors": [
+      "NSE-D020"
+    ],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 38,
+    "technical_candidate_count": 15,
+    "candidate_ids": [
+      924394244,
+      1096801501,
+      1118556483,
+      898968194,
+      742244656,
+      895268756,
+      710601088,
+      958830659,
+      626805178,
+      680120071,
+      607289185,
+      862570523,
+      890668799,
+      946380199,
+      818331198
+    ],
+    "candidate_names": [
+      "cloudflare/agents",
+      "datalayer/agent-codemode",
+      "DougTrajano/pydantic-ai-skills",
+      "huggingface/smolagents",
+      "agentscope-ai/agentscope",
+      "cloudflare/mcp-server-cloudflare",
+      "crewAIInc/crewAI",
+      "google/adk-python",
+      "langgenius/dify",
+      "microsoft/autogen",
+      "microsoft/semantic-kernel",
+      "modelcontextprotocol/modelcontextprotocol",
+      "modelcontextprotocol/servers",
+      "openai/openai-agents-python",
+      "pydantic/pydantic-ai"
+    ],
+    "pinned_donors": [
+      "NSE-D027"
+    ],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 39,
+    "technical_candidate_count": 29,
+    "candidate_ids": [
+      924394244,
+      898968194,
+      676672661,
+      742244656,
+      488641606,
+      975734319,
+      937253475,
+      979115477,
+      824874689,
+      710601088,
+      968197216,
+      958830659,
+      846579774,
+      626805178,
+      680120071,
+      607289185,
+      689849471,
+      1112533539,
+      965415649,
+      946380199,
+      761974775,
+      636922549,
+      1103012935,
+      771302083,
+      818331198,
+      1008713177,
+      881506708,
+      1010318950,
+      780737106
+    ],
+    "candidate_names": [
+      "cloudflare/agents",
+      "huggingface/smolagents",
+      "langchain-ai/langgraph",
+      "agentscope-ai/agentscope",
+      "agno-agi/agno",
+      "anomalyco/opencode",
+      "anthropics/claude-code",
+      "bytedance/deer-flow",
+      "cline/cline",
+      "crewAIInc/crewAI",
+      "google-gemini/gemini-cli",
+      "google/adk-python",
+      "i-am-bee/beeai-framework",
+      "langgenius/dify",
+      "microsoft/autogen",
+      "microsoft/semantic-kernel",
+      "microsoft/TaskWeaver",
+      "mistralai/mistral-vibe",
+      "openai/codex",
+      "openai/openai-agents-python",
+      "openai/swarm",
+      "OpenBMB/AgentVerse",
+      "openclaw/openclaw",
+      "OpenHands/OpenHands",
+      "pydantic/pydantic-ai",
+      "QwenLM/qwen-code",
+      "RooCodeInc/Roo-Code",
+      "SWE-agent/mini-swe-agent",
+      "SWE-agent/SWE-agent"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 40,
+    "technical_candidate_count": 12,
+    "candidate_ids": [
+      924394244,
+      1118556483,
+      898968194,
+      101767772,
+      895268756,
+      51868010,
+      222824662,
+      490359003,
+      131212638,
+      689849471,
+      965415649,
+      771302083
+    ],
+    "candidate_names": [
+      "cloudflare/agents",
+      "DougTrajano/pydantic-ai-skills",
+      "huggingface/smolagents",
+      "bytecodealliance/wasmtime",
+      "cloudflare/mcp-server-cloudflare",
+      "containers/bubblewrap",
+      "dagger/dagger",
+      "devcontainers/features",
+      "gvisor/gvisor",
+      "microsoft/TaskWeaver",
+      "openai/codex",
+      "OpenHands/OpenHands"
+    ],
+    "pinned_donors": [
+      "NSE-D033"
+    ],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 41,
+    "technical_candidate_count": 7,
+    "candidate_ids": [
+      2690104,
+      1096801501,
+      11407242,
+      406663386,
+      994551,
+      19317081,
+      5151909
+    ],
+    "candidate_names": [
+      "copier-org/copier",
+      "datalayer/agent-codemode",
+      "cookiecutter/cookiecutter",
+      "mitsuhiko/minijinja",
+      "pallets/jinja",
+      "plopjs/plop",
+      "yeoman/generator"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 42,
+    "technical_candidate_count": 6,
+    "candidate_ids": [
+      2690104,
+      11407242,
+      406663386,
+      994551,
+      19317081,
+      5151909
+    ],
+    "candidate_names": [
+      "copier-org/copier",
+      "cookiecutter/cookiecutter",
+      "mitsuhiko/minijinja",
+      "pallets/jinja",
+      "plopjs/plop",
+      "yeoman/generator"
+    ],
+    "pinned_donors": [
+      "NSE-D014"
+    ],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 43,
+    "technical_candidate_count": 1,
+    "candidate_ids": [
+      396609706
+    ],
+    "candidate_names": [
+      "salesforce/CodeT5"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 44,
+    "technical_candidate_count": 3,
+    "candidate_ids": [
+      2690104,
+      11407242,
+      587050620
+    ],
+    "candidate_names": [
+      "copier-org/copier",
+      "cookiecutter/cookiecutter",
+      "stanfordnlp/dspy"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 45,
+    "technical_candidate_count": 0,
+    "candidate_ids": [],
+    "candidate_names": [],
+    "pinned_donors": [],
+    "status": "NOT_RUN",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 46,
+    "technical_candidate_count": 2,
+    "candidate_ids": [
+      509566212,
+      263442622
+    ],
+    "candidate_names": [
+      "ast-grep/ast-grep",
+      "openrewrite/rewrite"
+    ],
+    "pinned_donors": [
+      "NSE-D015"
+    ],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 47,
+    "technical_candidate_count": 5,
+    "candidate_ids": [
+      2690104,
+      11407242,
+      490359003,
+      19317081,
+      5151909
+    ],
+    "candidate_names": [
+      "copier-org/copier",
+      "cookiecutter/cookiecutter",
+      "devcontainers/features",
+      "plopjs/plop",
+      "yeoman/generator"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 48,
+    "technical_candidate_count": 4,
+    "candidate_ids": [
+      2690104,
+      11407242,
+      19317081,
+      5151909
+    ],
+    "candidate_names": [
+      "copier-org/copier",
+      "cookiecutter/cookiecutter",
+      "plopjs/plop",
+      "yeoman/generator"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 49,
+    "technical_candidate_count": 0,
+    "candidate_ids": [],
+    "candidate_names": [],
+    "pinned_donors": [],
+    "status": "NOT_RUN",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 50,
+    "technical_candidate_count": 1,
+    "candidate_ids": [
+      1078319457
+    ],
+    "candidate_names": [
+      "yusufkaraaslan/Skill_Seekers"
+    ],
+    "pinned_donors": [
+      "NSE-D026"
+    ],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 51,
+    "technical_candidate_count": 7,
+    "candidate_ids": [
+      509566212,
+      953683578,
+      1153178500,
+      20929025,
+      263442622,
+      115039706,
+      14164618
+    ],
+    "candidate_names": [
+      "ast-grep/ast-grep",
+      "oraios/serena",
+      "jgravelle/jcodemunch-mcp",
+      "microsoft/TypeScript",
+      "openrewrite/rewrite",
+      "rust-lang/rust-analyzer",
+      "tree-sitter/tree-sitter"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 52,
+    "technical_candidate_count": 5,
+    "candidate_ids": [
+      953683578,
+      1153178500,
+      41907649,
+      20929025,
+      115039706
+    ],
+    "candidate_names": [
+      "oraios/serena",
+      "jgravelle/jcodemunch-mcp",
+      "microsoft/language-server-protocol",
+      "microsoft/TypeScript",
+      "rust-lang/rust-analyzer"
+    ],
+    "pinned_donors": [
+      "NSE-D004"
+    ],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 53,
+    "technical_candidate_count": 4,
+    "candidate_ids": [
+      953683578,
+      41907649,
+      20929025,
+      115039706
+    ],
+    "candidate_names": [
+      "oraios/serena",
+      "microsoft/language-server-protocol",
+      "microsoft/TypeScript",
+      "rust-lang/rust-analyzer"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 54,
+    "technical_candidate_count": 1,
+    "candidate_ids": [
+      638629097
+    ],
+    "candidate_names": [
+      "Aider-AI/aider"
+    ],
+    "pinned_donors": [
+      "NSE-D003"
+    ],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 55,
+    "technical_candidate_count": 2,
+    "candidate_ids": [
+      638629097,
+      644686905
+    ],
+    "candidate_names": [
+      "Aider-AI/aider",
+      "continuedev/continue"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 56,
+    "technical_candidate_count": 3,
+    "candidate_ids": [
+      638629097,
+      644686905,
+      396609706
+    ],
+    "candidate_names": [
+      "Aider-AI/aider",
+      "continuedev/continue",
+      "salesforce/CodeT5"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 57,
+    "technical_candidate_count": 3,
+    "candidate_ids": [
+      49412556,
+      1078319457,
+      14164618
+    ],
+    "candidate_names": [
+      "quickwit-oss/tantivy",
+      "yusufkaraaslan/Skill_Seekers",
+      "tree-sitter/tree-sitter"
+    ],
+    "pinned_donors": [
+      "NSE-D024"
+    ],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 58,
+    "technical_candidate_count": 4,
+    "candidate_ids": [
+      509566212,
+      953683578,
+      263442622,
+      14164618
+    ],
+    "candidate_names": [
+      "ast-grep/ast-grep",
+      "oraios/serena",
+      "openrewrite/rewrite",
+      "tree-sitter/tree-sitter"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 59,
+    "technical_candidate_count": 9,
+    "candidate_ids": [
+      638629097,
+      509566212,
+      953683578,
+      975734319,
+      965415649,
+      771302083,
+      263442622,
+      1010318950,
+      780737106
+    ],
+    "candidate_names": [
+      "Aider-AI/aider",
+      "ast-grep/ast-grep",
+      "oraios/serena",
+      "anomalyco/opencode",
+      "openai/codex",
+      "OpenHands/OpenHands",
+      "openrewrite/rewrite",
+      "SWE-agent/mini-swe-agent",
+      "SWE-agent/SWE-agent"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 60,
+    "technical_candidate_count": 11,
+    "candidate_ids": [
+      638629097,
+      953683578,
+      1078319457,
+      1153178500,
+      979115477,
+      644686905,
+      968197216,
+      41907649,
+      965415649,
+      1008713177,
+      881506708
+    ],
+    "candidate_names": [
+      "Aider-AI/aider",
+      "oraios/serena",
+      "yusufkaraaslan/Skill_Seekers",
+      "jgravelle/jcodemunch-mcp",
+      "bytedance/deer-flow",
+      "continuedev/continue",
+      "google-gemini/gemini-cli",
+      "microsoft/language-server-protocol",
+      "openai/codex",
+      "QwenLM/qwen-code",
+      "RooCodeInc/Roo-Code"
+    ],
+    "pinned_donors": [
+      "NSE-D005",
+      "NSE-D025"
+    ],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 61,
+    "technical_candidate_count": 4,
+    "candidate_ids": [
+      656099147,
+      645471238,
+      703411624,
+      1024554267
+    ],
+    "candidate_names": [
+      "mem0ai/mem0",
+      "MineDojo/Voyager",
+      "letta-ai/letta",
+      "NousResearch/hermes-agent"
+    ],
+    "pinned_donors": [
+      "NSE-D009"
+    ],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 62,
+    "technical_candidate_count": 2,
+    "candidate_ids": [
+      634244448,
+      703411624
+    ],
+    "candidate_names": [
+      "getzep/zep",
+      "letta-ai/letta"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 63,
+    "technical_candidate_count": 4,
+    "candidate_ids": [
+      656099147,
+      840056306,
+      634244448,
+      703411624
+    ],
+    "candidate_names": [
+      "mem0ai/mem0",
+      "getzep/graphiti",
+      "getzep/zep",
+      "letta-ai/letta"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 64,
+    "technical_candidate_count": 6,
+    "candidate_ids": [
+      676672661,
+      656099147,
+      488641606,
+      634244448,
+      703411624,
+      1024554267
+    ],
+    "candidate_names": [
+      "langchain-ai/langgraph",
+      "mem0ai/mem0",
+      "agno-agi/agno",
+      "getzep/zep",
+      "letta-ai/letta",
+      "NousResearch/hermes-agent"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 65,
+    "technical_candidate_count": 1,
+    "candidate_ids": [
+      656099147
+    ],
+    "candidate_names": [
+      "mem0ai/mem0"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 66,
+    "technical_candidate_count": 1,
+    "candidate_ids": [
+      656099147
+    ],
+    "candidate_names": [
+      "mem0ai/mem0"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 67,
+    "technical_candidate_count": 3,
+    "candidate_ids": [
+      645471238,
+      963623365,
+      1024554267
+    ],
+    "candidate_names": [
+      "MineDojo/Voyager",
+      "OSU-NLP-Group/SkillWeaver",
+      "NousResearch/hermes-agent"
+    ],
+    "pinned_donors": [
+      "NSE-D028"
+    ],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 68,
+    "technical_candidate_count": 0,
+    "candidate_ids": [],
+    "candidate_names": [],
+    "pinned_donors": [],
+    "status": "NOT_RUN",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 69,
+    "technical_candidate_count": 2,
+    "candidate_ids": [
+      645471238,
+      748713144
+    ],
+    "candidate_names": [
+      "MineDojo/Voyager",
+      "huggingface/lerobot"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 70,
+    "technical_candidate_count": 3,
+    "candidate_ids": [
+      645471238,
+      963623365,
+      1024554267
+    ],
+    "candidate_names": [
+      "MineDojo/Voyager",
+      "OSU-NLP-Group/SkillWeaver",
+      "NousResearch/hermes-agent"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 71,
+    "technical_candidate_count": 7,
+    "candidate_ids": [
+      656099147,
+      644686905,
+      221654678,
+      592391289,
+      626805178,
+      560704231,
+      1024118326
+    ],
+    "candidate_names": [
+      "mem0ai/mem0",
+      "continuedev/continue",
+      "deepset-ai/haystack",
+      "IntelLabs/fastRAG",
+      "langgenius/dify",
+      "run-llama/llama_index",
+      "Tencent/WeKnora"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 72,
+    "technical_candidate_count": 10,
+    "candidate_ids": [
+      656099147,
+      488641606,
+      221654678,
+      866513204,
+      592391289,
+      626805178,
+      607289185,
+      846145923,
+      560704231,
+      1024118326
+    ],
+    "candidate_names": [
+      "mem0ai/mem0",
+      "agno-agi/agno",
+      "deepset-ai/haystack",
+      "HKUDS/LightRAG",
+      "IntelLabs/fastRAG",
+      "langgenius/dify",
+      "microsoft/semantic-kernel",
+      "NVIDIA/NeMo-Retriever",
+      "run-llama/llama_index",
+      "Tencent/WeKnora"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 73,
+    "technical_candidate_count": 2,
+    "candidate_ids": [
+      49412556,
+      176278485
+    ],
+    "candidate_names": [
+      "quickwit-oss/tantivy",
+      "sqlite/sqlite"
+    ],
+    "pinned_donors": [
+      "NSE-D010",
+      "NSE-D011"
+    ],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 74,
+    "technical_candidate_count": 12,
+    "candidate_ids": [
+      656099147,
+      181436799,
+      644686905,
+      673596675,
+      612354784,
+      884443414,
+      156939672,
+      718314761,
+      724854743,
+      750409062,
+      846145923,
+      45717250
+    ],
+    "candidate_names": [
+      "mem0ai/mem0",
+      "alibaba/MNN",
+      "continuedev/continue",
+      "FlagOpen/FlagEmbedding",
+      "ggml-org/llama.cpp",
+      "microsoft/ai-dev-gallery",
+      "microsoft/onnxruntime",
+      "microsoft/onnxruntime-genai",
+      "ml-explore/mlx",
+      "nomic-ai/contrastors",
+      "NVIDIA/NeMo-Retriever",
+      "tensorflow/tensorflow"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 75,
+    "technical_candidate_count": 6,
+    "candidate_ids": [
+      546206616,
+      81227005,
+      607441698,
+      359952601,
+      268163609,
+      605020435
+    ],
+    "candidate_names": [
+      "chroma-core/chroma",
+      "facebookresearch/faiss",
+      "lancedb/lancedb",
+      "pgvector/pgvector",
+      "qdrant/qdrant",
+      "unum-cloud/USearch"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 76,
+    "technical_candidate_count": 4,
+    "candidate_ids": [
+      866513204,
+      778431525,
+      560704231,
+      1024118326
+    ],
+    "candidate_names": [
+      "HKUDS/LightRAG",
+      "microsoft/graphrag",
+      "run-llama/llama_index",
+      "Tencent/WeKnora"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 77,
+    "technical_candidate_count": 5,
+    "candidate_ids": [
+      840056306,
+      866513204,
+      778431525,
+      560704231,
+      1024118326
+    ],
+    "candidate_names": [
+      "getzep/graphiti",
+      "HKUDS/LightRAG",
+      "microsoft/graphrag",
+      "run-llama/llama_index",
+      "Tencent/WeKnora"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 78,
+    "technical_candidate_count": 4,
+    "candidate_ids": [
+      221654678,
+      840056306,
+      778431525,
+      560704231
+    ],
+    "candidate_names": [
+      "deepset-ai/haystack",
+      "getzep/graphiti",
+      "microsoft/graphrag",
+      "run-llama/llama_index"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 79,
+    "technical_candidate_count": 7,
+    "candidate_ids": [
+      221654678,
+      673596675,
+      592391289,
+      750409062,
+      846145923,
+      560704231,
+      1024118326
+    ],
+    "candidate_names": [
+      "deepset-ai/haystack",
+      "FlagOpen/FlagEmbedding",
+      "IntelLabs/fastRAG",
+      "nomic-ai/contrastors",
+      "NVIDIA/NeMo-Retriever",
+      "run-llama/llama_index",
+      "Tencent/WeKnora"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 80,
+    "technical_candidate_count": 4,
+    "candidate_ids": [
+      221654678,
+      592391289,
+      560704231,
+      1024118326
+    ],
+    "candidate_names": [
+      "deepset-ai/haystack",
+      "IntelLabs/fastRAG",
+      "run-llama/llama_index",
+      "Tencent/WeKnora"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 81,
+    "technical_candidate_count": 4,
+    "candidate_ids": [
+      663368311,
+      1285014283,
+      219035799,
+      573203730
+    ],
+    "candidate_names": [
+      "microsoft/LLMLingua",
+      "zealgoswami-lab/skillreducer",
+      "huggingface/tokenizers",
+      "openai/tiktoken"
+    ],
+    "pinned_donors": [
+      "NSE-D006"
+    ],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 82,
+    "technical_candidate_count": 7,
+    "candidate_ids": [
+      638629097,
+      663368311,
+      824874689,
+      219035799,
+      1029817410,
+      573203730,
+      881506708
+    ],
+    "candidate_names": [
+      "Aider-AI/aider",
+      "microsoft/LLMLingua",
+      "cline/cline",
+      "huggingface/tokenizers",
+      "openai/harmony",
+      "openai/tiktoken",
+      "RooCodeInc/Roo-Code"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 83,
+    "technical_candidate_count": 2,
+    "candidate_ids": [
+      1078319457,
+      1285014283
+    ],
+    "candidate_names": [
+      "yusufkaraaslan/Skill_Seekers",
+      "zealgoswami-lab/skillreducer"
+    ],
+    "pinned_donors": [
+      "NSE-D022"
+    ],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 84,
+    "technical_candidate_count": 2,
+    "candidate_ids": [
+      663368311,
+      953683578
+    ],
+    "candidate_names": [
+      "microsoft/LLMLingua",
+      "oraios/serena"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 85,
+    "technical_candidate_count": 2,
+    "candidate_ids": [
+      663368311,
+      1285014283
+    ],
+    "candidate_names": [
+      "microsoft/LLMLingua",
+      "zealgoswami-lab/skillreducer"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 86,
+    "technical_candidate_count": 0,
+    "candidate_ids": [],
+    "candidate_names": [],
+    "pinned_donors": [],
+    "status": "NOT_RUN",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 87,
+    "technical_candidate_count": 3,
+    "candidate_ids": [
+      1139971460,
+      1197605537,
+      1153178500
+    ],
+    "candidate_names": [
+      "rtk-ai/rtk",
+      "Supersynergy/agent-token-saver",
+      "jgravelle/jcodemunch-mcp"
+    ],
+    "pinned_donors": [
+      "NSE-D001",
+      "NSE-D002",
+      "NSE-D032"
+    ],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 88,
+    "technical_candidate_count": 2,
+    "candidate_ids": [
+      1029817410,
+      587050620
+    ],
+    "candidate_names": [
+      "openai/harmony",
+      "stanfordnlp/dspy"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 89,
+    "technical_candidate_count": 3,
+    "candidate_ids": [
+      924394244,
+      1096801501,
+      824874689
+    ],
+    "candidate_names": [
+      "cloudflare/agents",
+      "datalayer/agent-codemode",
+      "cline/cline"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 90,
+    "technical_candidate_count": 0,
+    "candidate_ids": [],
+    "candidate_names": [],
+    "pinned_donors": [],
+    "status": "NOT_RUN",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 91,
+    "technical_candidate_count": 2,
+    "candidate_ids": [
+      618276831,
+      156018
+    ],
+    "candidate_names": [
+      "zilliztech/GPTCache",
+      "redis/redis"
+    ],
+    "pinned_donors": [
+      "NSE-D007"
+    ],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 92,
+    "technical_candidate_count": 1,
+    "candidate_ids": [
+      671269505
+    ],
+    "candidate_names": [
+      "BerriAI/litellm"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 93,
+    "technical_candidate_count": 7,
+    "candidate_ids": [
+      599547518,
+      612354784,
+      547806116,
+      833984877,
+      807305060,
+      679366051,
+      740303686
+    ],
+    "candidate_names": [
+      "vllm-project/vllm",
+      "ggml-org/llama.cpp",
+      "huggingface/text-generation-inference",
+      "kvcache-ai/ktransformers",
+      "LMCache/LMCache",
+      "NVIDIA/TensorRT-LLM",
+      "sgl-project/sglang"
+    ],
+    "pinned_donors": [
+      "NSE-D019"
+    ],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 94,
+    "technical_candidate_count": 6,
+    "candidate_ids": [
+      599547518,
+      612354784,
+      547806116,
+      807305060,
+      679366051,
+      740303686
+    ],
+    "candidate_names": [
+      "vllm-project/vllm",
+      "ggml-org/llama.cpp",
+      "huggingface/text-generation-inference",
+      "LMCache/LMCache",
+      "NVIDIA/TensorRT-LLM",
+      "sgl-project/sglang"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 95,
+    "technical_candidate_count": 9,
+    "candidate_ids": [
+      1139971460,
+      176278485,
+      1197605537,
+      618276831,
+      20773773,
+      34406933,
+      6934395,
+      156018,
+      215654064
+    ],
+    "candidate_names": [
+      "rtk-ai/rtk",
+      "sqlite/sqlite",
+      "Supersynergy/agent-token-saver",
+      "zilliztech/GPTCache",
+      "bazelbuild/bazel",
+      "LMDB/lmdb",
+      "meta/rocksdb",
+      "redis/redis",
+      "temporalio/temporal"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 96,
+    "technical_candidate_count": 1,
+    "candidate_ids": [
+      156018
+    ],
+    "candidate_names": [
+      "redis/redis"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 97,
+    "technical_candidate_count": 3,
+    "candidate_ids": [
+      19205896,
+      35517126,
+      156018
+    ],
+    "candidate_names": [
+      "restic/restic",
+      "borgbackup/borg",
+      "redis/redis"
+    ],
+    "pinned_donors": [
+      "NSE-D013"
+    ],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 98,
+    "technical_candidate_count": 9,
+    "candidate_ids": [
+      176278485,
+      51905353,
+      20675635,
+      138754790,
+      36502,
+      607441698,
+      34406933,
+      6934395,
+      268163609
+    ],
+    "candidate_names": [
+      "sqlite/sqlite",
+      "apache/arrow",
+      "apache/parquet-format",
+      "duckdb/duckdb",
+      "git/git",
+      "lancedb/lancedb",
+      "LMDB/lmdb",
+      "meta/rocksdb",
+      "qdrant/qdrant"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 99,
+    "technical_candidate_count": 4,
+    "candidate_ids": [
+      220778874,
+      19205896,
+      35517126,
+      36502
+    ],
+    "candidate_names": [
+      "BLAKE3-team/BLAKE3",
+      "restic/restic",
+      "borgbackup/borg",
+      "git/git"
+    ],
+    "pinned_donors": [
+      "NSE-D012"
+    ],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 100,
+    "technical_candidate_count": 6,
+    "candidate_ids": [
+      51905353,
+      20675635,
+      35517126,
+      36502,
+      18106269,
+      29759715
+    ],
+    "candidate_names": [
+      "apache/arrow",
+      "apache/parquet-format",
+      "borgbackup/borg",
+      "git/git",
+      "lz4/lz4",
+      "meta/zstd"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 101,
+    "technical_candidate_count": 2,
+    "candidate_ids": [
+      1144727401,
+      227803815
+    ],
+    "candidate_names": [
+      "cisco-ai-defense/skill-scanner",
+      "semgrep/semgrep"
+    ],
+    "pinned_donors": [
+      "NSE-D018"
+    ],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 102,
+    "technical_candidate_count": 1,
+    "candidate_ids": [
+      1144727401
+    ],
+    "candidate_names": [
+      "cisco-ai-defense/skill-scanner"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 103,
+    "technical_candidate_count": 10,
+    "candidate_ids": [
+      1144727401,
+      267054247,
+      262126497,
+      699532645,
+      224386599,
+      306314377,
+      107540288,
+      302670797,
+      335952417,
+      346517502
+    ],
+    "candidate_names": [
+      "cisco-ai-defense/skill-scanner",
+      "anchore/grype",
+      "anchore/syft",
+      "astral-sh/uv",
+      "bridgecrewio/checkov",
+      "CycloneDX/cyclonedx-cli",
+      "oss-review-toolkit/ort",
+      "ossf/scorecard",
+      "sigstore/cosign",
+      "slsa-framework/slsa"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 104,
+    "technical_candidate_count": 6,
+    "candidate_ids": [
+      101767772,
+      632518057,
+      51868010,
+      131212638,
+      862570523,
+      48714685
+    ],
+    "candidate_names": [
+      "bytecodealliance/wasmtime",
+      "cedar-policy/cedar",
+      "containers/bubblewrap",
+      "gvisor/gvisor",
+      "modelcontextprotocol/modelcontextprotocol",
+      "open-policy-agent/opa"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 105,
+    "technical_candidate_count": 4,
+    "candidate_ids": [
+      262126497,
+      306314377,
+      335952417,
+      346517502
+    ],
+    "candidate_names": [
+      "anchore/syft",
+      "CycloneDX/cyclonedx-cli",
+      "sigstore/cosign",
+      "slsa-framework/slsa"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 106,
+    "technical_candidate_count": 4,
+    "candidate_ids": [
+      262126497,
+      306314377,
+      48714685,
+      107540288
+    ],
+    "candidate_names": [
+      "anchore/syft",
+      "CycloneDX/cyclonedx-cli",
+      "open-policy-agent/opa",
+      "oss-review-toolkit/ort"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 107,
+    "technical_candidate_count": 7,
+    "candidate_ids": [
+      1144727401,
+      267054247,
+      224386599,
+      868811259,
+      20929025,
+      302670797,
+      227803815
+    ],
+    "candidate_names": [
+      "cisco-ai-defense/skill-scanner",
+      "anchore/grype",
+      "bridgecrewio/checkov",
+      "j178/prek",
+      "microsoft/TypeScript",
+      "ossf/scorecard",
+      "semgrep/semgrep"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 108,
+    "technical_candidate_count": 0,
+    "candidate_ids": [],
+    "candidate_names": [],
+    "pinned_donors": [],
+    "status": "NOT_RUN",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 109,
+    "technical_candidate_count": 3,
+    "candidate_ids": [
+      963623365,
+      975734319,
+      868811259
+    ],
+    "candidate_names": [
+      "OSU-NLP-Group/SkillWeaver",
+      "anomalyco/opencode",
+      "j178/prek"
+    ],
+    "pinned_donors": [
+      "NSE-D034"
+    ],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 110,
+    "technical_candidate_count": 0,
+    "candidate_ids": [],
+    "candidate_names": [],
+    "pinned_donors": [],
+    "status": "NOT_RUN",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 111,
+    "technical_candidate_count": 14,
+    "candidate_ids": [
+      181436799,
+      975734319,
+      956315778,
+      908531752,
+      612354784,
+      547806116,
+      833984877,
+      884443414,
+      156939672,
+      718314761,
+      724854743,
+      679366051,
+      658928958,
+      45717250
+    ],
+    "candidate_names": [
+      "alibaba/MNN",
+      "anomalyco/opencode",
+      "ByteDance-Seed/VeOmni",
+      "deepseek-ai/DeepSeek-V3",
+      "ggml-org/llama.cpp",
+      "huggingface/text-generation-inference",
+      "kvcache-ai/ktransformers",
+      "microsoft/ai-dev-gallery",
+      "microsoft/onnxruntime",
+      "microsoft/onnxruntime-genai",
+      "ml-explore/mlx",
+      "NVIDIA/TensorRT-LLM",
+      "ollama/ollama",
+      "tensorflow/tensorflow"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 112,
+    "technical_candidate_count": 17,
+    "candidate_ids": [
+      975734319,
+      937253475,
+      824874689,
+      895268756,
+      644686905,
+      968197216,
+      680120071,
+      1112533539,
+      862570523,
+      890668799,
+      965415649,
+      946380199,
+      1103012935,
+      818331198,
+      1008713177,
+      881506708,
+      740303686
+    ],
+    "candidate_names": [
+      "anomalyco/opencode",
+      "anthropics/claude-code",
+      "cline/cline",
+      "cloudflare/mcp-server-cloudflare",
+      "continuedev/continue",
+      "google-gemini/gemini-cli",
+      "microsoft/autogen",
+      "mistralai/mistral-vibe",
+      "modelcontextprotocol/modelcontextprotocol",
+      "modelcontextprotocol/servers",
+      "openai/codex",
+      "openai/openai-agents-python",
+      "openclaw/openclaw",
+      "pydantic/pydantic-ai",
+      "QwenLM/qwen-code",
+      "RooCodeInc/Roo-Code",
+      "sgl-project/sglang"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 113,
+    "technical_candidate_count": 2,
+    "candidate_ids": [
+      975734319,
+      671269505
+    ],
+    "candidate_names": [
+      "anomalyco/opencode",
+      "BerriAI/litellm"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 114,
+    "technical_candidate_count": 2,
+    "candidate_ids": [
+      671269505,
+      824874689
+    ],
+    "candidate_names": [
+      "BerriAI/litellm",
+      "cline/cline"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 115,
+    "technical_candidate_count": 3,
+    "candidate_ids": [
+      676672661,
+      671269505,
+      215654064
+    ],
+    "candidate_names": [
+      "langchain-ai/langgraph",
+      "BerriAI/litellm",
+      "temporalio/temporal"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 116,
+    "technical_candidate_count": 1,
+    "candidate_ids": [
+      215654064
+    ],
+    "candidate_names": [
+      "temporalio/temporal"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 117,
+    "technical_candidate_count": 1,
+    "candidate_ids": [
+      587050620
+    ],
+    "candidate_names": [
+      "stanfordnlp/dspy"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 118,
+    "technical_candidate_count": 4,
+    "candidate_ids": [
+      1192247272,
+      771302083,
+      1010318950,
+      780737106
+    ],
+    "candidate_names": [
+      "zhengyanzhao1997/SkillRouter",
+      "OpenHands/OpenHands",
+      "SWE-agent/mini-swe-agent",
+      "SWE-agent/SWE-agent"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 119,
+    "technical_candidate_count": 2,
+    "candidate_ids": [
+      219035799,
+      573203730
+    ],
+    "candidate_names": [
+      "huggingface/tokenizers",
+      "openai/tiktoken"
+    ],
+    "pinned_donors": [],
+    "status": "PARTIAL",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  },
+  {
+    "category_id": 120,
+    "technical_candidate_count": 0,
+    "candidate_ids": [],
+    "candidate_names": [],
+    "pinned_donors": [],
+    "status": "NOT_RUN",
+    "scope": "Technical work package, not full global coverage; candidate relevance is category classification, not acceptance."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "query": "https://api.github.com/repos/zai-org/Open-AutoGLM",
+    "status": "PASS",
+    "canonical": "zai-org/Open-AutoGLM"
+  },
+  {
+    "query": "https://api.github.com/repos/google-gemini/gemini-skills",
+    "status": "PASS",
+    "canonical": "google-gemini/gemini-skills"
+  },
+  {
+    "query": "https://api.github.com/repos/MoonshotAI/kimi-code",
+    "status": "PASS",
+    "canonical": "MoonshotAI/kimi-code"
+  },
+  {
+    "query": "https://api.github.com/repos/repoprompt/repoprompt-ce",
+    "status": "PASS",
+    "canonical": "repoprompt/repoprompt-ce"
+  },
+  {
+    "query": "https://api.github.com/repos/google-deepmind/alphaevolve_results",
+    "status": "PASS",
+    "canonical": "google-deepmind/alphaevolve_results"
+  },
+  {
+    "query": "https://api.github.com/repos/google-deepmind/alphaevolve",
+    "status": "PASS",
+    "canonical": "google-deepmind/alphaevolve"
+  },
+  {
+    "query": "https://api.github.com/repos/vercel-labs/skills-handler",
+    "status": "PASS",
+    "canonical": "vercel-labs/skills-handler"
+  },
+  {
+    "query": "https://api.github.com/repos/awslabs/agent-plugins",
+    "status": "PASS",
+    "canonical": "awslabs/agent-plugins"
+  }
+]

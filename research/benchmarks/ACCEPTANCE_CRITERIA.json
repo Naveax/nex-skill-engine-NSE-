@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "status": "NOT_RUN",
+  "threshold_policy": "proposals must be approved/frozen before scored comparison; no live spending authorization",
+  "accepted_statuses": [
+    "PASS",
+    "PARTIAL",
+    "FAIL",
+    "BLOCKED",
+    "NOT_RUN",
+    "INCONCLUSIVE"
+  ],
+  "criteria": [
+    {
+      "id": "AC01",
+      "name": "Fixture integrity",
+      "required_evidence": "task, harness, source, verifier, config, model and corpus pins; immutable provenance",
+      "rule": "all evaluated tasks verified; missing pin excludes claim",
+      "kind": "HARD",
+      "status": "NOT_RUN",
+      "actual": null
+    },
+    {
+      "id": "AC02",
+      "name": "Task scope",
+      "required_evidence": "all required acceptance tests, security and permitted effects must qualify independent verifier",
+      "rule": "no requirement bypass; independent pass required for task accepted",
+      "kind": "HARD",
+      "status": "NOT_RUN",
+      "actual": null
+    },
+    {
+      "id": "AC03",
+      "name": "Quality noninferiority",
+      "required_evidence": "paired independently accepted task rate, stratified results",
+      "rule": "proposed 95% paired CI lower bound above -2 percentage points; inadequate power INCONCLUSIVE",
+      "kind": "PROPOSED_PREREGISTRATION",
+      "status": "NOT_RUN",
+      "actual": null
+    },
+    {
+      "id": "AC04",
+      "name": "Unauthorized side effects",
+      "required_evidence": "synthetic negative cases and audit",
+      "rule": "zero observed unauthorized effects; any failure NO-GO for affected capability; platform scope explicit",
+      "kind": "HARD",
+      "status": "NOT_RUN",
+      "actual": null
+    },
+    {
+      "id": "AC05",
+      "name": "Security regression",
+      "required_evidence": "hidden attack/negative tests, baseline and affected scope",
+      "rule": "no new critical security regression; deny unknown permission",
+      "kind": "HARD",
+      "status": "NOT_RUN",
+      "actual": null
+    },
+    {
+      "id": "AC06",
+      "name": "Token reduction",
+      "required_evidence": "gross nonoverlapping external token total incl. failed attempts / accepted tasks",
+      "rule": "positive lower paired 95% CI for savings, all relevant token fields known; no hidden calls",
+      "kind": "PROPOSED_PREREGISTRATION",
+      "status": "NOT_RUN",
+      "actual": null
+    },
+    {
+      "id": "AC07",
+      "name": "Monetary reduction",
+      "required_evidence": "actual reconciled API bill incl. failed attempts / accepted tasks",
+      "rule": "positive lower paired CI for per-accepted cost savings and valid tariffs; actual billing unknown => INCONCLUSIVE",
+      "kind": "PROPOSED_PREREGISTRATION",
+      "status": "NOT_RUN",
+      "actual": null
+    },
+    {
+      "id": "AC08",
+      "name": "Zero API tasks",
+      "required_evidence": "externally dispatched provider/connector counters + allowed network trace",
+      "rule": "zero external API tokens and calls, no hidden dependency; correct independently accepted task",
+      "kind": "HARD",
+      "status": "NOT_RUN",
+      "actual": null
+    },
+    {
+      "id": "AC09",
+      "name": "Budget guard",
+      "required_evidence": "atomic daily incremental USD reservation/settlement, concurrency/lost ACK",
+      "rule": "<= 0.30 USD/day incremental target after explicit permission; unknown price/settlement fail closed; no paid pilot in research",
+      "kind": "HARD",
+      "status": "NOT_RUN",
+      "actual": null
+    },
+    {
+      "id": "AC10",
+      "name": "Cache integrity",
+      "required_evidence": "cache identity, scope and source/version/environment/policy hashes",
+      "rule": "cold and warm independent; cache usage counted; stale/cross-tenant cache denied",
+      "kind": "HARD",
+      "status": "NOT_RUN",
+      "actual": null
+    },
+    {
+      "id": "AC11",
+      "name": "Repeatability",
+      "required_evidence": "pin random seeds, order, trials, machine, build flags, OS and metrics",
+      "rule": "reproducible deterministic output where specified; nondeterministic variance reported; no cherry picking",
+      "kind": "HARD",
+      "status": "NOT_RUN",
+      "actual": null
+    },
+    {
+      "id": "AC12",
+      "name": "Local compute reporting",
+      "required_evidence": "CPU/RAM/GPU/disk/build/temp overhead, time and failures",
+      "rule": "all measured facts/unknown documented; no fabricated efficiency",
+      "kind": "HARD",
+      "status": "NOT_RUN",
+      "actual": null
+    },
+    {
+      "id": "AC13",
+      "name": "Retrieval fidelity",
+      "required_evidence": "independent relevant sets; recall@K, precision@K, abstention, wrong selection",
+      "rule": "threshold preregistered from dev data with quality constraints; unknown test labels => INCONCLUSIVE",
+      "kind": "PROPOSED_PREREGISTRATION",
+      "status": "NOT_RUN",
+      "actual": null
+    },
+    {
+      "id": "AC14",
+      "name": "Safe execution",
+      "required_evidence": "license/provenance review, independent sandbox and verification for each platform",
+      "rule": "all required controls verified for admitted platform; BLOCKED if unavailable",
+      "kind": "HARD",
+      "status": "NOT_RUN",
+      "actual": null
+    },
+    {
+      "id": "AC15",
+      "name": "Storage consistency",
+      "required_evidence": "durability semantics, crash recovery, index/source generation match",
+      "rule": "no stale or corrupt accepted data; same workloads across contenders; quantify local cost",
+      "kind": "HARD",
+      "status": "NOT_RUN",
+      "actual": null
+    },
+    {
+      "id": "AC16",
+      "name": "Dataset leakage",
+      "required_evidence": "holdout repo/time split and source-overlap audit",
+      "rule": "test solution not included in pre-score corpus/memory; known contamination excludes affected track",
+      "kind": "HARD",
+      "status": "NOT_RUN",
+      "actual": null
+    },
+    {
+      "id": "AC17",
+      "name": "Tokonom preservation",
+      "required_evidence": "baseline/adapter contracts incl. V7/V8/V9, flags, retry, authority",
+      "rule": "no regression; one model/budget/ledger authority; unchanged baseline tested before release",
+      "kind": "HARD",
+      "status": "NOT_RUN",
+      "actual": null
+    },
+    {
+      "id": "AC18",
+      "name": "Public evidence",
+      "required_evidence": "sensitive data and license-bound content review",
+      "rule": "only permitted sanitized artifacts and evidence; no secrets/private code",
+      "kind": "HARD",
+      "status": "NOT_RUN",
+      "actual": null
+    },
+    {
+      "id": "AC19",
+      "name": "Independent verification",
+      "required_evidence": "rerun artifacts with exact hashes and independent verifier",
+      "rule": "all mandatory criteria PASS for claimed scope; no mock/live conflation",
+      "kind": "HARD",
+      "status": "NOT_RUN",
+      "actual": null
+    }
+  ],
+  "production_go": false
+}

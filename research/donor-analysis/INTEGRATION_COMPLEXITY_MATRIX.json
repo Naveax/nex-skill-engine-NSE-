@@ -1,0 +1,546 @@
+[
+  {
+    "donor_id": "NSE-D001",
+    "repo": "rtk-ai/rtk",
+    "decision": "REUSE",
+    "license": "Apache-2.0",
+    "risk_or_complexity": "Düşük-orta: gerçek provider tokenizer ile ölç; ham çıktı koru; hatalar, exit code ve evidence satırları asla kaybolmasın.",
+    "tokonom_overlap": "Tokonom read/output guard ve safe degradation ile eşleşir; değiştirilmeksizin ilave filtre.",
+    "recommended_integration": "Sıkıştırılmış + kurtarma işaretinin sonlandırıcı dahil tahmini maliyetini ham çıktı ile karşılaştırır; daha pahalı ise hamı gösterir. Çıkışı değiştirmeden izlemeyi mümkün kılar.",
+    "gates": [
+      "license review per-file + transitive dependencies",
+      "independent tests",
+      "matched benchmark",
+      "scope/capability review"
+    ],
+    "evidence": "https://github.com/rtk-ai/rtk/blob/bfdbcec4153fbd69da7845c66802ebdac757c631/src/core/runner.rs#L18-L84"
+  },
+  {
+    "donor_id": "NSE-D002",
+    "repo": "rtk-ai/rtk",
+    "decision": "BENCHMARK_REQUIRED",
+    "license": "Apache-2.0",
+    "risk_or_complexity": "Orta: lexical filtre tam parser değildir; semantik kod kaybı; yalnız gözlem çıktısı, patch kaynağı değil.",
+    "tokonom_overlap": "Targeted read ile örtüşür, ham delil mutlaka korunur.",
+    "recommended_integration": "Durumlu satır tarama Python çift/tek üçlü tırnak alanlarını, kaçış ve interpolasyonları ayırt eder; ayrıca min/agg filtre seçenekleri mevcut.",
+    "gates": [
+      "license review per-file + transitive dependencies",
+      "independent tests",
+      "matched benchmark",
+      "scope/capability review"
+    ],
+    "evidence": "https://github.com/rtk-ai/rtk/blob/bfdbcec4153fbd69da7845c66802ebdac757c631/src/core/filter.rs#L149-L235"
+  },
+  {
+    "donor_id": "NSE-D003",
+    "repo": "Aider-AI/aider",
+    "decision": "EXTEND",
+    "license": "Apache-2.0",
+    "risk_or_complexity": "Orta: overload, dinamik dispatch ve sampled token tahmini eksik olabilir; commit/content hash invalidation ve gerçek token bütçesi ekle.",
+    "tokonom_overlap": "Tokonom targeted read ile tamamlayıcı, mevcut read ledger'a rank sinyali.",
+    "recommended_integration": "Tree-sitter tag def/ref ilişkilerini dosya grafına dönüştürür; query identifier ve chat file kişiselleştirmesi, PageRank, sembol ağırlıkları; harita token bütçesiyle tüketilir.",
+    "gates": [
+      "license review per-file + transitive dependencies",
+      "independent tests",
+      "matched benchmark",
+      "scope/capability review"
+    ],
+    "evidence": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/repomap.py#L365-L610"
+  },
+  {
+    "donor_id": "NSE-D004",
+    "repo": "oraios/serena",
+    "decision": "REFERENCE_ONLY",
+    "license": "GPL-3.0-or-later (Serena application); SolidLSP MIT",
+    "risk_or_complexity": "Yüksek lisans riski: Serena app GPL-3.0-or-later; MIT SolidLSP ayrı incelenebilir. Aynı kodu proprietary birleşime ekleme.",
+    "tokonom_overlap": "Targeted read keys ile entegre edilebilir ancak lisans nedeniyle clean API boundary veya MIT aday.",
+    "recommended_integration": "Önce sembol özetini döndürür, isteğe göre symbol path/name/depth/body ve cevap boyutu; tam dosya okumayı azaltabilecek sözleşme.",
+    "gates": [
+      "license review per-file + transitive dependencies",
+      "independent tests",
+      "matched benchmark",
+      "scope/capability review"
+    ],
+    "evidence": "https://github.com/oraios/serena/blob/4ae5e870e05804d7c05f296f199848061670bbcf/src/serena/tools/symbol_tools.py#L45-L140"
+  },
+  {
+    "donor_id": "NSE-D005",
+    "repo": "jgravelle/jcodemunch-mcp",
+    "decision": "BLOCKED",
+    "license": "Custom dual-use; noncommercial permission",
+    "risk_or_complexity": "Dual-use v1.3: noncommercial izin; ticari NSE donor olarak lisans sahibinin izni olmadan alınamaz; yalnız tasarım karşılaştırması.",
+    "tokonom_overlap": "Tokonom context selection ile örtüşür; lisans kapısı.",
+    "recommended_integration": "Sembol metadata, skor ve token maliyetleri için bütçe paketleme yardımcı fonksiyonu; geriye kalan bağlam bütçesi ile sıralı seçim.",
+    "gates": [
+      "license review per-file + transitive dependencies",
+      "independent tests",
+      "matched benchmark",
+      "scope/capability review"
+    ],
+    "evidence": "https://github.com/jgravelle/jcodemunch-mcp/blob/5e440d1f7658bc76bc28a0a30131063a111b1340/src/jcodemunch_mcp/tools/get_ranked_context.py#L102-L160"
+  },
+  {
+    "donor_id": "NSE-D006",
+    "repo": "microsoft/LLMLingua",
+    "decision": "BENCHMARK_REQUIRED",
+    "license": "MIT",
+    "risk_or_complexity": "Orta-yüksek: kayıp, model/retrieval bağımlılıkları, saf yerel mod ayrımı; kritik kod/negasyon/lisans/izin metnini sıkıştırma.",
+    "tokonom_overlap": "Tokonom context pruning üstüne opt-in; baseline ve raw recovery.",
+    "recommended_integration": "Klasik perplexity tabanlı yöntem ve LLMLingua-2 token classification ayrı yollar; context/sentence/token budget, ranking ve koruma seçenekleri. Kaynak kod doğrudan gerçek model tüketimini ölçmez.",
+    "gates": [
+      "license review per-file + transitive dependencies",
+      "independent tests",
+      "matched benchmark",
+      "scope/capability review"
+    ],
+    "evidence": "https://github.com/microsoft/LLMLingua/blob/2c6af3f84b9a8f85d6b0903ec13dbed26b7dccf8/llmlingua/prompt_compressor.py#L459-L1007"
+  },
+  {
+    "donor_id": "NSE-D007",
+    "repo": "zilliztech/GPTCache",
+    "decision": "EXTEND",
+    "license": "MIT",
+    "risk_or_complexity": "Yüksek: yanlış pozitifler ve çapraz-proje/sürüm/izin kaçağı; semantic cevap reuse yalnız bağımsız yeniden doğrulama, exact key tercih.",
+    "tokonom_overlap": "Tokonom negative cache/duplicate-send'i koru; semantic cache ayrı trust domain.",
+    "recommended_integration": "İstekten temsil alıp benzer cache candidate ile kıyaslar; hit yolunda cevabı döndürür, miss yolunda llm_handler ve callback cache update.",
+    "gates": [
+      "license review per-file + transitive dependencies",
+      "independent tests",
+      "matched benchmark",
+      "scope/capability review"
+    ],
+    "evidence": "https://github.com/zilliztech/GPTCache/blob/a74ac654473f7bf4109118e8576945161616e17a/gptcache/adapter/adapter.py#L12-L290"
+  },
+  {
+    "donor_id": "NSE-D008",
+    "repo": "langchain-ai/langgraph",
+    "decision": "REFERENCE_ONLY",
+    "license": "MIT",
+    "risk_or_complexity": "Orta-yüksek: runtime bağımlılıklarını doğrudan NSE kernel'e sokma; idempotence, state replay ve durability sözleşmelerini örnek al.",
+    "tokonom_overlap": "Tokonom retry, duplicate-send ve completion gate ile eşleşir; preserve.",
+    "recommended_integration": "Pregel step için push/pull task hazırlama, state/channel sürümleri ve pending write bilgisi üzerinden işlem seçimi; task id ve hata bağlantıları.",
+    "gates": [
+      "license review per-file + transitive dependencies",
+      "independent tests",
+      "matched benchmark",
+      "scope/capability review"
+    ],
+    "evidence": "https://github.com/langchain-ai/langgraph/blob/2d0dc8c66c5b11e74e58dbe7fa01a09b28158d26/libs/langgraph/langgraph/pregel/_algo.py#L348-L760"
+  },
+  {
+    "donor_id": "NSE-D009",
+    "repo": "mem0ai/mem0",
+    "decision": "EXTEND",
+    "license": "Apache-2.0",
+    "risk_or_complexity": "Yüksek: namespace/expiry ve yanlış retrieval; memory fact ve verified solution ayrı; prompt injection kaynağı olarak quarantine.",
+    "tokonom_overlap": "Tokonom persistent/failure memory korunur; proven solution schema ekle.",
+    "recommended_integration": "User/agent/run filtrelerini metadata ile kurar; procedural memory ve vektör araması başka yöntemlerde yer alır. Çözüm kanıtı değildir; bazı çıkarımlar LLM kullanır.",
+    "gates": [
+      "license review per-file + transitive dependencies",
+      "independent tests",
+      "matched benchmark",
+      "scope/capability review"
+    ],
+    "evidence": "https://github.com/mem0ai/mem0/blob/01e71093f862b7a76d83384433f7be3a955da06e/mem0/memory/main.py#L314-L412"
+  },
+  {
+    "donor_id": "NSE-D010",
+    "repo": "quickwit-oss/tantivy",
+    "decision": "BENCHMARK_REQUIRED",
+    "license": "MIT",
+    "risk_or_complexity": "Düşük-orta: index persistence ve analyzer çokdillilik/boş corpus sınırları; SQLite FTS5 ile aynı Recall/P95 iş yükü.",
+    "tokonom_overlap": "Tokonom retrieval katmanına alternative at scale.",
+    "recommended_integration": "IDF log(1+(N-df+.5)/(df+.5)); 256 field norm lookup önhesaplama ve lexical skor. Yerel index/no LLM.",
+    "gates": [
+      "license review per-file + transitive dependencies",
+      "independent tests",
+      "matched benchmark",
+      "scope/capability review"
+    ],
+    "evidence": "https://github.com/quickwit-oss/tantivy/blob/472077abd060cb38b266de61a5aa7cafc793617e/src/query/bm25.rs#L52-L193"
+  },
+  {
+    "donor_id": "NSE-D011",
+    "repo": "sqlite/sqlite",
+    "decision": "REUSE",
+    "license": "Public-domain SQLite source (file scope check required)",
+    "risk_or_complexity": "Düşük: FTS5 build flag, transaction index consistency, malicious query param binding; SQL sıralama yönü sözleşmesi.",
+    "tokonom_overlap": "Tokonom mevcut SQLite varsa FTS5 first-pass; ayrı indeks migration/compat.",
+    "recommended_integration": "Phrase frequency ve doküman field uzunluğu ile BM25; context auxdata üzerinden IDF tekrar hesaplamasını düşürür, ağırlıklı sütunlar.",
+    "gates": [
+      "license review per-file + transitive dependencies",
+      "independent tests",
+      "matched benchmark",
+      "scope/capability review"
+    ],
+    "evidence": "https://github.com/sqlite/sqlite/blob/534d945ddbd5f51d67d070be11fae55804546566/ext/fts5/fts5_aux.c#L665-L790"
+  },
+  {
+    "donor_id": "NSE-D012",
+    "repo": "BLAKE3-team/BLAKE3",
+    "decision": "REUSE",
+    "license": "Apache-2.0 option verified; Cargo.toml dual/multi license check",
+    "risk_or_complexity": "Düşük: normalize/namespace ayrı; hash tek başına provenance auth sağlamaz. Standard SHA256 manifest ayrıca koru.",
+    "tokonom_overlap": "Tokonom hash identity/cost cache uyumu; domain-separated CAS.",
+    "recommended_integration": "Hasher chunk state/tree chaining, incremental digest; raw immutable content identity; stream edilerek tüm corpus belleğe yüklenmez.",
+    "gates": [
+      "license review per-file + transitive dependencies",
+      "independent tests",
+      "matched benchmark",
+      "scope/capability review"
+    ],
+    "evidence": "https://github.com/BLAKE3-team/BLAKE3/blob/5598db50296ffeb363f7fe37e81c99fa5eb35121/src/lib.rs#L1251-L1517"
+  },
+  {
+    "donor_id": "NSE-D013",
+    "repo": "restic/restic",
+    "decision": "REFERENCE_ONLY",
+    "license": "BSD-2-Clause",
+    "risk_or_complexity": "Orta: Go bağımlılığı ve disk crash semantics farklı; Rust/SQLite atomic unique reservation + reconcile.",
+    "tokonom_overlap": "Tokonom duplicate-send yerine CAS storing ayrı sınır.",
+    "recommended_integration": "RWMutex ile pending map ve known index atomik kontrol; aynı içerik için concurrent duplicate insertion önlenir. İndeks resimlerinin kalıcı atomikliği ayrı iş.",
+    "gates": [
+      "license review per-file + transitive dependencies",
+      "independent tests",
+      "matched benchmark",
+      "scope/capability review"
+    ],
+    "evidence": "https://github.com/restic/restic/blob/c1812b9fb6f13c8ca8ba9edc47af12fb32da57ca/internal/repository/index/master_index.go#L16-L97"
+  },
+  {
+    "donor_id": "NSE-D014",
+    "repo": "copier-org/copier",
+    "decision": "REUSE",
+    "license": "MIT",
+    "risk_or_complexity": "Orta: user-provided template or post-render command may execute arbitrary code; pinned approved templates, no hook default.",
+    "tokonom_overlap": "Tokonom parametric templates with versioned schema; do not rewrite validated recipes.",
+    "recommended_integration": "Jinja render, recorded answer/context, copy/update/merge uygulaması. Parametreler biliniyorsa output LLM gerektirmez; hooks/tasks ayrı unsafe sınırı.",
+    "gates": [
+      "license review per-file + transitive dependencies",
+      "independent tests",
+      "matched benchmark",
+      "scope/capability review"
+    ],
+    "evidence": "https://github.com/copier-org/copier/blob/1511dd10af65826396c78ef32ac3fb4faa1944fa/copier/_main.py#L1291-L1518"
+  },
+  {
+    "donor_id": "NSE-D015",
+    "repo": "ast-grep/ast-grep",
+    "decision": "BENCHMARK_REQUIRED",
+    "license": "MIT",
+    "risk_or_complexity": "Orta: semantics/type checker garanti değil; exact parser version pin ve compile/test.",
+    "tokonom_overlap": "Tokonom recipe exchange deterministic patch executor adjunct.",
+    "recommended_integration": "Structural match capture variables şablonla birleştirir; deterministic transformation için syntax-aware; string replacement yerine parser node.",
+    "gates": [
+      "license review per-file + transitive dependencies",
+      "independent tests",
+      "matched benchmark",
+      "scope/capability review"
+    ],
+    "evidence": "https://github.com/ast-grep/ast-grep/blob/30681ec7ae6896352781672dc6fa6129ab5d5d97/crates/core/src/replacer/template.rs#L1-L100"
+  },
+  {
+    "donor_id": "NSE-D016",
+    "repo": "cloudflare/agents",
+    "decision": "EXTEND",
+    "license": "MIT",
+    "risk_or_complexity": "Orta: stale fallback is untrusted until digest/expiry; namespace collisions; cloud runtime bağımlılığı taşımadan pure catalog logic.",
+    "tokonom_overlap": "Tokonom fallback safe degradation, feature flags ve version scope korunur.",
+    "recommended_integration": "Kaynakların list çağrılarını paralel yapar, failure diagnostic, önceki liste snapshot fallback, invalid/duplicate skill diagnostics, source object binding. Bu cloud SDK, NSE local registry için tasarım donor.",
+    "gates": [
+      "license review per-file + transitive dependencies",
+      "independent tests",
+      "matched benchmark",
+      "scope/capability review"
+    ],
+    "evidence": "https://github.com/cloudflare/agents/blob/1e22659ab14a52762165c66f8b21deb13259fdd1/packages/agents/src/skills/catalog.ts#L167-L310"
+  },
+  {
+    "donor_id": "NSE-D017",
+    "repo": "cloudflare/agents",
+    "decision": "EXTEND",
+    "license": "MIT",
+    "risk_or_complexity": "Yüksek: path check tek başına sandbox değil; Windows symlink/reparse, nofollow, TOCTOU, network deny and capability tokens.",
+    "tokonom_overlap": "Tokonom completion gate sonrası verified execution; unsafe enablement blocked.",
+    "recommended_integration": "Script relative path scripts/ kökü ve normalizasyon doğrulaması, uzantı whitelist, runtime mapping, mounted resource doğrulaması; runner execution broader than shown.",
+    "gates": [
+      "license review per-file + transitive dependencies",
+      "independent tests",
+      "matched benchmark",
+      "scope/capability review"
+    ],
+    "evidence": "https://github.com/cloudflare/agents/blob/1e22659ab14a52762165c66f8b21deb13259fdd1/packages/agents/src/skills/runner.ts#L72-L136"
+  },
+  {
+    "donor_id": "NSE-D018",
+    "repo": "cisco-ai-defense/skill-scanner",
+    "decision": "REUSE",
+    "license": "Apache-2.0 (LICENSE file; metadata NOASSERTION)",
+    "risk_or_complexity": "Orta-yüksek: false-negative garantisi yok; offline scan profile; any optional LLM/network analyzer opt-in, no unknown scripts.",
+    "tokonom_overlap": "Tokonom safety gates complement; necessary but insufficient.",
+    "recommended_integration": "Skill collection düzeyinde tek pakette görünmeyebilecek birleşik veri aktarımı/pattern riskleri için analyzer sınıfı; analyzer factory modüler.",
+    "gates": [
+      "license review per-file + transitive dependencies",
+      "independent tests",
+      "matched benchmark",
+      "scope/capability review"
+    ],
+    "evidence": "https://github.com/cisco-ai-defense/skill-scanner/blob/8ca4e5a880ac2b284870ea0470a352650c274d2c/skill_scanner/core/analyzers/cross_skill_scanner.py#L34-L150"
+  },
+  {
+    "donor_id": "NSE-D019",
+    "repo": "vllm-project/vllm",
+    "decision": "REFERENCE_ONLY",
+    "license": "Apache-2.0",
+    "risk_or_complexity": "Orta-yüksek: local GPU model, prefix tenant isolation, model/tokenizer identity mandatory; vLLM inference deployment separately.",
+    "tokonom_overlap": "Tokonom cache read/write accounting, don't report zero tokens.",
+    "recommended_integration": "Hash+cache group map üzerinden yeniden kullanılabilir prefix KV blocks; evictions/reference tracking pool. Compute speed benefit not API logical token elimination.",
+    "gates": [
+      "license review per-file + transitive dependencies",
+      "independent tests",
+      "matched benchmark",
+      "scope/capability review"
+    ],
+    "evidence": "https://github.com/vllm-project/vllm/blob/0e94d321cae600b177156c72d74fcf8dc887780a/vllm/v1/core/block_pool.py#L40-L212"
+  },
+  {
+    "donor_id": "NSE-D020",
+    "repo": "huggingface/smolagents",
+    "decision": "REFERENCE_ONLY",
+    "license": "Apache-2.0",
+    "risk_or_complexity": "Yüksek: language-level restriction isn't OS sandbox; subprocess/network/capability boundary. Never execute unknown third-party skill.",
+    "tokonom_overlap": "Tokonom deterministic executor protocol adapter only.",
+    "recommended_integration": "AST düğümlerini yerel state/authorized imports/tools ile evaluate; operation, loop, output ve elapsed constraints. Unrecognized nodes reject.",
+    "gates": [
+      "license review per-file + transitive dependencies",
+      "independent tests",
+      "matched benchmark",
+      "scope/capability review"
+    ],
+    "evidence": "https://github.com/huggingface/smolagents/blob/e31bf18292d54d7708759a6b026f88f7cf06b6cc/src/smolagents/local_python_executor.py#L1646-L1785"
+  },
+  {
+    "donor_id": "NSE-D021",
+    "repo": "zealgoswami-lab/skillreducer",
+    "decision": "BENCHMARK_REQUIRED",
+    "license": "MIT",
+    "risk_or_complexity": "Orta-yüksek: oracle maliyetli olabilir, stochastic LLM false positive; deterministic acceptance oracle preferred.",
+    "tokonom_overlap": "Tokonom adaptive core can use offline optimization only.",
+    "recommended_integration": "Semantik clause listesinde iki yarım ardından tek eleman çıkarıp oracle sonucu olumlu kaldığında küçültür. Non-monotonic oracle ile global minimum garanti değil; kod yorumundaki O(n log n) her durumda kanıtlanmış değil.",
+    "gates": [
+      "license review per-file + transitive dependencies",
+      "independent tests",
+      "matched benchmark",
+      "scope/capability review"
+    ],
+    "evidence": "https://github.com/zealgoswami-lab/skillreducer/blob/1c183b5b9f7ea814c40e9c9580a78b83aa71a783/skillreducer/stage1/ddmin.py#L8-L45"
+  },
+  {
+    "donor_id": "NSE-D022",
+    "repo": "zealgoswami-lab/skillreducer",
+    "decision": "EXTEND",
+    "license": "MIT",
+    "risk_or_complexity": "Orta: reference omissions, negation/code loss; raw + versioned views; safety policy mandatory preserve.",
+    "tokonom_overlap": "Tokonom context retrieval integrates ref handles.",
+    "recommended_integration": "Paragraph classification; core rules, examples/templates/background references; falls back to original if token estimate not reduced. Optional LLM classifier, no guarantee semantic preservation.",
+    "gates": [
+      "license review per-file + transitive dependencies",
+      "independent tests",
+      "matched benchmark",
+      "scope/capability review"
+    ],
+    "evidence": "https://github.com/zealgoswami-lab/skillreducer/blob/1c183b5b9f7ea814c40e9c9580a78b83aa71a783/skillreducer/stage2/disclose.py#L22-L83"
+  },
+  {
+    "donor_id": "NSE-D023",
+    "repo": "zealgoswami-lab/skillreducer",
+    "decision": "REFERENCE_ONLY",
+    "license": "MIT",
+    "risk_or_complexity": "Yüksek for automatic removal: semantically near but materially different; candidate-only, content-level raw immutable.",
+    "tokonom_overlap": "Do not substitute exact dedup with semantic destructive merge.",
+    "recommended_integration": "Exact normalized lines or high word set overlap removed; minimum token threshold drops result. Words set loses order, numbers and negation semantics.",
+    "gates": [
+      "license review per-file + transitive dependencies",
+      "independent tests",
+      "matched benchmark",
+      "scope/capability review"
+    ],
+    "evidence": "https://github.com/zealgoswami-lab/skillreducer/blob/1c183b5b9f7ea814c40e9c9580a78b83aa71a783/skillreducer/stage2/dedup.py#L8-L32"
+  },
+  {
+    "donor_id": "NSE-D024",
+    "repo": "yusufkaraaslan/Skill_Seekers",
+    "decision": "REUSE",
+    "license": "MIT",
+    "risk_or_complexity": "Orta: TOCTOU remaining because check then path access, fs semantics; rebuild vs incremental limit, atomic generation and hash pin.",
+    "tokonom_overlap": "Tokonom recipe references/targeted reads: high priority donor.",
+    "recommended_integration": "Sorted reference paths, FTS/SQLite populate, symlink checks, temp DB + atomic replace to preserve previous on incomplete build; reproducibility compare logical rows not physical bytes.",
+    "gates": [
+      "license review per-file + transitive dependencies",
+      "independent tests",
+      "matched benchmark",
+      "scope/capability review"
+    ],
+    "evidence": "https://github.com/yusufkaraaslan/Skill_Seekers/blob/64140df0668dc5bfe2409ae68b74701248247c99/src/skill_seekers/cli/skill_indexer.py#L54-L86"
+  },
+  {
+    "donor_id": "NSE-D025",
+    "repo": "yusufkaraaslan/Skill_Seekers",
+    "decision": "EXTEND",
+    "license": "MIT",
+    "risk_or_complexity": "Düşük-orta: char budget != provider tokens, poor language/keyword matches, truncation; real tokenizer, provenance digest and rerank.",
+    "tokonom_overlap": "Preserve Tokonom read coalescer and target selection, add skill refs.",
+    "recommended_integration": "Tokenizes, filters, top 2K heap candidates, dedups same content, threshold relative score, char-bound including citations; results indicate truncation and source anchor.",
+    "gates": [
+      "license review per-file + transitive dependencies",
+      "independent tests",
+      "matched benchmark",
+      "scope/capability review"
+    ],
+    "evidence": "https://github.com/yusufkaraaslan/Skill_Seekers/blob/64140df0668dc5bfe2409ae68b74701248247c99/src/skill_seekers/cli/skill_search.py#L119-L172"
+  },
+  {
+    "donor_id": "NSE-D026",
+    "repo": "yusufkaraaslan/Skill_Seekers",
+    "decision": "EXTEND",
+    "license": "MIT",
+    "risk_or_complexity": "Orta: dynamic dispatch or inaccurate extraction, class/module overload ambiguity. Narrow contracts and independent tests.",
+    "tokonom_overlap": "Tokonom completion gate evidence quality check.",
+    "recommended_integration": "Extract docs/code API symbols separately, identify missing counterpart and signature mismatches; machine-readable conflict records. No claim documentation correctness guarantee.",
+    "gates": [
+      "license review per-file + transitive dependencies",
+      "independent tests",
+      "matched benchmark",
+      "scope/capability review"
+    ],
+    "evidence": "https://github.com/yusufkaraaslan/Skill_Seekers/blob/64140df0668dc5bfe2409ae68b74701248247c99/src/skill_seekers/cli/conflict_detector.py#L277-L355"
+  },
+  {
+    "donor_id": "NSE-D027",
+    "repo": "datalayer/agent-codemode",
+    "decision": "REUSE",
+    "license": "BSD-3-Clause",
+    "risk_or_complexity": "Orta-yüksek: remote schemas untrusted, sanitize identifiers/path and code injection; no generated runner default authority.",
+    "tokonom_overlap": "Tokonom recipes can call typed adapter, coalescing; preserve actual ledger.",
+    "recommended_integration": "Group definitions by server, emits client module, server-specific bindings, index modules. Model can orchestrate multiple tools programmatically, reducing loop calls; generation itself deterministic given definitions.",
+    "gates": [
+      "license review per-file + transitive dependencies",
+      "independent tests",
+      "matched benchmark",
+      "scope/capability review"
+    ],
+    "evidence": "https://github.com/datalayer/agent-codemode/blob/74033470b4f5021e62a9be4ba7a41b6f336be502/agent_codemode/discovery/codegen.py#L45-L81"
+  },
+  {
+    "donor_id": "NSE-D028",
+    "repo": "MineDojo/Voyager",
+    "decision": "REFERENCE_ONLY",
+    "license": "MIT",
+    "risk_or_complexity": "Yüksek: non-atomic vector/JSON update, unsafe code, domain mismatch; verified preconditions/transaction and typed contracts in NSE.",
+    "tokonom_overlap": "Tokonom solution library and procedural memory, not raw learned code autoexecute.",
+    "recommended_integration": "Generated program code + model-generated description, Chroma vector indexing, versioned JavaScript file, JSON and persistence; retrieves code top k. LLM required for description; Minecraft-specific skill execution.",
+    "gates": [
+      "license review per-file + transitive dependencies",
+      "independent tests",
+      "matched benchmark",
+      "scope/capability review"
+    ],
+    "evidence": "https://github.com/MineDojo/Voyager/blob/55e45a880755d0c8c66ca7fb5fe7962ac8974f89/voyager/agents/skill.py#L61-L127"
+  },
+  {
+    "donor_id": "NSE-D029",
+    "repo": "zhengyanzhao1997/SkillRouter",
+    "decision": "BENCHMARK_REQUIRED",
+    "license": "MIT",
+    "risk_or_complexity": "Orta: dense similarity O(Q×N) memory/time; model license and quality; no need to import runtime LLM for lexical stage.",
+    "tokonom_overlap": "NSE router baseline, not replacing Tokonom.",
+    "recommended_integration": "Encoder model and tokenizer encode tasks and skill pool, full query×pool similarity matrix, torch top-k sorted per task; exports easy/hard tier. Metrics separate; not production-scale ANN by itself.",
+    "gates": [
+      "license review per-file + transitive dependencies",
+      "independent tests",
+      "matched benchmark",
+      "scope/capability review"
+    ],
+    "evidence": "https://github.com/zhengyanzhao1997/SkillRouter/blob/2f0c69fe6786bfee6312a1ab5d5f69abdc6bd245/src/export_retrieval.py#L19-L59"
+  },
+  {
+    "donor_id": "NSE-D030",
+    "repo": "zhuang-HE/skill-semantic-router",
+    "decision": "BENCHMARK_REQUIRED",
+    "license": "MIT",
+    "risk_or_complexity": "Orta: lexical false matches, user feedback poisoning, multilingual normalization; confidence abstention and schema eligibility before ranking.",
+    "tokonom_overlap": "Compare with SQLite FTS5-first approach.",
+    "recommended_integration": "Tokenization, sparse Counter + IDF representations, cosine scorer; route incorporates query context/feedback; no API inference required for this scoring path.",
+    "gates": [
+      "license review per-file + transitive dependencies",
+      "independent tests",
+      "matched benchmark",
+      "scope/capability review"
+    ],
+    "evidence": "https://github.com/zhuang-HE/skill-semantic-router/blob/828ead8b62a493a50aecc53690ab4e120771d80d/skill_router.py#L57-L287"
+  },
+  {
+    "donor_id": "NSE-D031",
+    "repo": "tsvelovskiysv/claude-skill-router",
+    "decision": "BENCHMARK_REQUIRED",
+    "license": "MIT",
+    "risk_or_complexity": "Orta: empty index and nonpositive k guard review; matrix RAM, multilingual model limitations, embedding download/pinning.",
+    "tokonom_overlap": "NSE local embedding optional stage after deterministic filters.",
+    "recommended_integration": "FastEmbed BGE-small model normalized vector, numpy matmul, argpartition top-k; first run downloads model. Catalog claim not actual unique validated count.",
+    "gates": [
+      "license review per-file + transitive dependencies",
+      "independent tests",
+      "matched benchmark",
+      "scope/capability review"
+    ],
+    "evidence": "https://github.com/tsvelovskiysv/claude-skill-router/blob/8d8232b0442e78dc3c94baa204bff4b3d18b06de/skill_router/semantic.py#L45-L53"
+  },
+  {
+    "donor_id": "NSE-D032",
+    "repo": "Supersynergy/agent-token-saver",
+    "decision": "REUSE",
+    "license": "MIT",
+    "risk_or_complexity": "Düşük-orta: sentinel evidence is incomplete semantic oracle; keep full raw, exact tokenizer ledger, avoid unsafe shell.",
+    "tokonom_overlap": "Tokonom output filtering, test evidence guard and cost ledger augmentation.",
+    "recommended_integration": "Checks required evidence fragments, exit code, filtered vs raw output. Bench fixture machinery reports bytes and filter timing, not provider-billed tokens by itself.",
+    "gates": [
+      "license review per-file + transitive dependencies",
+      "independent tests",
+      "matched benchmark",
+      "scope/capability review"
+    ],
+    "evidence": "https://github.com/Supersynergy/agent-token-saver/blob/9251dab988ed09585cb69fe140386e68bd709c42/src/rtk.ts#L15-L48"
+  },
+  {
+    "donor_id": "NSE-D033",
+    "repo": "DougTrajano/pydantic-ai-skills",
+    "decision": "EXTEND",
+    "license": "MIT",
+    "risk_or_complexity": "Orta: direct local executor is not sandbox proof; isolate and capability restrict; registry provenance check.",
+    "tokonom_overlap": "Tokonom adapter can reuse concepts, avoid Pydantic runtime in core.",
+    "recommended_integration": "Resolves indexed resources/script entries and exposes tool methods for progressive disclosure; indexed package selection and async executor protocol.",
+    "gates": [
+      "license review per-file + transitive dependencies",
+      "independent tests",
+      "matched benchmark",
+      "scope/capability review"
+    ],
+    "evidence": "https://github.com/DougTrajano/pydantic-ai-skills/blob/d56e30f0ae5bd0eacaaacdc6b2ae35b380fe4c46/pydantic_ai_skills/_toolset.py#L142-L262"
+  },
+  {
+    "donor_id": "NSE-D034",
+    "repo": "OSU-NLP-Group/SkillWeaver",
+    "decision": "REFERENCE_ONLY",
+    "license": "MIT",
+    "risk_or_complexity": "Orta-yüksek: web domain functional precondition, no execution safety assertion; NSE general code use language-specific verifier pipeline.",
+    "tokonom_overlap": "Tokonom completion gate inputs; independently test before accepted solution.",
+    "recommended_integration": "AST syntax, async function contract, schemas and type checking, prohibited constructs and framework restrictions. Static validation improves candidate hygiene, not security/correctness guarantee.",
+    "gates": [
+      "license review per-file + transitive dependencies",
+      "independent tests",
+      "matched benchmark",
+      "scope/capability review"
+    ],
+    "evidence": "https://github.com/OSU-NLP-Group/SkillWeaver/blob/f2a63d65d0f6ff46ac30e817cede8797f8f25b97/skillweaver/knowledge_base/code_verification.py#L39-L125"
+  }
+]

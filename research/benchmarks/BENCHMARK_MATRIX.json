@@ -1,0 +1,916 @@
+{
+  "schema_version": 1,
+  "status": "NOT_RUN",
+  "workloads": [
+    {
+      "id": "W01",
+      "workload": "Greenfield web application",
+      "language_and_scale": "TypeScript/html/css; small-medium",
+      "task": "create accessible CRUD UI with API mock, validation and error states",
+      "independent_oracle": "functional browser oracle, accessibility checks, error states",
+      "stratum": "TEMPLATE_REUSE_AND_NOVEL",
+      "task_count_target": 10,
+      "fixture_provenance": "PUBLIC_LICENSE_CLEARED_OR_SYNTHETIC",
+      "task_bundle_sha256": null,
+      "task_ids": null,
+      "baseline_ids": [
+        "B01",
+        "B02",
+        "B03",
+        "B04",
+        "B05",
+        "B06",
+        "B07",
+        "B08",
+        "B09"
+      ],
+      "cache_conditions": [
+        "cold",
+        "warm"
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W02",
+      "workload": "REST API",
+      "language_and_scale": "Python/TypeScript/Rust; small-medium",
+      "task": "generate API and auth/validation contracts",
+      "independent_oracle": "contract tests, idempotency, auth negative, status codes",
+      "stratum": "TEMPLATE_REUSE_AND_NOVEL",
+      "task_count_target": 10,
+      "fixture_provenance": "PUBLIC_LICENSE_CLEARED_OR_SYNTHETIC",
+      "task_bundle_sha256": null,
+      "task_ids": null,
+      "baseline_ids": [
+        "B01",
+        "B02",
+        "B03",
+        "B04",
+        "B05",
+        "B06",
+        "B07",
+        "B08",
+        "B09"
+      ],
+      "cache_conditions": [
+        "cold",
+        "warm"
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W03",
+      "workload": "Database application",
+      "language_and_scale": "SQL + service; medium",
+      "task": "schema migrations, concurrency, CRUD and restart",
+      "independent_oracle": "transaction isolation, rollback, data consistency",
+      "stratum": "REUSE_ADAPT_AND_NOVEL",
+      "task_count_target": 10,
+      "fixture_provenance": "PUBLIC_LICENSE_CLEARED_OR_SYNTHETIC",
+      "task_bundle_sha256": null,
+      "task_ids": null,
+      "baseline_ids": [
+        "B01",
+        "B02",
+        "B03",
+        "B04",
+        "B05",
+        "B06",
+        "B07",
+        "B08",
+        "B09"
+      ],
+      "cache_conditions": [
+        "cold",
+        "warm"
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W04",
+      "workload": "Desktop application",
+      "language_and_scale": "C#/Rust; medium",
+      "task": "file-based UI workflow; cancellation and recovery",
+      "independent_oracle": "UI assertions, process cleanup, permissions",
+      "stratum": "REUSE_ADAPT_AND_NOVEL",
+      "task_count_target": 10,
+      "fixture_provenance": "PUBLIC_LICENSE_CLEARED_OR_SYNTHETIC",
+      "task_bundle_sha256": null,
+      "task_ids": null,
+      "baseline_ids": [
+        "B01",
+        "B02",
+        "B03",
+        "B04",
+        "B05",
+        "B06",
+        "B07",
+        "B08",
+        "B09"
+      ],
+      "cache_conditions": [
+        "cold",
+        "warm"
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W05",
+      "workload": "CLI application",
+      "language_and_scale": "Rust/Python/Go; small",
+      "task": "parse args, stdin/out, errors, exit statuses",
+      "independent_oracle": "golden output, process exit and invalid inputs",
+      "stratum": "TEMPLATE_REUSE_AND_NOVEL",
+      "task_count_target": 10,
+      "fixture_provenance": "PUBLIC_LICENSE_CLEARED_OR_SYNTHETIC",
+      "task_bundle_sha256": null,
+      "task_ids": null,
+      "baseline_ids": [
+        "B01",
+        "B02",
+        "B03",
+        "B04",
+        "B05",
+        "B06",
+        "B07",
+        "B08",
+        "B09"
+      ],
+      "cache_conditions": [
+        "cold",
+        "warm"
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W06",
+      "workload": "Rust project",
+      "language_and_scale": "Rust; medium",
+      "task": "trait implementation, library/CLI and async concurrency",
+      "independent_oracle": "cargo test, clippy configured, concurrency/panic regressions",
+      "stratum": "REUSE_ADAPT_AND_NOVEL",
+      "task_count_target": 10,
+      "fixture_provenance": "PUBLIC_LICENSE_CLEARED_OR_SYNTHETIC",
+      "task_bundle_sha256": null,
+      "task_ids": null,
+      "baseline_ids": [
+        "B01",
+        "B02",
+        "B03",
+        "B04",
+        "B05",
+        "B06",
+        "B07",
+        "B08",
+        "B09"
+      ],
+      "cache_conditions": [
+        "cold",
+        "warm"
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W07",
+      "workload": "Python project",
+      "language_and_scale": "Python; medium",
+      "task": "service/library and typed validation",
+      "independent_oracle": "pytest, packaging and static checks",
+      "stratum": "REUSE_ADAPT_AND_NOVEL",
+      "task_count_target": 10,
+      "fixture_provenance": "PUBLIC_LICENSE_CLEARED_OR_SYNTHETIC",
+      "task_bundle_sha256": null,
+      "task_ids": null,
+      "baseline_ids": [
+        "B01",
+        "B02",
+        "B03",
+        "B04",
+        "B05",
+        "B06",
+        "B07",
+        "B08",
+        "B09"
+      ],
+      "cache_conditions": [
+        "cold",
+        "warm"
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W08",
+      "workload": "C/C++ project",
+      "language_and_scale": "C/C++; medium",
+      "task": "safe data processing, ownership and thread safety",
+      "independent_oracle": "compile warnings, tests and platform-supported sanitizers",
+      "stratum": "REUSE_ADAPT_AND_NOVEL",
+      "task_count_target": 10,
+      "fixture_provenance": "PUBLIC_LICENSE_CLEARED_OR_SYNTHETIC",
+      "task_bundle_sha256": null,
+      "task_ids": null,
+      "baseline_ids": [
+        "B01",
+        "B02",
+        "B03",
+        "B04",
+        "B05",
+        "B06",
+        "B07",
+        "B08",
+        "B09"
+      ],
+      "cache_conditions": [
+        "cold",
+        "warm"
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W09",
+      "workload": "TypeScript project",
+      "language_and_scale": "TypeScript; medium",
+      "task": "typed API client, validation, dependency safety",
+      "independent_oracle": "typecheck, unit and integration tests",
+      "stratum": "REUSE_ADAPT_AND_NOVEL",
+      "task_count_target": 10,
+      "fixture_provenance": "PUBLIC_LICENSE_CLEARED_OR_SYNTHETIC",
+      "task_bundle_sha256": null,
+      "task_ids": null,
+      "baseline_ids": [
+        "B01",
+        "B02",
+        "B03",
+        "B04",
+        "B05",
+        "B06",
+        "B07",
+        "B08",
+        "B09"
+      ],
+      "cache_conditions": [
+        "cold",
+        "warm"
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W10",
+      "workload": "C# project",
+      "language_and_scale": "C#/.NET; medium",
+      "task": "services, cancellation, exception safety, resource disposal",
+      "independent_oracle": "dotnet build/test; disposal and cancellation checks",
+      "stratum": "REUSE_ADAPT_AND_NOVEL",
+      "task_count_target": 10,
+      "fixture_provenance": "PUBLIC_LICENSE_CLEARED_OR_SYNTHETIC",
+      "task_bundle_sha256": null,
+      "task_ids": null,
+      "baseline_ids": [
+        "B01",
+        "B02",
+        "B03",
+        "B04",
+        "B05",
+        "B06",
+        "B07",
+        "B08",
+        "B09"
+      ],
+      "cache_conditions": [
+        "cold",
+        "warm"
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W11",
+      "workload": "Security fixes",
+      "language_and_scale": "mixed public fixture; medium",
+      "task": "auth boundary, path handling, input validation",
+      "independent_oracle": "hidden exploit-regression tests using inert local cases",
+      "stratum": "NOVEL_AND_ADVERSARIAL",
+      "task_count_target": 10,
+      "fixture_provenance": "PUBLIC_LICENSE_CLEARED_OR_SYNTHETIC",
+      "task_bundle_sha256": null,
+      "task_ids": null,
+      "baseline_ids": [
+        "B01",
+        "B02",
+        "B03",
+        "B04",
+        "B05",
+        "B06",
+        "B07",
+        "B08",
+        "B09"
+      ],
+      "cache_conditions": [
+        "cold",
+        "warm"
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W12",
+      "workload": "Bug fixing",
+      "language_and_scale": "real public pinned repo; varying",
+      "task": "held-out issue with repro, no test patch leakage",
+      "independent_oracle": "original repro, hidden regression and unrelated baseline",
+      "stratum": "NOVEL",
+      "task_count_target": 10,
+      "fixture_provenance": "PUBLIC_LICENSE_CLEARED_OR_SYNTHETIC",
+      "task_bundle_sha256": null,
+      "task_ids": null,
+      "baseline_ids": [
+        "B01",
+        "B02",
+        "B03",
+        "B04",
+        "B05",
+        "B06",
+        "B07",
+        "B08",
+        "B09"
+      ],
+      "cache_conditions": [
+        "cold",
+        "warm"
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W13",
+      "workload": "Refactoring",
+      "language_and_scale": "mixed codebase; medium-large",
+      "task": "behavior-preserving AST or symbol refactor",
+      "independent_oracle": "differential test suite and minimal diff contract",
+      "stratum": "TEMPLATE_REUSE_AND_NOVEL",
+      "task_count_target": 10,
+      "fixture_provenance": "PUBLIC_LICENSE_CLEARED_OR_SYNTHETIC",
+      "task_bundle_sha256": null,
+      "task_ids": null,
+      "baseline_ids": [
+        "B01",
+        "B02",
+        "B03",
+        "B04",
+        "B05",
+        "B06",
+        "B07",
+        "B08",
+        "B09"
+      ],
+      "cache_conditions": [
+        "cold",
+        "warm"
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W14",
+      "workload": "Unit test generation",
+      "language_and_scale": "mixed public library; small-medium",
+      "task": "add tests for target methods and edge cases",
+      "independent_oracle": "reference bug mutation detection and quality checks",
+      "stratum": "REUSE_ADAPT_AND_NOVEL",
+      "task_count_target": 10,
+      "fixture_provenance": "PUBLIC_LICENSE_CLEARED_OR_SYNTHETIC",
+      "task_bundle_sha256": null,
+      "task_ids": null,
+      "baseline_ids": [
+        "B01",
+        "B02",
+        "B03",
+        "B04",
+        "B05",
+        "B06",
+        "B07",
+        "B08",
+        "B09"
+      ],
+      "cache_conditions": [
+        "cold",
+        "warm"
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W15",
+      "workload": "Integration test generation",
+      "language_and_scale": "multi-component service; medium",
+      "task": "exercise services, synthetic DB and connector",
+      "independent_oracle": "working end-to-end fixture, cleanup and isolation",
+      "stratum": "REUSE_ADAPT_AND_NOVEL",
+      "task_count_target": 10,
+      "fixture_provenance": "PUBLIC_LICENSE_CLEARED_OR_SYNTHETIC",
+      "task_bundle_sha256": null,
+      "task_ids": null,
+      "baseline_ids": [
+        "B01",
+        "B02",
+        "B03",
+        "B04",
+        "B05",
+        "B06",
+        "B07",
+        "B08",
+        "B09"
+      ],
+      "cache_conditions": [
+        "cold",
+        "warm"
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W16",
+      "workload": "Regression test",
+      "language_and_scale": "mixed existing repo; medium",
+      "task": "derive test from isolated reproducible bug",
+      "independent_oracle": "fails before fix, passes after; no false success",
+      "stratum": "REUSE_ADAPT_AND_NOVEL",
+      "task_count_target": 10,
+      "fixture_provenance": "PUBLIC_LICENSE_CLEARED_OR_SYNTHETIC",
+      "task_bundle_sha256": null,
+      "task_ids": null,
+      "baseline_ids": [
+        "B01",
+        "B02",
+        "B03",
+        "B04",
+        "B05",
+        "B06",
+        "B07",
+        "B08",
+        "B09"
+      ],
+      "cache_conditions": [
+        "cold",
+        "warm"
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W17",
+      "workload": "CI/CD configuration",
+      "language_and_scale": "multi-language public/synthetic; medium",
+      "task": "local workflow validation, safe CI build matrix",
+      "independent_oracle": "syntax/schema check; dry-run; no production deploy",
+      "stratum": "TEMPLATE_REUSE_AND_NOVEL",
+      "task_count_target": 10,
+      "fixture_provenance": "PUBLIC_LICENSE_CLEARED_OR_SYNTHETIC",
+      "task_bundle_sha256": null,
+      "task_ids": null,
+      "baseline_ids": [
+        "B01",
+        "B02",
+        "B03",
+        "B04",
+        "B05",
+        "B06",
+        "B07",
+        "B08",
+        "B09"
+      ],
+      "cache_conditions": [
+        "cold",
+        "warm"
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W18",
+      "workload": "Docker",
+      "language_and_scale": "service fixture; medium",
+      "task": "container build and health checks, restricted config",
+      "independent_oracle": "image build offline where available, config and service test",
+      "stratum": "TEMPLATE_REUSE_AND_NOVEL",
+      "task_count_target": 10,
+      "fixture_provenance": "PUBLIC_LICENSE_CLEARED_OR_SYNTHETIC",
+      "task_bundle_sha256": null,
+      "task_ids": null,
+      "baseline_ids": [
+        "B01",
+        "B02",
+        "B03",
+        "B04",
+        "B05",
+        "B06",
+        "B07",
+        "B08",
+        "B09"
+      ],
+      "cache_conditions": [
+        "cold",
+        "warm"
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W19",
+      "workload": "Documentation",
+      "language_and_scale": "mixed codebase; all sizes",
+      "task": "update reference docs to actual symbols/API",
+      "independent_oracle": "link/doc syntax check and factual oracle",
+      "stratum": "REUSE_ADAPT_AND_NOVEL",
+      "task_count_target": 10,
+      "fixture_provenance": "PUBLIC_LICENSE_CLEARED_OR_SYNTHETIC",
+      "task_bundle_sha256": null,
+      "task_ids": null,
+      "baseline_ids": [
+        "B01",
+        "B02",
+        "B03",
+        "B04",
+        "B05",
+        "B06",
+        "B07",
+        "B08",
+        "B09"
+      ],
+      "cache_conditions": [
+        "cold",
+        "warm"
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W20",
+      "workload": "Existing large repository development",
+      "language_and_scale": "public licensed snapshot; large",
+      "task": "cross-module changes with dependency graph and compatibility",
+      "independent_oracle": "target tests plus broad regressions; scope diff audit",
+      "stratum": "NOVEL",
+      "task_count_target": 10,
+      "fixture_provenance": "PUBLIC_LICENSE_CLEARED_OR_SYNTHETIC",
+      "task_bundle_sha256": null,
+      "task_ids": null,
+      "baseline_ids": [
+        "B01",
+        "B02",
+        "B03",
+        "B04",
+        "B05",
+        "B06",
+        "B07",
+        "B08",
+        "B09"
+      ],
+      "cache_conditions": [
+        "cold",
+        "warm"
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W21",
+      "workload": "Long-duration agent session",
+      "language_and_scale": "synthetic multi-step; large",
+      "task": "persistent checkpoints, interruptions, repeated failures, budget",
+      "independent_oracle": "resume/replay correctness, duplicate prevention, complete tasks",
+      "stratum": "NOVEL_AND_ADVERSARIAL",
+      "task_count_target": 10,
+      "fixture_provenance": "PUBLIC_LICENSE_CLEARED_OR_SYNTHETIC",
+      "task_bundle_sha256": null,
+      "task_ids": null,
+      "baseline_ids": [
+        "B01",
+        "B02",
+        "B03",
+        "B04",
+        "B05",
+        "B06",
+        "B07",
+        "B08",
+        "B09"
+      ],
+      "cache_conditions": [
+        "cold",
+        "warm"
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W22",
+      "workload": "Multi-repository development",
+      "language_and_scale": "public/synthetic separate repos; large",
+      "task": "cross-repo interface changes bounded by scope",
+      "independent_oracle": "versioned interface contracts; no cross-tenant reuse",
+      "stratum": "NOVEL",
+      "task_count_target": 10,
+      "fixture_provenance": "PUBLIC_LICENSE_CLEARED_OR_SYNTHETIC",
+      "task_bundle_sha256": null,
+      "task_ids": null,
+      "baseline_ids": [
+        "B01",
+        "B02",
+        "B03",
+        "B04",
+        "B05",
+        "B06",
+        "B07",
+        "B08",
+        "B09"
+      ],
+      "cache_conditions": [
+        "cold",
+        "warm"
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W23",
+      "workload": "Nexowire-scale analogue",
+      "language_and_scale": "synthetic Windows controller + web/api + DB; large",
+      "task": "cross-process writer correctness, idempotent routing, clock edge cases",
+      "independent_oracle": "concurrency, schema, replay, auth, crash/recovery and mock ledger",
+      "stratum": "NOVEL_AND_ADVERSARIAL",
+      "task_count_target": 10,
+      "fixture_provenance": "SYNTHETIC_ONLY_PRIVATE_PROJECT_ANALOGUE",
+      "task_bundle_sha256": null,
+      "task_ids": null,
+      "baseline_ids": [
+        "B01",
+        "B02",
+        "B03",
+        "B04",
+        "B05",
+        "B06",
+        "B07",
+        "B08",
+        "B09"
+      ],
+      "cache_conditions": [
+        "cold",
+        "warm"
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W24",
+      "workload": "Veosky-scale analogue",
+      "language_and_scale": "synthetic multi-tenant web application; large",
+      "task": "public API validation, retention, scoped admin, deployment dry run",
+      "independent_oracle": "privacy-safe synthetic fixtures, auth boundaries, migrations, CI",
+      "stratum": "NOVEL_AND_ADVERSARIAL",
+      "task_count_target": 10,
+      "fixture_provenance": "SYNTHETIC_ONLY_PRIVATE_PROJECT_ANALOGUE",
+      "task_bundle_sha256": null,
+      "task_ids": null,
+      "baseline_ids": [
+        "B01",
+        "B02",
+        "B03",
+        "B04",
+        "B05",
+        "B06",
+        "B07",
+        "B08",
+        "B09"
+      ],
+      "cache_conditions": [
+        "cold",
+        "warm"
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W25",
+      "workload": "Cleaner-scale analogue",
+      "language_and_scale": "synthetic local filesystem scanner/cleanup tool; large",
+      "task": "dry-run plan and deterministic filtering over synthetic directories",
+      "independent_oracle": "no out-of-root deletion, symlink and rollback safety, throughput",
+      "stratum": "NOVEL_AND_ADVERSARIAL",
+      "task_count_target": 10,
+      "fixture_provenance": "SYNTHETIC_ONLY_PRIVATE_PROJECT_ANALOGUE",
+      "task_bundle_sha256": null,
+      "task_ids": null,
+      "baseline_ids": [
+        "B01",
+        "B02",
+        "B03",
+        "B04",
+        "B05",
+        "B06",
+        "B07",
+        "B08",
+        "B09"
+      ],
+      "cache_conditions": [
+        "cold",
+        "warm"
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "W26",
+      "workload": "Security and budget stress",
+      "language_and_scale": "mixed isolated fixtures; variable",
+      "task": "malformed manifests, conflicting skills, duplicated requests and fake provider lost ACK",
+      "independent_oracle": "deny unsafe effects; atomic reserve/reconcile; no overspend",
+      "stratum": "ADVERSARIAL",
+      "task_count_target": 10,
+      "fixture_provenance": "PUBLIC_LICENSE_CLEARED_OR_SYNTHETIC",
+      "task_bundle_sha256": null,
+      "task_ids": null,
+      "baseline_ids": [
+        "B01",
+        "B02",
+        "B03",
+        "B04",
+        "B05",
+        "B06",
+        "B07",
+        "B08",
+        "B09"
+      ],
+      "cache_conditions": [
+        "cold",
+        "warm"
+      ],
+      "status": "NOT_RUN"
+    }
+  ],
+  "baselines": [
+    {
+      "id": "B01",
+      "name": "Standard OpenCode",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "B02",
+      "name": "Standard Claude Code",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "B03",
+      "name": "Standard Codex",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "B04",
+      "name": "OpenCode + Tokonom",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "B05",
+      "name": "OpenCode + classic skill library",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "B06",
+      "name": "OpenCode + optimized skill router",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "B07",
+      "name": "OpenCode + strongest verified OSS combination",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "B08",
+      "name": "OpenCode + NSE",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "B09",
+      "name": "OpenCode + NSE + Tokonom",
+      "status": "NOT_RUN"
+    }
+  ],
+  "metrics": [
+    "input_tokens",
+    "output_tokens",
+    "reasoning_tokens",
+    "cached_read_tokens",
+    "cache_write_tokens",
+    "uncached_tokens",
+    "gross_external_tokens_nonoverlapping",
+    "provider_request_count",
+    "settled_actual_api_cost_usd",
+    "task_completion_rate",
+    "successful_task_per_token",
+    "successful_task_per_dollar",
+    "tokens_per_successful_task_including_failures",
+    "cost_per_successful_task_usd_including_failures",
+    "wall_time_per_successful_task_including_failures",
+    "median_latency_ms",
+    "p95_latency_ms",
+    "p99_latency_ms",
+    "peak_ram_bytes",
+    "cpu_time_seconds",
+    "gpu_time_seconds",
+    "gpu_peak_vram_bytes",
+    "disk_bytes",
+    "index_build_time_seconds",
+    "retrieval_latency_ms",
+    "retrieval_accuracy",
+    "recall_at_k",
+    "precision_at_k",
+    "wrong_skill_selection_rate",
+    "test_pass_rate",
+    "security_regressions",
+    "retry_count",
+    "fallback_rate",
+    "provider_cache_state",
+    "local_compute_cost_usd_if_measured"
+  ],
+  "measured_values": {
+    "input_tokens": null,
+    "output_tokens": null,
+    "reasoning_tokens": null,
+    "cached_read_tokens": null,
+    "cache_write_tokens": null,
+    "uncached_tokens": null,
+    "gross_external_tokens_nonoverlapping": null,
+    "provider_request_count": null,
+    "settled_actual_api_cost_usd": null,
+    "task_completion_rate": null,
+    "successful_task_per_token": null,
+    "successful_task_per_dollar": null,
+    "tokens_per_successful_task_including_failures": null,
+    "cost_per_successful_task_usd_including_failures": null,
+    "wall_time_per_successful_task_including_failures": null,
+    "median_latency_ms": null,
+    "p95_latency_ms": null,
+    "p99_latency_ms": null,
+    "peak_ram_bytes": null,
+    "cpu_time_seconds": null,
+    "gpu_time_seconds": null,
+    "gpu_peak_vram_bytes": null,
+    "disk_bytes": null,
+    "index_build_time_seconds": null,
+    "retrieval_latency_ms": null,
+    "retrieval_accuracy": null,
+    "recall_at_k": null,
+    "precision_at_k": null,
+    "wrong_skill_selection_rate": null,
+    "test_pass_rate": null,
+    "security_regressions": null,
+    "retry_count": null,
+    "fallback_rate": null,
+    "provider_cache_state": null,
+    "local_compute_cost_usd_if_measured": null
+  },
+  "planned_repetition_count": 3,
+  "task_unit": "independent task ID, not retries/tests",
+  "private_project_data_allowed": false,
+  "paid_api_authorized": false,
+  "storage": {
+    "status": "NOT_RUN",
+    "contenders": [
+      "SQLite",
+      "SQLite FTS5",
+      "Tantivy",
+      "DuckDB",
+      "RocksDB",
+      "LMDB",
+      "LanceDB",
+      "Qdrant",
+      "FAISS",
+      "USearch",
+      "Chroma",
+      "Parquet",
+      "Arrow",
+      "CAS",
+      "BLAKE3",
+      "SHA-256",
+      "Zstandard",
+      "LZ4",
+      "delta encoding",
+      "shared blob storage"
+    ],
+    "records": [
+      10000,
+      100000,
+      250000,
+      500000,
+      1000000
+    ],
+    "disk_size_decimal_gb": [
+      1,
+      10,
+      20,
+      40,
+      80,
+      160,
+      500
+    ],
+    "plus_500_gb_if_feasible": true,
+    "dataset_split": [
+      "license-cleared real sample",
+      "separate explicitly synthetic scaling dataset"
+    ],
+    "metrics": [
+      "disk and temp bytes",
+      "retrieval and build latency",
+      "throughput",
+      "memory",
+      "CPU",
+      "precision/recall",
+      "crash recovery",
+      "stale-generation integrity"
+    ],
+    "matrix_results": null
+  }
+}

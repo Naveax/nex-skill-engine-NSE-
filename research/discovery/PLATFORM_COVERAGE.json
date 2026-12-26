@@ -1,0 +1,1576 @@
+{
+  "as_of": "2026-12-26",
+  "scope": "Platform-by-platform audit, positive search results are not a platform completion claim. Include absent results separately from HTTP/robots blocks.",
+  "counts": {
+    "PARTIAL": 34,
+    "BLOCKED": 3,
+    "INCONCLUSIVE": 3
+  },
+  "platform_count": 40,
+  "rows": [
+    {
+      "group": "source_code",
+      "platform": "GitHub",
+      "status": "PARTIAL",
+      "scope": "Connector 48 queries/pages; code search and seed metadata; unreviewed retrieval candidates.",
+      "evidence_urls": [
+        "https://github.com"
+      ],
+      "query_evidence": [
+        {
+          "query": "GitHub AgentSkillOS repository AgentSkillOS library",
+          "status": "PASS",
+          "urls": [
+            "https://arxiv.org/abs/2603.02176",
+            "https://github.com/AgentSkillOS/SkillAnything",
+            "https://ynulihao.github.io/AgentSkillOS/",
+            "https://ynulihao.github.io/AgentSkillOS/index.html",
+            "https://github.com/ynulihao/AgentSkillOS/blob/main/README.md"
+          ]
+        },
+        {
+          "query": "GitHub SkillCenter benchmark Agent skills corpus Skill-Usage dataset",
+          "status": "PASS",
+          "urls": [
+            "https://github.com/UCSB-NLP-Chang/Skill-Usage",
+            "https://github.com/UCSB-NLP-Chang/Skill-Usage/blob/main/README.md",
+            "https://arxiv.org/abs/2607.07676",
+            "https://githubhelp.com/UCSB-NLP-Chang/Skill-Usage",
+            "https://rt.cindy.cat/index.php?q=aHR0cHM6Ly9hcnhpdi5vcmcvcGRmLzI2MDUuMDU3MjZ2Mw#page=3"
+          ]
+        },
+        {
+          "query": "Github DSH awesome skills agent skills",
+          "status": "PASS",
+          "urls": [
+            "https://github.com/zhiwehu/awesome_dsh_skills",
+            "https://github.com/Whning0513/awesome-deepseek-skills",
+            "https://github.com/ryasrk/dsh-awesome-skills",
+            "https://github.com/yzfly/awesome-dsh-skills",
+            "https://github.com/Anil-matcha/awesome-dsh-plugin"
+          ]
+        },
+        {
+          "query": "GitHub Agentic Awesome Skills Antigravity Awesome Skills VoltAgent Awesome Agent Skills",
+          "status": "PASS",
+          "urls": [
+            "https://github.com/iradoweck/antigravity-awesome-skills/blob/main/docs/users/agentic-awesome-skills-vs-awesome-claude-skills.md",
+            "https://github.com/talentseek/VoltAgent-awesome-agent-skills",
+            "https://github.com/arnoldwender/antigravity-awesome-skills/blob/main/docs/users/agentic-awesome-skills-vs-awesome-claude-skills.md",
+            "https://github.com/mit-network/Antigravity-awesome-skills/blob/main/docs/users/antigravity-awesome-skills-vs-awesome-claude-skills.md",
+            "https://aaskills.tech/docs/agentic-awesome-skills-vs-awesome-claude-skills/"
+          ]
+        },
+        {
+          "query": "GitHub Anthropic skills OpenAI skills Google skill reach Microsoft agent skills GitHub awesome copilot",
+          "status": "PASS",
+          "urls": [
+            "https://github.com/Breklin/awesome-claude-skills",
+            "https://github.com/jwierzb/awesome-skills",
+            "https://github.com/itsmostafa/awesome-claude-skills",
+            "https://github.com/psamsoon/awesome-agent-skills-aug26",
+            "https://github.com/nwlynch/awesome-skills"
+          ]
+        },
+        {
+          "query": "GitHub Vercel agent-skills OpenHands extensions Hermes agent skills OpenClaw skills",
+          "status": "PASS",
+          "urls": [
+            "https://github.com/magnus919/agent-skills",
+            "https://github.com/ggofri/vercel-skills/blob/main/docs/agents.md",
+            "https://github.com/MichaelStgt/Vercel_skills/blob/main/README.md",
+            "https://github.com/CyberSys/vercel-labs_skills/blob/main/docs/agents.md",
+            "https://github.com/phillonc/vercel-labs-skills"
+          ]
+        },
+        {
+          "query": "GitHub Babysitter Superpowers Everything Claude Code BMAD Method agent skill library",
+          "status": "PASS",
+          "urls": [
+            "https://github.com/a5c-ai/babysitter/blob/main/library/methodologies/superpowers/README.md",
+            "https://github.com/bmad-code-org/BMAD-METHOD/blob/main/docs/toolsmith/toolsmith.md",
+            "https://github.com/a5c-ai/babysitter/blob/main/README.md",
+            "https://github.com/a5c-ai/babysitter/blob/main/docs/adapters/reference/01-core-types-and-client.md",
+            "https://eliteai.tools/agent-skills/using-superpowers-26"
+          ]
+        },
+        {
+          "query": "site:huggingface.co/datasets agent skill corpus GitHub skills 1000000 ASTRA skill atlas",
+          "status": "PASS",
+          "urls": [
+            "https://huggingface.co/datasets/FayeZC/SkillMD-138K",
+            "https://huggingface.co/datasets/0xQuez/skill-atlas",
+            "https://huggingface.co/datasets/inclusionAI/Skill-Venus-Data",
+            "https://huggingface.co/datasets/zhangdw/astra-skills/blob/28d1f7810f3c0c2d3b6897382dca4ba6c839e76f/README.md",
+            "https://huggingface.co/datasets/EverMind-AI/skillcorpus-lifecycle"
+          ]
+        },
+        {
+          "query": "site:github.com \"agent skills corpus\" \"skill-usage\"",
+          "status": "PASS",
+          "urls": [
+            "https://github.com/XinpengLu/Agent-skills-papers-pro",
+            "https://github.com/weishuyue/Awesome-Agentic-Skills-Research-Papers",
+            "https://github.com/js-lee-AI/awesome-llm-agent-papers",
+            "https://github.com/Bitterbot-AI/bitterbot-desktop/blob/main/docs/memory/skills-pipeline.md",
+            "https://github.com/synthetic-sciences/openscience/blob/main/CHANGELOG.md"
+          ]
+        },
+        {
+          "query": "github.com/anthropics/skills",
+          "status": "PASS",
+          "urls": [
+            "https://github.com/anthropics/skills",
+            "https://github.com/anthropics/skills?utm=tokenhot",
+            "https://github.com/anthropics/skills/blob/main/README.md?plain=1"
+          ]
+        },
+        {
+          "query": "github.com/openai/skills",
+          "status": "PASS",
+          "urls": [
+            "https://github.com/openai/skills/blob/main/README.md",
+            "https://github.com/openai/skills?ref=taaft",
+            "https://github.com/openai/skills/issues/153"
+          ]
+        },
+        {
+          "query": "github.com/microsoft/skills",
+          "status": "PASS",
+          "urls": [
+            "https://github.com/microsoft/skills/",
+            "https://devblogs.microsoft.com/all-things-azure/context-driven-development-agent-skills-for-microsoft-foundry-and-azure/",
+            "https://indexagentica.com/entries/microsoft-skills/"
+          ]
+        },
+        {
+          "query": "github.com/github/awesome-copilot",
+          "status": "PASS",
+          "urls": [
+            "https://github.com/github/awesome-copilot?locale=en-US",
+            "https://github.com/github/awesome-copilot",
+            "https://github.com/github/awesome-copilot?wtmc_id=AZ-MVP-5002168"
+          ]
+        },
+        {
+          "query": "github.com/VoltAgent/awesome-agent-skills",
+          "status": "PASS",
+          "urls": [
+            "https://github.com/talentseek/VoltAgent-awesome-agent-skills",
+            "https://github.masuit.org/VoltAgent/awesome-agent-skills/tree/main",
+            "https://opencode.terrychan.org/VoltAgent/awesome-agent-skills"
+          ]
+        },
+        {
+          "query": "github.com/sickn33/antigravity-awesome-skills agentic awesome skills",
+          "status": "PASS",
+          "urls": [
+            "https://www.reddit.com/r/BestGitHubRepos/comments/1xydq9i/agentic_awesome_skills_2981_reusable_skill/",
+            "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/antigravity-skill-orchestrator/SKILL.md",
+            "https://github.com/nathanabay/antigravity-awesome-skills"
+          ]
+        },
+        {
+          "query": "github Google Skill Reach agent skills",
+          "status": "PASS",
+          "urls": [
+            "https://google.github.io/skill-reach/",
+            "https://github.com/google/skill-reach",
+            "https://github.com/google/skills?embed=0"
+          ]
+        },
+        {
+          "query": "github.com/vercel-labs/agent-skills",
+          "status": "PASS",
+          "urls": [
+            "https://github.com/vercel-labs/agent-skills?ref=weeklyfoo&utm_campaign=weeklyfoo-120&utm_medium=web&utm_source=weeklyfoo",
+            "https://github.com/vercel-labs/skills?ref=implicator.ai",
+            "https://vercel.com/kb/guide/agent-skills-creating-installing-and-sharing-reusable-agent-context"
+          ]
+        },
+        {
+          "query": "github.com/OpenHands/extensions",
+          "status": "PASS",
+          "urls": [
+            "https://github.com/OpenHands/extensions",
+            "https://github.com/openhands/extensions",
+            "https://github.com/OpenHands/extensions/blob/main/package.json"
+          ]
+        },
+        {
+          "query": "github.com/NousResearch/hermes-agent skills",
+          "status": "PASS",
+          "urls": [
+            "https://github.com/NousResearch/hermes-agent?ref=dsebastien.net",
+            "https://github.com/dqfront/NousResearch-hermes-agent/blob/main/website/docs/user-guide/features/skills.md",
+            "https://github.com/dqfront/NousResearch-hermes-agent/blob/main/website/docs/reference/tools-reference.md"
+          ]
+        },
+        {
+          "query": "github.com/openclaw/skills",
+          "status": "PASS",
+          "urls": [
+            "https://github.com/openclaw/openclaw/blob/main/docs/tools/skills.md",
+            "https://github.com/openclaw/agent-skills/blob/main/README.md",
+            "https://github.com/openclaw/openclaw/blob/main/docs/tools/creating-skills.md"
+          ]
+        },
+        {
+          "query": "github.com/obra/superpowers",
+          "status": "PASS",
+          "urls": [
+            "https://github.com/obra/superpowers",
+            "https://github.com/obra/Superpowers?ref=writings.ghost.io",
+            "https://github.com/obra/superpowers?ref=contextfirst.blog"
+          ]
+        },
+        {
+          "query": "github.com/affaan-m/everything-claude-code",
+          "status": "PASS",
+          "urls": [
+            "https://github.com/roaanv/affaan-everything-claude-code/blob/main/README.md",
+            "https://github.com/bintocher/everything-claude-code/blob/main/package.json",
+            "https://github.com/yikakia/affaan-m-everything-claude-code/blob/main/README.md"
+          ]
+        },
+        {
+          "query": "agent skills corpus dataset GitHub corpus \"Agent Skills Corpus\"",
+          "status": "PASS",
+          "urls": [
+            "https://github.com/lawrence3699/agent-skills-corpus",
+            "https://www.agentskillspro.com/datasets/",
+            "https://www.agentskillspro.com/methodology/"
+          ]
+        },
+        {
+          "query": "SkillCenter A Large-Scale Source-Grounded Skill Library github code dataset",
+          "status": "PASS",
+          "urls": [
+            "https://arxiv.org/abs/2607.07676",
+            "https://labrai.github.io/SkillCenter/",
+            "https://www.catalyzex.com/paper/skillcenter-a-large-scale-source-grounded"
+          ]
+        },
+        {
+          "query": "ClawHub github official registry OpenClaw",
+          "status": "PASS",
+          "urls": [
+            "https://github.com/openclaw/clawhub/blob/main/README.md",
+            "https://docs.openclaw.ai/clawdhub",
+            "https://docs.openclaw.ai/tools/clawdhub"
+          ]
+        },
+        {
+          "query": "SkillCenter dataset github labrai SkillCenter skill count license",
+          "status": "PASS",
+          "urls": [
+            "https://github.com/LabRAI/SkillCenter",
+            "https://labrai.github.io/SkillCenter/",
+            "https://arxiv.org/abs/2607.07676"
+          ]
+        },
+        {
+          "query": "AgentSkillOS dataset 200000 skills source dataset github Hugging Face",
+          "status": "PASS",
+          "urls": [
+            "https://ynulihao.github.io/AgentSkillOS/",
+            "https://arxiv.org/abs/2603.02176",
+            "https://ynulihao.github.io/AgentSkillOS/index.html"
+          ]
+        },
+        {
+          "query": "GitHub 日本語 AI エージェント スキル SKILL.md コーディング エージェント",
+          "status": "PASS",
+          "urls": [
+            "https://github.com/kgmkm/novel2agent-jp",
+            "https://github.com/j1nn0/skills",
+            "https://github.com/syou6162/agent-skills"
+          ]
+        },
+        {
+          "query": "GitHub 한국어 AI 에이전트 스킬 SKILL.md 저장소",
+          "status": "PASS",
+          "urls": [
+            "https://github.com/geniuskey/ko-skills",
+            "https://github.com/daleseo/korean-skills?ref=explainx",
+            "https://github.com/monarchjuno/k-sajja-agents/blob/main/AGENTS.md"
+          ]
+        },
+        {
+          "query": "GitHub 智能体 技能库 SKILL.md 去重 检索 仓库",
+          "status": "PASS",
+          "urls": [
+            "https://github.com/ellmos-ai/skills/blob/master/README_zh.md",
+            "https://github.com/xingtu1996/xingtu-skills",
+            "https://github.com/sufakfn/skill-advisor"
+          ]
+        },
+        {
+          "query": "Agent Skills specification SKILL.md agentskills.io specification github agentskills/agentskills",
+          "status": "PASS",
+          "urls": [
+            "https://github.com/agentskills/agentskills/blob/main/docs/specification.mdx",
+            "https://github.com/WebMCP-org/agent-skills-ts-sdk/blob/main/SPECIFICATION.md",
+            "https://github.com/agentskills/agentskills?rev=69ef37e9424c0a7ea9dd2293b559e43ec8176379&subdirectory=skills-ref"
+          ]
+        },
+        {
+          "query": "Skill Shrinker skill agent github \"Skill Shrinker\"",
+          "status": "PASS",
+          "urls": [
+            "https://github.com/uniqaiapp/skill-shrinker",
+            "https://linny006.github.io/cursor-rules-live/r/uniqaiapp/skill-shrinker/",
+            "https://kopass.app/tool/github/uniqaiapp/skill-shrinker"
+          ]
+        },
+        {
+          "query": "Skill Mining agents skill github skill mining",
+          "status": "PASS",
+          "urls": [
+            "https://github.com/voodootikigod/skill-mining/blob/main/README.md",
+            "https://github.com/voodootikigod/skill-mining",
+            "https://github.com/Sagart-cactus/skill-miner"
+          ]
+        },
+        {
+          "query": "\"Progressive Skill\" agent skills github",
+          "status": "PASS",
+          "urls": [
+            "https://github.com/freehul/progressive-skill",
+            "https://tvwatch.su/freehul/progressive-skill",
+            "https://github.masuit.org/freehul/progressive-skill/blob/main/skills/progressive-skill/SKILL.md"
+          ]
+        },
+        {
+          "query": "\"Skill Router\" agent skills github",
+          "status": "PASS",
+          "urls": [
+            "https://github.com/jax-agent/skill-router/blob/main/README.md",
+            "https://github.com/coderdoctor97/Skill-Router",
+            "https://github.com/ClintMoody/skill-router"
+          ]
+        },
+        {
+          "query": "\"Skill Runner\" agent skills github",
+          "status": "PASS",
+          "urls": [
+            "https://leike0813.github.io/zotero-agents/ko/backends/skill-runner/",
+            "https://pypi.org/project/skill-runner/",
+            "https://github.com/leike0813/Skill-Runner/blob/main/AGENTS.md"
+          ]
+        },
+        {
+          "query": "\"Repo-to-Skill\" github skill",
+          "status": "PASS",
+          "urls": [
+            "https://github.com/AbinashBalaraman/repo-to-skill/blob/main/README.md",
+            "https://github.com/louiswang524/repo-to-skill",
+            "https://arxiv.org/abs/2609.02749"
+          ]
+        },
+        {
+          "query": "\"Agent Token Saver\" github skills",
+          "status": "PASS",
+          "urls": [
+            "https://hostedmcp.org/skills/supersynergy/agent-token-saver",
+            "https://github.com/Supersynergy/agent-token-saver/blob/main/README.md",
+            "https://github.com/Supersynergy/agent-token-saver"
+          ]
+        },
+        {
+          "query": "Datalayer Agent Skills github",
+          "status": "PASS",
+          "urls": [
+            "https://github.com/datalayer/agent-skills",
+            "https://datalayer.ai/agentspecs/skills/github",
+            "https://agent-skills.datalayer.tech/"
+          ]
+        },
+        {
+          "query": "Cisco skill scanner github",
+          "status": "PASS",
+          "urls": [
+            "https://github.com/cisco-ai-defense/skill-scanner",
+            "https://github.com/cisco-ai-defense/skill-scanner/releases",
+            "https://github.com/cisco-ai-defense/skill-scanner/blob/main/docs/user-guide/installation-and-configuration.md"
+          ]
+        },
+        {
+          "query": "SkillWeaver agent skills github",
+          "status": "PASS",
+          "urls": [
+            "https://osu-nlp-group.github.io/SkillWeaver/",
+            "https://github.com/OSU-NLP-Group/SkillWeaver",
+            "https://arxiv.org/abs/2504.07079"
+          ]
+        },
+        {
+          "query": "Voyager lifelong learning agent github",
+          "status": "PASS",
+          "urls": [
+            "https://github.com/MineDojo/Voyager/blob/main/README.md?plain=1",
+            "https://arxiv.org/abs/2305.16291",
+            "https://voyager.minedojo.org/?trk=public_post-text"
+          ]
+        },
+        {
+          "query": "SkillsBench GitHub benchmark",
+          "status": "PASS",
+          "urls": [
+            "https://github.com/benchflow-ai/skillsbench",
+            "https://arxiv.org/abs/2602.12670",
+            "https://huggingface.co/datasets/benchflow/skillsbench/blob/main/README.md"
+          ]
+        },
+        {
+          "query": "SkillReducer github token efficiency",
+          "status": "PASS",
+          "urls": [
+            "https://arxiv.org/abs/2603.29919",
+            "https://github.com/zealgoswami-lab/skillreducer/blob/main/docs/skillreducer/BEGINNER.md",
+            "https://github.com/zealgoswami-lab/skillreducer/blob/main/README.md"
+          ]
+        },
+        {
+          "query": "Skill-Venus code search GitHub inclusionAI",
+          "status": "PASS",
+          "urls": [
+            "https://huggingface.co/inclusionAI/Skill-Venus-Embedding-0.6B?hardware=jetson-agx-xavier-32gb",
+            "https://huggingface.co/datasets/inclusionAI/Skill-Venus-Data",
+            "https://github.com/topics/terminal-coding"
+          ]
+        },
+        {
+          "query": "RepoPrompt official github open source repository RepoPrompt code context",
+          "status": "RESULTS",
+          "urls": [
+            "https://repoprompt.com/blog/repo-prompt-community-edition",
+            "https://repoprompt.com/?trk=public_profile__posts-text",
+            "https://repoprompt.com/docs/",
+            "https://github.com/repoprompt/repoprompt-classic",
+            "https://github.com/repoprompt/repoprompt-ce",
+            "https://github.com/repoprompt",
+            "https://repoprompt.com/docs/1.6.0/changelog/ce-version-1-0/",
+            "https://repoprompt.com/docs/1.8.0/faq/how-to-build/",
+            "https://github.lanni.me/repoprompt/repoprompt-ce"
+          ],
+          "robots_blocked": null
+        },
+        {
+          "query": "GitHub Archive GH Archive public events repository API datasets skill corpus",
+          "status": "RESULTS",
+          "urls": [
+            "https://www.gharchive.org/",
+            "https://www.gharchive.org/?trk=public_post_reshare-text",
+            "https://www.gharchive.org/?trk=public_profile__posts-text",
+            "https://github.com/igrigorik/gharchive.org",
+            "https://github.com/igrigorik/gharchive.org/blob/master/README.md",
+            "https://github.com/giridhar1103/GithubAnalyticsPipeline",
+            "https://dev.clauneck.workers.dev/blog/list-https-www.gharchive.org/",
+            "https://dev.mooncrescent.workers.dev/orbit/help-https-www.gharchive.org",
+            "https://echo.archivarix.net/archive/gh-archive"
+          ],
+          "robots_blocked": null
+        }
+      ],
+      "limitations": "Point-in-time partial exploration; no platform-wide exhaustion or complete indexing.",
+      "connector_repo_search_pages": 48,
+      "raw_hits": 4724,
+      "distinct_ids": 4222,
+      "code_search_log": "discovery/code_search_evidence.json",
+      "query_logs": [
+        "discovery/root_query_log.jsonl",
+        "discovery/root_page2_log.jsonl"
+      ]
+    },
+    {
+      "group": "source_code",
+      "platform": "GitLab",
+      "status": "PARTIAL",
+      "scope": "Two public API searches, 60 hits/56 unique; official agent skill documentation; individual licenses not independently verified.",
+      "evidence_urls": [
+        "https://docs.gitlab.com/user/duo_agent_platform/customize/agent_skills/",
+        "https://about.gitlab.com/blog/agent-skill-scanning/"
+      ],
+      "query_evidence": [
+        {
+          "query": "GitLab Codeberg SourceHut Bitbucket Gitee AI agent skill repository SKILL.md",
+          "status": "PASS",
+          "urls": [
+            "https://github.com/eddiearc/skilltap",
+            "https://github.com/sudoping01/skillhub",
+            "https://codex-best-practices-d67bea.pages.oit.duke.edu/latex/duke-codex-best-practices-april-2026.pdf#page=13",
+            "https://litellm.docs.miniasp.com/en/docs/skills_gateway/",
+            "https://skillx.run/platforms/git-hosts/"
+          ]
+        },
+        {
+          "query": "site:gitlab.com agent skills \"SKILL.md\"",
+          "status": "PASS",
+          "urls": [
+            "https://docs.gitlab.com/user/duo_agent_platform/customize/agent_skills/",
+            "https://about.gitlab.com/blog/customizing-gitlab-duo-chat-rules-prompts-workflows/",
+            "https://about.gitlab.com/blog/agent-skill-scanning/"
+          ]
+        },
+        {
+          "query": "GitLab public agent skills repository SKILL.md project catalog",
+          "status": "PASS",
+          "urls": [
+            "https://about.gitlab.com/blog/agent-skill-scanning/",
+            "https://github.com/WellDunDun/skills/blob/main/AGENTS.md",
+            "https://docs.gitlab.com/cli/skills/install/"
+          ]
+        },
+        {
+          "query": "GitLab public agent skill repository coding agent project source GitLab agent skills",
+          "status": "RESULTS",
+          "urls": [
+            "https://about.gitlab.com/resources/well-architected/cookbook/skills/gitlab-ci-skill/",
+            "https://about.gitlab.com/blog/agent-skill-scanning/"
+          ],
+          "robots_blocked": null
+        }
+      ],
+      "limitations": "Point-in-time partial exploration; no platform-wide exhaustion or complete indexing.",
+      "api_queries": [
+        {
+          "platform": "gitlab",
+          "query": "agent skill",
+          "page": 1,
+          "per_page": 30,
+          "at": "2026-12-25T22:49:05.716143+00:00",
+          "status": "OK",
+          "response_sha256": "8b9f9b4f85b1c2aa73760f48e0d1b3c93b1e1fddddf5a78e65eaa5befb5c8843",
+          "returned": 30,
+          "new_unique": 30,
+          "total_reported": null,
+          "remaining": null,
+          "url": "https://gitlab.com/api/v4/projects?search=agent+skill&page=1&per_page=30&visibility=public&simple=true"
+        },
+        {
+          "platform": "gitlab",
+          "query": "coding agent",
+          "page": 1,
+          "per_page": 30,
+          "at": "2026-12-25T22:49:10.645080+00:00",
+          "status": "OK",
+          "response_sha256": "68b131ada062d3a7f730ebec87554254a03d9cbc36f97cf40f4fa0fb050eefbc",
+          "returned": 30,
+          "new_unique": 26,
+          "total_reported": null,
+          "remaining": null,
+          "url": "https://gitlab.com/api/v4/projects?search=coding+agent&page=1&per_page=30&visibility=public&simple=true"
+        }
+      ]
+    },
+    {
+      "group": "source_code",
+      "platform": "Codeberg",
+      "status": "BLOCKED",
+      "scope": "REST 429 and web robots; no verified relevant repo.",
+      "evidence_urls": [],
+      "query_evidence": [
+        {
+          "query": "GitLab Codeberg SourceHut Bitbucket Gitee AI agent skill repository SKILL.md",
+          "status": "PASS",
+          "urls": [
+            "https://github.com/eddiearc/skilltap",
+            "https://github.com/sudoping01/skillhub",
+            "https://codex-best-practices-d67bea.pages.oit.duke.edu/latex/duke-codex-best-practices-april-2026.pdf#page=13",
+            "https://litellm.docs.miniasp.com/en/docs/skills_gateway/",
+            "https://skillx.run/platforms/git-hosts/"
+          ]
+        },
+        {
+          "query": "site:codeberg.org \"SKILL.md\" agent skills",
+          "status": "BLOCKED",
+          "urls": []
+        },
+        {
+          "query": "Codeberg AI agent skills SKILL.md repository",
+          "status": "PASS",
+          "urls": [
+            "https://codex-best-practices-d67bea.pages.oit.duke.edu/latex/duke-codex-best-practices-april-2026.pdf#page=13",
+            "https://github.com/skillmds/skillmd/blob/main/README.md",
+            "https://github.com/skillmds/SkillMD/blob/main/README.md"
+          ]
+        },
+        {
+          "query": "Codeberg agent skill coding assistant project agent llm",
+          "status": "INCONCLUSIVE",
+          "urls": [],
+          "robots_blocked": null
+        },
+        {
+          "query": "independent public source repository AI agent software codeberg sr.ht git repository coding",
+          "status": "RESULTS",
+          "urls": [
+            "https://github.com/johnmugabe/open-agentic-coding-tools/blob/main/README.md"
+          ],
+          "robots_blocked": null
+        }
+      ],
+      "limitations": "Point-in-time partial exploration; no platform-wide exhaustion or complete indexing.",
+      "api_queries": [
+        {
+          "platform": "codeberg",
+          "query": "agent skill",
+          "page": 1,
+          "per_page": 30,
+          "at": "2026-12-25T22:49:05.652791+00:00",
+          "status": "BLOCKED_OR_ERROR",
+          "http_status": 429,
+          "retry_after": null,
+          "rate_reset": null
+        }
+      ]
+    },
+    {
+      "group": "source_code",
+      "platform": "SourceHut",
+      "status": "BLOCKED",
+      "scope": "Search/robots and generic homepage results, no verified related source repository.",
+      "evidence_urls": [
+        "https://sourcehut.org/"
+      ],
+      "query_evidence": [
+        {
+          "query": "GitLab Codeberg SourceHut Bitbucket Gitee AI agent skill repository SKILL.md",
+          "status": "PASS",
+          "urls": [
+            "https://github.com/eddiearc/skilltap",
+            "https://github.com/sudoping01/skillhub",
+            "https://codex-best-practices-d67bea.pages.oit.duke.edu/latex/duke-codex-best-practices-april-2026.pdf#page=13",
+            "https://litellm.docs.miniasp.com/en/docs/skills_gateway/",
+            "https://skillx.run/platforms/git-hosts/"
+          ]
+        },
+        {
+          "query": "SourceHut AI agent skills SKILL.md repository",
+          "status": "PASS",
+          "urls": [
+            "https://github.com/Open-Dot-Agents/SKILL.md",
+            "https://sourceweft.com/blog/how-to-check-an-agent-skill-before-installing",
+            "https://github.com/AgentHouse-org/skills"
+          ]
+        },
+        {
+          "query": "SourceHut sr.ht AI coding agent LLM repository",
+          "status": "RESULTS",
+          "urls": [
+            "https://sourcehut.org/",
+            "https://publish.obsidian.md/xybre/permalink/f8de1d83-09da-49fa-8bf9-1bde24a6ab38",
+            "https://srht.site/automating-deployments/",
+            "https://talira.ai/catalog/sourcehut-3cwgcrz5",
+            "https://www.wares.gg/apps/sourcehut",
+            "https://sourcehut.org/?trk=public_post_share-update_update-text",
+            "https://selfh.st/weekly/2026-09-04/"
+          ],
+          "robots_blocked": null
+        }
+      ],
+      "limitations": "Point-in-time partial exploration; no platform-wide exhaustion or complete indexing."
+    },
+    {
+      "group": "source_code",
+      "platform": "Bitbucket",
+      "status": "BLOCKED",
+      "scope": "Public repository API attempts returned 404; official vendor integration docs surfaced only, not open-source candidate proof.",
+      "evidence_urls": [
+        "https://support.atlassian.com/bitbucket-cloud/docs/connect-your-ai-coding-tools-to-bitbucket-cloud"
+      ],
+      "query_evidence": [
+        {
+          "query": "GitLab Codeberg SourceHut Bitbucket Gitee AI agent skill repository SKILL.md",
+          "status": "PASS",
+          "urls": [
+            "https://github.com/eddiearc/skilltap",
+            "https://github.com/sudoping01/skillhub",
+            "https://codex-best-practices-d67bea.pages.oit.duke.edu/latex/duke-codex-best-practices-april-2026.pdf#page=13",
+            "https://litellm.docs.miniasp.com/en/docs/skills_gateway/",
+            "https://skillx.run/platforms/git-hosts/"
+          ]
+        },
+        {
+          "query": "site:bitbucket.org \"SKILL.md\" agent skills",
+          "status": "INCONCLUSIVE",
+          "urls": []
+        },
+        {
+          "query": "Bitbucket public skill.md agent skills repository",
+          "status": "PASS",
+          "urls": [
+            "https://www.agentskills.in/docs/private-sources",
+            "https://github.com/Open-Dot-Agents/SKILL.md/blob/main/README.md",
+            "https://majiayu000.github.io/claude-skill-registry/skills/bitbucket-89ad853c3af7/"
+          ]
+        },
+        {
+          "query": "Bitbucket public agent skills repository agent AI coding",
+          "status": "RESULTS",
+          "urls": [
+            "https://support.atlassian.com/bitbucket-cloud/docs/connect-your-ai-coding-tools-to-bitbucket-cloud",
+            "https://support.atlassian.com/bitbucket-cloud/docs/connect-your-ai-coding-tools-to-bitbucket-cloud/",
+            "https://www.agentskills.in/marketplace/%40OpenHands/bitbucket",
+            "https://support.atlassian.com/bitbucket-cloud/docs/start-an-on-demand-agent-session-in-your-repository/",
+            "https://support.atlassian.com/bitbucket-cloud/docs/agent-configuration-files/"
+          ],
+          "robots_blocked": null
+        }
+      ],
+      "limitations": "Point-in-time partial exploration; no platform-wide exhaustion or complete indexing.",
+      "api_queries": [
+        {
+          "platform": "bitbucket",
+          "query": "agent skill",
+          "page": 1,
+          "per_page": 30,
+          "at": "2026-12-25T22:49:05.740729+00:00",
+          "status": "BLOCKED_OR_ERROR",
+          "http_status": 404,
+          "retry_after": null,
+          "rate_reset": null
+        },
+        {
+          "platform": "bitbucket",
+          "query": "coding agent",
+          "page": 1,
+          "per_page": 30,
+          "at": "2026-12-25T22:49:09.002447+00:00",
+          "status": "BLOCKED_OR_ERROR",
+          "http_status": 404,
+          "retry_after": null,
+          "rate_reset": null
+        }
+      ]
+    },
+    {
+      "group": "source_code",
+      "platform": "Gitee",
+      "status": "PARTIAL",
+      "scope": "API agent skill query returned zero; Chinese search verified relevant source page, no canonical repo metadata/license yet.",
+      "evidence_urls": [
+        "https://gitee.com/oschina/gitee-agent-skills/blob/main/mcp-gitee-skills/README_CN.md"
+      ],
+      "query_evidence": [
+        {
+          "query": "GitLab Codeberg SourceHut Bitbucket Gitee AI agent skill repository SKILL.md",
+          "status": "PASS",
+          "urls": [
+            "https://github.com/eddiearc/skilltap",
+            "https://github.com/sudoping01/skillhub",
+            "https://codex-best-practices-d67bea.pages.oit.duke.edu/latex/duke-codex-best-practices-april-2026.pdf#page=13",
+            "https://litellm.docs.miniasp.com/en/docs/skills_gateway/",
+            "https://skillx.run/platforms/git-hosts/"
+          ]
+        },
+        {
+          "query": "site:gitee.com \"SKILL.md\" 智能体 技能",
+          "status": "PASS",
+          "urls": [
+            "https://gitee.com/test-dev-qa/unit-runner/wikis",
+            "https://gitee.com/mohitagw/pm-claude-skills/blob/main/skills-i18n/zh/wechat-article/SKILL.md",
+            "https://gitee.com/wyerp/projects?scope=&sort=created_at+desc&state="
+          ]
+        },
+        {
+          "query": "Gitee 智能体 技能库 agent skills 技能仓库",
+          "status": "PASS",
+          "urls": [
+            "https://gitee.com/explore/topic/agent-skills",
+            "https://gitee.com/devai",
+            "https://gitee.com/explore/topic/agent-skills?label=agent-skills"
+          ]
+        },
+        {
+          "query": "Gitee 智能体 技能 SKILL.md agent skill 开源 skills 技能库 coding agent",
+          "status": "RESULTS",
+          "urls": [
+            "https://gitee.com/oschina/gitee-agent-skills/blob/main/mcp-gitee-skills/README_CN.md"
+          ],
+          "robots_blocked": null
+        }
+      ],
+      "limitations": "Point-in-time partial exploration; no platform-wide exhaustion or complete indexing.",
+      "api_queries": [
+        {
+          "platform": "gitee",
+          "query": "agent skill",
+          "page": 1,
+          "per_page": 30,
+          "at": "2026-12-25T22:49:05.653467+00:00",
+          "status": "OK",
+          "response_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "returned": 0,
+          "new_unique": 0,
+          "total_reported": null,
+          "remaining": "59",
+          "url": "https://gitee.com/api/v5/search/repositories?q=agent+skill&page=1&per_page=30"
+        }
+      ]
+    },
+    {
+      "group": "source_code",
+      "platform": "Independent repositories",
+      "status": "PARTIAL",
+      "scope": "SQLite official Fossil upstream docs read; Git mirror is not canonical check-in identity.",
+      "evidence_urls": [
+        "https://sqlite.org/src/doc/trunk/README.md",
+        "https://sqlite.org/fts5.html"
+      ],
+      "query_evidence": [
+        {
+          "query": "independent public source repository AI agent software codeberg sr.ht git repository coding",
+          "status": "RESULTS",
+          "urls": [
+            "https://github.com/johnmugabe/open-agentic-coding-tools/blob/main/README.md"
+          ],
+          "robots_blocked": null
+        }
+      ],
+      "limitations": "Point-in-time partial exploration; no platform-wide exhaustion or complete indexing."
+    },
+    {
+      "group": "skill_platform",
+      "platform": "Skills.sh",
+      "status": "PARTIAL",
+      "scope": "Catalog + client, no complete crawl",
+      "evidence_urls": [
+        "https://skills.sh/",
+        "https://github.com/vercel-labs/skills"
+      ],
+      "query_evidence": [
+        {
+          "query": "site:skills.sh skill ecosystem Vercel skills",
+          "status": "PASS",
+          "urls": [
+            "https://www.skills.sh/docs",
+            "https://www.skills.sh/docs/faq",
+            "https://www.skills.sh/",
+            "https://www.skills.sh/?trk=organization_guest_main-feed-card_reshare-text",
+            "https://www.skills.sh/?trk=public_post_reshare-text"
+          ]
+        }
+      ],
+      "limitations": "Point-in-time partial exploration; no platform-wide exhaustion or complete indexing."
+    },
+    {
+      "group": "skill_platform",
+      "platform": "SkillsMP",
+      "status": "PARTIAL",
+      "scope": "Catalog claims not independent count",
+      "evidence_urls": [
+        "https://skillsmp.com/skills"
+      ],
+      "query_evidence": [
+        {
+          "query": "site:skillsmp.com skills available million skills",
+          "status": "PASS",
+          "urls": [
+            "https://skillsmp.com/",
+            "https://skillsmp.com/skills",
+            "https://skillsmp.com/occupations",
+            "https://skillsmp.com/categories",
+            "https://skillsmp.com/creators/full-stack-skills"
+          ]
+        }
+      ],
+      "limitations": "Point-in-time partial exploration; no platform-wide exhaustion or complete indexing."
+    },
+    {
+      "group": "skill_platform",
+      "platform": "ClawHub",
+      "status": "PARTIAL",
+      "scope": "Registry code candidate, no full pagination",
+      "evidence_urls": [
+        "https://clawhub.ai/",
+        "https://github.com/openclaw/clawhub"
+      ],
+      "query_evidence": [
+        {
+          "query": "site:clawhub.ai skills count registry openclaw",
+          "status": "PASS",
+          "urls": [
+            "https://clawhub.ai/bdwelle/skills/unified-find-skills",
+            "https://clawhub.ai/slim-rush/skills/skill-registry",
+            "https://clawhub.ai/thesethrose/skills/skills-search",
+            "https://clawhub.ai/welkeyever/skills/dynamic-skill-manager",
+            "https://clawhub.ai/mrjordandu/skills/find-skills-for-clawhub"
+          ]
+        },
+        {
+          "query": "ClawHub github official registry OpenClaw",
+          "status": "PASS",
+          "urls": [
+            "https://github.com/openclaw/clawhub/blob/main/README.md",
+            "https://docs.openclaw.ai/clawdhub",
+            "https://docs.openclaw.ai/tools/clawdhub"
+          ]
+        }
+      ],
+      "limitations": "Point-in-time partial exploration; no platform-wide exhaustion or complete indexing."
+    },
+    {
+      "group": "skill_platform",
+      "platform": "SkillHub",
+      "status": "PARTIAL",
+      "scope": "Tencent candidate + aliases; not universal namesake",
+      "evidence_urls": [
+        "https://skillhub.cn",
+        "https://github.com/Tencent/skillhub"
+      ],
+      "query_evidence": [
+        {
+          "query": "site:skillhub.tencent.com skills number registry",
+          "status": "INCONCLUSIVE",
+          "urls": []
+        },
+        {
+          "query": "Tencent SkillHub official skills catalogue skillhub tencent cloud",
+          "status": "PASS",
+          "urls": [
+            "https://github.com/Tencent/skillhub/blob/main/README_EN.md",
+            "https://github.com/Tencent/skillhub",
+            "https://github.com/Tencent/skillhub/blob/main/README.md"
+          ]
+        }
+      ],
+      "limitations": "Point-in-time partial exploration; no platform-wide exhaustion or complete indexing."
+    },
+    {
+      "group": "skill_platform",
+      "platform": "Agent Skills communities",
+      "status": "PARTIAL",
+      "scope": "Specification and community catalog; no exhaustive crawl",
+      "evidence_urls": [
+        "https://agentskills.io/",
+        "https://www.agentskills.in/",
+        "https://github.com/agentskills/agentskills"
+      ],
+      "query_evidence": [
+        {
+          "query": "Agent Skills specification SKILL.md agentskills.io specification github agentskills/agentskills",
+          "status": "PASS",
+          "urls": [
+            "https://github.com/agentskills/agentskills/blob/main/docs/specification.mdx",
+            "https://github.com/WebMCP-org/agent-skills-ts-sdk/blob/main/SPECIFICATION.md",
+            "https://github.com/agentskills/agentskills?rev=69ef37e9424c0a7ea9dd2293b559e43ec8176379&subdirectory=skills-ref"
+          ]
+        }
+      ],
+      "limitations": "Point-in-time partial exploration; no platform-wide exhaustion or complete indexing."
+    },
+    {
+      "group": "skill_platform",
+      "platform": "Claude Code skill catalogs",
+      "status": "PARTIAL",
+      "scope": "Catalog source and docs",
+      "evidence_urls": [
+        "https://github.com/anthropics/skills",
+        "https://github.com/VoltAgent/claude-code-skills"
+      ],
+      "query_evidence": [
+        {
+          "query": "Claude Code agent skills official docs catalog",
+          "status": "PASS",
+          "urls": [
+            "https://code.claude.com/docs/en/skills?m=1",
+            "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview?8adb0641_page=8",
+            "https://t.co/WJSHbCSHTd"
+          ]
+        }
+      ],
+      "limitations": "Point-in-time partial exploration; no platform-wide exhaustion or complete indexing."
+    },
+    {
+      "group": "skill_platform",
+      "platform": "OpenCode skill catalogs",
+      "status": "PARTIAL",
+      "scope": "Official skill compatibility docs + app metadata",
+      "evidence_urls": [
+        "https://github.com/anomalyco/opencode"
+      ],
+      "query_evidence": [
+        {
+          "query": "OpenCode skills catalog official skill discovery docs",
+          "status": "PASS",
+          "urls": [
+            "https://www.open-code.ai/en/docs/skills",
+            "https://opencodeskills.dev/",
+            "https://github.com/mudrii/opencode-docs/blob/main/docs/official/skills.md"
+          ]
+        }
+      ],
+      "limitations": "Point-in-time partial exploration; no platform-wide exhaustion or complete indexing."
+    },
+    {
+      "group": "skill_platform",
+      "platform": "Codex skill catalogs",
+      "status": "PARTIAL",
+      "scope": "Official source and plugin catalog",
+      "evidence_urls": [
+        "https://github.com/openai/skills",
+        "https://github.com/openai/plugins"
+      ],
+      "query_evidence": [
+        {
+          "query": "Codex skills official docs OpenAI plugins",
+          "status": "PASS",
+          "urls": [
+            "https://learn.chatgpt.com/docs/skills-and-plugins?trk=article-ssr-frontend-pulse_little-text-block",
+            "https://learn.chatgpt.com/docs/build-skills?kbid=111697",
+            "https://learn.chatgpt.com/docs/build-skills?product=breeze"
+          ]
+        }
+      ],
+      "limitations": "Point-in-time partial exploration; no platform-wide exhaustion or complete indexing."
+    },
+    {
+      "group": "skill_platform",
+      "platform": "Gemini CLI skill catalogs",
+      "status": "PARTIAL",
+      "scope": "Official runtime and skill repository",
+      "evidence_urls": [
+        "https://github.com/google-gemini/gemini-cli",
+        "https://github.com/google-gemini/gemini-skills"
+      ],
+      "query_evidence": [
+        {
+          "query": "Gemini CLI agent skills official docs catalog",
+          "status": "PASS",
+          "urls": [
+            "https://github.com/google-gemini/gemini-cli/blob/main/docs/cli/skills.md",
+            "https://github.com/google-gemini/gemini-cli/blob/main/docs/cli/using-agent-skills.md",
+            "https://github.com/google-gemini/gemini-cli/blob/main/docs/cli/tutorials/skills-getting-started.md"
+          ]
+        }
+      ],
+      "limitations": "Point-in-time partial exploration; no platform-wide exhaustion or complete indexing."
+    },
+    {
+      "group": "skill_platform",
+      "platform": "Cursor skill and rules catalogs",
+      "status": "PARTIAL",
+      "scope": "Documentation search results; not full list",
+      "evidence_urls": [],
+      "query_evidence": [
+        {
+          "query": "Cursor skills rules official docs",
+          "status": "PASS",
+          "urls": [
+            "https://github.com/surveyspark/codex-cursor-bridge/blob/main/docs/research-cursor-2026-08-30.md",
+            "https://github.com/GuillemRoca/agent-skills-android/blob/main/docs/cursor-setup.md",
+            "https://forum.cursor.com/t/skills-vs-commands-vs-rules/148875"
+          ]
+        }
+      ],
+      "limitations": "Point-in-time partial exploration; no platform-wide exhaustion or complete indexing."
+    },
+    {
+      "group": "skill_platform",
+      "platform": "Antigravity skill catalogs",
+      "status": "PARTIAL",
+      "scope": "Documentation and third-party alias; no official library count",
+      "evidence_urls": [
+        "https://github.com/sickn33/agentic-awesome-skills"
+      ],
+      "query_evidence": [
+        {
+          "query": "Antigravity skills documentation Google",
+          "status": "PASS",
+          "urls": [
+            "https://antigravity.google/docs/skills/?tab=ide",
+            "https://antigravity.google/docs/skills/?authuser=00&hl=vi",
+            "https://codelabs.developers.google.com/getting-started-google-antigravity"
+          ]
+        }
+      ],
+      "limitations": "Point-in-time partial exploration; no platform-wide exhaustion or complete indexing."
+    },
+    {
+      "group": "skill_platform",
+      "platform": "Hermes Agent skill catalogs",
+      "status": "PARTIAL",
+      "scope": "Runtime and project skills, no complete marketplace count",
+      "evidence_urls": [
+        "https://github.com/NousResearch/hermes-agent"
+      ],
+      "query_evidence": [
+        {
+          "query": "Hermes Agent skill hub Nous Research docs",
+          "status": "PASS",
+          "urls": [
+            "https://hermesagent.com/docs",
+            "https://hermes-agent.nousrsearch.com/docs/",
+            "https://github.com/LtheKid/NousResearch-hermes-agent/blob/main/website/docs/user-guide/features/skills.md"
+          ]
+        }
+      ],
+      "limitations": "Point-in-time partial exploration; no platform-wide exhaustion or complete indexing."
+    },
+    {
+      "group": "skill_platform",
+      "platform": "OpenClaw skill catalogs",
+      "status": "PARTIAL",
+      "scope": "Canonical source plus registry",
+      "evidence_urls": [
+        "https://github.com/openclaw/agent-skills",
+        "https://github.com/openclaw/clawhub"
+      ],
+      "query_evidence": [
+        {
+          "query": "GitHub Vercel agent-skills OpenHands extensions Hermes agent skills OpenClaw skills",
+          "status": "PASS",
+          "urls": [
+            "https://github.com/magnus919/agent-skills",
+            "https://github.com/ggofri/vercel-skills/blob/main/docs/agents.md",
+            "https://github.com/MichaelStgt/Vercel_skills/blob/main/README.md",
+            "https://github.com/CyberSys/vercel-labs_skills/blob/main/docs/agents.md",
+            "https://github.com/phillonc/vercel-labs-skills"
+          ]
+        }
+      ],
+      "limitations": "Point-in-time partial exploration; no platform-wide exhaustion or complete indexing."
+    },
+    {
+      "group": "skill_platform",
+      "platform": "MCP marketplaces and registry",
+      "status": "PARTIAL",
+      "scope": "Server registries are not skill counts",
+      "evidence_urls": [
+        "https://github.com/modelcontextprotocol/registry",
+        "https://github.com/modelcontextprotocol/servers"
+      ],
+      "query_evidence": [
+        {
+          "query": "MCP official registry servers directory modelcontextprotocol registry",
+          "status": "PASS",
+          "urls": [
+            "https://modelcontextprotocol.io/registry/about",
+            "https://github.com/modelcontextprotocol/servers/blob/main/README.md?plain=1",
+            "https://github.com/modelcontextprotocol/registry/blob/main/docs/reference/api/official-registry-api.md",
+            "https://github.com/modelcontextprotocol/registry/blob/main/docs/modelcontextprotocol-io/faq.mdx",
+            "https://github.com/modelcontextprotocol/registry"
+          ]
+        }
+      ],
+      "limitations": "Point-in-time partial exploration; no platform-wide exhaustion or complete indexing."
+    },
+    {
+      "group": "skill_platform",
+      "platform": "Organization skill repositories",
+      "status": "PARTIAL",
+      "scope": "Official code metadata, rights per item pending",
+      "evidence_urls": [
+        "https://github.com/microsoft/skills",
+        "https://github.com/github/awesome-copilot",
+        "https://github.com/google/skills",
+        "https://github.com/awslabs/agent-plugins"
+      ],
+      "query_evidence": [
+        {
+          "query": "Tencent SkillHub official skills catalogue skillhub tencent cloud",
+          "status": "PASS",
+          "urls": [
+            "https://github.com/Tencent/skillhub/blob/main/README_EN.md",
+            "https://github.com/Tencent/skillhub",
+            "https://github.com/Tencent/skillhub/blob/main/README.md"
+          ]
+        }
+      ],
+      "limitations": "Point-in-time partial exploration; no platform-wide exhaustion or complete indexing."
+    },
+    {
+      "group": "dataset",
+      "platform": "Hugging Face Datasets",
+      "status": "PARTIAL",
+      "scope": "Dataset cards and large corpus candidates",
+      "evidence_urls": [
+        "https://huggingface.co/datasets/mvaccargiu/gitskills",
+        "https://huggingface.co/datasets/FayeZC/SkillMD-138K"
+      ],
+      "query_evidence": [
+        {
+          "query": "site:huggingface.co/datasets agent skill corpus GitHub skills 1000000 ASTRA skill atlas",
+          "status": "PASS",
+          "urls": [
+            "https://huggingface.co/datasets/FayeZC/SkillMD-138K",
+            "https://huggingface.co/datasets/0xQuez/skill-atlas",
+            "https://huggingface.co/datasets/inclusionAI/Skill-Venus-Data",
+            "https://huggingface.co/datasets/zhangdw/astra-skills/blob/28d1f7810f3c0c2d3b6897382dca4ba6c839e76f/README.md",
+            "https://huggingface.co/datasets/EverMind-AI/skillcorpus-lifecycle"
+          ]
+        }
+      ],
+      "limitations": "Point-in-time partial exploration; no platform-wide exhaustion or complete indexing."
+    },
+    {
+      "group": "dataset",
+      "platform": "Zenodo",
+      "status": "PARTIAL",
+      "scope": "GitSkills v1.0 source and academic supplemental releases",
+      "evidence_urls": [
+        "https://zenodo.org/records/21875637"
+      ],
+      "query_evidence": [
+        {
+          "query": "site:zenodo.org GitSkills 3796777 Agent Skills dataset",
+          "status": "PASS",
+          "urls": [
+            "https://zenodo.org/records/21875637",
+            "https://zenodo.org/records/20319312",
+            "https://zenodo.org/records/24172141",
+            "https://zenodo.org/records/20090443",
+            "https://zenodo.org/records/21032973"
+          ]
+        }
+      ],
+      "limitations": "Point-in-time partial exploration; no platform-wide exhaustion or complete indexing."
+    },
+    {
+      "group": "dataset",
+      "platform": "Kaggle",
+      "status": "PARTIAL",
+      "scope": "Whitepaper/trajectory community report; archive contents not verified",
+      "evidence_urls": [
+        "https://www.kaggle.com/whitepaper-agent-skills",
+        "https://www.kaggle.com/general/744538"
+      ],
+      "query_evidence": [
+        {
+          "query": "site:kaggle.com/datasets \"agent skills\" \"SKILL.md\"",
+          "status": "PASS",
+          "urls": [
+            "https://www.kaggle.com/whitepaper-agent-skills",
+            "https://www.kaggle.com/competitions/skill-lift/writeups/high-coverage-unified-skills-library-centralizing",
+            "https://www.kaggle.com/competitions/vibecoding-agents-capstone-project/writeups/new-writeup-1783283756840"
+          ]
+        },
+        {
+          "query": "site:kaggle.com/datasets agent trajectory software engineering SWE-bench",
+          "status": "RESULTS",
+          "urls": [
+            "https://www.kaggle.com/general/744538",
+            "https://www.kaggle.com/discussions/general/744553"
+          ],
+          "robots_blocked": null
+        }
+      ],
+      "limitations": "Point-in-time partial exploration; no platform-wide exhaustion or complete indexing."
+    },
+    {
+      "group": "dataset",
+      "platform": "Academic datasets",
+      "status": "PARTIAL",
+      "scope": "Papers/benchmarks; dataset inventory separate",
+      "evidence_urls": [
+        "https://github.com/benchflow-ai/skillsbench",
+        "https://arxiv.org/abs/2602.12670"
+      ],
+      "query_evidence": [
+        {
+          "query": "SkillsBench GitHub benchmark",
+          "status": "PASS",
+          "urls": [
+            "https://github.com/benchflow-ai/skillsbench",
+            "https://arxiv.org/abs/2602.12670",
+            "https://huggingface.co/datasets/benchflow/skillsbench/blob/main/README.md"
+          ]
+        },
+        {
+          "query": "site:semanticscholar.org Agent Skills coding agents retrieval skillsbench",
+          "status": "INCONCLUSIVE",
+          "urls": [],
+          "robots_blocked": null
+        }
+      ],
+      "limitations": "Point-in-time partial exploration; no platform-wide exhaustion or complete indexing."
+    },
+    {
+      "group": "dataset",
+      "platform": "GitHub archives",
+      "status": "PARTIAL",
+      "scope": "Public event archive identified, no file corpus enumeration",
+      "evidence_urls": [
+        "https://www.gharchive.org/"
+      ],
+      "query_evidence": [
+        {
+          "query": "GitHub Archive GH Archive public events repository API datasets skill corpus",
+          "status": "RESULTS",
+          "urls": [
+            "https://www.gharchive.org/",
+            "https://www.gharchive.org/?trk=public_post_reshare-text",
+            "https://www.gharchive.org/?trk=public_profile__posts-text",
+            "https://github.com/igrigorik/gharchive.org",
+            "https://github.com/igrigorik/gharchive.org/blob/master/README.md",
+            "https://github.com/giridhar1103/GithubAnalyticsPipeline",
+            "https://dev.clauneck.workers.dev/blog/list-https-www.gharchive.org/",
+            "https://dev.mooncrescent.workers.dev/orbit/help-https-www.gharchive.org",
+            "https://echo.archivarix.net/archive/gh-archive"
+          ],
+          "robots_blocked": null
+        }
+      ],
+      "limitations": "Point-in-time partial exploration; no platform-wide exhaustion or complete indexing."
+    },
+    {
+      "group": "dataset",
+      "platform": "Skill corpus datasets",
+      "status": "PARTIAL",
+      "scope": "Corpus metadata and overlap caveats",
+      "evidence_urls": [
+        "https://huggingface.co/datasets/FayeZC/SkillMD-138K",
+        "https://huggingface.co/datasets/agentskillspro/skills-corpus"
+      ],
+      "query_evidence": [],
+      "limitations": "Point-in-time partial exploration; no platform-wide exhaustion or complete indexing."
+    },
+    {
+      "group": "dataset",
+      "platform": "Code/software engineering datasets",
+      "status": "PARTIAL",
+      "scope": "SWE-bench and code task studies in academic inventory",
+      "evidence_urls": [
+        "https://github.com/SWE-agent/SWE-agent"
+      ],
+      "query_evidence": [
+        {
+          "query": "site:kaggle.com/datasets agent trajectory software engineering SWE-bench",
+          "status": "RESULTS",
+          "urls": [
+            "https://www.kaggle.com/general/744538",
+            "https://www.kaggle.com/discussions/general/744553"
+          ],
+          "robots_blocked": null
+        }
+      ],
+      "limitations": "Point-in-time partial exploration; no platform-wide exhaustion or complete indexing."
+    },
+    {
+      "group": "dataset",
+      "platform": "Agent trajectories",
+      "status": "PARTIAL",
+      "scope": "Candidate trajectory references; contents unverified",
+      "evidence_urls": [
+        "https://www.kaggle.com/general/744538"
+      ],
+      "query_evidence": [
+        {
+          "query": "site:kaggle.com/datasets agent trajectory software engineering SWE-bench",
+          "status": "RESULTS",
+          "urls": [
+            "https://www.kaggle.com/general/744538",
+            "https://www.kaggle.com/discussions/general/744553"
+          ],
+          "robots_blocked": null
+        }
+      ],
+      "limitations": "Point-in-time partial exploration; no platform-wide exhaustion or complete indexing."
+    },
+    {
+      "group": "dataset",
+      "platform": "Executable program/workflow datasets",
+      "status": "PARTIAL",
+      "scope": "Task fixtures and workflow candidates, executable rate unknown",
+      "evidence_urls": [
+        "https://github.com/benchflow-ai/skillsbench"
+      ],
+      "query_evidence": [
+        {
+          "query": "SkillsBench GitHub benchmark",
+          "status": "PASS",
+          "urls": [
+            "https://github.com/benchflow-ai/skillsbench",
+            "https://arxiv.org/abs/2602.12670",
+            "https://huggingface.co/datasets/benchflow/skillsbench/blob/main/README.md"
+          ]
+        },
+        {
+          "query": "site:semanticscholar.org Agent Skills coding agents retrieval skillsbench",
+          "status": "INCONCLUSIVE",
+          "urls": [],
+          "robots_blocked": null
+        }
+      ],
+      "limitations": "Point-in-time partial exploration; no platform-wide exhaustion or complete indexing."
+    },
+    {
+      "group": "academic",
+      "platform": "ArXiv",
+      "status": "PARTIAL",
+      "scope": "Primary paper inventory",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2603.29919",
+        "https://arxiv.org/abs/2602.12670"
+      ],
+      "query_evidence": [],
+      "limitations": "Point-in-time partial exploration; no platform-wide exhaustion or complete indexing."
+    },
+    {
+      "group": "academic",
+      "platform": "OpenReview",
+      "status": "PARTIAL",
+      "scope": "Search yields candidates, evaluate actual paper rights",
+      "evidence_urls": [
+        "https://openreview.net/"
+      ],
+      "query_evidence": [
+        {
+          "query": "site:openreview.net agent skills retrieval coding agent",
+          "status": "RESULTS",
+          "urls": [
+            "https://openreview.net/pdf?id=YAmjaosTLh#page=1",
+            "https://openreview.net/pdf?id=ltKBkEEa4e#page=2",
+            "https://openreview.net/attachment?id=KiscKsbqeW&name=pdf#page=1",
+            "https://openreview.net/pdf?id=iFPjQzjIy8#page=2",
+            "https://openreview.net/notes/edits/attachment?id=iVk631umnj&name=pdf#page=15",
+            "https://openreview.net/pdf/a3e410ca905d793ba56d47cbfe98d35b42e4c0a9.pdf#page=8",
+            "https://openreview.net/pdf?id=ltKBkEEa4e#page=5",
+            "https://openreview.net/pdf?id=nM5tDHrQsx#page=15",
+            "https://openreview.net/search?content=authors&group=all&sort=cdate%3Adesc&source=forum&term=~Jinghui_Chen1",
+            "https://openreview.net/search?content=authors&group=all&sort=cdate%3Adesc&source=forum&term=~Kevin_S_Dela_Rosa1",
+            "https://openreview.net/search?content=authors&group=all&sort=cdate%3Adesc&source=forum&term=~Ziyu_Ma1"
+          ],
+          "robots_blocked": null
+        }
+      ],
+      "limitations": "Point-in-time partial exploration; no platform-wide exhaustion or complete indexing."
+    },
+    {
+      "group": "academic",
+      "platform": "ACM Digital Library",
+      "status": "INCONCLUSIVE",
+      "scope": "Targeted web search gave no relevant result in bounded window, not proof of absence",
+      "evidence_urls": [],
+      "query_evidence": [
+        {
+          "query": "site:dl.acm.org efficient retrieval code generation large language model software engineering",
+          "status": "INCONCLUSIVE",
+          "urls": [],
+          "robots_blocked": null
+        }
+      ],
+      "limitations": "Point-in-time partial exploration; no platform-wide exhaustion or complete indexing."
+    },
+    {
+      "group": "academic",
+      "platform": "IEEE Xplore",
+      "status": "PARTIAL",
+      "scope": "Abstract candidates discovered, full technical review not done",
+      "evidence_urls": [
+        "https://ieeexplore.ieee.org/abstract/document/10548560",
+        "https://ieeexplore.ieee.org/abstract/document/11433654"
+      ],
+      "query_evidence": [
+        {
+          "query": "site:ieeexplore.ieee.org retrieval augmented code generation large language models",
+          "status": "RESULTS",
+          "urls": [
+            "https://ieeexplore.ieee.org/abstract/document/10548560",
+            "https://ieeexplore.ieee.org/abstract/document/11433654"
+          ],
+          "robots_blocked": null
+        }
+      ],
+      "limitations": "Point-in-time partial exploration; no platform-wide exhaustion or complete indexing."
+    },
+    {
+      "group": "academic",
+      "platform": "Google Scholar",
+      "status": "INCONCLUSIVE",
+      "scope": "Query surfaced arXiv / third party results, not Scholar-native index enumeration",
+      "evidence_urls": [],
+      "query_evidence": [
+        {
+          "query": "Google Scholar agent skills retrieval agent coding SkillReducer",
+          "status": "RESULTS",
+          "urls": [
+            "https://arxiv.org/abs/2603.29919",
+            "https://github.com/zealgoswami-lab/skillreducer/blob/main/docs/skillreducer/BEGINNER.md",
+            "https://huggingface.co/papers?q=model-conditioned+skill+rewriter",
+            "https://huggingface.co/papers/2603.29919",
+            "https://huggingface.co/papers?q=LLM-powered+coding+agents",
+            "https://huggingface.co/papers?q=skill+updater",
+            "https://huggingface.co/papers?q=skill+repository",
+            "https://github.com/zealgoswami-lab/skillreducer/blob/main/README.md",
+            "https://github.com/zealgoswami-lab/skillreducer/blob/main/docs/skillreducer/PAPER.md",
+            "https://huggingface.co/papers?q=skill+embeddings"
+          ],
+          "robots_blocked": null
+        }
+      ],
+      "limitations": "Point-in-time partial exploration; no platform-wide exhaustion or complete indexing."
+    },
+    {
+      "group": "academic",
+      "platform": "Semantic Scholar",
+      "status": "INCONCLUSIVE",
+      "scope": "Targeted web search yielded no records; search native API separately",
+      "evidence_urls": [],
+      "query_evidence": [
+        {
+          "query": "site:semanticscholar.org Agent Skills coding agents retrieval skillsbench",
+          "status": "INCONCLUSIVE",
+          "urls": [],
+          "robots_blocked": null
+        }
+      ],
+      "limitations": "Point-in-time partial exploration; no platform-wide exhaustion or complete indexing."
+    },
+    {
+      "group": "academic",
+      "platform": "Papers with Code",
+      "status": "PARTIAL",
+      "scope": "Legacy service retired per revival announcement; successor opened. No paper query completeness",
+      "evidence_urls": [
+        "https://paperswithcode.co/",
+        "https://huggingface.co/blog/nielsr/paperswithcode-launch",
+        "https://github.com/huggingface/paperswithcode"
+      ],
+      "query_evidence": [
+        {
+          "query": "site:paperswithcode.com agent code retrieval agentic skill",
+          "status": "INCONCLUSIVE",
+          "urls": [],
+          "robots_blocked": null
+        }
+      ],
+      "limitations": "Point-in-time partial exploration; no platform-wide exhaustion or complete indexing."
+    },
+    {
+      "group": "academic",
+      "platform": "University AI labs",
+      "status": "PARTIAL",
+      "scope": "Lab project and paper artifacts",
+      "evidence_urls": [
+        "https://github.com/OSU-NLP-Group/SkillWeaver",
+        "https://github.com/UCSB-NLP-Chang/Skill-Usage"
+      ],
+      "query_evidence": [
+        {
+          "query": "SkillWeaver agent skills github",
+          "status": "PASS",
+          "urls": [
+            "https://osu-nlp-group.github.io/SkillWeaver/",
+            "https://github.com/OSU-NLP-Group/SkillWeaver",
+            "https://arxiv.org/abs/2504.07079"
+          ]
+        }
+      ],
+      "limitations": "Point-in-time partial exploration; no platform-wide exhaustion or complete indexing."
+    },
+    {
+      "group": "academic",
+      "platform": "Official conference publications",
+      "status": "PARTIAL",
+      "scope": "Primary paper inventory includes conference artifacts; not exhaustive",
+      "evidence_urls": [
+        "https://openreview.net/"
+      ],
+      "query_evidence": [],
+      "limitations": "Point-in-time partial exploration; no platform-wide exhaustion or complete indexing."
+    }
+  ]
+}

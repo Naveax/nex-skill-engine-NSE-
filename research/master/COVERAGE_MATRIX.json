@@ -1,0 +1,2477 @@
+{
+  "scope": "120 individual design/research evaluations; evidence depth varies. A partial row is not PASS or a completed research package.",
+  "counts": {
+    "PARTIAL": 120
+  },
+  "rows": [
+    {
+      "category_id": 1,
+      "category": "Agent skill libraries",
+      "status": "PARTIAL",
+      "evaluation": "Catalog data; distinguish instruction from scripts; license per item.",
+      "technical_candidate_count": 3,
+      "candidate_names": [
+        "microsoft/skills",
+        "openai/skills",
+        "openclaw/openclaw"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "skill-libraries/SKILL_LIBRARY_INVENTORY.json",
+        "datasets/DATASET_INVENTORY.json",
+        "discovery/SEED_MATRIX.json",
+        "discovery/PLATFORM_COVERAGE.json"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 2,
+      "category": "Agent skill collections",
+      "status": "PARTIAL",
+      "evaluation": "Canonical source IDs and forks, aliases, exact content hashes.",
+      "technical_candidate_count": 2,
+      "candidate_names": [
+        "microsoft/skills",
+        "openai/skills"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "skill-libraries/SKILL_LIBRARY_INVENTORY.json",
+        "datasets/DATASET_INVENTORY.json",
+        "discovery/SEED_MATRIX.json",
+        "discovery/PLATFORM_COVERAGE.json"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 3,
+      "category": "Large-scale skill datasets",
+      "status": "PARTIAL",
+      "evaluation": "Record announced vs counted; sample provenance and compression.",
+      "technical_candidate_count": 0,
+      "candidate_names": [],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "skill-libraries/SKILL_LIBRARY_INVENTORY.json",
+        "datasets/DATASET_INVENTORY.json",
+        "discovery/SEED_MATRIX.json",
+        "discovery/PLATFORM_COVERAGE.json"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 4,
+      "category": "Skill marketplaces",
+      "status": "PARTIAL",
+      "evaluation": "Metadata only until rights and source refs resolved.",
+      "technical_candidate_count": 0,
+      "candidate_names": [],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "skill-libraries/SKILL_LIBRARY_INVENTORY.json",
+        "datasets/DATASET_INVENTORY.json",
+        "discovery/SEED_MATRIX.json",
+        "discovery/PLATFORM_COVERAGE.json"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 5,
+      "category": "Skill registries",
+      "status": "PARTIAL",
+      "evaluation": "Registry identity and immutable revision; do not execute download.",
+      "technical_candidate_count": 3,
+      "candidate_names": [
+        "cloudflare/agents",
+        "modelcontextprotocol/modelcontextprotocol",
+        "openclaw/openclaw"
+      ],
+      "pinned_donors": [
+        "NSE-D016"
+      ],
+      "evidence_refs": [
+        "skill-libraries/SKILL_LIBRARY_INVENTORY.json",
+        "datasets/DATASET_INVENTORY.json",
+        "discovery/SEED_MATRIX.json",
+        "discovery/PLATFORM_COVERAGE.json"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 6,
+      "category": "Skill catalogs",
+      "status": "PARTIAL",
+      "evaluation": "Progressive metadata retrieval; do not equate indexed items with unique.",
+      "technical_candidate_count": 0,
+      "candidate_names": [],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "skill-libraries/SKILL_LIBRARY_INVENTORY.json",
+        "datasets/DATASET_INVENTORY.json",
+        "discovery/SEED_MATRIX.json",
+        "discovery/PLATFORM_COVERAGE.json"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 7,
+      "category": "Skill package managers",
+      "status": "PARTIAL",
+      "evaluation": "Version and lock digest; supply-chain allowlist.",
+      "technical_candidate_count": 1,
+      "candidate_names": [
+        "astral-sh/uv"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "skill-libraries/SKILL_LIBRARY_INVENTORY.json",
+        "datasets/DATASET_INVENTORY.json",
+        "discovery/SEED_MATRIX.json",
+        "discovery/PLATFORM_COVERAGE.json"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 8,
+      "category": "Skill discovery",
+      "status": "PARTIAL",
+      "evaluation": "Query families, pages, source graph and relevance rate.",
+      "technical_candidate_count": 1,
+      "candidate_names": [
+        "yusufkaraaslan/Skill_Seekers"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "skill-libraries/SKILL_LIBRARY_INVENTORY.json",
+        "datasets/DATASET_INVENTORY.json",
+        "discovery/SEED_MATRIX.json",
+        "discovery/PLATFORM_COVERAGE.json"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 9,
+      "category": "Skill crawling",
+      "status": "PARTIAL",
+      "evaluation": "Bounded rate, checkpoint, no direct archive download.",
+      "technical_candidate_count": 0,
+      "candidate_names": [],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "skill-libraries/SKILL_LIBRARY_INVENTORY.json",
+        "datasets/DATASET_INVENTORY.json",
+        "discovery/SEED_MATRIX.json",
+        "discovery/PLATFORM_COVERAGE.json"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 10,
+      "category": "Skill metadata extraction",
+      "status": "PARTIAL",
+      "evaluation": "Safe YAML parser, schemas and size limits.",
+      "technical_candidate_count": 1,
+      "candidate_names": [
+        "yusufkaraaslan/Skill_Seekers"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "skill-libraries/SKILL_LIBRARY_INVENTORY.json",
+        "datasets/DATASET_INVENTORY.json",
+        "discovery/SEED_MATRIX.json",
+        "discovery/PLATFORM_COVERAGE.json"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 11,
+      "category": "Skill compiler",
+      "status": "PARTIAL",
+      "evaluation": "Typed IR, classify safely; not automatic prose execution.",
+      "technical_candidate_count": 0,
+      "candidate_names": [],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "architecture/SKILL_COMPILER_DESIGN.md",
+        "datasets/DATASET_OVERLAP_ANALYSIS.md",
+        "donor-analysis/DONOR_COMPONENTS.jsonl",
+        "algorithms/ALGORITHM_CATALOG.json"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 12,
+      "category": "Skill minification",
+      "status": "PARTIAL",
+      "evaluation": "Preserve literal commands and security instructions, fidelity tests.",
+      "technical_candidate_count": 1,
+      "candidate_names": [
+        "zealgoswami-lab/skillreducer"
+      ],
+      "pinned_donors": [
+        "NSE-D021"
+      ],
+      "evidence_refs": [
+        "architecture/SKILL_COMPILER_DESIGN.md",
+        "datasets/DATASET_OVERLAP_ANALYSIS.md",
+        "donor-analysis/DONOR_COMPONENTS.jsonl",
+        "algorithms/ALGORITHM_CATALOG.json"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 13,
+      "category": "Skill compression",
+      "status": "PARTIAL",
+      "evaluation": "Separate lossless disk compression and lossy prompt.",
+      "technical_candidate_count": 3,
+      "candidate_names": [
+        "zealgoswami-lab/skillreducer",
+        "lz4/lz4",
+        "meta/zstd"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "architecture/SKILL_COMPILER_DESIGN.md",
+        "datasets/DATASET_OVERLAP_ANALYSIS.md",
+        "donor-analysis/DONOR_COMPONENTS.jsonl",
+        "algorithms/ALGORITHM_CATALOG.json"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 14,
+      "category": "Skill normalization",
+      "status": "PARTIAL",
+      "evaluation": "Derived normalized version; immutable original.",
+      "technical_candidate_count": 0,
+      "candidate_names": [],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "architecture/SKILL_COMPILER_DESIGN.md",
+        "datasets/DATASET_OVERLAP_ANALYSIS.md",
+        "donor-analysis/DONOR_COMPONENTS.jsonl",
+        "algorithms/ALGORITHM_CATALOG.json"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 15,
+      "category": "Exact deduplication",
+      "status": "PARTIAL",
+      "evaluation": "Hash plus origin graph; compare full byte identity.",
+      "technical_candidate_count": 5,
+      "candidate_names": [
+        "BLAKE3-team/BLAKE3",
+        "restic/restic",
+        "sqlite/sqlite",
+        "borgbackup/borg",
+        "duckdb/duckdb"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "architecture/SKILL_COMPILER_DESIGN.md",
+        "datasets/DATASET_OVERLAP_ANALYSIS.md",
+        "donor-analysis/DONOR_COMPONENTS.jsonl",
+        "algorithms/ALGORITHM_CATALOG.json"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 16,
+      "category": "Semantic deduplication",
+      "status": "PARTIAL",
+      "evaluation": "LSH/ANN candidate grouping; adjudication.",
+      "technical_candidate_count": 1,
+      "candidate_names": [
+        "zealgoswami-lab/skillreducer"
+      ],
+      "pinned_donors": [
+        "NSE-D023"
+      ],
+      "evidence_refs": [
+        "architecture/SKILL_COMPILER_DESIGN.md",
+        "datasets/DATASET_OVERLAP_ANALYSIS.md",
+        "donor-analysis/DONOR_COMPONENTS.jsonl",
+        "algorithms/ALGORITHM_CATALOG.json"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 17,
+      "category": "Skill clustering",
+      "status": "PARTIAL",
+      "evaluation": "Cluster by purpose/requirements; precision and recall.",
+      "technical_candidate_count": 0,
+      "candidate_names": [],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "architecture/SKILL_COMPILER_DESIGN.md",
+        "datasets/DATASET_OVERLAP_ANALYSIS.md",
+        "donor-analysis/DONOR_COMPONENTS.jsonl",
+        "algorithms/ALGORITHM_CATALOG.json"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 18,
+      "category": "Skill merging",
+      "status": "PARTIAL",
+      "evaluation": "No semantic auto merge; version provenance and tests.",
+      "technical_candidate_count": 0,
+      "candidate_names": [],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "architecture/SKILL_COMPILER_DESIGN.md",
+        "datasets/DATASET_OVERLAP_ANALYSIS.md",
+        "donor-analysis/DONOR_COMPONENTS.jsonl",
+        "algorithms/ALGORITHM_CATALOG.json"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 19,
+      "category": "Skill versioning",
+      "status": "PARTIAL",
+      "evaluation": "Pinned source, versioned IR, revocation.",
+      "technical_candidate_count": 1,
+      "candidate_names": [
+        "git/git"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "architecture/SKILL_COMPILER_DESIGN.md",
+        "datasets/DATASET_OVERLAP_ANALYSIS.md",
+        "donor-analysis/DONOR_COMPONENTS.jsonl",
+        "algorithms/ALGORITHM_CATALOG.json"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 20,
+      "category": "Skill dependency resolution",
+      "status": "PARTIAL",
+      "evaluation": "Lock digest, cycle and platform checks.",
+      "technical_candidate_count": 4,
+      "candidate_names": [
+        "DougTrajano/pydantic-ai-skills",
+        "astral-sh/uv",
+        "bazelbuild/bazel",
+        "devcontainers/features"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "architecture/SKILL_COMPILER_DESIGN.md",
+        "datasets/DATASET_OVERLAP_ANALYSIS.md",
+        "donor-analysis/DONOR_COMPONENTS.jsonl",
+        "algorithms/ALGORITHM_CATALOG.json"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 21,
+      "category": "Deterministic skill routing",
+      "status": "PARTIAL",
+      "evaluation": "Rules and typed capability filters; abstention.",
+      "technical_candidate_count": 1,
+      "candidate_names": [
+        "zhuang-HE/skill-semantic-router"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "architecture/PROPOSED_ARCHITECTURE.md",
+        "donor-analysis/DONOR_COMPONENTS.jsonl",
+        "papers/ACADEMIC_RESEARCH_REPORT.md"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 22,
+      "category": "Semantic skill routing",
+      "status": "PARTIAL",
+      "evaluation": "Local rerank and uncertainty; no automatic grants.",
+      "technical_candidate_count": 2,
+      "candidate_names": [
+        "zhengyanzhao1997/SkillRouter",
+        "tsvelovskiysv/claude-skill-router"
+      ],
+      "pinned_donors": [
+        "NSE-D031"
+      ],
+      "evidence_refs": [
+        "architecture/PROPOSED_ARCHITECTURE.md",
+        "donor-analysis/DONOR_COMPONENTS.jsonl",
+        "papers/ACADEMIC_RESEARCH_REPORT.md"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 23,
+      "category": "Hierarchical skill retrieval",
+      "status": "PARTIAL",
+      "evaluation": "Category → metadata → body; measure loss.",
+      "technical_candidate_count": 0,
+      "candidate_names": [],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "architecture/PROPOSED_ARCHITECTURE.md",
+        "donor-analysis/DONOR_COMPONENTS.jsonl",
+        "papers/ACADEMIC_RESEARCH_REPORT.md"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 24,
+      "category": "Multi-stage retrieval",
+      "status": "PARTIAL",
+      "evaluation": "Hard policy filter→BM25→optional ANN rerank.",
+      "technical_candidate_count": 1,
+      "candidate_names": [
+        "zhengyanzhao1997/SkillRouter"
+      ],
+      "pinned_donors": [
+        "NSE-D029"
+      ],
+      "evidence_refs": [
+        "architecture/PROPOSED_ARCHITECTURE.md",
+        "donor-analysis/DONOR_COMPONENTS.jsonl",
+        "papers/ACADEMIC_RESEARCH_REPORT.md"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 25,
+      "category": "Skill ranking",
+      "status": "PARTIAL",
+      "evaluation": "Test set, relevance/error rate, no stars-as-quality.",
+      "technical_candidate_count": 2,
+      "candidate_names": [
+        "zhengyanzhao1997/SkillRouter",
+        "tsvelovskiysv/claude-skill-router"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "architecture/PROPOSED_ARCHITECTURE.md",
+        "donor-analysis/DONOR_COMPONENTS.jsonl",
+        "papers/ACADEMIC_RESEARCH_REPORT.md"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 26,
+      "category": "Skill selection without LLM",
+      "status": "PARTIAL",
+      "evaluation": "Exact task labels and local classification; fallback.",
+      "technical_candidate_count": 1,
+      "candidate_names": [
+        "zhuang-HE/skill-semantic-router"
+      ],
+      "pinned_donors": [
+        "NSE-D030"
+      ],
+      "evidence_refs": [
+        "architecture/PROPOSED_ARCHITECTURE.md",
+        "donor-analysis/DONOR_COMPONENTS.jsonl",
+        "papers/ACADEMIC_RESEARCH_REPORT.md"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 27,
+      "category": "Task classification",
+      "status": "PARTIAL",
+      "evaluation": "Typed intents, calibrated abstention.",
+      "technical_candidate_count": 1,
+      "candidate_names": [
+        "zhuang-HE/skill-semantic-router"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "architecture/PROPOSED_ARCHITECTURE.md",
+        "donor-analysis/DONOR_COMPONENTS.jsonl",
+        "papers/ACADEMIC_RESEARCH_REPORT.md"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 28,
+      "category": "Intent recognition",
+      "status": "PARTIAL",
+      "evaluation": "Classify needs/effects separately; user scope authoritative.",
+      "technical_candidate_count": 1,
+      "candidate_names": [
+        "zhuang-HE/skill-semantic-router"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "architecture/PROPOSED_ARCHITECTURE.md",
+        "donor-analysis/DONOR_COMPONENTS.jsonl",
+        "papers/ACADEMIC_RESEARCH_REPORT.md"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 29,
+      "category": "Skill graph",
+      "status": "PARTIAL",
+      "evaluation": "Versioned dependencies and capability edges.",
+      "technical_candidate_count": 0,
+      "candidate_names": [],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "architecture/PROPOSED_ARCHITECTURE.md",
+        "donor-analysis/DONOR_COMPONENTS.jsonl",
+        "papers/ACADEMIC_RESEARCH_REPORT.md"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 30,
+      "category": "Capability graph",
+      "status": "PARTIAL",
+      "evaluation": "Reachability and effects; avoid privilege transitivity.",
+      "technical_candidate_count": 0,
+      "candidate_names": [],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "architecture/PROPOSED_ARCHITECTURE.md",
+        "donor-analysis/DONOR_COMPONENTS.jsonl",
+        "papers/ACADEMIC_RESEARCH_REPORT.md"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 31,
+      "category": "Executable skills",
+      "status": "PARTIAL",
+      "evaluation": "Independent capability manifest, review and sandbox.",
+      "technical_candidate_count": 9,
+      "candidate_names": [
+        "cloudflare/agents",
+        "datalayer/agent-codemode",
+        "DougTrajano/pydantic-ai-skills",
+        "huggingface/smolagents",
+        "MineDojo/Voyager",
+        "OSU-NLP-Group/SkillWeaver",
+        "microsoft/TaskWeaver",
+        "modelcontextprotocol/servers",
+        "NousResearch/hermes-agent"
+      ],
+      "pinned_donors": [
+        "NSE-D017"
+      ],
+      "evidence_refs": [
+        "architecture/RUNTIME_DESIGN.md",
+        "security/THREAT_MODEL.md",
+        "repositories/COMPETITOR_ANALYSIS.md"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 32,
+      "category": "Skill composition",
+      "status": "PARTIAL",
+      "evaluation": "Typed outputs as inputs; dependency and effect checks.",
+      "technical_candidate_count": 8,
+      "candidate_names": [
+        "langchain-ai/langgraph",
+        "agno-agi/agno",
+        "bytedance/deer-flow",
+        "google/adk-python",
+        "i-am-bee/beeai-framework",
+        "microsoft/semantic-kernel",
+        "openai/openai-agents-python",
+        "openai/swarm"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "architecture/RUNTIME_DESIGN.md",
+        "security/THREAT_MODEL.md",
+        "repositories/COMPETITOR_ANALYSIS.md"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 33,
+      "category": "Skill orchestration",
+      "status": "PARTIAL",
+      "evaluation": "Bounded execution graph and admission.",
+      "technical_candidate_count": 16,
+      "candidate_names": [
+        "huggingface/smolagents",
+        "langchain-ai/langgraph",
+        "agentscope-ai/agentscope",
+        "agno-agi/agno",
+        "bytedance/deer-flow",
+        "crewAIInc/crewAI",
+        "google/adk-python",
+        "huggingface/lerobot",
+        "i-am-bee/beeai-framework",
+        "microsoft/autogen",
+        "microsoft/semantic-kernel",
+        "microsoft/TaskWeaver",
+        "openai/openai-agents-python",
+        "openai/swarm",
+        "OpenBMB/AgentVerse",
+        "pydantic/pydantic-ai"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "architecture/RUNTIME_DESIGN.md",
+        "security/THREAT_MODEL.md",
+        "repositories/COMPETITOR_ANALYSIS.md"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 34,
+      "category": "Workflow execution",
+      "status": "PARTIAL",
+      "evaluation": "Durable state, idempotent reads; reconcile writes.",
+      "technical_candidate_count": 13,
+      "candidate_names": [
+        "langchain-ai/langgraph",
+        "agentscope-ai/agentscope",
+        "apache/airflow",
+        "bazelbuild/bazel",
+        "bytedance/deer-flow",
+        "crewAIInc/crewAI",
+        "dagger/dagger",
+        "dagster-io/dagster",
+        "i-am-bee/beeai-framework",
+        "langgenius/dify",
+        "microsoft/autogen",
+        "pydantic/pydantic-ai",
+        "temporalio/temporal"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "architecture/RUNTIME_DESIGN.md",
+        "security/THREAT_MODEL.md",
+        "repositories/COMPETITOR_ANALYSIS.md"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 35,
+      "category": "Workflow compilation",
+      "status": "PARTIAL",
+      "evaluation": "Validate IR, DAG, budgets and tools.",
+      "technical_candidate_count": 4,
+      "candidate_names": [
+        "datalayer/agent-codemode",
+        "bazelbuild/bazel",
+        "dagger/dagger",
+        "stanfordnlp/dspy"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "architecture/RUNTIME_DESIGN.md",
+        "security/THREAT_MODEL.md",
+        "repositories/COMPETITOR_ANALYSIS.md"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 36,
+      "category": "DAG-based execution",
+      "status": "PARTIAL",
+      "evaluation": "Cycle detection, deterministic scheduling limits.",
+      "technical_candidate_count": 6,
+      "candidate_names": [
+        "langchain-ai/langgraph",
+        "apache/airflow",
+        "bazelbuild/bazel",
+        "dagger/dagger",
+        "dagster-io/dagster",
+        "temporalio/temporal"
+      ],
+      "pinned_donors": [
+        "NSE-D008"
+      ],
+      "evidence_refs": [
+        "architecture/RUNTIME_DESIGN.md",
+        "security/THREAT_MODEL.md",
+        "repositories/COMPETITOR_ANALYSIS.md"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 37,
+      "category": "Deterministic execution",
+      "status": "PARTIAL",
+      "evaluation": "Reproducible output and external dependencies scoped.",
+      "technical_candidate_count": 6,
+      "candidate_names": [
+        "huggingface/smolagents",
+        "bytecodealliance/wasmtime",
+        "cedar-policy/cedar",
+        "dagger/dagger",
+        "open-policy-agent/opa",
+        "temporalio/temporal"
+      ],
+      "pinned_donors": [
+        "NSE-D020"
+      ],
+      "evidence_refs": [
+        "architecture/RUNTIME_DESIGN.md",
+        "security/THREAT_MODEL.md",
+        "repositories/COMPETITOR_ANALYSIS.md"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 38,
+      "category": "Tool composition",
+      "status": "PARTIAL",
+      "evaluation": "Small API schemas and typed handles.",
+      "technical_candidate_count": 15,
+      "candidate_names": [
+        "cloudflare/agents",
+        "datalayer/agent-codemode",
+        "DougTrajano/pydantic-ai-skills",
+        "huggingface/smolagents",
+        "agentscope-ai/agentscope",
+        "cloudflare/mcp-server-cloudflare",
+        "crewAIInc/crewAI",
+        "google/adk-python",
+        "langgenius/dify",
+        "microsoft/autogen",
+        "microsoft/semantic-kernel",
+        "modelcontextprotocol/modelcontextprotocol",
+        "modelcontextprotocol/servers",
+        "openai/openai-agents-python",
+        "pydantic/pydantic-ai"
+      ],
+      "pinned_donors": [
+        "NSE-D027"
+      ],
+      "evidence_refs": [
+        "architecture/RUNTIME_DESIGN.md",
+        "security/THREAT_MODEL.md",
+        "repositories/COMPETITOR_ANALYSIS.md"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 39,
+      "category": "Agent runtime",
+      "status": "PARTIAL",
+      "evaluation": "Provider-independent protocol, actual dispatch count.",
+      "technical_candidate_count": 29,
+      "candidate_names": [
+        "cloudflare/agents",
+        "huggingface/smolagents",
+        "langchain-ai/langgraph",
+        "agentscope-ai/agentscope",
+        "agno-agi/agno",
+        "anomalyco/opencode",
+        "anthropics/claude-code",
+        "bytedance/deer-flow",
+        "cline/cline",
+        "crewAIInc/crewAI",
+        "google-gemini/gemini-cli",
+        "google/adk-python",
+        "i-am-bee/beeai-framework",
+        "langgenius/dify",
+        "microsoft/autogen",
+        "microsoft/semantic-kernel",
+        "microsoft/TaskWeaver",
+        "mistralai/mistral-vibe",
+        "openai/codex",
+        "openai/openai-agents-python",
+        "openai/swarm",
+        "OpenBMB/AgentVerse",
+        "openclaw/openclaw",
+        "OpenHands/OpenHands",
+        "pydantic/pydantic-ai",
+        "QwenLM/qwen-code",
+        "RooCodeInc/Roo-Code",
+        "SWE-agent/mini-swe-agent",
+        "SWE-agent/SWE-agent"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "architecture/RUNTIME_DESIGN.md",
+        "security/THREAT_MODEL.md",
+        "repositories/COMPETITOR_ANALYSIS.md"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 40,
+      "category": "Sandboxed execution",
+      "status": "PARTIAL",
+      "evaluation": "OS sandbox, path handles, network denied.",
+      "technical_candidate_count": 12,
+      "candidate_names": [
+        "cloudflare/agents",
+        "DougTrajano/pydantic-ai-skills",
+        "huggingface/smolagents",
+        "bytecodealliance/wasmtime",
+        "cloudflare/mcp-server-cloudflare",
+        "containers/bubblewrap",
+        "dagger/dagger",
+        "devcontainers/features",
+        "gvisor/gvisor",
+        "microsoft/TaskWeaver",
+        "openai/codex",
+        "OpenHands/OpenHands"
+      ],
+      "pinned_donors": [
+        "NSE-D033"
+      ],
+      "evidence_refs": [
+        "architecture/RUNTIME_DESIGN.md",
+        "security/THREAT_MODEL.md",
+        "repositories/COMPETITOR_ANALYSIS.md"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 41,
+      "category": "Code template engines",
+      "status": "PARTIAL",
+      "evaluation": "Typed escaping, template version and tests.",
+      "technical_candidate_count": 7,
+      "candidate_names": [
+        "copier-org/copier",
+        "datalayer/agent-codemode",
+        "cookiecutter/cookiecutter",
+        "mitsuhiko/minijinja",
+        "pallets/jinja",
+        "plopjs/plop",
+        "yeoman/generator"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "architecture/SKILL_COMPILER_DESIGN.md",
+        "token-optimization/ZERO_API_EXECUTION_RESEARCH.md",
+        "donor-analysis/DONOR_COMPONENTS.jsonl"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 42,
+      "category": "Parametric code generation",
+      "status": "PARTIAL",
+      "evaluation": "Safe typed inputs and deterministic output.",
+      "technical_candidate_count": 6,
+      "candidate_names": [
+        "copier-org/copier",
+        "cookiecutter/cookiecutter",
+        "mitsuhiko/minijinja",
+        "pallets/jinja",
+        "plopjs/plop",
+        "yeoman/generator"
+      ],
+      "pinned_donors": [
+        "NSE-D014"
+      ],
+      "evidence_refs": [
+        "architecture/SKILL_COMPILER_DESIGN.md",
+        "token-optimization/ZERO_API_EXECUTION_RESEARCH.md",
+        "donor-analysis/DONOR_COMPONENTS.jsonl"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 43,
+      "category": "Program synthesis",
+      "status": "PARTIAL",
+      "evaluation": "Search small constrained programs; independent verifier.",
+      "technical_candidate_count": 1,
+      "candidate_names": [
+        "salesforce/CodeT5"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "architecture/SKILL_COMPILER_DESIGN.md",
+        "token-optimization/ZERO_API_EXECUTION_RESEARCH.md",
+        "donor-analysis/DONOR_COMPONENTS.jsonl"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 44,
+      "category": "Code generation without LLM",
+      "status": "PARTIAL",
+      "evaluation": "Known scaffolds/AST transforms; novel semantics abstain.",
+      "technical_candidate_count": 3,
+      "candidate_names": [
+        "copier-org/copier",
+        "cookiecutter/cookiecutter",
+        "stanfordnlp/dspy"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "architecture/SKILL_COMPILER_DESIGN.md",
+        "token-optimization/ZERO_API_EXECUTION_RESEARCH.md",
+        "donor-analysis/DONOR_COMPONENTS.jsonl"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 45,
+      "category": "Reusable software components",
+      "status": "PARTIAL",
+      "evaluation": "Dependency locks and license, tests per component.",
+      "technical_candidate_count": 0,
+      "candidate_names": [],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "architecture/SKILL_COMPILER_DESIGN.md",
+        "token-optimization/ZERO_API_EXECUTION_RESEARCH.md",
+        "donor-analysis/DONOR_COMPONENTS.jsonl"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 46,
+      "category": "Program transformation",
+      "status": "PARTIAL",
+      "evaluation": "AST-aware edits with source hash; differential tests.",
+      "technical_candidate_count": 2,
+      "candidate_names": [
+        "ast-grep/ast-grep",
+        "openrewrite/rewrite"
+      ],
+      "pinned_donors": [
+        "NSE-D015"
+      ],
+      "evidence_refs": [
+        "architecture/SKILL_COMPILER_DESIGN.md",
+        "token-optimization/ZERO_API_EXECUTION_RESEARCH.md",
+        "donor-analysis/DONOR_COMPONENTS.jsonl"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 47,
+      "category": "Software scaffolding",
+      "status": "PARTIAL",
+      "evaluation": "Versioned templates and project contracts.",
+      "technical_candidate_count": 5,
+      "candidate_names": [
+        "copier-org/copier",
+        "cookiecutter/cookiecutter",
+        "devcontainers/features",
+        "plopjs/plop",
+        "yeoman/generator"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "architecture/SKILL_COMPILER_DESIGN.md",
+        "token-optimization/ZERO_API_EXECUTION_RESEARCH.md",
+        "donor-analysis/DONOR_COMPONENTS.jsonl"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 48,
+      "category": "Project generators",
+      "status": "PARTIAL",
+      "evaluation": "Generate fixtures and reproducible build.",
+      "technical_candidate_count": 4,
+      "candidate_names": [
+        "copier-org/copier",
+        "cookiecutter/cookiecutter",
+        "plopjs/plop",
+        "yeoman/generator"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "architecture/SKILL_COMPILER_DESIGN.md",
+        "token-optimization/ZERO_API_EXECUTION_RESEARCH.md",
+        "donor-analysis/DONOR_COMPONENTS.jsonl"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 49,
+      "category": "Repository reuse",
+      "status": "PARTIAL",
+      "evaluation": "Pin licensed source, compare expected interface/behavior.",
+      "technical_candidate_count": 0,
+      "candidate_names": [],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "architecture/SKILL_COMPILER_DESIGN.md",
+        "token-optimization/ZERO_API_EXECUTION_RESEARCH.md",
+        "donor-analysis/DONOR_COMPONENTS.jsonl"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 50,
+      "category": "Repository-to-skill conversion",
+      "status": "PARTIAL",
+      "evaluation": "Extract capabilities and tests; no ingestion execution.",
+      "technical_candidate_count": 1,
+      "candidate_names": [
+        "yusufkaraaslan/Skill_Seekers"
+      ],
+      "pinned_donors": [
+        "NSE-D026"
+      ],
+      "evidence_refs": [
+        "architecture/SKILL_COMPILER_DESIGN.md",
+        "token-optimization/ZERO_API_EXECUTION_RESEARCH.md",
+        "donor-analysis/DONOR_COMPONENTS.jsonl"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 51,
+      "category": "AST indexing",
+      "status": "PARTIAL",
+      "evaluation": "Parser grammars, incremental invalidation.",
+      "technical_candidate_count": 7,
+      "candidate_names": [
+        "ast-grep/ast-grep",
+        "oraios/serena",
+        "jgravelle/jcodemunch-mcp",
+        "microsoft/TypeScript",
+        "openrewrite/rewrite",
+        "rust-lang/rust-analyzer",
+        "tree-sitter/tree-sitter"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "tokonom-integration/TOKONOM_FEATURE_MATRIX.json",
+        "repositories/SOURCE_REVIEW_REPORT.md",
+        "donor-analysis/DONOR_COMPONENTS.jsonl"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 52,
+      "category": "Symbol indexing",
+      "status": "PARTIAL",
+      "evaluation": "Scoped symbol identity and language version.",
+      "technical_candidate_count": 5,
+      "candidate_names": [
+        "oraios/serena",
+        "jgravelle/jcodemunch-mcp",
+        "microsoft/language-server-protocol",
+        "microsoft/TypeScript",
+        "rust-lang/rust-analyzer"
+      ],
+      "pinned_donors": [
+        "NSE-D004"
+      ],
+      "evidence_refs": [
+        "tokonom-integration/TOKONOM_FEATURE_MATRIX.json",
+        "repositories/SOURCE_REVIEW_REPORT.md",
+        "donor-analysis/DONOR_COMPONENTS.jsonl"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 53,
+      "category": "Language Server Protocol",
+      "status": "PARTIAL",
+      "evaluation": "Multi-language semantic navigation; timeout/cache.",
+      "technical_candidate_count": 4,
+      "candidate_names": [
+        "oraios/serena",
+        "microsoft/language-server-protocol",
+        "microsoft/TypeScript",
+        "rust-lang/rust-analyzer"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "tokonom-integration/TOKONOM_FEATURE_MATRIX.json",
+        "repositories/SOURCE_REVIEW_REPORT.md",
+        "donor-analysis/DONOR_COMPONENTS.jsonl"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 54,
+      "category": "Code dependency graphs",
+      "status": "PARTIAL",
+      "evaluation": "Imports/links; dynamic edges marked unknown.",
+      "technical_candidate_count": 1,
+      "candidate_names": [
+        "Aider-AI/aider"
+      ],
+      "pinned_donors": [
+        "NSE-D003"
+      ],
+      "evidence_refs": [
+        "tokonom-integration/TOKONOM_FEATURE_MATRIX.json",
+        "repositories/SOURCE_REVIEW_REPORT.md",
+        "donor-analysis/DONOR_COMPONENTS.jsonl"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 55,
+      "category": "Call graphs",
+      "status": "PARTIAL",
+      "evaluation": "Static approximate call edges; dynamic behavior caveat.",
+      "technical_candidate_count": 2,
+      "candidate_names": [
+        "Aider-AI/aider",
+        "continuedev/continue"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "tokonom-integration/TOKONOM_FEATURE_MATRIX.json",
+        "repositories/SOURCE_REVIEW_REPORT.md",
+        "donor-analysis/DONOR_COMPONENTS.jsonl"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 56,
+      "category": "Semantic code search",
+      "status": "PARTIAL",
+      "evaluation": "Hybrid retrieval with judged query relevance.",
+      "technical_candidate_count": 3,
+      "candidate_names": [
+        "Aider-AI/aider",
+        "continuedev/continue",
+        "salesforce/CodeT5"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "tokonom-integration/TOKONOM_FEATURE_MATRIX.json",
+        "repositories/SOURCE_REVIEW_REPORT.md",
+        "donor-analysis/DONOR_COMPONENTS.jsonl"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 57,
+      "category": "Incremental repository indexing",
+      "status": "PARTIAL",
+      "evaluation": "Commit/generation keyed; crash and stale tests.",
+      "technical_candidate_count": 3,
+      "candidate_names": [
+        "quickwit-oss/tantivy",
+        "yusufkaraaslan/Skill_Seekers",
+        "tree-sitter/tree-sitter"
+      ],
+      "pinned_donors": [
+        "NSE-D024"
+      ],
+      "evidence_refs": [
+        "tokonom-integration/TOKONOM_FEATURE_MATRIX.json",
+        "repositories/SOURCE_REVIEW_REPORT.md",
+        "donor-analysis/DONOR_COMPONENTS.jsonl"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 58,
+      "category": "Structural code search",
+      "status": "PARTIAL",
+      "evaluation": "AST pattern matching, exact source spans.",
+      "technical_candidate_count": 4,
+      "candidate_names": [
+        "ast-grep/ast-grep",
+        "oraios/serena",
+        "openrewrite/rewrite",
+        "tree-sitter/tree-sitter"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "tokonom-integration/TOKONOM_FEATURE_MATRIX.json",
+        "repositories/SOURCE_REVIEW_REPORT.md",
+        "donor-analysis/DONOR_COMPONENTS.jsonl"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 59,
+      "category": "Minimal diff generation",
+      "status": "PARTIAL",
+      "evaluation": "Mechanical rewrite only with context and tests.",
+      "technical_candidate_count": 9,
+      "candidate_names": [
+        "Aider-AI/aider",
+        "ast-grep/ast-grep",
+        "oraios/serena",
+        "anomalyco/opencode",
+        "openai/codex",
+        "OpenHands/OpenHands",
+        "openrewrite/rewrite",
+        "SWE-agent/mini-swe-agent",
+        "SWE-agent/SWE-agent"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "tokonom-integration/TOKONOM_FEATURE_MATRIX.json",
+        "repositories/SOURCE_REVIEW_REPORT.md",
+        "donor-analysis/DONOR_COMPONENTS.jsonl"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 60,
+      "category": "Targeted code retrieval",
+      "status": "PARTIAL",
+      "evaluation": "Symbol/file slices and dependency context.",
+      "technical_candidate_count": 11,
+      "candidate_names": [
+        "Aider-AI/aider",
+        "oraios/serena",
+        "yusufkaraaslan/Skill_Seekers",
+        "jgravelle/jcodemunch-mcp",
+        "bytedance/deer-flow",
+        "continuedev/continue",
+        "google-gemini/gemini-cli",
+        "microsoft/language-server-protocol",
+        "openai/codex",
+        "QwenLM/qwen-code",
+        "RooCodeInc/Roo-Code"
+      ],
+      "pinned_donors": [
+        "NSE-D005",
+        "NSE-D025"
+      ],
+      "evidence_refs": [
+        "tokonom-integration/TOKONOM_FEATURE_MATRIX.json",
+        "repositories/SOURCE_REVIEW_REPORT.md",
+        "donor-analysis/DONOR_COMPONENTS.jsonl"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 61,
+      "category": "Procedural memory",
+      "status": "PARTIAL",
+      "evaluation": "Verified workflow version, not blanket instruction.",
+      "technical_candidate_count": 4,
+      "candidate_names": [
+        "mem0ai/mem0",
+        "MineDojo/Voyager",
+        "letta-ai/letta",
+        "NousResearch/hermes-agent"
+      ],
+      "pinned_donors": [
+        "NSE-D009"
+      ],
+      "evidence_refs": [
+        "tokonom-integration/TOKONOM_FEATURE_MATRIX.json",
+        "papers/PAPER_INVENTORY.json",
+        "algorithms/ALGORITHM_CATALOG.json"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 62,
+      "category": "Episodic memory",
+      "status": "PARTIAL",
+      "evaluation": "Project scoped event history with retention.",
+      "technical_candidate_count": 2,
+      "candidate_names": [
+        "getzep/zep",
+        "letta-ai/letta"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "tokonom-integration/TOKONOM_FEATURE_MATRIX.json",
+        "papers/PAPER_INVENTORY.json",
+        "algorithms/ALGORITHM_CATALOG.json"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 63,
+      "category": "Semantic memory",
+      "status": "PARTIAL",
+      "evaluation": "Facts with provenance, confidence and revocation.",
+      "technical_candidate_count": 4,
+      "candidate_names": [
+        "mem0ai/mem0",
+        "getzep/graphiti",
+        "getzep/zep",
+        "letta-ai/letta"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "tokonom-integration/TOKONOM_FEATURE_MATRIX.json",
+        "papers/PAPER_INVENTORY.json",
+        "algorithms/ALGORITHM_CATALOG.json"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 64,
+      "category": "Persistent agent memory",
+      "status": "PARTIAL",
+      "evaluation": "Durable state, no cross-project leakage.",
+      "technical_candidate_count": 6,
+      "candidate_names": [
+        "langchain-ai/langgraph",
+        "mem0ai/mem0",
+        "agno-agi/agno",
+        "getzep/zep",
+        "letta-ai/letta",
+        "NousResearch/hermes-agent"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "tokonom-integration/TOKONOM_FEATURE_MATRIX.json",
+        "papers/PAPER_INVENTORY.json",
+        "algorithms/ALGORITHM_CATALOG.json"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 65,
+      "category": "Failure memory",
+      "status": "PARTIAL",
+      "evaluation": "Typed failure reasons, TTL and verification.",
+      "technical_candidate_count": 1,
+      "candidate_names": [
+        "mem0ai/mem0"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "tokonom-integration/TOKONOM_FEATURE_MATRIX.json",
+        "papers/PAPER_INVENTORY.json",
+        "algorithms/ALGORITHM_CATALOG.json"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 66,
+      "category": "Solution memory",
+      "status": "PARTIAL",
+      "evaluation": "Verified reusable result; exact scope and input contract.",
+      "technical_candidate_count": 1,
+      "candidate_names": [
+        "mem0ai/mem0"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "tokonom-integration/TOKONOM_FEATURE_MATRIX.json",
+        "papers/PAPER_INVENTORY.json",
+        "algorithms/ALGORITHM_CATALOG.json"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 67,
+      "category": "Skill mining",
+      "status": "PARTIAL",
+      "evaluation": "Trajectory extraction and distillation; no promotion without tests.",
+      "technical_candidate_count": 3,
+      "candidate_names": [
+        "MineDojo/Voyager",
+        "OSU-NLP-Group/SkillWeaver",
+        "NousResearch/hermes-agent"
+      ],
+      "pinned_donors": [
+        "NSE-D028"
+      ],
+      "evidence_refs": [
+        "tokonom-integration/TOKONOM_FEATURE_MATRIX.json",
+        "papers/PAPER_INVENTORY.json",
+        "algorithms/ALGORITHM_CATALOG.json"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 68,
+      "category": "Experience replay",
+      "status": "PARTIAL",
+      "evaluation": "Replay fixtures/counterfactual not live proof.",
+      "technical_candidate_count": 0,
+      "candidate_names": [],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "tokonom-integration/TOKONOM_FEATURE_MATRIX.json",
+        "papers/PAPER_INVENTORY.json",
+        "algorithms/ALGORITHM_CATALOG.json"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 69,
+      "category": "Lifelong learning agents",
+      "status": "PARTIAL",
+      "evaluation": "Versioned promotion, human or verifier gate.",
+      "technical_candidate_count": 2,
+      "candidate_names": [
+        "MineDojo/Voyager",
+        "huggingface/lerobot"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "tokonom-integration/TOKONOM_FEATURE_MATRIX.json",
+        "papers/PAPER_INVENTORY.json",
+        "algorithms/ALGORITHM_CATALOG.json"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 70,
+      "category": "Self-improving skill libraries",
+      "status": "PARTIAL",
+      "evaluation": "Quarantine updates, regression before promotion.",
+      "technical_candidate_count": 3,
+      "candidate_names": [
+        "MineDojo/Voyager",
+        "OSU-NLP-Group/SkillWeaver",
+        "NousResearch/hermes-agent"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "tokonom-integration/TOKONOM_FEATURE_MATRIX.json",
+        "papers/PAPER_INVENTORY.json",
+        "algorithms/ALGORITHM_CATALOG.json"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 71,
+      "category": "Local RAG",
+      "status": "PARTIAL",
+      "evaluation": "Local index and optional embeddings; exact data provenance.",
+      "technical_candidate_count": 7,
+      "candidate_names": [
+        "mem0ai/mem0",
+        "continuedev/continue",
+        "deepset-ai/haystack",
+        "IntelLabs/fastRAG",
+        "langgenius/dify",
+        "run-llama/llama_index",
+        "Tencent/WeKnora"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "architecture/DATA_STORAGE_PLAN.md",
+        "repositories/TECHNOLOGY_MATRIX.json",
+        "benchmarks/BENCHMARK_PLAN.md"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 72,
+      "category": "Hybrid retrieval",
+      "status": "PARTIAL",
+      "evaluation": "Lexical + vector rank fusion; evaluate over baseline.",
+      "technical_candidate_count": 10,
+      "candidate_names": [
+        "mem0ai/mem0",
+        "agno-agi/agno",
+        "deepset-ai/haystack",
+        "HKUDS/LightRAG",
+        "IntelLabs/fastRAG",
+        "langgenius/dify",
+        "microsoft/semantic-kernel",
+        "NVIDIA/NeMo-Retriever",
+        "run-llama/llama_index",
+        "Tencent/WeKnora"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "architecture/DATA_STORAGE_PLAN.md",
+        "repositories/TECHNOLOGY_MATRIX.json",
+        "benchmarks/BENCHMARK_PLAN.md"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 73,
+      "category": "BM25",
+      "status": "PARTIAL",
+      "evaluation": "Lexical ranking; multilingual analyzer study.",
+      "technical_candidate_count": 2,
+      "candidate_names": [
+        "quickwit-oss/tantivy",
+        "sqlite/sqlite"
+      ],
+      "pinned_donors": [
+        "NSE-D010",
+        "NSE-D011"
+      ],
+      "evidence_refs": [
+        "architecture/DATA_STORAGE_PLAN.md",
+        "repositories/TECHNOLOGY_MATRIX.json",
+        "benchmarks/BENCHMARK_PLAN.md"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 74,
+      "category": "Local embedding models",
+      "status": "PARTIAL",
+      "evaluation": "Pinned model/version, CPU/GPU resource cost.",
+      "technical_candidate_count": 12,
+      "candidate_names": [
+        "mem0ai/mem0",
+        "alibaba/MNN",
+        "continuedev/continue",
+        "FlagOpen/FlagEmbedding",
+        "ggml-org/llama.cpp",
+        "microsoft/ai-dev-gallery",
+        "microsoft/onnxruntime",
+        "microsoft/onnxruntime-genai",
+        "ml-explore/mlx",
+        "nomic-ai/contrastors",
+        "NVIDIA/NeMo-Retriever",
+        "tensorflow/tensorflow"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "architecture/DATA_STORAGE_PLAN.md",
+        "repositories/TECHNOLOGY_MATRIX.json",
+        "benchmarks/BENCHMARK_PLAN.md"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 75,
+      "category": "Vector databases",
+      "status": "PARTIAL",
+      "evaluation": "Exact vs ANN recall and storage/latency.",
+      "technical_candidate_count": 6,
+      "candidate_names": [
+        "chroma-core/chroma",
+        "facebookresearch/faiss",
+        "lancedb/lancedb",
+        "pgvector/pgvector",
+        "qdrant/qdrant",
+        "unum-cloud/USearch"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "architecture/DATA_STORAGE_PLAN.md",
+        "repositories/TECHNOLOGY_MATRIX.json",
+        "benchmarks/BENCHMARK_PLAN.md"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 76,
+      "category": "GraphRAG",
+      "status": "PARTIAL",
+      "evaluation": "Graph expansion only if measured incremental utility.",
+      "technical_candidate_count": 4,
+      "candidate_names": [
+        "HKUDS/LightRAG",
+        "microsoft/graphrag",
+        "run-llama/llama_index",
+        "Tencent/WeKnora"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "architecture/DATA_STORAGE_PLAN.md",
+        "repositories/TECHNOLOGY_MATRIX.json",
+        "benchmarks/BENCHMARK_PLAN.md"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 77,
+      "category": "Knowledge graphs",
+      "status": "PARTIAL",
+      "evaluation": "Canonical nodes/edge provenance; no graph hype.",
+      "technical_candidate_count": 5,
+      "candidate_names": [
+        "getzep/graphiti",
+        "HKUDS/LightRAG",
+        "microsoft/graphrag",
+        "run-llama/llama_index",
+        "Tencent/WeKnora"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "architecture/DATA_STORAGE_PLAN.md",
+        "repositories/TECHNOLOGY_MATRIX.json",
+        "benchmarks/BENCHMARK_PLAN.md"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 78,
+      "category": "Contextual retrieval",
+      "status": "PARTIAL",
+      "evaluation": "Context enrichment cost counted.",
+      "technical_candidate_count": 4,
+      "candidate_names": [
+        "deepset-ai/haystack",
+        "getzep/graphiti",
+        "microsoft/graphrag",
+        "run-llama/llama_index"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "architecture/DATA_STORAGE_PLAN.md",
+        "repositories/TECHNOLOGY_MATRIX.json",
+        "benchmarks/BENCHMARK_PLAN.md"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 79,
+      "category": "Re-ranking",
+      "status": "PARTIAL",
+      "evaluation": "Local candidate rerank, measure P95 and recall.",
+      "technical_candidate_count": 7,
+      "candidate_names": [
+        "deepset-ai/haystack",
+        "FlagOpen/FlagEmbedding",
+        "IntelLabs/fastRAG",
+        "nomic-ai/contrastors",
+        "NVIDIA/NeMo-Retriever",
+        "run-llama/llama_index",
+        "Tencent/WeKnora"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "architecture/DATA_STORAGE_PLAN.md",
+        "repositories/TECHNOLOGY_MATRIX.json",
+        "benchmarks/BENCHMARK_PLAN.md"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 80,
+      "category": "Query routing",
+      "status": "PARTIAL",
+      "evaluation": "Task-specific lexical/semantic or exact classifier.",
+      "technical_candidate_count": 4,
+      "candidate_names": [
+        "deepset-ai/haystack",
+        "IntelLabs/fastRAG",
+        "run-llama/llama_index",
+        "Tencent/WeKnora"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "architecture/DATA_STORAGE_PLAN.md",
+        "repositories/TECHNOLOGY_MATRIX.json",
+        "benchmarks/BENCHMARK_PLAN.md"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 81,
+      "category": "Prompt compression",
+      "status": "PARTIAL",
+      "evaluation": "Preserve exact semantics, measure prompt vs output.",
+      "technical_candidate_count": 4,
+      "candidate_names": [
+        "microsoft/LLMLingua",
+        "zealgoswami-lab/skillreducer",
+        "huggingface/tokenizers",
+        "openai/tiktoken"
+      ],
+      "pinned_donors": [
+        "NSE-D006"
+      ],
+      "evidence_refs": [
+        "token-optimization/TOKEN_OPTIMIZATION_METHODS.json",
+        "token-optimization/TOKEN_CLAIMS_VERIFICATION.json",
+        "papers/ACADEMIC_RESEARCH_REPORT.md"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 82,
+      "category": "Context window optimization",
+      "status": "PARTIAL",
+      "evaluation": "Limit budget, preserve evidence and instructions.",
+      "technical_candidate_count": 7,
+      "candidate_names": [
+        "Aider-AI/aider",
+        "microsoft/LLMLingua",
+        "cline/cline",
+        "huggingface/tokenizers",
+        "openai/harmony",
+        "openai/tiktoken",
+        "RooCodeInc/Roo-Code"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "token-optimization/TOKEN_OPTIMIZATION_METHODS.json",
+        "token-optimization/TOKEN_CLAIMS_VERIFICATION.json",
+        "papers/ACADEMIC_RESEARCH_REPORT.md"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 83,
+      "category": "Progressive disclosure",
+      "status": "PARTIAL",
+      "evaluation": "Metadata → relevant body → exact refs only.",
+      "technical_candidate_count": 2,
+      "candidate_names": [
+        "yusufkaraaslan/Skill_Seekers",
+        "zealgoswami-lab/skillreducer"
+      ],
+      "pinned_donors": [
+        "NSE-D022"
+      ],
+      "evidence_refs": [
+        "token-optimization/TOKEN_OPTIMIZATION_METHODS.json",
+        "token-optimization/TOKEN_CLAIMS_VERIFICATION.json",
+        "papers/ACADEMIC_RESEARCH_REPORT.md"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 84,
+      "category": "Context pruning",
+      "status": "PARTIAL",
+      "evaluation": "Scope/revision/dependency filters; avoid hiding errors.",
+      "technical_candidate_count": 2,
+      "candidate_names": [
+        "microsoft/LLMLingua",
+        "oraios/serena"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "token-optimization/TOKEN_OPTIMIZATION_METHODS.json",
+        "token-optimization/TOKEN_CLAIMS_VERIFICATION.json",
+        "papers/ACADEMIC_RESEARCH_REPORT.md"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 85,
+      "category": "Context distillation",
+      "status": "PARTIAL",
+      "evaluation": "Fidelity benchmark; preprocessing/API cost.",
+      "technical_candidate_count": 2,
+      "candidate_names": [
+        "microsoft/LLMLingua",
+        "zealgoswami-lab/skillreducer"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "token-optimization/TOKEN_OPTIMIZATION_METHODS.json",
+        "token-optimization/TOKEN_CLAIMS_VERIFICATION.json",
+        "papers/ACADEMIC_RESEARCH_REPORT.md"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 86,
+      "category": "Context deduplication",
+      "status": "PARTIAL",
+      "evaluation": "Exact dedup and scoped cache; stale invalidation.",
+      "technical_candidate_count": 0,
+      "candidate_names": [],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "token-optimization/TOKEN_OPTIMIZATION_METHODS.json",
+        "token-optimization/TOKEN_CLAIMS_VERIFICATION.json",
+        "papers/ACADEMIC_RESEARCH_REPORT.md"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 87,
+      "category": "Tool output compression",
+      "status": "PARTIAL",
+      "evaluation": "Retain failures, relevant fields and raw reference.",
+      "technical_candidate_count": 3,
+      "candidate_names": [
+        "rtk-ai/rtk",
+        "Supersynergy/agent-token-saver",
+        "jgravelle/jcodemunch-mcp"
+      ],
+      "pinned_donors": [
+        "NSE-D001",
+        "NSE-D002",
+        "NSE-D032"
+      ],
+      "evidence_refs": [
+        "token-optimization/TOKEN_OPTIMIZATION_METHODS.json",
+        "token-optimization/TOKEN_CLAIMS_VERIFICATION.json",
+        "papers/ACADEMIC_RESEARCH_REPORT.md"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 88,
+      "category": "Reasoning token optimization",
+      "status": "PARTIAL",
+      "evaluation": "Deterministic branches; provider reasoning unknown where absent.",
+      "technical_candidate_count": 2,
+      "candidate_names": [
+        "openai/harmony",
+        "stanfordnlp/dspy"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "token-optimization/TOKEN_OPTIMIZATION_METHODS.json",
+        "token-optimization/TOKEN_CLAIMS_VERIFICATION.json",
+        "papers/ACADEMIC_RESEARCH_REPORT.md"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 89,
+      "category": "Model call elimination",
+      "status": "PARTIAL",
+      "evaluation": "Exact verified local workflows and dispatch counters.",
+      "technical_candidate_count": 3,
+      "candidate_names": [
+        "cloudflare/agents",
+        "datalayer/agent-codemode",
+        "cline/cline"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "token-optimization/TOKEN_OPTIMIZATION_METHODS.json",
+        "token-optimization/TOKEN_CLAIMS_VERIFICATION.json",
+        "papers/ACADEMIC_RESEARCH_REPORT.md"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 90,
+      "category": "Zero-API-token execution",
+      "status": "PARTIAL",
+      "evaluation": "Zero provider calls plus no hidden remote dependency.",
+      "technical_candidate_count": 0,
+      "candidate_names": [],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "token-optimization/TOKEN_OPTIMIZATION_METHODS.json",
+        "token-optimization/TOKEN_CLAIMS_VERIFICATION.json",
+        "papers/ACADEMIC_RESEARCH_REPORT.md"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 91,
+      "category": "Semantic cache",
+      "status": "PARTIAL",
+      "evaluation": "Candidate reuse only with exact contract and verification.",
+      "technical_candidate_count": 2,
+      "candidate_names": [
+        "zilliztech/GPTCache",
+        "redis/redis"
+      ],
+      "pinned_donors": [
+        "NSE-D007"
+      ],
+      "evidence_refs": [
+        "architecture/DATA_STORAGE_PLAN.md",
+        "tokonom-integration/TOKONOM_FEATURE_MATRIX.json",
+        "donor-analysis/DONOR_COMPONENTS.jsonl"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 92,
+      "category": "Prompt cache",
+      "status": "PARTIAL",
+      "evaluation": "Provider-specific billed/cache fields; not zero tokens.",
+      "technical_candidate_count": 1,
+      "candidate_names": [
+        "BerriAI/litellm"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "architecture/DATA_STORAGE_PLAN.md",
+        "tokonom-integration/TOKONOM_FEATURE_MATRIX.json",
+        "donor-analysis/DONOR_COMPONENTS.jsonl"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 93,
+      "category": "KV cache",
+      "status": "PARTIAL",
+      "evaluation": "Inference memory and throughput; local computation not free.",
+      "technical_candidate_count": 7,
+      "candidate_names": [
+        "vllm-project/vllm",
+        "ggml-org/llama.cpp",
+        "huggingface/text-generation-inference",
+        "kvcache-ai/ktransformers",
+        "LMCache/LMCache",
+        "NVIDIA/TensorRT-LLM",
+        "sgl-project/sglang"
+      ],
+      "pinned_donors": [
+        "NSE-D019"
+      ],
+      "evidence_refs": [
+        "architecture/DATA_STORAGE_PLAN.md",
+        "tokonom-integration/TOKONOM_FEATURE_MATRIX.json",
+        "donor-analysis/DONOR_COMPONENTS.jsonl"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 94,
+      "category": "Prefix caching",
+      "status": "PARTIAL",
+      "evaluation": "Stable prefix, eviction and real usage report.",
+      "technical_candidate_count": 6,
+      "candidate_names": [
+        "vllm-project/vllm",
+        "ggml-org/llama.cpp",
+        "huggingface/text-generation-inference",
+        "LMCache/LMCache",
+        "NVIDIA/TensorRT-LLM",
+        "sgl-project/sglang"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "architecture/DATA_STORAGE_PLAN.md",
+        "tokonom-integration/TOKONOM_FEATURE_MATRIX.json",
+        "donor-analysis/DONOR_COMPONENTS.jsonl"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 95,
+      "category": "Result cache",
+      "status": "PARTIAL",
+      "evaluation": "Content and policy scoped, revocation.",
+      "technical_candidate_count": 9,
+      "candidate_names": [
+        "rtk-ai/rtk",
+        "sqlite/sqlite",
+        "Supersynergy/agent-token-saver",
+        "zilliztech/GPTCache",
+        "bazelbuild/bazel",
+        "LMDB/lmdb",
+        "meta/rocksdb",
+        "redis/redis",
+        "temporalio/temporal"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "architecture/DATA_STORAGE_PLAN.md",
+        "tokonom-integration/TOKONOM_FEATURE_MATRIX.json",
+        "donor-analysis/DONOR_COMPONENTS.jsonl"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 96,
+      "category": "Negative cache",
+      "status": "PARTIAL",
+      "evaluation": "Typed absence/failure with TTL; no suppress required test.",
+      "technical_candidate_count": 1,
+      "candidate_names": [
+        "redis/redis"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "architecture/DATA_STORAGE_PLAN.md",
+        "tokonom-integration/TOKONOM_FEATURE_MATRIX.json",
+        "donor-analysis/DONOR_COMPONENTS.jsonl"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 97,
+      "category": "Read coalescing",
+      "status": "PARTIAL",
+      "evaluation": "Merge inflight read-only requests; principal/revision key.",
+      "technical_candidate_count": 3,
+      "candidate_names": [
+        "restic/restic",
+        "borgbackup/borg",
+        "redis/redis"
+      ],
+      "pinned_donors": [
+        "NSE-D013"
+      ],
+      "evidence_refs": [
+        "architecture/DATA_STORAGE_PLAN.md",
+        "tokonom-integration/TOKONOM_FEATURE_MATRIX.json",
+        "donor-analysis/DONOR_COMPONENTS.jsonl"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 98,
+      "category": "Incremental processing",
+      "status": "PARTIAL",
+      "evaluation": "Digest diff and stable generations.",
+      "technical_candidate_count": 9,
+      "candidate_names": [
+        "sqlite/sqlite",
+        "apache/arrow",
+        "apache/parquet-format",
+        "duckdb/duckdb",
+        "git/git",
+        "lancedb/lancedb",
+        "LMDB/lmdb",
+        "meta/rocksdb",
+        "qdrant/qdrant"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "architecture/DATA_STORAGE_PLAN.md",
+        "tokonom-integration/TOKONOM_FEATURE_MATRIX.json",
+        "donor-analysis/DONOR_COMPONENTS.jsonl"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 99,
+      "category": "Content-addressable storage",
+      "status": "PARTIAL",
+      "evaluation": "Immutable blobs, verified hash and refs.",
+      "technical_candidate_count": 4,
+      "candidate_names": [
+        "BLAKE3-team/BLAKE3",
+        "restic/restic",
+        "borgbackup/borg",
+        "git/git"
+      ],
+      "pinned_donors": [
+        "NSE-D012"
+      ],
+      "evidence_refs": [
+        "architecture/DATA_STORAGE_PLAN.md",
+        "tokonom-integration/TOKONOM_FEATURE_MATRIX.json",
+        "donor-analysis/DONOR_COMPONENTS.jsonl"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 100,
+      "category": "Delta encoding",
+      "status": "PARTIAL",
+      "evaluation": "Compression tradeoff, chain integrity/rebuild.",
+      "technical_candidate_count": 6,
+      "candidate_names": [
+        "apache/arrow",
+        "apache/parquet-format",
+        "borgbackup/borg",
+        "git/git",
+        "lz4/lz4",
+        "meta/zstd"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "architecture/DATA_STORAGE_PLAN.md",
+        "tokonom-integration/TOKONOM_FEATURE_MATRIX.json",
+        "donor-analysis/DONOR_COMPONENTS.jsonl"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 101,
+      "category": "Skill security scanning",
+      "status": "PARTIAL",
+      "evaluation": "Rules/scanners + manual review; not security guarantee.",
+      "technical_candidate_count": 2,
+      "candidate_names": [
+        "cisco-ai-defense/skill-scanner",
+        "semgrep/semgrep"
+      ],
+      "pinned_donors": [
+        "NSE-D018"
+      ],
+      "evidence_refs": [
+        "security/SECURITY_ANALYSIS.md",
+        "security/THREAT_MODEL.md",
+        "security/SUPPLY_CHAIN_RISK_MATRIX.json",
+        "licensing/LICENSE_MATRIX.json"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 102,
+      "category": "Prompt injection detection",
+      "status": "PARTIAL",
+      "evaluation": "Treat text as data; no privileged instruction adoption.",
+      "technical_candidate_count": 1,
+      "candidate_names": [
+        "cisco-ai-defense/skill-scanner"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "security/SECURITY_ANALYSIS.md",
+        "security/THREAT_MODEL.md",
+        "security/SUPPLY_CHAIN_RISK_MATRIX.json",
+        "licensing/LICENSE_MATRIX.json"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 103,
+      "category": "Supply-chain security",
+      "status": "PARTIAL",
+      "evaluation": "Pinned dependencies and provenance; inventory/SBOM.",
+      "technical_candidate_count": 10,
+      "candidate_names": [
+        "cisco-ai-defense/skill-scanner",
+        "anchore/grype",
+        "anchore/syft",
+        "astral-sh/uv",
+        "bridgecrewio/checkov",
+        "CycloneDX/cyclonedx-cli",
+        "oss-review-toolkit/ort",
+        "ossf/scorecard",
+        "sigstore/cosign",
+        "slsa-framework/slsa"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "security/SECURITY_ANALYSIS.md",
+        "security/THREAT_MODEL.md",
+        "security/SUPPLY_CHAIN_RISK_MATRIX.json",
+        "licensing/LICENSE_MATRIX.json"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 104,
+      "category": "Capability-based permissions",
+      "status": "PARTIAL",
+      "evaluation": "Deny default, effect-level authorization.",
+      "technical_candidate_count": 6,
+      "candidate_names": [
+        "bytecodealliance/wasmtime",
+        "cedar-policy/cedar",
+        "containers/bubblewrap",
+        "gvisor/gvisor",
+        "modelcontextprotocol/modelcontextprotocol",
+        "open-policy-agent/opa"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "security/SECURITY_ANALYSIS.md",
+        "security/THREAT_MODEL.md",
+        "security/SUPPLY_CHAIN_RISK_MATRIX.json",
+        "licensing/LICENSE_MATRIX.json"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 105,
+      "category": "Provenance verification",
+      "status": "PARTIAL",
+      "evaluation": "Source identity, authenticity and manifests separate.",
+      "technical_candidate_count": 4,
+      "candidate_names": [
+        "anchore/syft",
+        "CycloneDX/cyclonedx-cli",
+        "sigstore/cosign",
+        "slsa-framework/slsa"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "security/SECURITY_ANALYSIS.md",
+        "security/THREAT_MODEL.md",
+        "security/SUPPLY_CHAIN_RISK_MATRIX.json",
+        "licensing/LICENSE_MATRIX.json"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 106,
+      "category": "License compatibility",
+      "status": "PARTIAL",
+      "evaluation": "Per-file license; attribution and redistribution constraints.",
+      "technical_candidate_count": 4,
+      "candidate_names": [
+        "anchore/syft",
+        "CycloneDX/cyclonedx-cli",
+        "open-policy-agent/opa",
+        "oss-review-toolkit/ort"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "security/SECURITY_ANALYSIS.md",
+        "security/THREAT_MODEL.md",
+        "security/SUPPLY_CHAIN_RISK_MATRIX.json",
+        "licensing/LICENSE_MATRIX.json"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 107,
+      "category": "Static analysis",
+      "status": "PARTIAL",
+      "evaluation": "Parser, SAST, unsafe effects and uncertainty.",
+      "technical_candidate_count": 7,
+      "candidate_names": [
+        "cisco-ai-defense/skill-scanner",
+        "anchore/grype",
+        "bridgecrewio/checkov",
+        "j178/prek",
+        "microsoft/TypeScript",
+        "ossf/scorecard",
+        "semgrep/semgrep"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "security/SECURITY_ANALYSIS.md",
+        "security/THREAT_MODEL.md",
+        "security/SUPPLY_CHAIN_RISK_MATRIX.json",
+        "licensing/LICENSE_MATRIX.json"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 108,
+      "category": "Automated test generation",
+      "status": "PARTIAL",
+      "evaluation": "Independent hidden acceptance; generated tests not proof.",
+      "technical_candidate_count": 0,
+      "candidate_names": [],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "security/SECURITY_ANALYSIS.md",
+        "security/THREAT_MODEL.md",
+        "security/SUPPLY_CHAIN_RISK_MATRIX.json",
+        "licensing/LICENSE_MATRIX.json"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 109,
+      "category": "Independent verification",
+      "status": "PARTIAL",
+      "evaluation": "Separate acceptance authority/source evidence.",
+      "technical_candidate_count": 3,
+      "candidate_names": [
+        "OSU-NLP-Group/SkillWeaver",
+        "anomalyco/opencode",
+        "j178/prek"
+      ],
+      "pinned_donors": [
+        "NSE-D034"
+      ],
+      "evidence_refs": [
+        "security/SECURITY_ANALYSIS.md",
+        "security/THREAT_MODEL.md",
+        "security/SUPPLY_CHAIN_RISK_MATRIX.json",
+        "licensing/LICENSE_MATRIX.json"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 110,
+      "category": "Adversarial testing",
+      "status": "PARTIAL",
+      "evaluation": "Malicious corpus, race, traversal, injection and resource limits.",
+      "technical_candidate_count": 0,
+      "candidate_names": [],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "security/SECURITY_ANALYSIS.md",
+        "security/THREAT_MODEL.md",
+        "security/SUPPLY_CHAIN_RISK_MATRIX.json",
+        "licensing/LICENSE_MATRIX.json"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 111,
+      "category": "Local LLM routing",
+      "status": "PARTIAL",
+      "evaluation": "Optional local dispatch; measure compute and quality.",
+      "technical_candidate_count": 14,
+      "candidate_names": [
+        "alibaba/MNN",
+        "anomalyco/opencode",
+        "ByteDance-Seed/VeOmni",
+        "deepseek-ai/DeepSeek-V3",
+        "ggml-org/llama.cpp",
+        "huggingface/text-generation-inference",
+        "kvcache-ai/ktransformers",
+        "microsoft/ai-dev-gallery",
+        "microsoft/onnxruntime",
+        "microsoft/onnxruntime-genai",
+        "ml-explore/mlx",
+        "NVIDIA/TensorRT-LLM",
+        "ollama/ollama",
+        "tensorflow/tensorflow"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "benchmarks/ACCEPTANCE_CRITERIA.json",
+        "benchmarks/BENCHMARK_MATRIX.json",
+        "tokonom-integration/TOKONOM_REUSE_PLAN.md"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 112,
+      "category": "Model-independent execution",
+      "status": "PARTIAL",
+      "evaluation": "Stable adapter protocol, typed local runtime.",
+      "technical_candidate_count": 17,
+      "candidate_names": [
+        "anomalyco/opencode",
+        "anthropics/claude-code",
+        "cline/cline",
+        "cloudflare/mcp-server-cloudflare",
+        "continuedev/continue",
+        "google-gemini/gemini-cli",
+        "microsoft/autogen",
+        "mistralai/mistral-vibe",
+        "modelcontextprotocol/modelcontextprotocol",
+        "modelcontextprotocol/servers",
+        "openai/codex",
+        "openai/openai-agents-python",
+        "openclaw/openclaw",
+        "pydantic/pydantic-ai",
+        "QwenLM/qwen-code",
+        "RooCodeInc/Roo-Code",
+        "sgl-project/sglang"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "benchmarks/ACCEPTANCE_CRITERIA.json",
+        "benchmarks/BENCHMARK_MATRIX.json",
+        "tokonom-integration/TOKONOM_REUSE_PLAN.md"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 113,
+      "category": "API cost optimization",
+      "status": "PARTIAL",
+      "evaluation": "Count invoices and total successful-task cost separately.",
+      "technical_candidate_count": 2,
+      "candidate_names": [
+        "anomalyco/opencode",
+        "BerriAI/litellm"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "benchmarks/ACCEPTANCE_CRITERIA.json",
+        "benchmarks/BENCHMARK_MATRIX.json",
+        "tokonom-integration/TOKONOM_REUSE_PLAN.md"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 114,
+      "category": "Budget enforcement",
+      "status": "PARTIAL",
+      "evaluation": "Atomic reserve/settle, fail closed unknown tariff.",
+      "technical_candidate_count": 2,
+      "candidate_names": [
+        "BerriAI/litellm",
+        "cline/cline"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "benchmarks/ACCEPTANCE_CRITERIA.json",
+        "benchmarks/BENCHMARK_MATRIX.json",
+        "tokonom-integration/TOKONOM_REUSE_PLAN.md"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 115,
+      "category": "Retry optimization",
+      "status": "PARTIAL",
+      "evaluation": "Classified failures, bounded retries, reconcile side effects.",
+      "technical_candidate_count": 3,
+      "candidate_names": [
+        "langchain-ai/langgraph",
+        "BerriAI/litellm",
+        "temporalio/temporal"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "benchmarks/ACCEPTANCE_CRITERIA.json",
+        "benchmarks/BENCHMARK_MATRIX.json",
+        "tokonom-integration/TOKONOM_REUSE_PLAN.md"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 116,
+      "category": "Duplicate request prevention",
+      "status": "PARTIAL",
+      "evaluation": "Idempotency and request digest.",
+      "technical_candidate_count": 1,
+      "candidate_names": [
+        "temporalio/temporal"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "benchmarks/ACCEPTANCE_CRITERIA.json",
+        "benchmarks/BENCHMARK_MATRIX.json",
+        "tokonom-integration/TOKONOM_REUSE_PLAN.md"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 117,
+      "category": "Adaptive reasoning effort",
+      "status": "PARTIAL",
+      "evaluation": "Task class and measured quality; no silent lowering.",
+      "technical_candidate_count": 1,
+      "candidate_names": [
+        "stanfordnlp/dspy"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "benchmarks/ACCEPTANCE_CRITERIA.json",
+        "benchmarks/BENCHMARK_MATRIX.json",
+        "tokonom-integration/TOKONOM_REUSE_PLAN.md"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 118,
+      "category": "Agent benchmark systems",
+      "status": "PARTIAL",
+      "evaluation": "Matched workloads, held-out test and reproducibility.",
+      "technical_candidate_count": 4,
+      "candidate_names": [
+        "zhengyanzhao1997/SkillRouter",
+        "OpenHands/OpenHands",
+        "SWE-agent/mini-swe-agent",
+        "SWE-agent/SWE-agent"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "benchmarks/ACCEPTANCE_CRITERIA.json",
+        "benchmarks/BENCHMARK_MATRIX.json",
+        "tokonom-integration/TOKONOM_REUSE_PLAN.md"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 119,
+      "category": "Successful-task-per-token optimization",
+      "status": "PARTIAL",
+      "evaluation": "All consumed tokens divide by successful tasks.",
+      "technical_candidate_count": 2,
+      "candidate_names": [
+        "huggingface/tokenizers",
+        "openai/tiktoken"
+      ],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "benchmarks/ACCEPTANCE_CRITERIA.json",
+        "benchmarks/BENCHMARK_MATRIX.json",
+        "tokonom-integration/TOKONOM_REUSE_PLAN.md"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    },
+    {
+      "category_id": 120,
+      "category": "Successful-task-per-dollar optimization",
+      "status": "PARTIAL",
+      "evaluation": "Include retries/failures, settled real cost; local compute separately.",
+      "technical_candidate_count": 0,
+      "candidate_names": [],
+      "pinned_donors": [],
+      "evidence_refs": [
+        "benchmarks/ACCEPTANCE_CRITERIA.json",
+        "benchmarks/BENCHMARK_MATRIX.json",
+        "tokonom-integration/TOKONOM_REUSE_PLAN.md"
+      ],
+      "remaining": "Independently validate candidate source/test/dependency and comparative benchmark; comprehensive discovery not saturated."
+    }
+  ]
+}
