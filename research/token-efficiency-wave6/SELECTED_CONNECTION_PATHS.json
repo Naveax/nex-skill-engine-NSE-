@@ -1,0 +1,1541 @@
+{
+  "definitions": {
+    "FOLLOWERS": "destination follows source",
+    "FOLLOWING": "source follows destination",
+    "STAR_OWNER": "source starred via_repo; destination is its owner"
+  },
+  "paths": {
+    "uurtech/tokener": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWERS",
+          "to": "abdullahkavakli"
+        },
+        {
+          "from": "abdullahkavakli",
+          "relation": "FOLLOWING",
+          "to": "uurtech"
+        }
+      ],
+      "star_paths": [
+        {
+          "from": "abdullahkavakli",
+          "path_to_account": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWERS",
+              "to": "abdullahkavakli"
+            }
+          ],
+          "hops_to_repo": 2,
+          "profile_url": "https://github.com/abdullahkavakli?tab=stars"
+        }
+      ]
+    },
+    "standardgalactic/token-opt": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWERS",
+          "to": "standardgalactic"
+        }
+      ],
+      "star_paths": []
+    },
+    "standardgalactic/ocontext": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWERS",
+          "to": "standardgalactic"
+        }
+      ],
+      "star_paths": []
+    },
+    "teamchong/pxpipe": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWERS",
+          "to": "abdullahkavakli"
+        },
+        {
+          "from": "abdullahkavakli",
+          "relation": "STAR_OWNER",
+          "to": "teamchong",
+          "via_repo": "teamchong/pxpipe"
+        }
+      ],
+      "star_paths": [
+        {
+          "from": "abdullahkavakli",
+          "path_to_account": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWERS",
+              "to": "abdullahkavakli"
+            }
+          ],
+          "hops_to_repo": 2,
+          "profile_url": "https://github.com/abdullahkavakli?tab=stars"
+        },
+        {
+          "from": "teamchong",
+          "path_to_account": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWERS",
+              "to": "abdullahkavakli"
+            },
+            {
+              "from": "abdullahkavakli",
+              "relation": "STAR_OWNER",
+              "to": "teamchong",
+              "via_repo": "teamchong/pxpipe"
+            }
+          ],
+          "hops_to_repo": 3,
+          "profile_url": "https://github.com/teamchong?tab=stars"
+        }
+      ]
+    },
+    "xerj-org/xerj": {
+      "owner_path": [
+        {
+          "from": "efesilaydin",
+          "relation": "STAR_OWNER",
+          "to": "sickn33",
+          "via_repo": "sickn33/agentic-awesome-skills"
+        },
+        {
+          "from": "sickn33",
+          "relation": "FOLLOWING",
+          "to": "xerj-org"
+        }
+      ],
+      "star_paths": [
+        {
+          "from": "sickn33",
+          "path_to_account": [
+            {
+              "from": "efesilaydin",
+              "relation": "STAR_OWNER",
+              "to": "sickn33",
+              "via_repo": "sickn33/agentic-awesome-skills"
+            }
+          ],
+          "hops_to_repo": 2,
+          "profile_url": "https://github.com/sickn33?tab=stars"
+        },
+        {
+          "from": "xerj-org",
+          "path_to_account": [
+            {
+              "from": "efesilaydin",
+              "relation": "STAR_OWNER",
+              "to": "sickn33",
+              "via_repo": "sickn33/agentic-awesome-skills"
+            },
+            {
+              "from": "sickn33",
+              "relation": "FOLLOWING",
+              "to": "xerj-org"
+            }
+          ],
+          "hops_to_repo": 3,
+          "profile_url": "https://github.com/xerj-org?tab=stars"
+        }
+      ]
+    },
+    "iwe-org/iwe": {
+      "owner_path": [
+        {
+          "from": "efesilaydin",
+          "relation": "STAR_OWNER",
+          "to": "AgriciDaniel",
+          "via_repo": "AgriciDaniel/claude-obsidian"
+        },
+        {
+          "from": "AgriciDaniel",
+          "relation": "STAR_OWNER",
+          "to": "iwe-org",
+          "via_repo": "iwe-org/iwe"
+        }
+      ],
+      "star_paths": [
+        {
+          "from": "AgriciDaniel",
+          "path_to_account": [
+            {
+              "from": "efesilaydin",
+              "relation": "STAR_OWNER",
+              "to": "AgriciDaniel",
+              "via_repo": "AgriciDaniel/claude-obsidian"
+            }
+          ],
+          "hops_to_repo": 2,
+          "profile_url": "https://github.com/AgriciDaniel?tab=stars"
+        }
+      ]
+    },
+    "trailhq/Trail-Code": {
+      "owner_path": [
+        {
+          "from": "efesilaydin",
+          "relation": "STAR_OWNER",
+          "to": "AgriciDaniel",
+          "via_repo": "AgriciDaniel/claude-obsidian"
+        },
+        {
+          "from": "AgriciDaniel",
+          "relation": "STAR_OWNER",
+          "to": "trailhq",
+          "via_repo": "trailhq/Trail-Code"
+        }
+      ],
+      "star_paths": [
+        {
+          "from": "AgriciDaniel",
+          "path_to_account": [
+            {
+              "from": "efesilaydin",
+              "relation": "STAR_OWNER",
+              "to": "AgriciDaniel",
+              "via_repo": "AgriciDaniel/claude-obsidian"
+            }
+          ],
+          "hops_to_repo": 2,
+          "profile_url": "https://github.com/AgriciDaniel?tab=stars"
+        }
+      ]
+    },
+    "langchain-ai/openwiki": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWERS",
+          "to": "alpercun"
+        },
+        {
+          "from": "alpercun",
+          "relation": "STAR_OWNER",
+          "to": "langchain-ai",
+          "via_repo": "langchain-ai/langchainjs"
+        }
+      ],
+      "star_paths": [
+        {
+          "from": "abdullahkavakli",
+          "path_to_account": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWERS",
+              "to": "abdullahkavakli"
+            }
+          ],
+          "hops_to_repo": 2,
+          "profile_url": "https://github.com/abdullahkavakli?tab=stars"
+        }
+      ]
+    },
+    "KnowifyLab/Understand-Anything": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWERS",
+          "to": "aligundogdu"
+        },
+        {
+          "from": "aligundogdu",
+          "relation": "STAR_OWNER",
+          "to": "KnowifyLab",
+          "via_repo": "KnowifyLab/Understand-Anything"
+        }
+      ],
+      "star_paths": [
+        {
+          "from": "aligundogdu",
+          "path_to_account": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWERS",
+              "to": "aligundogdu"
+            }
+          ],
+          "hops_to_repo": 2,
+          "profile_url": "https://github.com/aligundogdu?tab=stars"
+        },
+        {
+          "from": "graykode",
+          "path_to_account": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWERS",
+              "to": "abdullahkavakli"
+            },
+            {
+              "from": "abdullahkavakli",
+              "relation": "STAR_OWNER",
+              "to": "graykode",
+              "via_repo": "graykode/abtop"
+            }
+          ],
+          "hops_to_repo": 3,
+          "profile_url": "https://github.com/graykode?tab=stars"
+        }
+      ]
+    },
+    "rtk-ai/rtk": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWERS",
+          "to": "alpercun"
+        },
+        {
+          "from": "alpercun",
+          "relation": "STAR_OWNER",
+          "to": "rtk-ai",
+          "via_repo": "rtk-ai/rtk"
+        }
+      ],
+      "star_paths": [
+        {
+          "from": "alpercun",
+          "path_to_account": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWERS",
+              "to": "alpercun"
+            }
+          ],
+          "hops_to_repo": 2,
+          "profile_url": "https://github.com/alpercun?tab=stars"
+        },
+        {
+          "from": "yigitkonur",
+          "path_to_account": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWING",
+              "to": "yigitkonur"
+            }
+          ],
+          "hops_to_repo": 2,
+          "profile_url": "https://github.com/yigitkonur?tab=stars"
+        }
+      ]
+    },
+    "JuliusBrussee/caveman": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWERS",
+          "to": "alpercun"
+        },
+        {
+          "from": "alpercun",
+          "relation": "STAR_OWNER",
+          "to": "JuliusBrussee",
+          "via_repo": "JuliusBrussee/caveman"
+        }
+      ],
+      "star_paths": [
+        {
+          "from": "alpercun",
+          "path_to_account": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWERS",
+              "to": "alpercun"
+            }
+          ],
+          "hops_to_repo": 2,
+          "profile_url": "https://github.com/alpercun?tab=stars"
+        },
+        {
+          "from": "barisdalyan",
+          "path_to_account": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWERS",
+              "to": "barisdalyan"
+            }
+          ],
+          "hops_to_repo": 2,
+          "profile_url": "https://github.com/barisdalyan?tab=stars"
+        },
+        {
+          "from": "JuliusBrussee",
+          "path_to_account": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWERS",
+              "to": "alpercun"
+            },
+            {
+              "from": "alpercun",
+              "relation": "STAR_OWNER",
+              "to": "JuliusBrussee",
+              "via_repo": "JuliusBrussee/caveman"
+            }
+          ],
+          "hops_to_repo": 3,
+          "profile_url": "https://github.com/JuliusBrussee?tab=stars"
+        },
+        {
+          "from": "danielle34",
+          "path_to_account": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWERS",
+              "to": "alpercun"
+            },
+            {
+              "from": "alpercun",
+              "relation": "STAR_OWNER",
+              "to": "JuliusBrussee",
+              "via_repo": "JuliusBrussee/caveman"
+            },
+            {
+              "from": "JuliusBrussee",
+              "relation": "STAR_OWNER",
+              "to": "danielle34",
+              "via_repo": "danielle34/cavewoman"
+            }
+          ],
+          "hops_to_repo": 4,
+          "profile_url": "https://github.com/danielle34?tab=stars"
+        }
+      ]
+    },
+    "toon-format/toon": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWERS",
+          "to": "alpercun"
+        },
+        {
+          "from": "alpercun",
+          "relation": "STAR_OWNER",
+          "to": "toon-format",
+          "via_repo": "toon-format/toon"
+        }
+      ],
+      "star_paths": [
+        {
+          "from": "alpercun",
+          "path_to_account": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWERS",
+              "to": "alpercun"
+            }
+          ],
+          "hops_to_repo": 2,
+          "profile_url": "https://github.com/alpercun?tab=stars"
+        }
+      ]
+    },
+    "affaan-m/ECC": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWERS",
+          "to": "alpercun"
+        },
+        {
+          "from": "alpercun",
+          "relation": "STAR_OWNER",
+          "to": "affaan-m",
+          "via_repo": "affaan-m/ECC"
+        }
+      ],
+      "star_paths": [
+        {
+          "from": "abdullahkavakli",
+          "path_to_account": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWERS",
+              "to": "abdullahkavakli"
+            }
+          ],
+          "hops_to_repo": 2,
+          "profile_url": "https://github.com/abdullahkavakli?tab=stars"
+        },
+        {
+          "from": "AgriciDaniel",
+          "path_to_account": [
+            {
+              "from": "efesilaydin",
+              "relation": "STAR_OWNER",
+              "to": "AgriciDaniel",
+              "via_repo": "AgriciDaniel/claude-obsidian"
+            }
+          ],
+          "hops_to_repo": 2,
+          "profile_url": "https://github.com/AgriciDaniel?tab=stars"
+        },
+        {
+          "from": "alpercun",
+          "path_to_account": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWERS",
+              "to": "alpercun"
+            }
+          ],
+          "hops_to_repo": 2,
+          "profile_url": "https://github.com/alpercun?tab=stars"
+        },
+        {
+          "from": "affaan-m",
+          "path_to_account": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWERS",
+              "to": "alpercun"
+            },
+            {
+              "from": "alpercun",
+              "relation": "STAR_OWNER",
+              "to": "affaan-m",
+              "via_repo": "affaan-m/ECC"
+            }
+          ],
+          "hops_to_repo": 3,
+          "profile_url": "https://github.com/affaan-m?tab=stars"
+        },
+        {
+          "from": "xerj-org",
+          "path_to_account": [
+            {
+              "from": "efesilaydin",
+              "relation": "STAR_OWNER",
+              "to": "sickn33",
+              "via_repo": "sickn33/agentic-awesome-skills"
+            },
+            {
+              "from": "sickn33",
+              "relation": "FOLLOWING",
+              "to": "xerj-org"
+            }
+          ],
+          "hops_to_repo": 3,
+          "profile_url": "https://github.com/xerj-org?tab=stars"
+        }
+      ]
+    },
+    "avalonreset/legends-empire": {
+      "owner_path": [
+        {
+          "from": "efesilaydin",
+          "relation": "STAR_OWNER",
+          "to": "AgriciDaniel",
+          "via_repo": "AgriciDaniel/claude-obsidian"
+        },
+        {
+          "from": "AgriciDaniel",
+          "relation": "FOLLOWING",
+          "to": "avalonreset"
+        }
+      ],
+      "star_paths": [
+        {
+          "from": "AgriciDaniel",
+          "path_to_account": [
+            {
+              "from": "efesilaydin",
+              "relation": "STAR_OWNER",
+              "to": "AgriciDaniel",
+              "via_repo": "AgriciDaniel/claude-obsidian"
+            }
+          ],
+          "hops_to_repo": 2,
+          "profile_url": "https://github.com/AgriciDaniel?tab=stars"
+        },
+        {
+          "from": "avalonreset",
+          "path_to_account": [
+            {
+              "from": "efesilaydin",
+              "relation": "STAR_OWNER",
+              "to": "AgriciDaniel",
+              "via_repo": "AgriciDaniel/claude-obsidian"
+            },
+            {
+              "from": "AgriciDaniel",
+              "relation": "FOLLOWING",
+              "to": "avalonreset"
+            }
+          ],
+          "hops_to_repo": 3,
+          "profile_url": "https://github.com/avalonreset?tab=stars"
+        }
+      ]
+    },
+    "withcoral/coral": {
+      "owner_path": [
+        {
+          "from": "efesilaydin",
+          "relation": "STAR_OWNER",
+          "to": "coddingtonbear",
+          "via_repo": "coddingtonbear/obsidian-local-rest-api"
+        },
+        {
+          "from": "coddingtonbear",
+          "relation": "STAR_OWNER",
+          "to": "withcoral",
+          "via_repo": "withcoral/coral"
+        }
+      ],
+      "star_paths": [
+        {
+          "from": "coddingtonbear",
+          "path_to_account": [
+            {
+              "from": "efesilaydin",
+              "relation": "STAR_OWNER",
+              "to": "coddingtonbear",
+              "via_repo": "coddingtonbear/obsidian-local-rest-api"
+            }
+          ],
+          "hops_to_repo": 2,
+          "profile_url": "https://github.com/coddingtonbear?tab=stars"
+        }
+      ]
+    },
+    "graykode/abtop": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWERS",
+          "to": "abdullahkavakli"
+        },
+        {
+          "from": "abdullahkavakli",
+          "relation": "STAR_OWNER",
+          "to": "graykode",
+          "via_repo": "graykode/abtop"
+        }
+      ],
+      "star_paths": [
+        {
+          "from": "abdullahkavakli",
+          "path_to_account": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWERS",
+              "to": "abdullahkavakli"
+            }
+          ],
+          "hops_to_repo": 2,
+          "profile_url": "https://github.com/abdullahkavakli?tab=stars"
+        }
+      ]
+    },
+    "abdullahkavakli/Claude-Code-Usage-Monitor": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWERS",
+          "to": "abdullahkavakli"
+        }
+      ],
+      "star_paths": []
+    },
+    "standardgalactic/prompt-lookup-decoding": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWERS",
+          "to": "standardgalactic"
+        }
+      ],
+      "star_paths": []
+    },
+    "AgriciDaniel/claude-obsidian": {
+      "owner_path": [
+        {
+          "from": "efesilaydin",
+          "relation": "STAR_OWNER",
+          "to": "AgriciDaniel",
+          "via_repo": "AgriciDaniel/claude-obsidian"
+        }
+      ],
+      "star_paths": [
+        {
+          "from": "efesilaydin",
+          "path_to_account": [],
+          "hops_to_repo": 1,
+          "profile_url": "https://github.com/efesilaydin?tab=stars"
+        },
+        {
+          "from": "avalonreset",
+          "path_to_account": [
+            {
+              "from": "efesilaydin",
+              "relation": "STAR_OWNER",
+              "to": "AgriciDaniel",
+              "via_repo": "AgriciDaniel/claude-obsidian"
+            },
+            {
+              "from": "AgriciDaniel",
+              "relation": "FOLLOWING",
+              "to": "avalonreset"
+            }
+          ],
+          "hops_to_repo": 3,
+          "profile_url": "https://github.com/avalonreset?tab=stars"
+        }
+      ]
+    },
+    "EL4CTEO/fast-anything": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWERS",
+          "to": "abdullahkavakli"
+        },
+        {
+          "from": "abdullahkavakli",
+          "relation": "STAR_OWNER",
+          "to": "EL4CTEO",
+          "via_repo": "EL4CTEO/fast-anything"
+        }
+      ],
+      "star_paths": [
+        {
+          "from": "abdullahkavakli",
+          "path_to_account": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWERS",
+              "to": "abdullahkavakli"
+            }
+          ],
+          "hops_to_repo": 2,
+          "profile_url": "https://github.com/abdullahkavakli?tab=stars"
+        }
+      ]
+    },
+    "elstongun/leviathan": {
+      "owner_path": [
+        {
+          "from": "eylltopcu",
+          "relation": "FOLLOWERS",
+          "to": "alhnesn"
+        },
+        {
+          "from": "alhnesn",
+          "relation": "STAR_OWNER",
+          "to": "elstongun",
+          "via_repo": "elstongun/leviathan"
+        }
+      ],
+      "star_paths": [
+        {
+          "from": "alhnesn",
+          "path_to_account": [
+            {
+              "from": "eylltopcu",
+              "relation": "FOLLOWERS",
+              "to": "alhnesn"
+            }
+          ],
+          "hops_to_repo": 2,
+          "profile_url": "https://github.com/alhnesn?tab=stars"
+        }
+      ]
+    },
+    "get-vix/vix": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWING",
+          "to": "yigitkonur"
+        },
+        {
+          "from": "yigitkonur",
+          "relation": "STAR_OWNER",
+          "to": "get-vix",
+          "via_repo": "get-vix/vix"
+        }
+      ],
+      "star_paths": [
+        {
+          "from": "yigitkonur",
+          "path_to_account": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWING",
+              "to": "yigitkonur"
+            }
+          ],
+          "hops_to_repo": 2,
+          "profile_url": "https://github.com/yigitkonur?tab=stars"
+        }
+      ]
+    },
+    "giancarloerra/SocratiCode": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWERS",
+          "to": "barisdalyan"
+        },
+        {
+          "from": "barisdalyan",
+          "relation": "STAR_OWNER",
+          "to": "giancarloerra",
+          "via_repo": "giancarloerra/SocratiCode"
+        }
+      ],
+      "star_paths": [
+        {
+          "from": "barisdalyan",
+          "path_to_account": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWERS",
+              "to": "barisdalyan"
+            }
+          ],
+          "hops_to_repo": 2,
+          "profile_url": "https://github.com/barisdalyan?tab=stars"
+        },
+        {
+          "from": "giancarloerra",
+          "path_to_account": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWERS",
+              "to": "barisdalyan"
+            },
+            {
+              "from": "barisdalyan",
+              "relation": "STAR_OWNER",
+              "to": "giancarloerra",
+              "via_repo": "giancarloerra/SocratiCode"
+            }
+          ],
+          "hops_to_repo": 3,
+          "profile_url": "https://github.com/giancarloerra?tab=stars"
+        }
+      ]
+    },
+    "tirth8205/code-review-graph": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWERS",
+          "to": "barisdalyan"
+        },
+        {
+          "from": "barisdalyan",
+          "relation": "STAR_OWNER",
+          "to": "tirth8205",
+          "via_repo": "tirth8205/code-review-graph"
+        }
+      ],
+      "star_paths": [
+        {
+          "from": "barisdalyan",
+          "path_to_account": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWERS",
+              "to": "barisdalyan"
+            }
+          ],
+          "hops_to_repo": 2,
+          "profile_url": "https://github.com/barisdalyan?tab=stars"
+        },
+        {
+          "from": "tirth8205",
+          "path_to_account": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWERS",
+              "to": "barisdalyan"
+            },
+            {
+              "from": "barisdalyan",
+              "relation": "STAR_OWNER",
+              "to": "tirth8205",
+              "via_repo": "tirth8205/code-review-graph"
+            }
+          ],
+          "hops_to_repo": 3,
+          "profile_url": "https://github.com/tirth8205?tab=stars"
+        }
+      ]
+    },
+    "mksglu/context-mode": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWERS",
+          "to": "barisdalyan"
+        },
+        {
+          "from": "barisdalyan",
+          "relation": "STAR_OWNER",
+          "to": "mksglu",
+          "via_repo": "mksglu/context-mode"
+        }
+      ],
+      "star_paths": [
+        {
+          "from": "barisdalyan",
+          "path_to_account": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWERS",
+              "to": "barisdalyan"
+            }
+          ],
+          "hops_to_repo": 2,
+          "profile_url": "https://github.com/barisdalyan?tab=stars"
+        },
+        {
+          "from": "f",
+          "path_to_account": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWING",
+              "to": "f"
+            }
+          ],
+          "hops_to_repo": 2,
+          "profile_url": "https://github.com/f?tab=stars"
+        },
+        {
+          "from": "yigitkonur",
+          "path_to_account": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWING",
+              "to": "yigitkonur"
+            }
+          ],
+          "hops_to_repo": 2,
+          "profile_url": "https://github.com/yigitkonur?tab=stars"
+        },
+        {
+          "from": "mksglu",
+          "path_to_account": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWERS",
+              "to": "barisdalyan"
+            },
+            {
+              "from": "barisdalyan",
+              "relation": "STAR_OWNER",
+              "to": "mksglu",
+              "via_repo": "mksglu/context-mode"
+            }
+          ],
+          "hops_to_repo": 3,
+          "profile_url": "https://github.com/mksglu?tab=stars"
+        },
+        {
+          "from": "xerj-org",
+          "path_to_account": [
+            {
+              "from": "efesilaydin",
+              "relation": "STAR_OWNER",
+              "to": "sickn33",
+              "via_repo": "sickn33/agentic-awesome-skills"
+            },
+            {
+              "from": "sickn33",
+              "relation": "FOLLOWING",
+              "to": "xerj-org"
+            }
+          ],
+          "hops_to_repo": 3,
+          "profile_url": "https://github.com/xerj-org?tab=stars"
+        }
+      ]
+    },
+    "memvid/memvid": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWERS",
+          "to": "abdullahkavakli"
+        },
+        {
+          "from": "abdullahkavakli",
+          "relation": "STAR_OWNER",
+          "to": "memvid",
+          "via_repo": "memvid/memvid"
+        }
+      ],
+      "star_paths": [
+        {
+          "from": "abdullahkavakli",
+          "path_to_account": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWERS",
+              "to": "abdullahkavakli"
+            }
+          ],
+          "hops_to_repo": 2,
+          "profile_url": "https://github.com/abdullahkavakli?tab=stars"
+        },
+        {
+          "from": "barisdalyan",
+          "path_to_account": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWERS",
+              "to": "barisdalyan"
+            }
+          ],
+          "hops_to_repo": 2,
+          "profile_url": "https://github.com/barisdalyan?tab=stars"
+        }
+      ]
+    },
+    "mem0ai/mem0": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWERS",
+          "to": "barisdalyan"
+        },
+        {
+          "from": "barisdalyan",
+          "relation": "STAR_OWNER",
+          "to": "mem0ai",
+          "via_repo": "mem0ai/mem0"
+        }
+      ],
+      "star_paths": [
+        {
+          "from": "barisdalyan",
+          "path_to_account": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWERS",
+              "to": "barisdalyan"
+            }
+          ],
+          "hops_to_repo": 2,
+          "profile_url": "https://github.com/barisdalyan?tab=stars"
+        },
+        {
+          "from": "affaan-m",
+          "path_to_account": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWERS",
+              "to": "alpercun"
+            },
+            {
+              "from": "alpercun",
+              "relation": "STAR_OWNER",
+              "to": "affaan-m",
+              "via_repo": "affaan-m/ECC"
+            }
+          ],
+          "hops_to_repo": 3,
+          "profile_url": "https://github.com/affaan-m?tab=stars"
+        }
+      ]
+    },
+    "johnisking/token-cost-by-language": {
+      "owner_path": null,
+      "star_paths": [],
+      "document_link": {
+        "from_repo": "teamchong/pxpipe",
+        "source": "FINDINGS.md",
+        "ref": "c47b415e8ce19b6b777c375112a6ccd3e5204700",
+        "relation": "DOCUMENT_REFERENCE (not a follow/star)",
+        "url": "https://github.com/teamchong/pxpipe/blob/c47b415e8ce19b6b777c375112a6ccd3e5204700/FINDINGS.md#L11-L18"
+      }
+    },
+    "danielle34/cavewoman": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWERS",
+          "to": "alpercun"
+        },
+        {
+          "from": "alpercun",
+          "relation": "STAR_OWNER",
+          "to": "JuliusBrussee",
+          "via_repo": "JuliusBrussee/caveman"
+        },
+        {
+          "from": "JuliusBrussee",
+          "relation": "STAR_OWNER",
+          "to": "danielle34",
+          "via_repo": "danielle34/cavewoman"
+        }
+      ],
+      "star_paths": [
+        {
+          "from": "JuliusBrussee",
+          "path_to_account": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWERS",
+              "to": "alpercun"
+            },
+            {
+              "from": "alpercun",
+              "relation": "STAR_OWNER",
+              "to": "JuliusBrussee",
+              "via_repo": "JuliusBrussee/caveman"
+            }
+          ],
+          "hops_to_repo": 3,
+          "profile_url": "https://github.com/JuliusBrussee?tab=stars"
+        }
+      ]
+    },
+    "JuliusBrussee/cavemem": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWERS",
+          "to": "alpercun"
+        },
+        {
+          "from": "alpercun",
+          "relation": "STAR_OWNER",
+          "to": "JuliusBrussee",
+          "via_repo": "JuliusBrussee/caveman"
+        }
+      ],
+      "star_paths": [
+        {
+          "from": "JuliusBrussee",
+          "path_to_account": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWERS",
+              "to": "alpercun"
+            },
+            {
+              "from": "alpercun",
+              "relation": "STAR_OWNER",
+              "to": "JuliusBrussee",
+              "via_repo": "JuliusBrussee/caveman"
+            }
+          ],
+          "hops_to_repo": 3,
+          "profile_url": "https://github.com/JuliusBrussee?tab=stars"
+        }
+      ]
+    },
+    "quarqlabs/argus": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWERS",
+          "to": "alpercun"
+        },
+        {
+          "from": "alpercun",
+          "relation": "STAR_OWNER",
+          "to": "affaan-m",
+          "via_repo": "affaan-m/ECC"
+        },
+        {
+          "from": "affaan-m",
+          "relation": "STAR_OWNER",
+          "to": "quarqlabs",
+          "via_repo": "quarqlabs/argus"
+        }
+      ],
+      "star_paths": [
+        {
+          "from": "affaan-m",
+          "path_to_account": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWERS",
+              "to": "alpercun"
+            },
+            {
+              "from": "alpercun",
+              "relation": "STAR_OWNER",
+              "to": "affaan-m",
+              "via_repo": "affaan-m/ECC"
+            }
+          ],
+          "hops_to_repo": 3,
+          "profile_url": "https://github.com/affaan-m?tab=stars"
+        }
+      ]
+    },
+    "topoteretes/cognee": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWERS",
+          "to": "alpercun"
+        },
+        {
+          "from": "alpercun",
+          "relation": "STAR_OWNER",
+          "to": "affaan-m",
+          "via_repo": "affaan-m/ECC"
+        },
+        {
+          "from": "affaan-m",
+          "relation": "STAR_OWNER",
+          "to": "topoteretes",
+          "via_repo": "topoteretes/cognee"
+        }
+      ],
+      "star_paths": [
+        {
+          "from": "affaan-m",
+          "path_to_account": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWERS",
+              "to": "alpercun"
+            },
+            {
+              "from": "alpercun",
+              "relation": "STAR_OWNER",
+              "to": "affaan-m",
+              "via_repo": "affaan-m/ECC"
+            }
+          ],
+          "hops_to_repo": 3,
+          "profile_url": "https://github.com/affaan-m?tab=stars"
+        }
+      ]
+    },
+    "gannonh/memento-mcp": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWERS",
+          "to": "alpercun"
+        },
+        {
+          "from": "alpercun",
+          "relation": "STAR_OWNER",
+          "to": "affaan-m",
+          "via_repo": "affaan-m/ECC"
+        },
+        {
+          "from": "affaan-m",
+          "relation": "STAR_OWNER",
+          "to": "gannonh",
+          "via_repo": "gannonh/memento-mcp"
+        }
+      ],
+      "star_paths": [
+        {
+          "from": "affaan-m",
+          "path_to_account": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWERS",
+              "to": "alpercun"
+            },
+            {
+              "from": "alpercun",
+              "relation": "STAR_OWNER",
+              "to": "affaan-m",
+              "via_repo": "affaan-m/ECC"
+            }
+          ],
+          "hops_to_repo": 3,
+          "profile_url": "https://github.com/affaan-m?tab=stars"
+        }
+      ]
+    },
+    "probelabs/probe": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWERS",
+          "to": "alpercun"
+        },
+        {
+          "from": "alpercun",
+          "relation": "STAR_OWNER",
+          "to": "affaan-m",
+          "via_repo": "affaan-m/ECC"
+        },
+        {
+          "from": "affaan-m",
+          "relation": "STAR_OWNER",
+          "to": "probelabs",
+          "via_repo": "probelabs/probe"
+        }
+      ],
+      "star_paths": [
+        {
+          "from": "affaan-m",
+          "path_to_account": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWERS",
+              "to": "alpercun"
+            },
+            {
+              "from": "alpercun",
+              "relation": "STAR_OWNER",
+              "to": "affaan-m",
+              "via_repo": "affaan-m/ECC"
+            }
+          ],
+          "hops_to_repo": 3,
+          "profile_url": "https://github.com/affaan-m?tab=stars"
+        }
+      ]
+    },
+    "gastownhall/beads": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWING",
+          "to": "ahmetb"
+        },
+        {
+          "from": "ahmetb",
+          "relation": "STAR_OWNER",
+          "to": "gastownhall",
+          "via_repo": "gastownhall/beads"
+        }
+      ],
+      "star_paths": [
+        {
+          "from": "ahmetb",
+          "path_to_account": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWING",
+              "to": "ahmetb"
+            }
+          ],
+          "hops_to_repo": 2,
+          "profile_url": "https://github.com/ahmetb?tab=stars"
+        }
+      ]
+    },
+    "deepseek-ai/DeepSeek-OCR": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWERS",
+          "to": "GormYa"
+        },
+        {
+          "from": "GormYa",
+          "relation": "STAR_OWNER",
+          "to": "deepseek-ai",
+          "via_repo": "deepseek-ai/deepseek-harness"
+        }
+      ],
+      "star_paths": [
+        {
+          "from": "teamchong",
+          "path_to_account": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWERS",
+              "to": "abdullahkavakli"
+            },
+            {
+              "from": "abdullahkavakli",
+              "relation": "STAR_OWNER",
+              "to": "teamchong",
+              "via_repo": "teamchong/pxpipe"
+            }
+          ],
+          "hops_to_repo": 3,
+          "profile_url": "https://github.com/teamchong?tab=stars"
+        }
+      ]
+    },
+    "alexgreensh/token-optimizer": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWERS",
+          "to": "alpercun"
+        },
+        {
+          "from": "alpercun",
+          "relation": "STAR_OWNER",
+          "to": "affaan-m",
+          "via_repo": "affaan-m/ECC"
+        },
+        {
+          "from": "affaan-m",
+          "relation": "STAR_OWNER",
+          "to": "gannonh",
+          "via_repo": "gannonh/memento-mcp"
+        },
+        {
+          "from": "gannonh",
+          "relation": "STAR_OWNER",
+          "to": "alexgreensh",
+          "via_repo": "alexgreensh/token-optimizer"
+        }
+      ],
+      "star_paths": [
+        {
+          "from": "gannonh",
+          "path_to_account": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWERS",
+              "to": "alpercun"
+            },
+            {
+              "from": "alpercun",
+              "relation": "STAR_OWNER",
+              "to": "affaan-m",
+              "via_repo": "affaan-m/ECC"
+            },
+            {
+              "from": "affaan-m",
+              "relation": "STAR_OWNER",
+              "to": "gannonh",
+              "via_repo": "gannonh/memento-mcp"
+            }
+          ],
+          "hops_to_repo": 4,
+          "profile_url": "https://github.com/gannonh?tab=stars"
+        }
+      ]
+    },
+    "pbakaus/agent-reviews": {
+      "owner_path": [
+        {
+          "from": "efesilaydin",
+          "relation": "STAR_OWNER",
+          "to": "AgriciDaniel",
+          "via_repo": "AgriciDaniel/claude-obsidian"
+        },
+        {
+          "from": "AgriciDaniel",
+          "relation": "STAR_OWNER",
+          "to": "pbakaus",
+          "via_repo": "pbakaus/impeccable"
+        }
+      ],
+      "star_paths": [
+        {
+          "from": "gannonh",
+          "path_to_account": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWERS",
+              "to": "alpercun"
+            },
+            {
+              "from": "alpercun",
+              "relation": "STAR_OWNER",
+              "to": "affaan-m",
+              "via_repo": "affaan-m/ECC"
+            },
+            {
+              "from": "affaan-m",
+              "relation": "STAR_OWNER",
+              "to": "gannonh",
+              "via_repo": "gannonh/memento-mcp"
+            }
+          ],
+          "hops_to_repo": 4,
+          "profile_url": "https://github.com/gannonh?tab=stars"
+        }
+      ]
+    },
+    "conorluddy/tokenblast.cc": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWERS",
+          "to": "barisdalyan"
+        },
+        {
+          "from": "barisdalyan",
+          "relation": "STAR_OWNER",
+          "to": "mksglu",
+          "via_repo": "mksglu/context-mode"
+        },
+        {
+          "from": "mksglu",
+          "relation": "STAR_OWNER",
+          "to": "conorluddy",
+          "via_repo": "conorluddy/tokenblast.cc"
+        }
+      ],
+      "star_paths": [
+        {
+          "from": "mksglu",
+          "path_to_account": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWERS",
+              "to": "barisdalyan"
+            },
+            {
+              "from": "barisdalyan",
+              "relation": "STAR_OWNER",
+              "to": "mksglu",
+              "via_repo": "mksglu/context-mode"
+            }
+          ],
+          "hops_to_repo": 3,
+          "profile_url": "https://github.com/mksglu?tab=stars"
+        }
+      ]
+    },
+    "giancarloerra/januscope": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWERS",
+          "to": "barisdalyan"
+        },
+        {
+          "from": "barisdalyan",
+          "relation": "STAR_OWNER",
+          "to": "giancarloerra",
+          "via_repo": "giancarloerra/SocratiCode"
+        }
+      ],
+      "star_paths": [
+        {
+          "from": "giancarloerra",
+          "path_to_account": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWERS",
+              "to": "barisdalyan"
+            },
+            {
+              "from": "barisdalyan",
+              "relation": "STAR_OWNER",
+              "to": "giancarloerra",
+              "via_repo": "giancarloerra/SocratiCode"
+            }
+          ],
+          "hops_to_repo": 3,
+          "profile_url": "https://github.com/giancarloerra?tab=stars"
+        }
+      ]
+    }
+  }
+}

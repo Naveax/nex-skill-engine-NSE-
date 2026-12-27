@@ -1,0 +1,570 @@
+{
+  "attempted_list_tasks": 456,
+  "unique_account_tab_pairs": 453,
+  "unique_profile_pages": 618,
+  "successful_profile_pages": 569,
+  "page_status_counts": {
+    "OK": 569,
+    "HTTP_404": 25,
+    "TAB_NOT_CONFIRMED": 24
+  },
+  "accounts_attempted": 184,
+  "accounts_follow_lists_attempted": 184,
+  "accounts_both_follow_lists_complete": 63,
+  "completed_account_tab_pairs": 205,
+  "incomplete_account_tab_pairs": 248,
+  "seed_accounts_both_complete": 9,
+  "seed_direct_neighbor_accounts_including_other_seeds": 256,
+  "seed_direct_nonseed_accounts": 246,
+  "seed_direct_nonseed_accounts_with_follow_list_attempt": 130,
+  "seed_direct_nonseed_accounts_both_complete": 49,
+  "observed_panel_relation_rows": 14238,
+  "unique_directed_follow_edges": 13921,
+  "unique_social_accounts": 10007,
+  "unique_star_records": 4339,
+  "unique_starred_repositories": 3817,
+  "star_keyword_candidates": 1134,
+  "unique_star_owners": 2649,
+  "reachable_accounts_including_star_owners": 12294,
+  "reachable_hop_histogram": {
+    "0": 10,
+    "1": 376,
+    "2": 9709,
+    "3": 1984,
+    "4": 215
+  },
+  "seed_star_records": 282,
+  "rounds": [
+    {
+      "file": "seed",
+      "tasks": 30
+    },
+    {
+      "file": "round2",
+      "tasks": 174
+    },
+    {
+      "file": "round3",
+      "tasks": 152
+    },
+    {
+      "file": "round4",
+      "tasks": 100
+    }
+  ],
+  "repository_search_groups": 31,
+  "repository_search_pages": 61,
+  "repository_search_count": 5359,
+  "repository_search_owner_count": 154,
+  "repository_search_keyword_candidates": 190,
+  "repository_search_errors": 15,
+  "search_rate_limited": true,
+  "repository_overlap_star_search": 165,
+  "unique_repository_metadata_union": 9011,
+  "scope_date": "2026-12-28 Europe/Istanbul",
+  "donors_pinned": 40,
+  "source_tree_count": 36,
+  "files_retrieved": 89,
+  "source_code_files_retrieved": 25,
+  "source_file_lines_retrieved": 35151,
+  "search_batches": [
+    {
+      "id": 0,
+      "accounts": 8,
+      "pages": [
+        {
+          "page": 1,
+          "results": 100
+        },
+        {
+          "page": 2,
+          "results": 100
+        },
+        {
+          "page": 3,
+          "results": 100
+        },
+        {
+          "page": 4,
+          "results": 100
+        },
+        {
+          "page": 5,
+          "results": 100
+        },
+        {
+          "page": 6,
+          "results": 100
+        },
+        {
+          "page": 7,
+          "results": 100
+        },
+        {
+          "page": 8,
+          "results": 100
+        }
+      ],
+      "status": "PAGE_CAP"
+    },
+    {
+      "id": 1,
+      "accounts": 8,
+      "pages": [
+        {
+          "page": 1,
+          "results": 100
+        },
+        {
+          "page": 2,
+          "results": 100
+        },
+        {
+          "page": 3,
+          "results": 60
+        }
+      ],
+      "status": "ENDED_BELOW_PAGE_LIMIT"
+    },
+    {
+      "id": 2,
+      "accounts": 8,
+      "pages": [
+        {
+          "page": 1,
+          "results": 100
+        },
+        {
+          "page": 2,
+          "results": 100
+        },
+        {
+          "page": 3,
+          "results": 35
+        }
+      ],
+      "status": "ENDED_BELOW_PAGE_LIMIT"
+    },
+    {
+      "id": 3,
+      "accounts": 8,
+      "pages": [
+        {
+          "page": 1,
+          "results": 100
+        },
+        {
+          "page": 2,
+          "results": 100
+        },
+        {
+          "page": 3,
+          "results": 27
+        }
+      ],
+      "status": "ENDED_BELOW_PAGE_LIMIT"
+    },
+    {
+      "id": 4,
+      "accounts": 8,
+      "pages": [
+        {
+          "page": 1,
+          "results": 100
+        },
+        {
+          "page": 2,
+          "results": 84
+        }
+      ],
+      "status": "ENDED_BELOW_PAGE_LIMIT"
+    },
+    {
+      "id": 5,
+      "accounts": 8,
+      "pages": [
+        {
+          "page": 1,
+          "results": 100
+        },
+        {
+          "page": 2,
+          "results": 100
+        },
+        {
+          "page": 3,
+          "results": 51
+        }
+      ],
+      "status": "ENDED_BELOW_PAGE_LIMIT"
+    },
+    {
+      "id": 6,
+      "accounts": 8,
+      "pages": [
+        {
+          "page": 1,
+          "results": 100
+        },
+        {
+          "page": 2,
+          "results": 73
+        }
+      ],
+      "status": "ENDED_BELOW_PAGE_LIMIT"
+    },
+    {
+      "id": 7,
+      "accounts": 8,
+      "pages": [
+        {
+          "page": 1,
+          "results": 100
+        },
+        {
+          "page": 2,
+          "results": 100
+        },
+        {
+          "page": 3,
+          "results": 100
+        },
+        {
+          "page": 4,
+          "results": 100
+        },
+        {
+          "page": 5,
+          "results": 92
+        }
+      ],
+      "status": "ENDED_BELOW_PAGE_LIMIT"
+    },
+    {
+      "id": 8,
+      "accounts": 8,
+      "pages": [
+        {
+          "page": 1,
+          "results": 100
+        },
+        {
+          "page": 2,
+          "results": 51
+        }
+      ],
+      "status": "ENDED_BELOW_PAGE_LIMIT"
+    },
+    {
+      "id": 9,
+      "accounts": 8,
+      "pages": [
+        {
+          "page": 1,
+          "results": 100
+        },
+        {
+          "page": 2,
+          "results": 100
+        },
+        {
+          "page": 3,
+          "results": 26
+        }
+      ],
+      "status": "ENDED_BELOW_PAGE_LIMIT"
+    },
+    {
+      "id": 10,
+      "accounts": 8,
+      "pages": [
+        {
+          "page": 1,
+          "results": 100
+        },
+        {
+          "page": 2,
+          "results": 100
+        },
+        {
+          "page": 3,
+          "results": 100
+        },
+        {
+          "page": 4,
+          "results": 100
+        },
+        {
+          "page": 5,
+          "results": 100
+        },
+        {
+          "page": 6,
+          "results": 100
+        }
+      ],
+      "status": "RATE_LIMITED"
+    },
+    {
+      "id": 11,
+      "accounts": 8,
+      "pages": [
+        {
+          "page": 1,
+          "results": 100
+        },
+        {
+          "page": 2,
+          "results": 82
+        }
+      ],
+      "status": "ENDED_BELOW_PAGE_LIMIT"
+    },
+    {
+      "id": 12,
+      "accounts": 8,
+      "pages": [
+        {
+          "page": 1,
+          "results": 100
+        },
+        {
+          "page": 2,
+          "results": 100
+        },
+        {
+          "page": 3,
+          "results": 57
+        }
+      ],
+      "status": "ENDED_BELOW_PAGE_LIMIT"
+    },
+    {
+      "id": 13,
+      "accounts": 8,
+      "pages": [
+        {
+          "page": 1,
+          "results": 100
+        },
+        {
+          "page": 2,
+          "results": 100
+        },
+        {
+          "page": 3,
+          "results": 100
+        },
+        {
+          "page": 4,
+          "results": 5
+        }
+      ],
+      "status": "ENDED_BELOW_PAGE_LIMIT"
+    },
+    {
+      "id": 14,
+      "accounts": 8,
+      "pages": [
+        {
+          "page": 1,
+          "results": 100
+        },
+        {
+          "page": 2,
+          "results": 52
+        }
+      ],
+      "status": "ENDED_BELOW_PAGE_LIMIT"
+    },
+    {
+      "id": 15,
+      "accounts": 8,
+      "pages": [
+        {
+          "page": 1,
+          "results": 100
+        },
+        {
+          "page": 2,
+          "results": 100
+        },
+        {
+          "page": 3,
+          "results": 32
+        }
+      ],
+      "status": "ENDED_BELOW_PAGE_LIMIT"
+    },
+    {
+      "id": 16,
+      "accounts": 8,
+      "pages": [
+        {
+          "page": 1,
+          "results": 100
+        },
+        {
+          "page": 2,
+          "results": 100
+        },
+        {
+          "page": 3,
+          "results": 32
+        }
+      ],
+      "status": "ENDED_BELOW_PAGE_LIMIT"
+    },
+    {
+      "id": 17,
+      "accounts": 8,
+      "pages": [
+        {
+          "page": 1,
+          "results": 100
+        }
+      ],
+      "status": "RATE_LIMITED"
+    },
+    {
+      "id": 18,
+      "accounts": 8,
+      "pages": [
+        {
+          "page": 1,
+          "results": 100
+        }
+      ],
+      "status": "RATE_LIMITED"
+    },
+    {
+      "id": 19,
+      "accounts": 8,
+      "pages": [
+        {
+          "page": 1,
+          "results": 100
+        }
+      ],
+      "status": "RATE_LIMITED"
+    },
+    {
+      "id": 20,
+      "accounts": 8,
+      "pages": [
+        {
+          "page": 1,
+          "results": 100
+        }
+      ],
+      "status": "RATE_LIMITED"
+    },
+    {
+      "id": 21,
+      "accounts": 8,
+      "pages": [],
+      "status": "RATE_LIMITED"
+    },
+    {
+      "id": 22,
+      "accounts": 8,
+      "pages": [],
+      "status": "RATE_LIMITED"
+    },
+    {
+      "id": 23,
+      "accounts": 8,
+      "pages": [],
+      "status": "RATE_LIMITED"
+    },
+    {
+      "id": 24,
+      "accounts": 8,
+      "pages": [],
+      "status": "RATE_LIMITED"
+    },
+    {
+      "id": 25,
+      "accounts": 8,
+      "pages": [],
+      "status": "RATE_LIMITED"
+    },
+    {
+      "id": 26,
+      "accounts": 8,
+      "pages": [],
+      "status": "RATE_LIMITED"
+    },
+    {
+      "id": 27,
+      "accounts": 8,
+      "pages": [],
+      "status": "RATE_LIMITED"
+    },
+    {
+      "id": 28,
+      "accounts": 8,
+      "pages": [],
+      "status": "RATE_LIMITED"
+    },
+    {
+      "id": 29,
+      "accounts": 8,
+      "pages": [],
+      "status": "RATE_LIMITED"
+    },
+    {
+      "id": 30,
+      "accounts": 6,
+      "pages": [],
+      "status": "RATE_LIMITED"
+    }
+  ],
+  "limitations": [
+    "Profile page caps; not all second- or third-hop accounts' repositories inspected",
+    "showhe-dev public list tabs returned HTTP 404 in this wave",
+    "Search secondary rate limiter stopped 15 groups; no further search retry",
+    "Public profile lists can change; no private browsing evidence",
+    "Keyword L0 results can be irrelevant; no adoption by metadata alone",
+    "No raw full social graph published",
+    "No live Tokonom benchmark; no vendor binaries or scripts executed"
+  ],
+  "prior_exact_match_scan": [
+    {
+      "path": "research/token-efficiency-wave3/SOURCE_INDEX.csv",
+      "bytes": 56909
+    },
+    {
+      "path": "research/token-efficiency-wave3/extended/incremental/INCREMENTAL_SOURCES.tsv",
+      "bytes": 6204
+    },
+    {
+      "path": "research/token-efficiency-wave3/PINNED_DONOR_INDEX.json",
+      "bytes": 36371
+    },
+    {
+      "path": "research/token-efficiency-wave4/execution/PINNED_SOURCE_EVIDENCE.json",
+      "bytes": 3456
+    },
+    {
+      "path": "research/token-efficiency-wave5/WAVE5_SOURCE_INDEX.csv",
+      "bytes": 15802
+    },
+    {
+      "path": "research/token-efficiency-wave4/METHOD_SOURCE_INDEX.csv",
+      "bytes": 22342
+    },
+    {
+      "path": "research/donor-analysis/DONOR_COMPONENTS.jsonl",
+      "bytes": 82342
+    },
+    {
+      "path": "research/donor-analysis/skill_donor_components.jsonl",
+      "bytes": 14668
+    },
+    {
+      "path": "research/token-efficiency-wave3/RESEARCH_SYNTHESIS.md",
+      "bytes": 10053
+    }
+  ]
+}

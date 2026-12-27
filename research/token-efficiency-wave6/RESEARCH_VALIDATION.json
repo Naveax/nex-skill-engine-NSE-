@@ -1,0 +1,18 @@
+{
+  "checks": {
+    "distinct_donors": true,
+    "sha_valid": true,
+    "source_file_count": true,
+    "all_ranked": true,
+    "ranked_known": true,
+    "graph_union": true,
+    "all_json_parsed": true,
+    "source_links_pinned": true,
+    "no_prior_paths": true,
+    "candidate_dedup": true
+  },
+  "status": "PASS",
+  "vendor_code_executed": false,
+  "live_tokonom": "NOT_RUN",
+  "runtime_modified": false
+}

@@ -1,0 +1,1098 @@
+{
+  "scope": "40 commit pins, 89 retrieved source/document files; not executed",
+  "donors": [
+    {
+      "repo": "uurtech/tokener",
+      "branch": "master",
+      "sha": "34c22781dc717d3e02661c4f6cbe1eabd1f870ec",
+      "tree": "24ded5c5b1bd22a1653f45ae99cbe23b886ef204",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "description": null,
+      "archived": false,
+      "tree_blob_count": 122,
+      "tree_truncated": false,
+      "prior_exact_mentions": [],
+      "evidence_files": [
+        {
+          "path": "docs/COST_MODEL.md",
+          "lines": 182,
+          "url": "https://github.com/uurtech/tokener/blob/34c22781dc717d3e02661c4f6cbe1eabd1f870ec/docs/COST_MODEL.md"
+        },
+        {
+          "path": "README.tr.md",
+          "lines": 389,
+          "url": "https://github.com/uurtech/tokener/blob/34c22781dc717d3e02661c4f6cbe1eabd1f870ec/README.tr.md"
+        },
+        {
+          "path": "gateway/src/budget.ts",
+          "lines": 104,
+          "url": "https://github.com/uurtech/tokener/blob/34c22781dc717d3e02661c4f6cbe1eabd1f870ec/gateway/src/budget.ts"
+        },
+        {
+          "path": "gateway/src/usage.ts",
+          "lines": 52,
+          "url": "https://github.com/uurtech/tokener/blob/34c22781dc717d3e02661c4f6cbe1eabd1f870ec/gateway/src/usage.ts"
+        },
+        {
+          "path": "gateway/src/policy.ts",
+          "lines": 257,
+          "url": "https://github.com/uurtech/tokener/blob/34c22781dc717d3e02661c4f6cbe1eabd1f870ec/gateway/src/policy.ts"
+        },
+        {
+          "path": "gateway/src/policy-state.ts",
+          "lines": 158,
+          "url": "https://github.com/uurtech/tokener/blob/34c22781dc717d3e02661c4f6cbe1eabd1f870ec/gateway/src/policy-state.ts"
+        }
+      ]
+    },
+    {
+      "repo": "standardgalactic/token-opt",
+      "branch": "master",
+      "sha": "d04bcb90197b20ab3f8a855cc99ee85a6324cd8c",
+      "tree": "2f1f2b3e7a09ee9a861b5c33bea3a3976986886c",
+      "license": "NOASSERTION",
+      "fork": true,
+      "parent": "lukaslaobeyer/token-opt",
+      "description": "Code for ICML 2025 Paper \"Highly Compressed Tokenizer Can Generate Without Training\"",
+      "archived": false,
+      "tree_blob_count": 26,
+      "tree_truncated": false,
+      "prior_exact_mentions": [],
+      "evidence_files": [
+        {
+          "path": "README.md",
+          "lines": 43,
+          "url": "https://github.com/standardgalactic/token-opt/blob/d04bcb90197b20ab3f8a855cc99ee85a6324cd8c/README.md"
+        }
+      ]
+    },
+    {
+      "repo": "standardgalactic/ocontext",
+      "branch": "main",
+      "sha": "141745e5a816acb820747d05abaee6673f1b86c9",
+      "tree": "657d9c25f688dfe61fd7799490a4362d1b9507cf",
+      "license": "MIT",
+      "fork": true,
+      "parent": "marcelbischoff/ocontext",
+      "description": null,
+      "archived": false,
+      "tree_blob_count": 21,
+      "tree_truncated": false,
+      "prior_exact_mentions": [],
+      "evidence_files": [
+        {
+          "path": "README.md",
+          "lines": 20,
+          "url": "https://github.com/standardgalactic/ocontext/blob/141745e5a816acb820747d05abaee6673f1b86c9/README.md"
+        }
+      ]
+    },
+    {
+      "repo": "teamchong/pxpipe",
+      "branch": "main",
+      "sha": "c47b415e8ce19b6b777c375112a6ccd3e5204700",
+      "tree": "4a944a2be3e84690ddda253d6f824a12f18066e9",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "description": "cut Claude Code token usage by rendering text context as images",
+      "archived": false,
+      "tree_blob_count": 5709,
+      "tree_truncated": false,
+      "prior_exact_mentions": [],
+      "evidence_files": [
+        {
+          "path": "docs/MODEL_RENDER_PROFILES.md",
+          "lines": 135,
+          "url": "https://github.com/teamchong/pxpipe/blob/c47b415e8ce19b6b777c375112a6ccd3e5204700/docs/MODEL_RENDER_PROFILES.md"
+        },
+        {
+          "path": "eval/sol-profile/README.md",
+          "lines": 200,
+          "url": "https://github.com/teamchong/pxpipe/blob/c47b415e8ce19b6b777c375112a6ccd3e5204700/eval/sol-profile/README.md"
+        },
+        {
+          "path": "FINDINGS.md",
+          "lines": 860,
+          "url": "https://github.com/teamchong/pxpipe/blob/c47b415e8ce19b6b777c375112a6ccd3e5204700/FINDINGS.md"
+        },
+        {
+          "path": "src/core/transform.ts",
+          "lines": 3296,
+          "url": "https://github.com/teamchong/pxpipe/blob/c47b415e8ce19b6b777c375112a6ccd3e5204700/src/core/transform.ts"
+        }
+      ]
+    },
+    {
+      "repo": "xerj-org/xerj",
+      "branch": "main",
+      "sha": "4206aa77642eb823dd0dcada40050191ffd403b6",
+      "tree": "73cca4dc84d517dd101a931145c0650d96138168",
+      "license": "Apache-2.0",
+      "fork": false,
+      "parent": null,
+      "description": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
+      "archived": false,
+      "tree_blob_count": 4376,
+      "tree_truncated": false,
+      "prior_exact_mentions": [],
+      "evidence_files": [
+        {
+          "path": "README.md",
+          "lines": 985,
+          "url": "https://github.com/xerj-org/xerj/blob/4206aa77642eb823dd0dcada40050191ffd403b6/README.md"
+        },
+        {
+          "path": "benchmarks/agent-memory/README.md",
+          "lines": 124,
+          "url": "https://github.com/xerj-org/xerj/blob/4206aa77642eb823dd0dcada40050191ffd403b6/benchmarks/agent-memory/README.md"
+        },
+        {
+          "path": "benchmarks/corpus-ab-2026-10/RESULTS.md",
+          "lines": 131,
+          "url": "https://github.com/xerj-org/xerj/blob/4206aa77642eb823dd0dcada40050191ffd403b6/benchmarks/corpus-ab-2026-10/RESULTS.md"
+        },
+        {
+          "path": "docs/case-studies/reference-coding/COSTS.md",
+          "lines": 74,
+          "url": "https://github.com/xerj-org/xerj/blob/4206aa77642eb823dd0dcada40050191ffd403b6/docs/case-studies/reference-coding/COSTS.md"
+        },
+        {
+          "path": "docs/case-studies/reference-coding/SUMMARY.md",
+          "lines": 60,
+          "url": "https://github.com/xerj-org/xerj/blob/4206aa77642eb823dd0dcada40050191ffd403b6/docs/case-studies/reference-coding/SUMMARY.md"
+        },
+        {
+          "path": "docs/CORPUS_HUB_V2_IMPLEMENTATION.md",
+          "lines": 756,
+          "url": "https://github.com/xerj-org/xerj/blob/4206aa77642eb823dd0dcada40050191ffd403b6/docs/CORPUS_HUB_V2_IMPLEMENTATION.md"
+        }
+      ]
+    },
+    {
+      "repo": "iwe-org/iwe",
+      "branch": "master",
+      "sha": "5b5fa59cd5ff1c4c6eb27dc59ea824b0ebddc61d",
+      "tree": "c6e6b64f942fa8743f76174bd38f00ac8ee09d1c",
+      "license": "Apache-2.0",
+      "fork": false,
+      "parent": null,
+      "description": "Markdown knowledge graph — persistent memory for you and your AI agents",
+      "archived": false,
+      "tree_blob_count": 502,
+      "tree_truncated": false,
+      "prior_exact_mentions": [],
+      "evidence_files": [
+        {
+          "path": "crates/diwe/src/retrieve.rs",
+          "lines": 318,
+          "url": "https://github.com/iwe-org/iwe/blob/5b5fa59cd5ff1c4c6eb27dc59ea824b0ebddc61d/crates/diwe/src/retrieve.rs"
+        },
+        {
+          "path": "docs/mcp.md",
+          "lines": 198,
+          "url": "https://github.com/iwe-org/iwe/blob/5b5fa59cd5ff1c4c6eb27dc59ea824b0ebddc61d/docs/mcp.md"
+        }
+      ]
+    },
+    {
+      "repo": "trailhq/Trail-Code",
+      "branch": "main",
+      "sha": "6e113b786a9bcd148885d65c54d0dae4995f378a",
+      "tree": "739c4a57941f16bc8e8ee5dd8713cc4dcfba0593",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "description": "One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code and your team's past decisions, so they pick up where you left off.",
+      "archived": false,
+      "tree_blob_count": 1567,
+      "tree_truncated": false,
+      "prior_exact_mentions": [],
+      "evidence_files": [
+        {
+          "path": "src/context/savings.ts",
+          "lines": 177,
+          "url": "https://github.com/trailhq/Trail-Code/blob/6e113b786a9bcd148885d65c54d0dae4995f378a/src/context/savings.ts"
+        },
+        {
+          "path": "src/ask/graphrank.ts",
+          "lines": 188,
+          "url": "https://github.com/trailhq/Trail-Code/blob/6e113b786a9bcd148885d65c54d0dae4995f378a/src/ask/graphrank.ts"
+        },
+        {
+          "path": "src/graph/extract-cache.ts",
+          "lines": 394,
+          "url": "https://github.com/trailhq/Trail-Code/blob/6e113b786a9bcd148885d65c54d0dae4995f378a/src/graph/extract-cache.ts"
+        }
+      ]
+    },
+    {
+      "repo": "KnowifyLab/Understand-Anything",
+      "branch": "main",
+      "sha": "c52a8315e7e6df3c56cac6313a3d3dd9cbd7900a",
+      "tree": "de321f440989657fc9f66f4f3b2a56bad2b2820e",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
+      "archived": false,
+      "tree_blob_count": 721,
+      "tree_truncated": false,
+      "prior_exact_mentions": [],
+      "evidence_files": [
+        {
+          "path": "docs/benchmarks/efficiency.md",
+          "lines": 134,
+          "url": "https://github.com/KnowifyLab/Understand-Anything/blob/c52a8315e7e6df3c56cac6313a3d3dd9cbd7900a/docs/benchmarks/efficiency.md"
+        },
+        {
+          "path": "docs/chat-retrieval.md",
+          "lines": 44,
+          "url": "https://github.com/KnowifyLab/Understand-Anything/blob/c52a8315e7e6df3c56cac6313a3d3dd9cbd7900a/docs/chat-retrieval.md"
+        }
+      ]
+    },
+    {
+      "repo": "langchain-ai/openwiki",
+      "branch": "main",
+      "sha": "a4c3d673659239fa8a77f7022b3bd153d7e712b5",
+      "tree": "5ee068bfa765c7327533d895e7a4df3663091e5d",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "description": "OpenWiki is a CLI that writes and maintains agent documentation for your codebase.",
+      "archived": false,
+      "tree_blob_count": 603,
+      "tree_truncated": false,
+      "prior_exact_mentions": [],
+      "evidence_files": [
+        {
+          "path": "evals/deepswe/README.md",
+          "lines": 220,
+          "url": "https://github.com/langchain-ai/openwiki/blob/a4c3d673659239fa8a77f7022b3bd153d7e712b5/evals/deepswe/README.md"
+        },
+        {
+          "path": "README.md",
+          "lines": 801,
+          "url": "https://github.com/langchain-ai/openwiki/blob/a4c3d673659239fa8a77f7022b3bd153d7e712b5/README.md"
+        }
+      ]
+    },
+    {
+      "repo": "rtk-ai/rtk",
+      "branch": "develop",
+      "sha": "71ee8894753c3069f1d7170af8018e20cae2e998",
+      "tree": "f2b2eecd9fdb573880c28425b3dbc628eb9bd73b",
+      "license": "Apache-2.0",
+      "fork": false,
+      "parent": null,
+      "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
+      "archived": false,
+      "tree_blob_count": 1030,
+      "tree_truncated": false,
+      "prior_exact_mentions": [
+        "research/token-efficiency-wave3/SOURCE_INDEX.csv",
+        "research/donor-analysis/DONOR_COMPONENTS.jsonl"
+      ],
+      "evidence_files": [
+        {
+          "path": "docs/guide/proxy/compression.md",
+          "lines": 64,
+          "url": "https://github.com/rtk-ai/rtk/blob/71ee8894753c3069f1d7170af8018e20cae2e998/docs/guide/proxy/compression.md"
+        },
+        {
+          "path": "engine/src/tokens.rs",
+          "lines": 2,
+          "url": "https://github.com/rtk-ai/rtk/blob/71ee8894753c3069f1d7170af8018e20cae2e998/engine/src/tokens.rs"
+        }
+      ]
+    },
+    {
+      "repo": "toon-format/toon",
+      "branch": "main",
+      "sha": "6e8ba7065c0febf21f99407152789e7662f004c1",
+      "tree": "a25b0d3784b3919c393505488f8df5583fed3686",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "description": "🎒 Token-Oriented Object Notation (TOON) – compact, human-readable serialization of JSON data for LLM prompts. TypeScript SDK, CLI, benchmarks.",
+      "archived": false,
+      "tree_blob_count": 150,
+      "tree_truncated": false,
+      "prior_exact_mentions": [],
+      "evidence_files": [
+        {
+          "path": "benchmarks/results/token-efficiency.md",
+          "lines": 228,
+          "url": "https://github.com/toon-format/toon/blob/6e8ba7065c0febf21f99407152789e7662f004c1/benchmarks/results/token-efficiency.md"
+        },
+        {
+          "path": "benchmarks/results/retrieval-accuracy.md",
+          "lines": 275,
+          "url": "https://github.com/toon-format/toon/blob/6e8ba7065c0febf21f99407152789e7662f004c1/benchmarks/results/retrieval-accuracy.md"
+        }
+      ]
+    },
+    {
+      "repo": "JuliusBrussee/caveman",
+      "branch": "main",
+      "sha": "95227c7c981aa64e97c2398cb3d704e2612fe4b7",
+      "tree": "531e0ac1f218358dd2d5a06f61eade2652277d7b",
+      "license": "Apache-2.0",
+      "fork": false,
+      "parent": null,
+      "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+      "archived": false,
+      "tree_blob_count": 1945,
+      "tree_truncated": false,
+      "prior_exact_mentions": [],
+      "evidence_files": [
+        {
+          "path": "docs/technical/context-recovery.md",
+          "lines": 177,
+          "url": "https://github.com/JuliusBrussee/caveman/blob/95227c7c981aa64e97c2398cb3d704e2612fe4b7/docs/technical/context-recovery.md"
+        },
+        {
+          "path": "docs/technical/cache-planner.md",
+          "lines": 41,
+          "url": "https://github.com/JuliusBrussee/caveman/blob/95227c7c981aa64e97c2398cb3d704e2612fe4b7/docs/technical/cache-planner.md"
+        },
+        {
+          "path": "benchmarks/trim2-bench/results/claude-REPORT.md",
+          "lines": 90,
+          "url": "https://github.com/JuliusBrussee/caveman/blob/95227c7c981aa64e97c2398cb3d704e2612fe4b7/benchmarks/trim2-bench/results/claude-REPORT.md"
+        }
+      ]
+    },
+    {
+      "repo": "avalonreset/legends-empire",
+      "branch": "main",
+      "sha": "2fe1e30b2b4f120da927e5f0c88fc258907b8959",
+      "tree": "859127dce632e516e707d80407d866f0cf582950",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "description": "Turn your Markdown Empire vault into AI agent memory and a source-cited business ontology with instant search, the Seven Provinces map, and hash-locked writes.",
+      "archived": false,
+      "tree_blob_count": 337,
+      "tree_truncated": false,
+      "prior_exact_mentions": [],
+      "evidence_files": [
+        {
+          "path": "docs/SEARCH-STRATEGY.md",
+          "lines": 17,
+          "url": "https://github.com/avalonreset/legends-empire/blob/2fe1e30b2b4f120da927e5f0c88fc258907b8959/docs/SEARCH-STRATEGY.md"
+        },
+        {
+          "path": "scripts/retrieve.py",
+          "lines": 381,
+          "url": "https://github.com/avalonreset/legends-empire/blob/2fe1e30b2b4f120da927e5f0c88fc258907b8959/scripts/retrieve.py"
+        }
+      ]
+    },
+    {
+      "repo": "withcoral/coral",
+      "branch": "main",
+      "sha": "aa30b76f35937a59006c94c4a342e3406fd45136",
+      "tree": "89f36059f27fe6694d312d6475f069c64ab63bc9",
+      "license": "Apache-2.0",
+      "fork": false,
+      "parent": null,
+      "description": "Execution rails for agents. Equip your AI to work with sensitive enterprise systems. Give agents precise permissions and custom tools that work faster with fewer tokens.",
+      "archived": false,
+      "tree_blob_count": 3514,
+      "tree_truncated": false,
+      "prior_exact_mentions": [],
+      "evidence_files": [
+        {
+          "path": "README.md",
+          "lines": 251,
+          "url": "https://github.com/withcoral/coral/blob/aa30b76f35937a59006c94c4a342e3406fd45136/README.md"
+        },
+        {
+          "path": "crates/coral-agent/src/sub_agents/compaction.rs",
+          "lines": 609,
+          "url": "https://github.com/withcoral/coral/blob/aa30b76f35937a59006c94c4a342e3406fd45136/crates/coral-agent/src/sub_agents/compaction.rs"
+        }
+      ]
+    },
+    {
+      "repo": "affaan-m/ECC",
+      "branch": "main",
+      "sha": "88e768f5966094ce7ee163d205ce61c0a566ae31",
+      "tree": "74eeac40636ce1e5e54037a26f04f42b01526b75",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "archived": false,
+      "tree_blob_count": 5268,
+      "tree_truncated": false,
+      "prior_exact_mentions": [],
+      "evidence_files": [
+        {
+          "path": "README.md",
+          "lines": 2245,
+          "url": "https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/README.md"
+        },
+        {
+          "path": "scripts/hooks/suggest-compact.js",
+          "lines": 388,
+          "url": "https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/scripts/hooks/suggest-compact.js"
+        }
+      ]
+    },
+    {
+      "repo": "abdullahkavakli/Claude-Code-Usage-Monitor",
+      "branch": "main",
+      "sha": "c59a83bf943f329f0e61f1a29c760353ee1860a5",
+      "tree": "9c76d0e000bc427613b7b7e426432e625e252308",
+      "license": "MIT",
+      "fork": true,
+      "parent": "Maciek-roboblog/Claude-Code-Usage-Monitor",
+      "description": "Real-time Claude Code usage monitor with predictions and warnings",
+      "archived": false,
+      "tree_blob_count": 108,
+      "tree_truncated": false,
+      "prior_exact_mentions": [],
+      "evidence_files": []
+    },
+    {
+      "repo": "graykode/abtop",
+      "branch": "main",
+      "sha": "4b96568666c1f3b887202d14b0a1c6171315e520",
+      "tree": "0cf79245657c9f2324a8667f51f0994950346585",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "description": "Like htop, but for AI coding agents. Monitor Claude    Code & Codex CLI sessions, tokens, context window,    rate limits, and ports in real-time.",
+      "archived": false,
+      "tree_blob_count": 81,
+      "tree_truncated": false,
+      "prior_exact_mentions": [],
+      "evidence_files": [
+        {
+          "path": "README.md",
+          "lines": 205,
+          "url": "https://github.com/graykode/abtop/blob/4b96568666c1f3b887202d14b0a1c6171315e520/README.md"
+        }
+      ]
+    },
+    {
+      "repo": "standardgalactic/prompt-lookup-decoding",
+      "branch": "main",
+      "sha": "cada4fe6ec7368d41c386ec3fb94fa11268971eb",
+      "tree": "ca1114259bbb712882e190af6546201e2ea3f37e",
+      "license": null,
+      "fork": true,
+      "parent": "apoorvumang/prompt-lookup-decoding",
+      "description": null,
+      "archived": false,
+      "tree_blob_count": 7,
+      "tree_truncated": false,
+      "prior_exact_mentions": [],
+      "evidence_files": [
+        {
+          "path": "README.md",
+          "lines": 118,
+          "url": "https://github.com/standardgalactic/prompt-lookup-decoding/blob/cada4fe6ec7368d41c386ec3fb94fa11268971eb/README.md"
+        }
+      ]
+    },
+    {
+      "repo": "AgriciDaniel/claude-obsidian",
+      "branch": "main",
+      "sha": "fa71569952a20445cf2b46a35812e593fe7da8f8",
+      "tree": "91a38d1b6eab1b967683730c0bfddffffcbb2024",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "description": "Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and Claude reads, links, and files it into one connected knowledge graph of plain Markdown you own. AI note-taking, personal knowledge management (PKM), and an open-source Notion alternative. Based on Karpathy's LLM Wiki pattern.",
+      "archived": false,
+      "tree_blob_count": 271,
+      "tree_truncated": false,
+      "prior_exact_mentions": [],
+      "evidence_files": [
+        {
+          "path": "docs/retrieval-evaluation.md",
+          "lines": 130,
+          "url": "https://github.com/AgriciDaniel/claude-obsidian/blob/fa71569952a20445cf2b46a35812e593fe7da8f8/docs/retrieval-evaluation.md"
+        },
+        {
+          "path": "scripts/retrieve.py",
+          "lines": 436,
+          "url": "https://github.com/AgriciDaniel/claude-obsidian/blob/fa71569952a20445cf2b46a35812e593fe7da8f8/scripts/retrieve.py"
+        }
+      ]
+    },
+    {
+      "repo": "EL4CTEO/fast-anything",
+      "branch": "main",
+      "sha": "36630542c4b1325336e7cb7f14457fc0bec46750",
+      "tree": "5a64b5fa840f11ece8ab77859f043737537f8f2a",
+      "license": "Apache-2.0",
+      "fork": false,
+      "parent": null,
+      "description": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
+      "archived": false,
+      "tree_blob_count": 1037,
+      "tree_truncated": false,
+      "prior_exact_mentions": [],
+      "evidence_files": [
+        {
+          "path": "crates/fa-graph/src/excerpt.rs",
+          "lines": 88,
+          "url": "https://github.com/EL4CTEO/fast-anything/blob/36630542c4b1325336e7cb7f14457fc0bec46750/crates/fa-graph/src/excerpt.rs"
+        }
+      ]
+    },
+    {
+      "repo": "giancarloerra/SocratiCode",
+      "branch": "main",
+      "sha": "35abeea125418079283a5c3b19678e5ec1504cb0",
+      "tree": "03936c37cdd42f9ad67138907629661a72496920",
+      "license": "AGPL-3.0",
+      "fork": false,
+      "parent": null,
+      "description": "Enterprise-grade (40m+ LOC) codebase intelligence, zero-setup, local & private Plugin/Skill/Extension or MCP: hybrid semantic search, polyglot dependency graphs, symbol-level impact analysis & call-flow, interactive HTML viewer, cross-project & branch-aware search, DB/API/infra knowledge. 61% less tokens, 84% fewer calls, 37x faster. Cloud in beta.",
+      "archived": false,
+      "tree_blob_count": 305,
+      "tree_truncated": false,
+      "prior_exact_mentions": [],
+      "evidence_files": [
+        {
+          "path": "README.md",
+          "lines": 1922,
+          "url": "https://github.com/giancarloerra/SocratiCode/blob/35abeea125418079283a5c3b19678e5ec1504cb0/README.md"
+        },
+        {
+          "path": "src/services/context-artifacts.ts",
+          "lines": 1065,
+          "url": "https://github.com/giancarloerra/SocratiCode/blob/35abeea125418079283a5c3b19678e5ec1504cb0/src/services/context-artifacts.ts"
+        }
+      ]
+    },
+    {
+      "repo": "elstongun/leviathan",
+      "branch": "main",
+      "sha": "21563697e1a9c99f31b28108ed332649044d066a",
+      "tree": "e27e009380d24fd368970d57f160eaa6de325754",
+      "license": "Apache-2.0",
+      "fork": false,
+      "parent": null,
+      "description": "Deep memory for agents over large datasets. Leviathan is a single static binary that turns your records (JSONL, JSON, CSV/TSV, SQLite, or anything a database CLI can export) into a ranked full-text index.",
+      "archived": false,
+      "tree_blob_count": 82,
+      "tree_truncated": false,
+      "prior_exact_mentions": [],
+      "evidence_files": [
+        {
+          "path": "docs/MEMORY.md",
+          "lines": 276,
+          "url": "https://github.com/elstongun/leviathan/blob/21563697e1a9c99f31b28108ed332649044d066a/docs/MEMORY.md"
+        },
+        {
+          "path": "README.md",
+          "lines": 196,
+          "url": "https://github.com/elstongun/leviathan/blob/21563697e1a9c99f31b28108ed332649044d066a/README.md"
+        },
+        {
+          "path": "bench/results/MEMORY_SUMMARY.md",
+          "lines": 21,
+          "url": "https://github.com/elstongun/leviathan/blob/21563697e1a9c99f31b28108ed332649044d066a/bench/results/MEMORY_SUMMARY.md"
+        },
+        {
+          "path": "src/memory/guard.rs",
+          "lines": 311,
+          "url": "https://github.com/elstongun/leviathan/blob/21563697e1a9c99f31b28108ed332649044d066a/src/memory/guard.rs"
+        },
+        {
+          "path": "src/memory/recall.rs",
+          "lines": 501,
+          "url": "https://github.com/elstongun/leviathan/blob/21563697e1a9c99f31b28108ed332649044d066a/src/memory/recall.rs"
+        },
+        {
+          "path": "src/card.rs",
+          "lines": 263,
+          "url": "https://github.com/elstongun/leviathan/blob/21563697e1a9c99f31b28108ed332649044d066a/src/card.rs"
+        },
+        {
+          "path": "docs/BENCHMARKS.md",
+          "lines": 227,
+          "url": "https://github.com/elstongun/leviathan/blob/21563697e1a9c99f31b28108ed332649044d066a/docs/BENCHMARKS.md"
+        }
+      ]
+    },
+    {
+      "repo": "get-vix/vix",
+      "branch": "main",
+      "sha": "e68a25c7df685335f5a202844988d492fe3c1b16",
+      "tree": "1398758bbe20944c8bda8a37e2eefaca4a0b2600",
+      "license": "AGPL-3.0",
+      "fork": false,
+      "parent": null,
+      "description": "Sleek, Fast and Token Efficient AI Coding Agent",
+      "archived": false,
+      "tree_blob_count": 4246,
+      "tree_truncated": false,
+      "prior_exact_mentions": [],
+      "evidence_files": [
+        {
+          "path": "README.md",
+          "lines": 172,
+          "url": "https://github.com/get-vix/vix/blob/e68a25c7df685335f5a202844988d492fe3c1b16/README.md"
+        },
+        {
+          "path": "internal/daemon/brain/tokens.go",
+          "lines": 16,
+          "url": "https://github.com/get-vix/vix/blob/e68a25c7df685335f5a202844988d492fe3c1b16/internal/daemon/brain/tokens.go"
+        },
+        {
+          "path": "internal/daemon/vfs.go",
+          "lines": 378,
+          "url": "https://github.com/get-vix/vix/blob/e68a25c7df685335f5a202844988d492fe3c1b16/internal/daemon/vfs.go"
+        }
+      ]
+    },
+    {
+      "repo": "tirth8205/code-review-graph",
+      "branch": "staging",
+      "sha": "b4e03b7244b1e0d3098f784b2e1ddc8b81666423",
+      "tree": "366d7d52d1361a03d607bbe45d18b4c8b91a35f8",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "description": "Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with benchmarked context reductions on reviews and large-repo workflows.",
+      "archived": false,
+      "tree_blob_count": 673,
+      "tree_truncated": false,
+      "prior_exact_mentions": [],
+      "evidence_files": [
+        {
+          "path": "README.md",
+          "lines": 245,
+          "url": "https://github.com/tirth8205/code-review-graph/blob/b4e03b7244b1e0d3098f784b2e1ddc8b81666423/README.md"
+        },
+        {
+          "path": "code_review_graph/context_savings.py",
+          "lines": 356,
+          "url": "https://github.com/tirth8205/code-review-graph/blob/b4e03b7244b1e0d3098f784b2e1ddc8b81666423/code_review_graph/context_savings.py"
+        }
+      ]
+    },
+    {
+      "repo": "mksglu/context-mode",
+      "branch": "main",
+      "sha": "425b3c7c66605b4b7e894ceac1ba4011dc15782c",
+      "tree": "9f054533749a7d6ad2f59d70dec697129b1863f7",
+      "license": "NOASSERTION",
+      "fork": false,
+      "parent": null,
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "archived": false,
+      "tree_blob_count": 895,
+      "tree_truncated": false,
+      "prior_exact_mentions": [
+        "research/token-efficiency-wave3/SOURCE_INDEX.csv",
+        "research/token-efficiency-wave3/PINNED_DONOR_INDEX.json"
+      ],
+      "evidence_files": [
+        {
+          "path": "bench/RESULTS.md",
+          "lines": 517,
+          "url": "https://github.com/mksglu/context-mode/blob/425b3c7c66605b4b7e894ceac1ba4011dc15782c/bench/RESULTS.md"
+        },
+        {
+          "path": "bench/evidence/gateway/README.md",
+          "lines": 135,
+          "url": "https://github.com/mksglu/context-mode/blob/425b3c7c66605b4b7e894ceac1ba4011dc15782c/bench/evidence/gateway/README.md"
+        },
+        {
+          "path": "bench/evidence/hooks-saving/README.md",
+          "lines": 41,
+          "url": "https://github.com/mksglu/context-mode/blob/425b3c7c66605b4b7e894ceac1ba4011dc15782c/bench/evidence/hooks-saving/README.md"
+        },
+        {
+          "path": "README.md",
+          "lines": 701,
+          "url": "https://github.com/mksglu/context-mode/blob/425b3c7c66605b4b7e894ceac1ba4011dc15782c/README.md"
+        }
+      ]
+    },
+    {
+      "repo": "memvid/memvid",
+      "branch": "main",
+      "sha": "e6bd9f7b9c38cd8d5370fa0fc936ac1dcd751813",
+      "tree": "7d8ba8d48f0a4af4e5aa3d83d29574492939be97",
+      "license": "Apache-2.0",
+      "fork": false,
+      "parent": null,
+      "description": "Memory layer for AI Agents. Replace complex RAG pipelines with a serverless, single-file memory layer. Give your agents instant retrieval and long-term memory.",
+      "archived": false,
+      "tree_blob_count": 217,
+      "tree_truncated": false,
+      "prior_exact_mentions": [],
+      "evidence_files": [
+        {
+          "path": "README.md",
+          "lines": 515,
+          "url": "https://github.com/memvid/memvid/blob/e6bd9f7b9c38cd8d5370fa0fc936ac1dcd751813/README.md"
+        },
+        {
+          "path": "src/extract_budgeted.rs",
+          "lines": 644,
+          "url": "https://github.com/memvid/memvid/blob/e6bd9f7b9c38cd8d5370fa0fc936ac1dcd751813/src/extract_budgeted.rs"
+        }
+      ]
+    },
+    {
+      "repo": "mem0ai/mem0",
+      "branch": "main",
+      "sha": "01e71093f862b7a76d83384433f7be3a955da06e",
+      "tree": "32a621c4b0cbad3ffbe1366928e370372736789c",
+      "license": "Apache-2.0",
+      "fork": false,
+      "parent": null,
+      "description": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
+      "archived": false,
+      "tree_blob_count": 1843,
+      "tree_truncated": false,
+      "prior_exact_mentions": [
+        "research/token-efficiency-wave3/SOURCE_INDEX.csv",
+        "research/donor-analysis/DONOR_COMPONENTS.jsonl"
+      ],
+      "evidence_files": [
+        {
+          "path": "README.md",
+          "lines": 271,
+          "url": "https://github.com/mem0ai/mem0/blob/01e71093f862b7a76d83384433f7be3a955da06e/README.md"
+        }
+      ]
+    },
+    {
+      "repo": "johnisking/token-cost-by-language",
+      "branch": "main",
+      "sha": "b4135bfca9a6306b0af7e10fec570af7bbb535cd",
+      "tree": "34e52ef70f4313906d563f9b72332affea7809b1",
+      "license": "NOASSERTION",
+      "fork": false,
+      "parent": null,
+      "description": "Token cost by language: the same prompt in 41 languages on GPT tokenizers. CSV/JSON, CC BY 4.0.",
+      "archived": false,
+      "tree_blob_count": 5598,
+      "tree_truncated": false,
+      "prior_exact_mentions": [],
+      "evidence_files": [
+        {
+          "path": "README.md",
+          "lines": 116,
+          "url": "https://github.com/johnisking/token-cost-by-language/blob/b4135bfca9a6306b0af7e10fec570af7bbb535cd/README.md"
+        },
+        {
+          "path": "text-as-image/README.md",
+          "lines": 15,
+          "url": "https://github.com/johnisking/token-cost-by-language/blob/b4135bfca9a6306b0af7e10fec570af7bbb535cd/text-as-image/README.md"
+        },
+        {
+          "path": "coding-prompt-language/README.md",
+          "lines": 63,
+          "url": "https://github.com/johnisking/token-cost-by-language/blob/b4135bfca9a6306b0af7e10fec570af7bbb535cd/coding-prompt-language/README.md"
+        },
+        {
+          "path": "format/README.md",
+          "lines": 70,
+          "url": "https://github.com/johnisking/token-cost-by-language/blob/b4135bfca9a6306b0af7e10fec570af7bbb535cd/format/README.md"
+        },
+        {
+          "path": "effort/README.md",
+          "lines": 76,
+          "url": "https://github.com/johnisking/token-cost-by-language/blob/b4135bfca9a6306b0af7e10fec570af7bbb535cd/effort/README.md"
+        }
+      ]
+    },
+    {
+      "repo": "danielle34/cavewoman",
+      "branch": "main",
+      "sha": "7eec7e21246034198863294e4f5a12a40b242126",
+      "tree": "0e91c2eb3027d0086fa2f284e17ebcfd2f52fd2a",
+      "license": null,
+      "fork": false,
+      "parent": null,
+      "description": "Caveman prompting, measured. A two-channel evaluation framework for prompt compression and LLM token efficiency: what input vs output compression costs in dollars, accuracy, and whether the reasoning changes. Compress the output not the prompt!! 9 models, 5 benchmarks, 10 languages. EMNLP 2026 Main",
+      "archived": false,
+      "tree_blob_count": 154,
+      "tree_truncated": false,
+      "prior_exact_mentions": [],
+      "evidence_files": [
+        {
+          "path": "README.md",
+          "lines": 249,
+          "url": "https://github.com/danielle34/cavewoman/blob/7eec7e21246034198863294e4f5a12a40b242126/README.md"
+        },
+        {
+          "path": "analysis/token_economics.py",
+          "lines": 222,
+          "url": "https://github.com/danielle34/cavewoman/blob/7eec7e21246034198863294e4f5a12a40b242126/analysis/token_economics.py"
+        }
+      ]
+    },
+    {
+      "repo": "JuliusBrussee/cavemem",
+      "branch": "main",
+      "sha": "cd470f2386b10bbc8d6fafd7a94832593d5e036e",
+      "tree": "a56cf2b0f8e64e53da9043a0f70752c87a9128bc",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "description": "Frozen — cross-agent persistent memory for coding assistants. Still works; the compressed-memory core now ships inside JuliusBrussee/caveman.",
+      "archived": false,
+      "tree_blob_count": 179,
+      "tree_truncated": false,
+      "prior_exact_mentions": [],
+      "evidence_files": [
+        {
+          "path": "docs/compression.md",
+          "lines": 60,
+          "url": "https://github.com/JuliusBrussee/cavemem/blob/cd470f2386b10bbc8d6fafd7a94832593d5e036e/docs/compression.md"
+        }
+      ]
+    },
+    {
+      "repo": "quarqlabs/argus",
+      "branch": "main",
+      "sha": "b56a9bc73ef3676a343dcc90a8103c024c9449a3",
+      "tree": "3c99445b7f381780345fd4200edbd4e375d880c7",
+      "license": "Apache-2.0",
+      "fork": false,
+      "parent": null,
+      "description": "A recursive evidence-gated cognitive runtime for memory-native AI agents, combining hybrid retrieval, temporal reasoning, async learning, and plug-and-play tools.",
+      "archived": false,
+      "tree_blob_count": 66,
+      "tree_truncated": false,
+      "prior_exact_mentions": [],
+      "evidence_files": [
+        {
+          "path": "README.md",
+          "lines": 1256,
+          "url": "https://github.com/quarqlabs/argus/blob/b56a9bc73ef3676a343dcc90a8103c024c9449a3/README.md"
+        }
+      ]
+    },
+    {
+      "repo": "topoteretes/cognee",
+      "branch": "main",
+      "sha": "8cbd05c2780a4855a10419054de1f81e15f8f3a1",
+      "tree": "a5a0347a41023422909049ba466fb3c0561bcb71",
+      "license": "Apache-2.0",
+      "fork": false,
+      "parent": null,
+      "description": "Cognee: AI Memory for Agents",
+      "archived": false,
+      "tree_blob_count": 5864,
+      "tree_truncated": false,
+      "prior_exact_mentions": [],
+      "evidence_files": [
+        {
+          "path": "README.md",
+          "lines": 343,
+          "url": "https://github.com/topoteretes/cognee/blob/8cbd05c2780a4855a10419054de1f81e15f8f3a1/README.md"
+        }
+      ]
+    },
+    {
+      "repo": "gannonh/memento-mcp",
+      "branch": "main",
+      "sha": "be6dc369784ecf8e6a7eced47b551f4b1f186e75",
+      "tree": "b4d6093eb25744bb9af88e7fecb70000f2e18909",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "description": "Memento MCP: A Knowledge Graph Memory System for LLMs",
+      "archived": false,
+      "tree_blob_count": 113,
+      "tree_truncated": false,
+      "prior_exact_mentions": [],
+      "evidence_files": [
+        {
+          "path": "README.md",
+          "lines": 679,
+          "url": "https://github.com/gannonh/memento-mcp/blob/be6dc369784ecf8e6a7eced47b551f4b1f186e75/README.md"
+        },
+        {
+          "path": "src/storage/SearchResultCache.ts",
+          "lines": 370,
+          "url": "https://github.com/gannonh/memento-mcp/blob/be6dc369784ecf8e6a7eced47b551f4b1f186e75/src/storage/SearchResultCache.ts"
+        }
+      ]
+    },
+    {
+      "repo": "probelabs/probe",
+      "branch": "main",
+      "sha": "266c115637902db729a5e580790d601248f93477",
+      "tree": "af2d63f9ebfbc1b39d635ecff58d6d4faa2eeaff",
+      "license": "Apache-2.0",
+      "fork": false,
+      "parent": null,
+      "description": "AI-friendly semantic code search engine for large codebases. Combines ripgrep speed with tree-sitter AST parsing. Powers AI coding assistants with precise, context-aware code understanding.",
+      "archived": false,
+      "tree_blob_count": 1076,
+      "tree_truncated": false,
+      "prior_exact_mentions": [],
+      "evidence_files": [
+        {
+          "path": "README.md",
+          "lines": 559,
+          "url": "https://github.com/probelabs/probe/blob/266c115637902db729a5e580790d601248f93477/README.md"
+        },
+        {
+          "path": "docs/probe-agent/advanced/context-compaction.md",
+          "lines": 352,
+          "url": "https://github.com/probelabs/probe/blob/266c115637902db729a5e580790d601248f93477/docs/probe-agent/advanced/context-compaction.md"
+        }
+      ]
+    },
+    {
+      "repo": "gastownhall/beads",
+      "branch": "main",
+      "sha": "e8c89d86b92a93dc65ad6c1830c7f54f25678af4",
+      "tree": "1829e2faac5c7e1d1ebfa74309e3e223b60d5a4f",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "description": "Beads - A memory upgrade for your coding agent",
+      "archived": false,
+      "tree_blob_count": 6322,
+      "tree_truncated": false,
+      "prior_exact_mentions": [],
+      "evidence_files": [
+        {
+          "path": "README.md",
+          "lines": 620,
+          "url": "https://github.com/gastownhall/beads/blob/e8c89d86b92a93dc65ad6c1830c7f54f25678af4/README.md"
+        },
+        {
+          "path": "BENCHMARKS.md",
+          "lines": 191,
+          "url": "https://github.com/gastownhall/beads/blob/e8c89d86b92a93dc65ad6c1830c7f54f25678af4/BENCHMARKS.md"
+        }
+      ]
+    },
+    {
+      "repo": "deepseek-ai/DeepSeek-OCR",
+      "branch": "main",
+      "sha": "09eaf526153e7a01ed16c9dea8c96282aaea29c0",
+      "tree": "d2b21fd900dd5748c35ac3579eb2cef63e2dc8ee",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "description": "Contexts Optical Compression",
+      "archived": false,
+      "tree_blob_count": 24,
+      "tree_truncated": false,
+      "prior_exact_mentions": [],
+      "evidence_files": [
+        {
+          "path": "README.md",
+          "lines": 240,
+          "url": "https://github.com/deepseek-ai/DeepSeek-OCR/blob/09eaf526153e7a01ed16c9dea8c96282aaea29c0/README.md"
+        }
+      ]
+    },
+    {
+      "repo": "alexgreensh/token-optimizer",
+      "sha": "201e8ab6c545a3d83bb42ff7f8490c73c5627fb7",
+      "tree": "3603786aeb42c369576273c5bddd5879a8ce375b",
+      "branch": "main",
+      "license": "NOASSERTION",
+      "description": "Find the ghost tokens. Fix them. Survive compaction. Avoid context quality decay. ",
+      "fork": false,
+      "parent": null,
+      "archived": false,
+      "tree_blob_count": null,
+      "tree_truncated": null,
+      "prior_exact_mentions": [],
+      "evidence_files": [
+        {
+          "path": "BENCHMARK.md",
+          "lines": 167,
+          "url": "https://github.com/alexgreensh/token-optimizer/blob/201e8ab6c545a3d83bb42ff7f8490c73c5627fb7/BENCHMARK.md"
+        },
+        {
+          "path": "README.md",
+          "lines": 846,
+          "url": "https://github.com/alexgreensh/token-optimizer/blob/201e8ab6c545a3d83bb42ff7f8490c73c5627fb7/README.md"
+        }
+      ]
+    },
+    {
+      "repo": "pbakaus/agent-reviews",
+      "sha": "5c85f14cad5d2233883f991faf9312ddc807c063",
+      "tree": "9a41f788c0e74b3aca89eee906dda65a50125c88",
+      "branch": "main",
+      "license": "MIT",
+      "description": "Token efficient, automated Github review workflows and bug fixing.",
+      "fork": false,
+      "parent": null,
+      "archived": false,
+      "tree_blob_count": null,
+      "tree_truncated": null,
+      "prior_exact_mentions": [],
+      "evidence_files": [
+        {
+          "path": "README.md",
+          "lines": 280,
+          "url": "https://github.com/pbakaus/agent-reviews/blob/5c85f14cad5d2233883f991faf9312ddc807c063/README.md"
+        }
+      ]
+    },
+    {
+      "repo": "conorluddy/tokenblast.cc",
+      "sha": "332709fd4c6b3c183c7a6babd1c70d72b17d6a0f",
+      "tree": "b90c2bb661f6f84575a1c7920db440ea8050b5ae",
+      "branch": "main",
+      "license": null,
+      "description": "Interactive config generator for Claude Code environment flags. Tune sliders, save presets, copy your settings.json",
+      "fork": false,
+      "parent": null,
+      "archived": false,
+      "tree_blob_count": null,
+      "tree_truncated": null,
+      "prior_exact_mentions": [],
+      "evidence_files": [
+        {
+          "path": "README.md",
+          "lines": 1861,
+          "url": "https://github.com/conorluddy/tokenblast.cc/blob/332709fd4c6b3c183c7a6babd1c70d72b17d6a0f/README.md"
+        }
+      ]
+    },
+    {
+      "repo": "giancarloerra/januscope",
+      "sha": "f140abd0363e754bfd4b9c7cfb2a5381c71d7839",
+      "tree": "977b2d270a11739cb0e1242d696783aa681313ad",
+      "branch": "main",
+      "license": "AGPL-3.0",
+      "description": "Local-first MCP policy proxy. Tool-block, SQL-mutation gate, PII redact, audit, rate-limit, OpenTelemetry, vault secrets, first-use quarantine, schema pre-inject. No hosted gateway. One YAML Lens wraps any MCP, 20 included (Postgres, MySQL, MongoDB, GitHub, Stripe, Snowflake, etc.). 84% fewer tokens, ~3x faster, holds PII leaks. AGPL or commercial.",
+      "fork": false,
+      "parent": null,
+      "archived": false,
+      "tree_blob_count": null,
+      "tree_truncated": null,
+      "prior_exact_mentions": [],
+      "evidence_files": [
+        {
+          "path": "docs/benchmarks.md",
+          "lines": 179,
+          "url": "https://github.com/giancarloerra/januscope/blob/f140abd0363e754bfd4b9c7cfb2a5381c71d7839/docs/benchmarks.md"
+        },
+        {
+          "path": "README.md",
+          "lines": 1519,
+          "url": "https://github.com/giancarloerra/januscope/blob/f140abd0363e754bfd4b9c7cfb2a5381c71d7839/README.md"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,387 @@
+[
+  {
+    "priority": "P0",
+    "repo": "elstongun/leviathan",
+    "mechanism": "Cited compact result cards and versioned typed memory; explicit namespace, expiry, supersession, budget.",
+    "limits": "436 vs 107,122 median tokens on 1M synthetic records; 99% hit@5; last-session briefing 736 vs 33,313 whole-file tokens; plus 800 schema tokens and mean 185 recall tokens/question. Not provider-billed full-session or human task accuracy.",
+    "sources": [
+      "https://github.com/elstongun/leviathan/blob/21563697e1a9c99f31b28108ed332649044d066a/src/memory/recall.rs",
+      "https://github.com/elstongun/leviathan/blob/21563697e1a9c99f31b28108ed332649044d066a/docs/BENCHMARKS.md"
+    ]
+  },
+  {
+    "priority": "P0",
+    "repo": "xerj-org/xerj",
+    "mechanism": "Preindexed reference corpus, local BM25/hybrid, cited retrieval; bounded program-based exact answer idea.",
+    "limits": "Reference-coding report: 16/16 native and XERJ, 9,982 vs 26,477 output tokens. Corpus A/B mixed cost/quality. Proprietary Query-1/1.5 are release-only and absent from public source; no binary adoption.",
+    "sources": [
+      "https://github.com/xerj-org/xerj/blob/4206aa77642eb823dd0dcada40050191ffd403b6/docs/case-studies/reference-coding/SUMMARY.md",
+      "https://github.com/xerj-org/xerj/blob/4206aa77642eb823dd0dcada40050191ffd403b6/docs/CORPUS_HUB_V2_IMPLEMENTATION.md"
+    ]
+  },
+  {
+    "priority": "P0",
+    "repo": "uurtech/tokener",
+    "mechanism": "Deterministic transforms, preserve prompt prefix, route auxiliaries, separate money/token limits and usage classes.",
+    "limits": "15–20% / 30–35% are modeled cost scenarios, not measured token cuts. Head/tail truncation must preserve errors and allow retrieval; do not silently downroute ongoing session.",
+    "sources": [
+      "https://github.com/uurtech/tokener/blob/34c22781dc717d3e02661c4f6cbe1eabd1f870ec/gateway/src/policy.ts",
+      "https://github.com/uurtech/tokener/blob/34c22781dc717d3e02661c4f6cbe1eabd1f870ec/docs/COST_MODEL.md"
+    ]
+  },
+  {
+    "priority": "P0",
+    "repo": "johnisking/token-cost-by-language",
+    "mechanism": "Measurement corpus of formats, harness sizes, tool schemas, model/effort, language, vision.",
+    "limits": "20-row table: GPT CSV 429 vs indented JSON 1,336; workload-specific. Coding prompt language had small effect in five languages; no Turkish agentic run proof. Data license CC BY 4.0; use source links.",
+    "sources": [
+      "https://github.com/johnisking/token-cost-by-language/blob/b4135bfca9a6306b0af7e10fec570af7bbb535cd/format/README.md",
+      "https://github.com/johnisking/token-cost-by-language/blob/b4135bfca9a6306b0af7e10fec570af7bbb535cd/coding-prompt-language/README.md"
+    ]
+  },
+  {
+    "priority": "P0",
+    "repo": "JuliusBrussee/caveman",
+    "mechanism": "Content-addressed recovery and cache planner, shorter outputs only where quality holds.",
+    "limits": "Author A/B 32 tasks, one run per task, both 32/32; 16.3% fewer input tokens including cache + recovery; 42.9% lower cost; not general production evidence.",
+    "sources": [
+      "https://github.com/JuliusBrussee/caveman/blob/95227c7c981aa64e97c2398cb3d704e2612fe4b7/docs/technical/context-recovery.md",
+      "https://github.com/JuliusBrussee/caveman/blob/95227c7c981aa64e97c2398cb3d704e2612fe4b7/benchmarks/trim2-bench/results/claude-REPORT.md"
+    ]
+  },
+  {
+    "priority": "P0",
+    "repo": "mksglu/context-mode",
+    "mechanism": "Keep large tool outputs out of context; optional local search, progressive recovery.",
+    "limits": "Already prior donor. Authors' 45 small sessions show 36,184→38,210 median (+5.7% token per-task metric); large task saving metric also negative despite output bytes shrinking. 99.x% bytes is not session token reduction.",
+    "sources": [
+      "https://github.com/mksglu/context-mode/blob/425b3c7c66605b4b7e894ceac1ba4011dc15782c/bench/RESULTS.md",
+      "https://github.com/mksglu/context-mode/blob/425b3c7c66605b4b7e894ceac1ba4011dc15782c/bench/evidence/hooks-saving/README.md"
+    ]
+  },
+  {
+    "priority": "P0",
+    "repo": "toon-format/toon",
+    "mechanism": "Shape-dependent compact serialization, preserve exact data; choose lowest real tokenizer cost.",
+    "limits": "TOON retrieval bench 244 questions, 4 models: 2,474 vs compact JSON 2,892 mean tokens, accuracies 72.2% vs 69.0%; mixed nested orders +5.6% vs compact JSON, another dataset +19.9%. Never always choose TOON.",
+    "sources": [
+      "https://github.com/toon-format/toon/blob/6e8ba7065c0febf21f99407152789e7662f004c1/benchmarks/results/token-efficiency.md",
+      "https://github.com/toon-format/toon/blob/6e8ba7065c0febf21f99407152789e7662f004c1/benchmarks/results/retrieval-accuracy.md"
+    ]
+  },
+  {
+    "priority": "P0",
+    "repo": "langchain-ai/openwiki",
+    "mechanism": "Generate durable project wiki once, selective reads, refresh on changes.",
+    "limits": "Pinned paired DeepSWE protocol isolates verifier artifacts and captures both arms; no current-run result claimed. Include generation/update cost.",
+    "sources": [
+      "https://github.com/langchain-ai/openwiki/blob/a4c3d673659239fa8a77f7022b3bd153d7e712b5/evals/deepswe/README.md",
+      "https://github.com/langchain-ai/openwiki/blob/a4c3d673659239fa8a77f7022b3bd153d7e712b5/README.md"
+    ]
+  },
+  {
+    "priority": "P0",
+    "repo": "tirth8205/code-review-graph",
+    "mechanism": "Incremental SHA-256 symbol/impact graph, review only affected nodes.",
+    "limits": "63x median claim compared with whole repo, not optimized grep/live baseline. Context savings implementation uses 4 chars/token estimate.",
+    "sources": [
+      "https://github.com/tirth8205/code-review-graph/blob/b4e03b7244b1e0d3098f784b2e1ddc8b81666423/code_review_graph/context_savings.py",
+      "https://github.com/tirth8205/code-review-graph/blob/b4e03b7244b1e0d3098f784b2e1ddc8b81666423/README.md"
+    ]
+  },
+  {
+    "priority": "P0",
+    "repo": "AgriciDaniel/claude-obsidian",
+    "mechanism": "Hybrid local retrieval with hash validation and absent-query eval.",
+    "limits": "BM25 no-rerank offline eval, not provider token measurement. Reject stale/conflicting sources before model context.",
+    "sources": [
+      "https://github.com/AgriciDaniel/claude-obsidian/blob/fa71569952a20445cf2b46a35812e593fe7da8f8/scripts/retrieve.py",
+      "https://github.com/AgriciDaniel/claude-obsidian/blob/fa71569952a20445cf2b46a35812e593fe7da8f8/docs/retrieval-evaluation.md"
+    ]
+  },
+  {
+    "priority": "P0",
+    "repo": "EL4CTEO/fast-anything",
+    "mechanism": "Source-symbol excerpt revalidates body hash, fail-closed when stale.",
+    "limits": "Reference for provenance and exact span retrieval; no token benchmark accepted.",
+    "sources": [
+      "https://github.com/EL4CTEO/fast-anything/blob/36630542c4b1325336e7cb7f14457fc0bec46750/crates/fa-graph/src/excerpt.rs"
+    ]
+  },
+  {
+    "priority": "P1",
+    "repo": "giancarloerra/SocratiCode",
+    "mechanism": "Precompute semantic code/infra retrieval, call-flow and branch-aware artifact context.",
+    "limits": "Author claim 61% less context, 84% fewer calls, 37x faster on single VS Code workload. AGPL-3.0; ideas only pending license review.",
+    "sources": [
+      "https://github.com/giancarloerra/SocratiCode/blob/35abeea125418079283a5c3b19678e5ec1504cb0/src/services/context-artifacts.ts",
+      "https://github.com/giancarloerra/SocratiCode/blob/35abeea125418079283a5c3b19678e5ec1504cb0/README.md"
+    ]
+  },
+  {
+    "priority": "P1",
+    "repo": "giancarloerra/januscope",
+    "mechanism": "Schema prestaging reduces discovery calls; policy separated from costly repeated prose.",
+    "limits": "Synthetic Postgres four arms: full prose 19.5% more tokens than native; no authored prose 57.1% fewer. Equal-context native comparison shows context itself explains discovery reduction. Safety/quality failures in variants. AGPL.",
+    "sources": [
+      "https://github.com/giancarloerra/januscope/blob/f140abd0363e754bfd4b9c7cfb2a5381c71d7839/docs/benchmarks.md",
+      "https://github.com/giancarloerra/januscope/blob/f140abd0363e754bfd4b9c7cfb2a5381c71d7839/README.md"
+    ]
+  },
+  {
+    "priority": "P1",
+    "repo": "trailhq/Trail-Code",
+    "mechanism": "Shared code/decision graph, cache unchanged extraction, ranked graph lookup.",
+    "limits": "Saved estimate uses chars/4 and whole-file counterfactual, not actual usage; avoid reporting the footer as measured savings.",
+    "sources": [
+      "https://github.com/trailhq/Trail-Code/blob/6e113b786a9bcd148885d65c54d0dae4995f378a/src/context/savings.ts",
+      "https://github.com/trailhq/Trail-Code/blob/6e113b786a9bcd148885d65c54d0dae4995f378a/src/graph/extract-cache.ts"
+    ]
+  },
+  {
+    "priority": "P1",
+    "repo": "iwe-org/iwe",
+    "mechanism": "Local link graph, bounded filters, document-level resources; shared LSP/CLI/MCP.",
+    "limits": "Scope and update semantics reviewed; no live token savings measured here.",
+    "sources": [
+      "https://github.com/iwe-org/iwe/blob/5b5fa59cd5ff1c4c6eb27dc59ea824b0ebddc61d/crates/diwe/src/retrieve.rs",
+      "https://github.com/iwe-org/iwe/blob/5b5fa59cd5ff1c4c6eb27dc59ea824b0ebddc61d/docs/mcp.md"
+    ]
+  },
+  {
+    "priority": "P1",
+    "repo": "withcoral/coral",
+    "mechanism": "Custom typed wrappers for repeated multi-step calls; policy boundaries.",
+    "limits": "Author benchmark headline 37% tokens cut on selected tasks; compaction itself uses a model, so include overhead. Do not enable arbitrary TypeScript from untrusted agents without isolation.",
+    "sources": [
+      "https://github.com/withcoral/coral/blob/aa30b76f35937a59006c94c4a342e3406fd45136/crates/coral-agent/src/sub_agents/compaction.rs",
+      "https://github.com/withcoral/coral/blob/aa30b76f35937a59006c94c4a342e3406fd45136/README.md"
+    ]
+  },
+  {
+    "priority": "P1",
+    "repo": "KnowifyLab/Understand-Anything",
+    "mechanism": "Reusable graph indexes, parser cache tied to source and parser version, dirty/stale state.",
+    "limits": "Published parsing/query speed is not token reduction. Initialization may consume model tokens. Use deterministic structural mode first.",
+    "sources": [
+      "https://github.com/KnowifyLab/Understand-Anything/blob/c52a8315e7e6df3c56cac6313a3d3dd9cbd7900a/docs/benchmarks/efficiency.md",
+      "https://github.com/KnowifyLab/Understand-Anything/blob/c52a8315e7e6df3c56cac6313a3d3dd9cbd7900a/docs/chat-retrieval.md"
+    ]
+  },
+  {
+    "priority": "P1",
+    "repo": "rtk-ai/rtk",
+    "mechanism": "Known command-aware output filter, raw fallback, estimate token counts.",
+    "limits": "Previously covered. 60–90% claims apply to supported command output, not user's total usage; current token module reexports estimator.",
+    "sources": [
+      "https://github.com/rtk-ai/rtk/blob/71ee8894753c3069f1d7170af8018e20cae2e998/docs/guide/proxy/compression.md",
+      "https://github.com/rtk-ai/rtk/blob/71ee8894753c3069f1d7170af8018e20cae2e998/engine/src/tokens.rs"
+    ]
+  },
+  {
+    "priority": "P1",
+    "repo": "get-vix/vix",
+    "mechanism": "Tree-sitter virtual source view with source-coordinate mapping; reuse stable stems.",
+    "limits": "20–50% reduced source-view claims and 7 planning scenarios not a rigorous end-to-end benchmark. AGPL; no direct incorporation. Never minify semantically significant text/comments without validation.",
+    "sources": [
+      "https://github.com/get-vix/vix/blob/e68a25c7df685335f5a202844988d492fe3c1b16/internal/daemon/vfs.go",
+      "https://github.com/get-vix/vix/blob/e68a25c7df685335f5a202844988d492fe3c1b16/README.md"
+    ]
+  },
+  {
+    "priority": "P1",
+    "repo": "avalonreset/legends-empire",
+    "mechanism": "Hash-locked retrieval, local BM25 and optional reranker.",
+    "limits": "Shares mechanism with claude-obsidian lineage; no independent cumulative saving.",
+    "sources": [
+      "https://github.com/avalonreset/legends-empire/blob/2fe1e30b2b4f120da927e5f0c88fc258907b8959/scripts/retrieve.py",
+      "https://github.com/avalonreset/legends-empire/blob/2fe1e30b2b4f120da927e5f0c88fc258907b8959/docs/SEARCH-STRATEGY.md"
+    ]
+  },
+  {
+    "priority": "P1",
+    "repo": "memvid/memvid",
+    "mechanism": "Single-file local memory, budgeted extraction and temporal filtering.",
+    "limits": "No independent measurement on Tokonom workloads; validate updates, access and corruption semantics.",
+    "sources": [
+      "https://github.com/memvid/memvid/blob/e6bd9f7b9c38cd8d5370fa0fc936ac1dcd751813/src/extract_budgeted.rs",
+      "https://github.com/memvid/memvid/blob/e6bd9f7b9c38cd8d5370fa0fc936ac1dcd751813/README.md"
+    ]
+  },
+  {
+    "priority": "P1",
+    "repo": "mem0ai/mem0",
+    "mechanism": "Cross-session memory retrieval and write pipeline.",
+    "limits": "Previously covered; model extraction/embedding costs must be added.",
+    "sources": [
+      "https://github.com/mem0ai/mem0/blob/01e71093f862b7a76d83384433f7be3a955da06e/README.md"
+    ]
+  },
+  {
+    "priority": "P1",
+    "repo": "probelabs/probe",
+    "mechanism": "Ripgrep + syntax-tree search for exact code regions; compaction optional.",
+    "limits": "Compare against current Tokonom symbol search before judging novelty.",
+    "sources": [
+      "https://github.com/probelabs/probe/blob/266c115637902db729a5e580790d601248f93477/docs/probe-agent/advanced/context-compaction.md",
+      "https://github.com/probelabs/probe/blob/266c115637902db729a5e580790d601248f93477/README.md"
+    ]
+  },
+  {
+    "priority": "P1",
+    "repo": "gastownhall/beads",
+    "mechanism": "Structured persistent task and decision state, resumed work without transcript replay.",
+    "limits": "Treat task metadata as fixed data, not extra mandatory prompt. Benchmark scope reviewed separately.",
+    "sources": [
+      "https://github.com/gastownhall/beads/blob/e8c89d86b92a93dc65ad6c1830c7f54f25678af4/BENCHMARKS.md",
+      "https://github.com/gastownhall/beads/blob/e8c89d86b92a93dc65ad6c1830c7f54f25678af4/README.md"
+    ]
+  },
+  {
+    "priority": "P1",
+    "repo": "pbakaus/agent-reviews",
+    "mechanism": "Purpose-built review CLI: unresolved comments only; fetch full diff hunk on request.",
+    "limits": "Deterministic pagination and state filtering may avoid discovery/search turns. No live saving asserted.",
+    "sources": [
+      "https://github.com/pbakaus/agent-reviews/blob/5c85f14cad5d2233883f991faf9312ddc807c063/README.md"
+    ]
+  },
+  {
+    "priority": "P1",
+    "repo": "graykode/abtop",
+    "mechanism": "Local per-agent usage/context visibility.",
+    "limits": "Measurement tool, not direct reducer. Do not publish local session content or secrets.",
+    "sources": [
+      "https://github.com/graykode/abtop/blob/4b96568666c1f3b887202d14b0a1c6171315e520/README.md"
+    ]
+  },
+  {
+    "priority": "P1",
+    "repo": "abdullahkavakli/Claude-Code-Usage-Monitor",
+    "mechanism": "Used for measurement candidate; fork of Maciek-roboblog upstream.",
+    "limits": "Not a separate savings method; don't add its savings to others. Metadata only in this wave.",
+    "sources": []
+  },
+  {
+    "priority": "P1",
+    "repo": "affaan-m/ECC",
+    "mechanism": "Scoped hooks and strategic compact triggers.",
+    "limits": "Large framework, not automatic win; use minimal portions, avoid global skill injection.",
+    "sources": [
+      "https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/scripts/hooks/suggest-compact.js",
+      "https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/README.md"
+    ]
+  },
+  {
+    "priority": "EXPERIMENT",
+    "repo": "teamchong/pxpipe",
+    "mechanism": "Text-as-image for low-risk gist retrieval, provider-specific profiles, bounded factsheet.",
+    "limits": "Fable/Claude author's dense-context gains differ by model. GPT-5.6 Sol dense hex 0/15; arithmetic workload input 5,300→7,000 (+32.1%); cache creation can erase savings. Default OFF; no conversion of code, security requirements or exact IDs.",
+    "sources": [
+      "https://github.com/teamchong/pxpipe/blob/c47b415e8ce19b6b777c375112a6ccd3e5204700/eval/sol-profile/README.md",
+      "https://github.com/teamchong/pxpipe/blob/c47b415e8ce19b6b777c375112a6ccd3e5204700/docs/MODEL_RENDER_PROFILES.md"
+    ]
+  },
+  {
+    "priority": "EXPERIMENT",
+    "repo": "danielle34/cavewoman",
+    "mechanism": "Independent input-vs-output compression evaluation (EMNLP 2026).",
+    "limits": "Output constraint sometimes cuts cost; input grammatical deletion can increase cost and reduce accuracy. Quality/fidelity/cost separated. Code license not confirmed; cite paper only.",
+    "sources": [
+      "https://github.com/danielle34/cavewoman/blob/7eec7e21246034198863294e4f5a12a40b242126/README.md",
+      "https://github.com/danielle34/cavewoman/blob/7eec7e21246034198863294e4f5a12a40b242126/analysis/token_economics.py"
+    ]
+  },
+  {
+    "priority": "EXPERIMENT",
+    "repo": "deepseek-ai/DeepSeek-OCR",
+    "mechanism": "Optical compression as model research (separate from pxpipe proxy).",
+    "limits": "Vision/OCR token units not portable to API tokenizer. Do not count as Tokonom production cut.",
+    "sources": [
+      "https://github.com/deepseek-ai/DeepSeek-OCR/blob/09eaf526153e7a01ed16c9dea8c96282aaea29c0/README.md"
+    ]
+  },
+  {
+    "priority": "REFERENCE_ONLY",
+    "repo": "alexgreensh/token-optimizer",
+    "mechanism": "Detect waste, checkpoint missing rules and restore selectively, metered vs estimated accounting.",
+    "limits": "PolyForm Noncommercial shown by README; no commercial code copying. Self-report 24.80M = 9.831M metered + 14.966M estimated, 7.97% of spent+saved. Not causal A/B for production.",
+    "sources": [
+      "https://github.com/alexgreensh/token-optimizer/blob/201e8ab6c545a3d83bb42ff7f8490c73c5627fb7/BENCHMARK.md",
+      "https://github.com/alexgreensh/token-optimizer/blob/201e8ab6c545a3d83bb42ff7f8490c73c5627fb7/README.md"
+    ]
+  },
+  {
+    "priority": "REFERENCE_ONLY",
+    "repo": "conorluddy/tokenblast.cc",
+    "mechanism": "Provider configuration discovery.",
+    "limits": "No license metadata; config flags include credentials/security switches. Do not copy or apply unsafe settings or assume token savings.",
+    "sources": [
+      "https://github.com/conorluddy/tokenblast.cc/blob/332709fd4c6b3c183c7a6babd1c70d72b17d6a0f/README.md"
+    ]
+  },
+  {
+    "priority": "P2",
+    "repo": "gannonh/memento-mcp",
+    "mechanism": "Knowledge graph + search result cache.",
+    "limits": "Compare to existing memory backend; avoid multiple overlapping stores.",
+    "sources": [
+      "https://github.com/gannonh/memento-mcp/blob/be6dc369784ecf8e6a7eced47b551f4b1f186e75/src/storage/SearchResultCache.ts",
+      "https://github.com/gannonh/memento-mcp/blob/be6dc369784ecf8e6a7eced47b551f4b1f186e75/README.md"
+    ]
+  },
+  {
+    "priority": "P2",
+    "repo": "quarqlabs/argus",
+    "mechanism": "Evidence-gated retrieval and procedural memory.",
+    "limits": "No production token acceptance; compare model/embedding costs and stale retrieval.",
+    "sources": [
+      "https://github.com/quarqlabs/argus/blob/b56a9bc73ef3676a343dcc90a8103c024c9449a3/README.md"
+    ]
+  },
+  {
+    "priority": "P2",
+    "repo": "topoteretes/cognee",
+    "mechanism": "Graph/vector memory pipeline.",
+    "limits": "Pipeline can add model calls; evaluate retrieval accuracy and marginal cost.",
+    "sources": [
+      "https://github.com/topoteretes/cognee/blob/8cbd05c2780a4855a10419054de1f81e15f8f3a1/README.md"
+    ]
+  },
+  {
+    "priority": "MERGED_FAMILY",
+    "repo": "JuliusBrussee/cavemem",
+    "mechanism": "Frozen memory project merged into caveman.",
+    "limits": "Count as same family, not additive savings.",
+    "sources": [
+      "https://github.com/JuliusBrussee/cavemem/blob/cd470f2386b10bbc8d6fafd7a94832593d5e036e/docs/compression.md"
+    ]
+  },
+  {
+    "priority": "EXCLUDED",
+    "repo": "standardgalactic/ocontext",
+    "mechanism": "Unrelated OCaml app (README confirms run commands).",
+    "limits": "Not a language-agent optimization candidate.",
+    "sources": [
+      "https://github.com/standardgalactic/ocontext/blob/141745e5a816acb820747d05abaee6673f1b86c9/README.md"
+    ]
+  },
+  {
+    "priority": "EXCLUDED",
+    "repo": "standardgalactic/token-opt",
+    "mechanism": "Image-generation latent tokenizer, fork lukaslaobeyer/token-opt.",
+    "limits": "No text token count reduction for arbitrary existing LLM APIs.",
+    "sources": [
+      "https://github.com/standardgalactic/token-opt/blob/d04bcb90197b20ab3f8a855cc99ee85a6324cd8c/README.md"
+    ]
+  },
+  {
+    "priority": "INFERENCE_ONLY",
+    "repo": "standardgalactic/prompt-lookup-decoding",
+    "mechanism": "Speculative n-gram decoding for input-grounded generation.",
+    "limits": "Reported 2–4x speedup is decode throughput, not fewer generated/billed API tokens.",
+    "sources": [
+      "https://github.com/standardgalactic/prompt-lookup-decoding/blob/cada4fe6ec7368d41c386ec3fb94fa11268971eb/README.md"
+    ]
+  }
+]
