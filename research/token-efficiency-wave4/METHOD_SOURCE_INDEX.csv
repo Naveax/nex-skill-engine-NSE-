@@ -1,0 +1,143 @@
+name,url,inventory_file,effect_axis,evidence,decision_or_gate,wave3_exact_match
+Context-Folding / FoldGRPO,https://arxiv.org/abs/2510.11967,attention/ATTENTION_METHODS.tsv,active_context,PRIMARY_ABSTRACT,ARCHITECTURE_REFERENCE: alt görev özeti ve kaynakları yeniden getirme,false
+AgentFold,https://arxiv.org/abs/2510.24699,attention/ATTENTION_METHODS.tsv,quality,PRIMARY_ABSTRACT,REFERENCE: farklı kapsamda geçmiş yoğunlaştırma,false
+ReFold,https://yupengsu.github.io/ReFold/,attention/ATTENTION_METHODS.tsv,input_total_and_kv,PRIMARY_PROJECT_AND_RESULTS,"BENCHMARK_REQUIRED: append-only restore, sabit cache prefix",false
+CompactionBench,https://www.preprints.org/manuscript/202611.0780,attention/ATTENTION_METHODS.tsv,cache_quality,PRIMARY_FULL_TEXT,BENCHMARK_TEMPLATE: ardışık eşik geçişleri ve kullanıcı devam turu,false
+CQ2-CARE / Skip the Compressor,https://borowiecki.dev/pdf/2610.21073,attention/ATTENTION_METHODS.tsv,quality_same_budget,PRIMARY_AUTHOR_PDF,P0_EVAL: düzenlenecek dosyayı tam metinle tut,false
+Token Reduction Is Not Cost Reduction,https://arxiv.org/abs/2607.12161,attention/ATTENTION_METHODS.tsv,delivered_input_and_billed_usd,PRIMARY_ABSTRACT,P0_EVAL: gerçek fatura ve başarısız tekrarlar,false
+TACO,https://arxiv.org/abs/2604.19572,attention/ATTENTION_METHODS.tsv,quality_at_fixed_token_budget,PRIMARY_ABSTRACT,BENCHMARK_REQUIRED: terminal sonuçlarını türüne göre kısaltma,false
+AgentFloor,https://arxiv.org/abs/2605.00334,attention/ATTENTION_METHODS.tsv,quality,PRIMARY_ABSTRACT,P1_EVAL: küçük model handoff eşikleri,false
+MCP-Zero,https://arxiv.org/abs/2506.01056,attention/ATTENTION_METHODS.tsv,input_tool_catalog,PRIMARY_ABSTRACT,P1_EVAL: seçili izinli araç şemalarını ihtiyaç anında yükle,false
+ToolChoiceConfusion,https://arxiv.org/abs/2606.06284,attention/ATTENTION_METHODS.tsv,tool_precision,PRIMARY_INDEXED_ABSTRACT,LEAD: insana ve modele görünen en küçük yeterli araç seti,false
+Tool Recommendation for Multi-Step Agents,https://arxiv.org/abs/2610.23707,attention/ATTENTION_METHODS.tsv,tool_recall,PRIMARY_INDEXED_ABSTRACT,LEAD: aşama bazlı araç kapsaması ve fallback,false
+ACM / Agentic Context Management,https://arxiv.org/abs/2607.23809,attention/ATTENTION_METHODS.tsv,quality,PRIMARY_INDEXED_ABSTRACT,LEAD: yalnız gerçekten gereksiz gözlemlerde sıkıştırma,false
+Anchored Context Distillation,https://arxiv.org/abs/2609.31430,attention/ATTENTION_METHODS.tsv,input_and_quality,PRIMARY_INDEXED_ABSTRACT,LEAD: geri alınabilir metin yaklaşımından sonra deney,false
+Anthropic stable interfaces,https://www.anthropic.com/research/managed-agents,attention/ATTENTION_METHODS.tsv,availability,PRIMARY_VENDOR_RESEARCH,EXTEND: agent ve yürütmeyi yetki sınırıyla ayır,false
+Anthropic long-running harness,https://www.anthropic.com/research/effective-harnesses-for-long-running-agents,attention/ATTENTION_METHODS.tsv,quality,PRIMARY_VENDOR_RESEARCH,REUSE_PATTERN: proje durumu ve test kanıtı özeti,false
+OpenAI Agents SDK RunState,https://openai.github.io/openai-agents-python/ref/run_state/,attention/ATTENTION_METHODS.tsv,availability,PRIMARY_SDK_DOC,REFERENCE: doğrulanabilir resume sözleşmesi,false
+OpenAI SDK state ownership,https://github.com/openai/openai-agents-python/blob/main/.agents/references/conversation-state-ownership.md,attention/ATTENTION_METHODS.tsv,duplicate_input,PRIMARY_REPOSITORY_DOC,P0: oturum başına tek history sahibi,false
+OpenAI API conversation state,https://developers.openai.com/api/docs/guides/conversation-state,attention/ATTENTION_METHODS.tsv,billed_input,PRIMARY_VENDOR_DOC,P0: network byte ve fatura sayacını ayır,false
+LangGraph persistence,https://docs.langchain.com/oss/python/langgraph/persistence,attention/ATTENTION_METHODS.tsv,checkpointing,PRIMARY_SDK_DOC,REUSE_PATTERN: state checksum ve adım checkpoint,false
+Restate durable steps,https://docs.restate.dev/develop/ts/durable-steps,attention/ATTENTION_METHODS.tsv,replay,PRIMARY_SDK_DOC,P0: prepared/committed/unknown ayrımı,false
+Dapr Workflow,https://docs.dapr.io/developing-applications/building-blocks/workflow/workflow-overview/,attention/ATTENTION_METHODS.tsv,replay,PRIMARY_SDK_DOC,REFERENCE: modelden bağımsız adım çalıştırma,false
+Temporal replay tests,https://docs.temporal.io/develop/python/best-practices/testing-suite,attention/ATTENTION_METHODS.tsv,quality,PRIMARY_SDK_DOC,P0_EVAL: mock event history ile schema ve kontrol akışı uyumu,false
+Azure orchestrator code constraints,https://learn.microsoft.com/en-us/azure/durable-task/common/durable-task-code-constraints,attention/ATTENTION_METHODS.tsv,replay,PRIMARY_VENDOR_DOC,"REFERENCE: clock, randomness ve side effect isolation",false
+Cadence workflow concepts,https://cadenceworkflow.io/docs/concepts/workflows/,attention/ATTENTION_METHODS.tsv,replay,PRIMARY_SDK_DOC,REFERENCE: çalışma motoru seçimi değil portable semantik,false
+MCP tools input/output schemas,https://modelcontextprotocol.io/specification/2025-11-25/server/tools,attention/ATTENTION_METHODS.tsv,tool_schema,PRIMARY_STANDARD,P0: locale bağımsız capability ID ve izin kapısı,false
+Gemini function calling modes,https://ai.google.dev/gemini-api/docs/function-calling,attention/ATTENTION_METHODS.tsv,tool_constraints,PRIMARY_VENDOR_DOC,P1: aynı policy için capability özellik tabloları,false
+Claude deferred tool search,https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-search-tool,attention/ATTENTION_METHODS.tsv,input_tool_catalog,PRIMARY_VENDOR_DOC,P1_EVAL: tüm kataloga karşı deferred yükleme,false
+Claude programmatic tool calling,https://platform.claude.com/docs/en/agents-and-tools/tool-use/programmatic-tool-calling,attention/ATTENTION_METHODS.tsv,request_roundtrips,PRIMARY_VENDOR_DOC,P1_REFERENCE: sabit yerel plan ile aynı ilke,false
+Claude compaction,https://platform.claude.com/docs/en/build-with-claude/compaction,attention/ATTENTION_METHODS.tsv,usage_accounting,PRIMARY_VENDOR_DOC,BENCHMARK_REQUIRED: kullanım alanları ve özet doğruluğu,false
+Claude context editing,https://platform.claude.com/docs/en/build-with-claude/context-editing,attention/ATTENTION_METHODS.tsv,input_bytes,PRIMARY_VENDOR_DOC,BENCHMARK_REQUIRED: output trim için exact recovery doğrula,false
+OpenAI tool search,https://developers.openai.com/api/docs/guides/tools-tool-search,attention/ATTENTION_METHODS.tsv,input_tool_catalog,PRIMARY_VENDOR_DOC,P1: izinli araç seçimini önce yerel yap,false
+OpenAI function calling,https://developers.openai.com/api/docs/guides/function-calling,attention/ATTENTION_METHODS.tsv,tool_constraints,PRIMARY_VENDOR_DOC,"P0_EVAL: tools spec hash stabil, policy seçimi ayrı",false
+OpenAI structured outputs,https://developers.openai.com/api/docs/guides/structured-outputs,attention/ATTENTION_METHODS.tsv,quality,PRIMARY_VENDOR_DOC,P0: yanlış çıktı retry'dan önce deterministik validate,false
+JSON Schema 2020-12 validation,https://json-schema.org/draft/2020-12/json-schema-validation,attention/ATTENTION_METHODS.tsv,quality,PRIMARY_STANDARD,"P0: version, semantics ve precondition",false
+Python jsonschema validate,https://python-jsonschema.readthedocs.io/en/stable/validate/,attention/ATTENTION_METHODS.tsv,quality,PRIMARY_PROJECT_DOC,P1: sözleşme büyürse doğrulayıcı kıyası,false
+DOMINO,https://arxiv.org/abs/2403.06988,attention/ATTENTION_METHODS.tsv,local_decode_time,PRIMARY_ABSTRACT,BENCHMARK_REQUIRED: local grammar runtime latency,false
+Outlines guided generation,https://arxiv.org/abs/2307.09702,attention/ATTENTION_METHODS.tsv,local_decode_time,PRIMARY_ABSTRACT,REFERENCE: dil-bilinçli doğrulama,false
+Grammar-Aligned Decoding,https://arxiv.org/abs/2405.21047,attention/ATTENTION_METHODS.tsv,quality,PRIMARY_ABSTRACT,CROSS_REFERENCE: şema-valid ve doğru yanıt oranlarını ayrı ölç,true
+CEL expressions,https://cel.dev/overview/cel-overview,attention/ATTENTION_METHODS.tsv,model_free_decision,PRIMARY_PROJECT_DOC,P1: çok tekrar eden policy için yerel değerlendirme,false
+Cedar policy,https://docs.cedarpolicy.com/overview/terminology.html,attention/ATTENTION_METHODS.tsv,model_free_decision,PRIMARY_PROJECT_DOC,P1: tenant ve action allowlist'i için değerlendirme,false
+Cedar,https://docs.cedarpolicy.com/overview/terminology.html,execution/EXECUTION_METHODS.tsv,CONDITIONAL_CALL,PRIMARY_DOC,P0,false
+CEL,https://cel.dev/,execution/EXECUTION_METHODS.tsv,CONDITIONAL_CALL,PRIMARY_DOC,P0,false
+OpenFGA,https://openfga.dev/docs/concepts,execution/EXECUTION_METHODS.tsv,CONDITIONAL_CALL,PRIMARY_DOC,P2,false
+SpiceDB,https://authzed.com/docs/spicedb/concepts/schema,execution/EXECUTION_METHODS.tsv,CONDITIONAL_CALL,PRIMARY_DOC,P2,false
+KCL,https://github.com/kcl-lang/kcl,execution/EXECUTION_METHODS.tsv,CONDITIONAL_CALL,PRIMARY_PROJECT,P1,false
+ytt,https://github.com/carvel-dev/ytt,execution/EXECUTION_METHODS.tsv,CONDITIONAL_CALL,PRIMARY_PROJECT,P1,false
+Starlark,https://github.com/bazelbuild/starlark,execution/EXECUTION_METHODS.tsv,CONDITIONAL_CALL,PRIMARY_PROJECT,P1,false
+Taskflow C++,https://taskflow.github.io/,execution/EXECUTION_METHODS.tsv,COMPUTE_ONLY,PRIMARY_DOC,P2,false
+Luigi,https://github.com/spotify/luigi,execution/EXECUTION_METHODS.tsv,CONDITIONAL_CALL,PRIMARY_PROJECT,P2,false
+doit,https://pydoit.org/,execution/EXECUTION_METHODS.tsv,COMPUTE_ONLY,PRIMARY_DOC,P2,false
+SCons,https://scons.org/,execution/EXECUTION_METHODS.tsv,COMPUTE_ONLY,PRIMARY_PROJECT,P2,false
+Cromwell call caching,https://cromwell.readthedocs.io/en/stable/cromwell_features/CallCaching/,execution/EXECUTION_METHODS.tsv,CONDITIONAL_CALL,PRIMARY_DOC,P0,false
+SQLMesh,https://sqlmesh.readthedocs.io/en/stable/,execution/EXECUTION_METHODS.tsv,CONDITIONAL_CALL,PRIMARY_DOC,P1,false
+GNU Parallel,https://www.gnu.org/software/parallel/parallel_tutorial.pdf,execution/EXECUTION_METHODS.tsv,COMPUTE_ONLY,PRIMARY_DOC_PDF,P2,false
+OpenStack TaskFlow,https://docs.openstack.org/taskflow/latest/user/engines,execution/EXECUTION_METHODS.tsv,CONDITIONAL_CALL,PRIMARY_DOC,P1,false
+SLSA provenance 1.2,https://slsa.dev/spec/v1.2/provenance,execution/EXECUTION_METHODS.tsv,QUALITY_GATE,PRIMARY_SPEC,P0,false
+Reproducible Builds,https://reproducible-builds.org/docs/,execution/EXECUTION_METHODS.tsv,QUALITY_GATE,PRIMARY_DOC,P0,false
+diffoscope,https://diffoscope.org/,execution/EXECUTION_METHODS.tsv,CONDITIONAL_INPUT,PRIMARY_PROJECT,P1,false
+GUAC,https://guac.sh/,execution/EXECUTION_METHODS.tsv,CONDITIONAL_INPUT,PRIMARY_PROJECT,P2,false
+OSS Review Toolkit,https://oss-review-toolkit.org/ort/,execution/EXECUTION_METHODS.tsv,CONDITIONAL_CALL,PRIMARY_DOC,P1,false
+OpenSSF Scorecard,https://github.com/ossf/scorecard,execution/EXECUTION_METHODS.tsv,QUALITY_GATE,PRIMARY_PROJECT,P2,false
+ORAS,https://oras.land/docs/,execution/EXECUTION_METHODS.tsv,QUALITY_GATE,PRIMARY_DOC,P2,false
+rustc --error-format JSON,https://doc.rust-lang.org/rustc/json.html,execution/EXECUTION_METHODS.tsv,CONDITIONAL_INPUT,PRIMARY_DOC,P0,false
+SARIF 2.1.0,https://docs.oasis-open.org/sarif/sarif/v2.1.0/sarif-v2.1.0.html,execution/EXECUTION_METHODS.tsv,CONDITIONAL_INPUT,PRIMARY_SPEC,P0,false
+TAP 14,https://testanything.org/tap-version-14-specification.html,execution/EXECUTION_METHODS.tsv,CONDITIONAL_INPUT,PRIMARY_SPEC,P0,false
+OpenTelemetry logs model,https://opentelemetry.io/docs/specs/otel/logs/data-model/,execution/EXECUTION_METHODS.tsv,CONDITIONAL_INPUT,PRIMARY_SPEC,P1,false
+MSBuild binary logs,https://learn.microsoft.com/en-us/visualstudio/msbuild/obtaining-build-logs-with-msbuild,execution/EXECUTION_METHODS.tsv,CONDITIONAL_INPUT,PRIMARY_DOC,P1,false
+cargo-semver-checks,https://github.com/obi1kenobi/cargo-semver-checks,execution/EXECUTION_METHODS.tsv,CONDITIONAL_CALL,PRIMARY_PROJECT,P0,false
+cargo-mutants,https://github.com/sourcefrog/cargo-mutants,execution/EXECUTION_METHODS.tsv,QUALITY_GATE,PRIMARY_PROJECT,P1,false
+Sqitch,https://sqitch.org/docs/,execution/EXECUTION_METHODS.tsv,CONDITIONAL_CALL,PRIMARY_DOC,P1,false
+oasdiff,https://github.com/oasdiff/oasdiff,execution/EXECUTION_METHODS.tsv,CONDITIONAL_CALL,PRIMARY_PROJECT,P0,false
+Spectral,https://stoplight.io/open-source/spectral,execution/EXECUTION_METHODS.tsv,CONDITIONAL_CALL,PRIMARY_PROJECT,P0,false
+Quary,https://github.com/quarylabs/quary,execution/EXECUTION_METHODS.tsv,CONDITIONAL_CALL,PRIMARY_PROJECT,P2,false
+Data Contract CLI,https://cli.datacontract.com/,execution/EXECUTION_METHODS.tsv,CONDITIONAL_CALL,PRIMARY_DOC,P1,false
+Pact,https://docs.pact.io/getting_started/how_pact_works,execution/EXECUTION_METHODS.tsv,CONDITIONAL_CALL,PRIMARY_DOC,P0,false
+Schemathesis,https://schemathesis.readthedocs.io/en/stable/,execution/EXECUTION_METHODS.tsv,CONDITIONAL_CALL,PRIMARY_DOC,P0,false
+JSON Schema 2020-12,https://json-schema.org/draft/2020-12,execution/EXECUTION_METHODS.tsv,CONDITIONAL_CALL,PRIMARY_SPEC,P0,false
+OPA WebAssembly,https://www.openpolicyagent.org/docs/wasm,execution/EXECUTION_METHODS.tsv,CONDITIONAL_CALL,PRIMARY_DOC,P1,false
+Wasmtime,https://docs.wasmtime.dev/cli-options.html,execution/EXECUTION_METHODS.tsv,QUALITY_GATE,PRIMARY_DOC,P1,false
+OpenAPI Overlay 1.2,https://spec.openapis.org/overlay/v1.2.0.html,execution/EXECUTION_METHODS.tsv,CONDITIONAL_CALL,PRIMARY_SPEC,P1,false
+Sigstore Cosign verifier,https://docs.sigstore.dev/cosign/verifying/verify/,execution/EXECUTION_METHODS.tsv,QUALITY_GATE,PRIMARY_DOC,P1,false
+uv lock and sync,https://docs.astral.sh/uv/concepts/projects/sync/,execution/EXECUTION_METHODS.tsv,COMPUTE_ONLY,PRIMARY_DOC,P1,false
+Nix derivations,https://nix.dev/manual/nix/development/language/derivations.html,execution/EXECUTION_METHODS.tsv,COMPUTE_ONLY,PRIMARY_DOC,P2,false
+Podman unshare,https://docs.podman.io/en/latest/markdown/podman-unshare.1.html,execution/EXECUTION_METHODS.tsv,QUALITY_GATE,PRIMARY_DOC,P2,false
+Getafix,https://arxiv.org/abs/1902.06111,reuse/REUSE_SOURCES.tsv,CONDITIONAL_CALL,PRIMARY_ABSTRACT,NO_EXACT_URL_MATCH,false
+FixMiner,https://arxiv.org/abs/1810.01791,reuse/REUSE_SOURCES.tsv,CONDITIONAL_CALL,PRIMARY_ABSTRACT,NO_EXACT_URL_MATCH,false
+Prophet,https://people.csail.mit.edu/fanl/papers/prophet-popl16.pdf,reuse/REUSE_SOURCES.tsv,CONDITIONAL_CALL,PRIMARY_PAPER,NO_EXACT_URL_MATCH,false
+ManySStuBs4J,https://arxiv.org/abs/1905.13334,reuse/REUSE_SOURCES.tsv,REFERENCE,PRIMARY_ABSTRACT,NO_EXACT_URL_MATCH,false
+Codeflaws,https://codeflaws.github.io/,reuse/REUSE_SOURCES.tsv,EVAL,PRIMARY_PROJECT,NO_EXACT_URL_MATCH,false
+GenProg,https://squareslab.github.io/genprog-code/publications/,reuse/REUSE_SOURCES.tsv,REFERENCE,PRIMARY_PROJECT,NO_EXACT_URL_MATCH,false
+SourcererCC,https://arxiv.org/abs/1512.06448,reuse/REUSE_SOURCES.tsv,COMPUTE,PRIMARY_ABSTRACT,NO_EXACT_URL_MATCH,false
+Open-NiCad,https://github.com/CordyJ/Open-NiCad,reuse/REUSE_SOURCES.tsv,COMPUTE,PRIMARY_PROJECT,NO_EXACT_URL_MATCH,false
+DECKARD,https://www.cs.ucdavis.edu/~su/publications/icse07.pdf,reuse/REUSE_SOURCES.tsv,COMPUTE,PRIMARY_PAPER,NO_EXACT_URL_MATCH,false
+JPlag,https://github.com/jplag/JPlag,reuse/REUSE_SOURCES.tsv,COMPUTE,PRIMARY_PROJECT,NO_EXACT_URL_MATCH,false
+datasketch MinHash LSH,https://ekzhu.com/datasketch/lsh.html,reuse/REUSE_SOURCES.tsv,COMPUTE,PRIMARY_DOC,NO_EXACT_URL_MATCH,false
+LessLeak-Bench,https://arxiv.org/abs/2502.06215,reuse/REUSE_SOURCES.tsv,EVAL,PRIMARY_ABSTRACT,NO_EXACT_URL_MATCH,false
+Time-Consistent SE Benchmark,https://arxiv.org/abs/2603.26137,reuse/REUSE_SOURCES.tsv,EVAL,PRIMARY_ABSTRACT,NO_EXACT_URL_MATCH,false
+Survey on Data Contamination,https://arxiv.org/abs/2502.14425,reuse/REUSE_SOURCES.tsv,EVAL,PRIMARY_ABSTRACT,NO_EXACT_URL_MATCH,false
+git patch-id,https://git-scm.com/docs/git-patch-id,reuse/REUSE_SOURCES.tsv,COMPUTE,PRIMARY_DOC,NO_EXACT_URL_MATCH,false
+git range-diff,https://git-scm.com/docs/git-range-diff,reuse/REUSE_SOURCES.tsv,COMPUTE,PRIMARY_DOC,NO_EXACT_URL_MATCH,false
+git bundle,https://git-scm.com/docs/git-bundle,reuse/REUSE_SOURCES.tsv,COMPUTE,PRIMARY_DOC,NO_EXACT_URL_MATCH,false
+git-annex,https://git-annex.branchable.com/,reuse/REUSE_SOURCES.tsv,COMPUTE,PRIMARY_DOC,NO_EXACT_URL_MATCH,false
+SQLite Session Extension,https://sqlite.org/sessionintro.html,reuse/REUSE_SOURCES.tsv,COMPUTE,PRIMARY_DOC,NO_EXACT_URL_MATCH,false
+VCDIFF,https://www.rfc-editor.org/rfc/rfc3284.html,reuse/REUSE_SOURCES.tsv,COMPUTE,PRIMARY_STANDARD,NO_EXACT_URL_MATCH,false
+RO-Crate,https://www.researchobject.org/ro-crate/specification.html,reuse/REUSE_SOURCES.tsv,CONDITIONAL_INPUT,PRIMARY_STANDARD,NO_EXACT_URL_MATCH,false
+OpenLineage,https://github.com/OpenLineage/OpenLineage/blob/main/spec/OpenLineage.md,reuse/REUSE_SOURCES.tsv,COMPUTE,PRIMARY_STANDARD,NO_EXACT_URL_MATCH,false
+Open Data Contract Standard,https://bitol-io.github.io/open-data-contract-standard/latest/,reuse/REUSE_SOURCES.tsv,CONDITIONAL_CALL,PRIMARY_STANDARD,NO_EXACT_URL_MATCH,false
+Frictionless Data Package,https://specs.frictionlessdata.io/data-package/,reuse/REUSE_SOURCES.tsv,CONDITIONAL_INPUT,PRIMARY_STANDARD,NO_EXACT_URL_MATCH,false
+W3C PROV-O,https://www.w3.org/TR/prov-o/,reuse/REUSE_SOURCES.tsv,CONDITIONAL_INPUT,PRIMARY_STANDARD,NO_EXACT_URL_MATCH,false
+MLCommons Croissant,https://docs.mlcommons.org/croissant/docs/croissant-spec-1.1.html,reuse/REUSE_SOURCES.tsv,CONDITIONAL_INPUT,PRIMARY_STANDARD,NO_EXACT_URL_MATCH,false
+OCI Distribution Specification,https://github.com/opencontainers/distribution-spec/blob/main/spec.md,reuse/REUSE_SOURCES.tsv,COMPUTE,PRIMARY_STANDARD,NO_EXACT_URL_MATCH,false
+ORAS,https://oras.land/docs/,reuse/REUSE_SOURCES.tsv,COMPUTE,PRIMARY_DOC,NO_EXACT_URL_MATCH,false
+Cap'n Proto Encoding,https://capnproto.org/encoding,reuse/REUSE_SOURCES.tsv,COMPUTE,PRIMARY_SPEC,NO_EXACT_URL_MATCH,false
+FlatBuffers,https://flatbuffers.dev/,reuse/REUSE_SOURCES.tsv,COMPUTE,PRIMARY_DOC,NO_EXACT_URL_MATCH,false
+DWARF 5,https://dwarfstd.org/dwarf5std.html,reuse/REUSE_SOURCES.tsv,CONDITIONAL_INPUT,PRIMARY_STANDARD,NO_EXACT_URL_MATCH,false
+SCALM,https://arxiv.org/abs/2406.00025,reuse/REUSE_SOURCES.tsv,CONDITIONAL_CALL,PRIMARY_ABSTRACT,EXACT_PRIMARY_LINK_MATCH,true
+RedisVL SemanticCache,https://redis.io/docs/latest/develop/ai/redisvl/api/cache/,reuse/REUSE_SOURCES.tsv,CONDITIONAL_CALL,PRIMARY_DOC,NO_EXACT_URL_MATCH,false
+git rerere,https://git-scm.com/docs/git-rerere,reuse/REUSE_SOURCES.tsv,CONDITIONAL_CALL,PRIMARY_DOC,NO_EXACT_URL_MATCH,false
+git blame,https://git-scm.com/docs/git-blame,reuse/REUSE_SOURCES.tsv,CONDITIONAL_INPUT,PRIMARY_DOC,NO_EXACT_URL_MATCH,false
+git apply,https://git-scm.com/docs/git-apply,reuse/REUSE_SOURCES.tsv,COMPUTE,PRIMARY_DOC,NO_EXACT_URL_MATCH,false
+git notes,https://git-scm.com/docs/git-notes,reuse/REUSE_SOURCES.tsv,CONDITIONAL_INPUT,PRIMARY_DOC,NO_EXACT_URL_MATCH,false
+SQLite JSON1,https://www.sqlite.org/json1.html,reuse/REUSE_SOURCES.tsv,COMPUTE,PRIMARY_DOC,NO_EXACT_URL_MATCH,false
+SQLite WAL,https://www.sqlite.org/wal.html,reuse/REUSE_SOURCES.tsv,COMPUTE,PRIMARY_DOC,NO_EXACT_URL_MATCH,false
+GDB index files,https://www.sourceware.org/gdb/current/onlinedocs/gdb.html/Index-Files.html,reuse/REUSE_SOURCES.tsv,CONDITIONAL_INPUT,PRIMARY_DOC,NO_EXACT_URL_MATCH,false
+RFC 6901 JSON Pointer,https://www.rfc-editor.org/rfc/rfc6901,contracts/CONTRACT_SOURCES.tsv,CALL_CONDITIONAL,PRIMARY_SPEC,"Escape order, no URI fragments in prototype, missing pointer reject",false
+RFC 8259 JSON,https://www.rfc-editor.org/rfc/rfc8259,contracts/CONTRACT_SOURCES.tsv,QUALITY_GATE,PRIMARY_SPEC,Reject duplicate keys and use bounded integer subset,false
+RFC 8785 JCS,https://www.rfc-editor.org/rfc/rfc8785,contracts/CONTRACT_SOURCES.tsv,COMPUTE,PRIMARY_SPEC,Prototype has distinct private cache serialization and does not claim JCS conformance,false
+RFC 9457 Problem Details,https://www.rfc-editor.org/rfc/rfc9457,contracts/CONTRACT_SOURCES.tsv,INPUT_CONDITIONAL,PRIMARY_SPEC,Do not expose sensitive state or original input,false
+RFC 9535 JSONPath,https://www.rfc-editor.org/rfc/rfc9535,contracts/CONTRACT_SOURCES.tsv,INPUT_CONDITIONAL,PRIMARY_SPEC,"Use bounded effects and result counts, avoid ambiguous selectors for writes",false
+RFC 7464 JSON Text Sequences,https://www.rfc-editor.org/rfc/rfc7464,contracts/CONTRACT_SOURCES.tsv,COMPUTE,PRIMARY_SPEC,One-record failure cannot silently alter a partial continuation,false
+Smithy IDL 2.0,https://smithy.io/2.0/spec/index.html,contracts/CONTRACT_SOURCES.tsv,CALL_CONDITIONAL,PRIMARY_SPEC,Generated validators require version pin and negative cases,false
+OpenRPC specification,https://spec.open-rpc.org/,contracts/CONTRACT_SOURCES.tsv,INPUT_CONDITIONAL,PRIMARY_SPEC,Keep discovery out of trust decisions and enforce local policy,false
+JSON Schema 2020-12,https://json-schema.org/draft/2020-12,contracts/CONTRACT_SOURCES.tsv,QUALITY_GATE,PRIMARY_SPEC,Pin supported dialect and prevent implicit network reference retrieval,false
+GraphQL Introspection,https://graphql.org/learn/introspection/,contracts/CONTRACT_SOURCES.tsv,INPUT_CONDITIONAL,PRIMARY_DOC,Only authorized metadata snapshots; validate availability and customer scopes,false
+Protobuf encoding,https://protobuf.dev/programming-guides/encoding/,contracts/CONTRACT_SOURCES.tsv,COMPUTE,PRIMARY_DOC,Byte counts and provider model token counts are independent,false
+Typst JSON loading,https://typst.app/docs/reference/data-loading/json/,contracts/CONTRACT_SOURCES.tsv,CALL_CONDITIONAL,PRIMARY_DOC,Lock approved templates and inputs; check render and field coverage,false
+Python ast,https://docs.python.org/3/library/ast.html,contracts/CONTRACT_SOURCES.tsv,INPUT_CONDITIONAL,PRIMARY_DOC,Protect parser with size limits and production worker isolation,false
+Python csv,https://docs.python.org/3/library/csv.html,contracts/CONTRACT_SOURCES.tsv,CALL_CONDITIONAL,PRIMARY_DOC,"Strict dialect, bounded rows and integer overflow checks",false
+Python json,https://docs.python.org/3/library/json.html,contracts/CONTRACT_SOURCES.tsv,QUALITY_GATE,PRIMARY_DOC,Implementation limits and strict UTF-8 must be explicit,false
+OpenAPI Specification revision selector,https://spec.openapis.org/oas/latest.html,contracts/CONTRACT_SOURCES.tsv,CALL_CONDITIONAL,PRIMARY_SPEC,Pin exact spec version before applying templates,false
+W3C PROV,https://www.w3.org/TR/prov-overview/,contracts/CONTRACT_SOURCES.tsv,QUALITY_GATE,PRIMARY_SPEC,Keep provenance IDs and operation claims separate from trust,false
+W3C CSV to RDF,https://www.w3.org/TR/csv2rdf/,contracts/CONTRACT_SOURCES.tsv,CALL_CONDITIONAL,PRIMARY_SPEC,"Verify metadata, missing values, unit semantics and permitted source",false

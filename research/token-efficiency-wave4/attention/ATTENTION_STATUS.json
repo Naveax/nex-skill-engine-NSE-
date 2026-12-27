@@ -1,0 +1,11 @@
+{
+  "total_url_rows": 40,
+  "distinct_url_rows": 40,
+  "known_wave3_exact_urls": 1,
+  "novel_exact_url_rows": 39,
+  "direct_primary_url_observations": 36,
+  "index_only": 4,
+  "scope": "Primary URL records. A new URL may document an already known project.",
+  "external_paid_model_calls": 0,
+  "NSE_end_to_end_test": "NOT_RUN"
+}

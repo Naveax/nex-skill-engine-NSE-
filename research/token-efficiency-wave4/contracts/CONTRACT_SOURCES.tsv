@@ -1,0 +1,19 @@
+name	url	evidence	effect	prototype_or_research_use	gate
+RFC 6901 JSON Pointer	https://www.rfc-editor.org/rfc/rfc6901	PRIMARY_SPEC	CALL_CONDITIONAL	Route explicit point selections to bounded local parsing	Escape order, no URI fragments in prototype, missing pointer reject
+RFC 8259 JSON	https://www.rfc-editor.org/rfc/rfc8259	PRIMARY_SPEC	QUALITY_GATE	Parse a UTF-8 request before tool selection	Reject duplicate keys and use bounded integer subset
+RFC 8785 JCS	https://www.rfc-editor.org/rfc/rfc8785	PRIMARY_SPEC	COMPUTE	Reference for interoperable canonical serialization in later artifact identities	Prototype has distinct private cache serialization and does not claim JCS conformance
+RFC 9457 Problem Details	https://www.rfc-editor.org/rfc/rfc9457	PRIMARY_SPEC	INPUT_CONDITIONAL	Emit concise machine-readable errors rather than re-parsing vendor text	Do not expose sensitive state or original input
+RFC 9535 JSONPath	https://www.rfc-editor.org/rfc/rfc9535	PRIMARY_SPEC	INPUT_CONDITIONAL	Select structured rows and members before constructing a model message	Use bounded effects and result counts, avoid ambiguous selectors for writes
+RFC 7464 JSON Text Sequences	https://www.rfc-editor.org/rfc/rfc7464	PRIMARY_SPEC	COMPUTE	Resumable stream framing candidate for structured local results	One-record failure cannot silently alter a partial continuation
+Smithy IDL 2.0	https://smithy.io/2.0/spec/index.html	PRIMARY_SPEC	CALL_CONDITIONAL	Define capability and effect contracts from a machine-readable service model	Generated validators require version pin and negative cases
+OpenRPC specification	https://spec.open-rpc.org/	PRIMARY_SPEC	INPUT_CONDITIONAL	Resolve RPC request signatures on demand instead of sending full schemas	Keep discovery out of trust decisions and enforce local policy
+JSON Schema 2020-12	https://json-schema.org/draft/2020-12	PRIMARY_SPEC	QUALITY_GATE	Reject malformed arguments before tool execution	Pin supported dialect and prevent implicit network reference retrieval
+GraphQL Introspection	https://graphql.org/learn/introspection/	PRIMARY_DOC	INPUT_CONDITIONAL	Obtain declared interfaces and fields with revision source to narrow tool searches	Only authorized metadata snapshots; validate availability and customer scopes
+Protobuf encoding	https://protobuf.dev/programming-guides/encoding/	PRIMARY_DOC	COMPUTE	Compact local interchange for typed transfer across approved adapters	Byte counts and provider model token counts are independent
+Typst JSON loading	https://typst.app/docs/reference/data-loading/json/	PRIMARY_DOC	CALL_CONDITIONAL	Parameterize report and document composition from structured results	Lock approved templates and inputs; check render and field coverage
+Python ast	https://docs.python.org/3/library/ast.html	PRIMARY_DOC	INPUT_CONDITIONAL	Static top-level symbol source range without executing supplied text	Protect parser with size limits and production worker isolation
+Python csv	https://docs.python.org/3/library/csv.html	PRIMARY_DOC	CALL_CONDITIONAL	Local grouping for typed tabular work over declared columns	Strict dialect, bounded rows and integer overflow checks
+Python json	https://docs.python.org/3/library/json.html	PRIMARY_DOC	QUALITY_GATE	Fail-closed typed argument parsing, fail on duplicate keys	Implementation limits and strict UTF-8 must be explicit
+OpenAPI Specification revision selector	https://spec.openapis.org/oas/latest.html	PRIMARY_SPEC	CALL_CONDITIONAL	Source reference for future request/response contract-driven generation	Pin exact spec version before applying templates
+W3C PROV	https://www.w3.org/TR/prov-overview/	PRIMARY_SPEC	QUALITY_GATE	Link entity, activity and agent evidence for solution reuse	Keep provenance IDs and operation claims separate from trust
+W3C CSV to RDF	https://www.w3.org/TR/csv2rdf/	PRIMARY_SPEC	CALL_CONDITIONAL	Convert typed table rows to structured triples for exact local retrieval	Verify metadata, missing values, unit semantics and permitted source

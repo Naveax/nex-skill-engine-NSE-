@@ -1,0 +1,48 @@
+{
+  "date_istanbul": "2026-12-27",
+  "status": "PARTIAL_RESEARCH_AND_LOCAL_PROTOTYPE",
+  "research": {
+    "previous_wave_url_keys": 664,
+    "method_source_rows": 142,
+    "wave4_distinct_url_keys": 139,
+    "additional_url_keys": 137,
+    "combined_url_keys": 801,
+    "group_rows": {
+      "attention": 40,
+      "execution": 44,
+      "reuse": 40,
+      "contracts": 18
+    },
+    "note": "URL equality, not project identity. Static and primary metadata evidence classes differ. No blanket runtime acceptance."
+  },
+  "l0_discovery": {
+    "eligible_page2_queries": 15,
+    "successful_page2_queries": 15,
+    "remaining_page2_queries": [],
+    "rows": 1286,
+    "unique_page2_url_keys": 1276,
+    "new_vs_wave3_discovery_url_keys": 1214,
+    "combined_wave3_wave4_candidate_urls": 3131,
+    "scope": "Public REST repository metadata. No retrieval beyond page 2. Ranking can change between runs."
+  },
+  "prototype": {
+    "platform": "Linux",
+    "python": "3.12.16",
+    "fixture_count": 384,
+    "oracle_matches": 384,
+    "expected_statuses_observed": {
+      "LOCAL_SUCCESS": 256,
+      "FALLBACK_REQUIRED": 64,
+      "REJECTED": 64
+    },
+    "model_calls_in_runner": 0,
+    "test_cases_are_synthetic_and_explicitly_typed": true,
+    "success_rate_for_real_agent_tasks": null,
+    "external_api_token_reduction": null,
+    "paid_api_benchmark": "NOT_RUN",
+    "production_readiness": "NOT_ASSESSED"
+  },
+  "fully_verified_production_integrations": 0,
+  "paid_provider_calls": 0,
+  "overlap_via_aliases": "PARTIAL"
+}

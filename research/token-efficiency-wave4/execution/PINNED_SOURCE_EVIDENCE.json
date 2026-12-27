@@ -1,0 +1,71 @@
+[
+  {
+    "lines": [
+      51,
+      78
+    ],
+    "symbol": "Authorizer::is_authorized / ErrorHandling::Skip",
+    "algorithm": "The wrapper concretizes policy evaluation. Its default handler skips a policy that encounters an evaluation error.",
+    "nse_application": "Consider a checked adapter that treats any evaluation diagnostic as denial and records the reason. Test malformed forbid policies and stale schema inputs instead of assuming default-deny handles evaluation errors.",
+    "decision": "EXTEND_BENCHMARK_REQUIRED",
+    "repository": "cedar-policy/cedar",
+    "commit_sha": "48982583c04173b2e03230e752e2a65464dd6661",
+    "path": "cedar-policy-core/src/authorizer.rs",
+    "blob_sha": "8fdded5abab37bf6eb83200129e2b88c89e0b9c7",
+    "review": "PINNED_STATIC_SOURCE",
+    "verified_static_source": true,
+    "license_clearance": "NOT_RUN",
+    "runtime_tests": "NOT_RUN",
+    "measured_nse_tokens": null,
+    "evidence_url": "https://github.com/cedar-policy/cedar/blob/48982583c04173b2e03230e752e2a65464dd6661/cedar-policy-core/src/authorizer.rs#L51-L78"
+  },
+  {
+    "lines": [
+      12,
+      56
+    ],
+    "symbol": "CheckBackwardCompatibilityUntilLevel",
+    "algorithm": "Accept a prepared diff, run enabled checks, finalize findings, filter by threshold and sort results. A nil report produces an empty findings slice.",
+    "nse_application": "Bind the finding envelope to successful, source-pinned diff computation. Missing prepared diff must be a separate unavailable state, not success.",
+    "decision": "BENCHMARK_REQUIRED",
+    "repository": "oasdiff/oasdiff",
+    "commit_sha": "b5074e7c2022a8d5c00060393b69ac9c0a5081c1",
+    "path": "checker/checker.go",
+    "blob_sha": "024bdb5259a189ab810426a8d3d9cd2dc269bbbb",
+    "review": "PINNED_STATIC_SOURCE",
+    "verified_static_source": true,
+    "license_clearance": "NOT_RUN",
+    "runtime_tests": "NOT_RUN",
+    "measured_nse_tokens": null,
+    "evidence_url": "https://github.com/oasdiff/oasdiff/blob/b5074e7c2022a8d5c00060393b69ac9c0a5081c1/checker/checker.go#L12-L56"
+  },
+  {
+    "lines": [
+      272,
+      344
+    ],
+    "symbol": "run_check_release",
+    "algorithm": "Derive/pick a release level, prepare rustdoc indexes, and keep checks whose minimum release requirement and lint level warrant execution. Unknown version information is warned and treated as unchanged in this path.",
+    "nse_application": "Use a pinned baseline, index dialect, lint profile and release semantics. Unknown version can remain a conservative diagnostic rather than silently satisfy a compatibility gate.",
+    "decision": "BENCHMARK_REQUIRED",
+    "repository": "obi1kenobi/cargo-semver-checks",
+    "commit_sha": "f7714a1c3ebfc1ba3e72af7515158df2fcaa8eff",
+    "path": "src/check_release.rs",
+    "blob_sha": "ce7e36e78dc3103621b3cfc092a8da66eb9848f5",
+    "review": "PINNED_STATIC_SOURCE",
+    "verified_static_source": true,
+    "license_clearance": "NOT_RUN",
+    "runtime_tests": "NOT_RUN",
+    "measured_nse_tokens": null,
+    "evidence_url": "https://github.com/obi1kenobi/cargo-semver-checks/blob/f7714a1c3ebfc1ba3e72af7515158df2fcaa8eff/src/check_release.rs#L272-L344"
+  },
+  {
+    "repository": "spotify/luigi",
+    "commit_sha": "24a1d17e85138ffbf8cecd2ab60ce9ef3728865d",
+    "path": "luigi/scheduler.py",
+    "blob_sha": "58b381575cd07e525d9f609d8c22a05463da147d",
+    "review": "BLOCKED_HTTP_503",
+    "runtime_tests": "NOT_RUN",
+    "verified_static_source": false
+  }
+]

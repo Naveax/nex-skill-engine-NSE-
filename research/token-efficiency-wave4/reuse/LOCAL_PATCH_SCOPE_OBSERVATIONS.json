@@ -1,0 +1,14 @@
+{
+  "evidence": "LOCAL_SYNTHETIC_FIXTURE",
+  "git": "git version 2.56.1",
+  "checks": {
+    "different_patch_bytes_equal_normalized_id": true,
+    "matching_base_check_passed": true,
+    "same_candidate_id_incompatible_base_rejected": true,
+    "check_did_not_modify_file": true
+  },
+  "scope": "Text fixture, no user data or network; git apply --check only",
+  "external_model_calls": 0,
+  "token_savings": "NOT_RUN",
+  "finding": "Use normalized patch ID as a candidate index. Require scoped base checks and independent action verification."
+}

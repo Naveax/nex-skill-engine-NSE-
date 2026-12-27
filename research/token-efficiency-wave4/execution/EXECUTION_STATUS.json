@@ -1,0 +1,34 @@
+{
+  "status": "PARTIAL_PRIMARY_DOCUMENTATION_REVIEW",
+  "sources": 44,
+  "unique_primary_urls": 44,
+  "exact_wave3_url_matches": [],
+  "baseline_relation": {
+    "NEW_CANDIDATE": 36,
+    "RELATED_KNOWN_PROJECT": 5,
+    "NEW_SOURCE_RELATED_CONCEPT": 3
+  },
+  "token_axis": {
+    "CONDITIONAL_CALL": 23,
+    "COMPUTE_ONLY": 6,
+    "QUALITY_GATE": 8,
+    "CONDITIONAL_INPUT": 7
+  },
+  "priority": {
+    "P0": 14,
+    "P2": 13,
+    "P1": 17
+  },
+  "evidence_levels": {
+    "PRIMARY_DOC": 24,
+    "PRIMARY_PROJECT": 13,
+    "PRIMARY_DOC_PDF": 1,
+    "PRIMARY_SPEC": 6
+  },
+  "runtime_tests": "NOT_RUN",
+  "measured_nse_token_delta": null,
+  "external_paid_model_calls": 0,
+  "scope": "Source summaries, quality gates, benchmark hypotheses and 3 scoped static source observations. No broad donor study or project-level license clearance.",
+  "pinned_source_reads": 3,
+  "pinned_source_read_blockers": 1
+}
