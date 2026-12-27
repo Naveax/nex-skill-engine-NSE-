@@ -1,0 +1,56 @@
+{
+  "status": "PARTIAL_RESEARCH_CHECKPOINT",
+  "core_primary_url_keys": 529,
+  "extension_inventory_rows": 136,
+  "extension_unique_url_keys": 136,
+  "extension_additional_url_keys": 135,
+  "unique_url_keys_core_and_extension": 664,
+  "groups": {
+    "incremental": {
+      "rows": 28,
+      "unique_url_keys": 28,
+      "matches_core": 1,
+      "evidence": {
+        "PRIMARY_DOC": 16,
+        "PRIMARY_PROJECT": 5,
+        "PRIMARY_PAPER": 2,
+        "PRIMARY_SPEC": 3,
+        "BLOCKED_ENDPOINT": 2
+      }
+    },
+    "runtime": {
+      "rows": 47,
+      "unique_url_keys": 47,
+      "matches_core": 0,
+      "evidence": {
+        "TITLE_LEVEL_ONLY": 4,
+        "PRIMARY_SUMMARY_METHOD_OR_OFFICIAL_DOC": 43
+      }
+    },
+    "non_github": {
+      "rows": 61,
+      "unique_url_keys": 61,
+      "matches_core": 0,
+      "evidence": {
+        "REPOSITORY_AND_DOC": 3,
+        "REPOSITORY_AND_FILE_PAGE": 1,
+        "ORIGIN_CONFIRMED_REPO_DIRECT_BLOCKED": 2,
+        "ORIGIN_LINK_REPO_DIRECT_BLOCKED": 1,
+        "OFFICIAL_PROJECT_DOC": 27,
+        "OFFICIAL_STANDARD": 12,
+        "OFFICIAL_REGISTRY_DOC": 10,
+        "OFFICIAL_STANDARD_INDEX": 1,
+        "OFFICIAL_API_DOC_AND_DIRECT_SAMPLE": 1,
+        "OFFICIAL_REGISTRY_DOC_AND_DIRECT_SAMPLE": 1,
+        "REPOSITORY_PAGE": 1,
+        "OFFICIAL_API_DOC": 1
+      }
+    }
+  },
+  "pinned_static_components_total": 30,
+  "pinned_static_repository_urls_total": 25,
+  "new_l3_reviews": 0,
+  "nse_api_token_benchmark": "NOT_RUN",
+  "paid_model_calls_performed": 0,
+  "dedup_scope": "Normalized exact primary URL keys. Some project aliases/docs and repositories can be counted distinctly."
+}

@@ -1,0 +1,530 @@
+name,source_url,source_groups,categories,evidence_classes,evidence_rows
+API-Bank,https://aclanthology.org/2023.emnlp-main.187/,datasets,tool-benchmark,PRIMARY_SOURCE_SCREEN,1
+CodeRAG,https://aclanthology.org/2025.emnlp-main.1187/,context-references,reference,PRIMARY_PUBLICATION_REVIEW_NOT_REPRODUCED,1
+RepoExec,https://aclanthology.org/2025.findings-naacl.82/,datasets,code-benchmark,PRIMARY_SOURCE_SCREEN,1
+CodeGrep,https://aclanthology.org/2026.realm-1.80/,context-references,reference,PRIMARY_PUBLICATION_REVIEW_NOT_REPRODUCED,1
+Google Gemini context caching,https://aistudio.google.com/docs/caching,model-economy,provider_billing,OFFICIAL_VENDOR_DOC,1
+Anthropic advanced tool use,https://www.anthropic.com/research/advanced-tool-use,code-context|model-economy,MCP_TOOL_SURFACE|tool_selection,OFFICIAL_VENDOR_ARTICLE|PRIMARY_PAGE_VERIFIED,2
+Anthropic MCP code mode,https://www.anthropic.com/research/code-execution-with-mcp,model-economy,tool_selection,OFFICIAL_VENDOR_ARTICLE,1
+APIs.guru OpenAPI Directory,https://apis.guru/,structured-data,API contract,DIRECT_METADATA,1
+StaQC,https://arxiv.org/abs/1803.09371,datasets,code-corpus,PRIMARY_SOURCE_SCREEN,1
+GPTQ,https://arxiv.org/abs/2210.17323,model-economy,local_inference,PRIMARY_ABSTRACT,1
+Gist tokens,https://arxiv.org/abs/2304.08467,model-economy,prompt_retrieval,PRIMARY_ABSTRACT,1
+AutoCompressors,https://arxiv.org/abs/2305.14788,model-economy,prompt_retrieval,PRIMARY_ABSTRACT,1
+ReWOO,https://arxiv.org/abs/2305.18323,model-economy,tool_orchestration,PRIMARY_ABSTRACT,1
+AWQ,https://arxiv.org/abs/2306.00978,model-economy,local_inference,PRIMARY_ABSTRACT,1
+H2O,https://arxiv.org/abs/2306.14048,model-economy,server_kv,PRIMARY_ABSTRACT,1
+ICAE,https://arxiv.org/abs/2307.06945,model-economy,prompt_retrieval,PRIMARY_ABSTRACT,1
+FlashAttention-2,https://arxiv.org/abs/2307.08691,model-economy,local_inference,PRIMARY_ABSTRACT,1
+AgentBench,https://arxiv.org/abs/2308.03688,datasets,tool-benchmark,PRIMARY_SOURCE_SCREEN,1
+RECOMP,https://arxiv.org/abs/2310.04408,model-economy,prompt_retrieval,PRIMARY_ABSTRACT+PINNED_SOURCE,1
+Selective Context,https://arxiv.org/abs/2310.06201,model-economy,prompt_retrieval,PRIMARY_ABSTRACT,1
+CacheGen,https://arxiv.org/abs/2310.07240,model-economy,server_kv,PRIMARY_ABSTRACT,1
+Self-RAG,https://arxiv.org/abs/2310.11511,model-economy,prompt_retrieval,PRIMARY_ABSTRACT,1
+AutoMix,https://arxiv.org/abs/2310.12963,model-economy,routing,PRIMARY_ABSTRACT,1
+Prompt Cache,https://arxiv.org/abs/2311.04934,model-economy,server_kv,PRIMARY_ABSTRACT,1
+LLMCompiler,https://arxiv.org/abs/2312.04511,model-economy,tool_orchestration,PRIMARY_ABSTRACT+PINNED_SOURCE,1
+Medusa,https://arxiv.org/abs/2401.10774,model-economy,local_inference,PRIMARY_ABSTRACT,1
+EAGLE,https://arxiv.org/abs/2401.15077,model-economy,local_inference,PRIMARY_ABSTRACT,1
+BugsInPy,https://arxiv.org/abs/2401.15481,datasets,repair-benchmark,PRIMARY_SOURCE_SCREEN,1
+CodeAct,https://arxiv.org/abs/2402.01030,model-economy,tool_orchestration,PRIMARY_ABSTRACT,1
+Lookahead Decoding,https://arxiv.org/abs/2402.02057,model-economy,local_inference,PRIMARY_ABSTRACT,1
+MeanCache,https://arxiv.org/abs/2403.02694,model-economy,response_cache,PRIMARY_ABSTRACT,1
+DRAGIN,https://arxiv.org/abs/2403.10081,model-economy,prompt_retrieval,PRIMARY_ABSTRACT,1
+RouterBench,https://arxiv.org/abs/2403.12031,model-economy,routing,PRIMARY_ABSTRACT,1
+Adaptive-RAG,https://arxiv.org/abs/2403.14403,model-economy,prompt_retrieval,PRIMARY_ABSTRACT,1
+OSWorld,https://arxiv.org/abs/2404.07972,datasets,tool-benchmark,PRIMARY_SOURCE_SCREEN,1
+Hybrid LLM,https://arxiv.org/abs/2404.14618,model-economy,routing,PRIMARY_ABSTRACT,1
+CacheBlend,https://arxiv.org/abs/2405.16444,model-economy,server_kv,PRIMARY_ABSTRACT,1
+Grammar-Aligned Decoding,https://arxiv.org/abs/2405.21047,model-economy,structured_output,PRIMARY_ABSTRACT,1
+SCALM,https://arxiv.org/abs/2406.00025,model-economy,response_cache,PRIMARY_ABSTRACT,1
+AgentPrune,https://arxiv.org/abs/2410.02506,model-economy,multi_agent,PRIMARY_ABSTRACT,1
+ToolGen,https://arxiv.org/abs/2410.03439,model-economy,tool_selection,PRIMARY_ABSTRACT,1
+GPT Semantic Cache,https://arxiv.org/abs/2411.05276,model-economy,response_cache,PRIMARY_ABSTRACT,1
+XGrammar,https://arxiv.org/abs/2411.15100,model-economy,structured_output,PRIMARY_ABSTRACT+PINNED_SOURCE,1
+Tree-of-Code,https://arxiv.org/abs/2412.15305,model-economy,tool_orchestration,PRIMARY_ABSTRACT,1
+TALE,https://arxiv.org/abs/2412.18547,model-economy,reasoning_budget,PRIMARY_ABSTRACT+PROJECT_DOC,1
+SWE-Fixer,https://arxiv.org/abs/2501.05040,datasets,patch-mining,PRIMARY_SOURCE_SCREEN,1
+s1,https://arxiv.org/abs/2501.19393,model-economy,reasoning_budget,PRIMARY_ABSTRACT,1
+VectorQ,https://arxiv.org/abs/2502.03771,model-economy,response_cache,PRIMARY_ABSTRACT,1
+CoT-Valve,https://arxiv.org/abs/2502.09601,model-economy,reasoning_budget,PRIMARY_ABSTRACT,1
+MixLLM,https://arxiv.org/abs/2502.18482,model-economy,routing,PRIMARY_ABSTRACT,1
+Chain of Draft,https://arxiv.org/abs/2502.18600,model-economy,reasoning_budget,PRIMARY_ABSTRACT,1
+LocAgent,https://arxiv.org/abs/2503.09089,context-references,reference,PRIMARY_PUBLICATION_REVIEW_NOT_REPRODUCED,1
+AgentDropout,https://arxiv.org/abs/2503.18891,model-economy,multi_agent,PRIMARY_ABSTRACT,1
+ThinkPrune,https://arxiv.org/abs/2504.01296,model-economy,reasoning_budget,PRIMARY_ABSTRACT,1
+DSCodeBench,https://arxiv.org/abs/2505.15621,datasets,code-benchmark,PRIMARY_SOURCE_SCREEN,1
+Answer Convergence,https://arxiv.org/abs/2506.02536,model-economy,reasoning_budget,PRIMARY_ABSTRACT,1
+Adaptive Graph Pruning,https://arxiv.org/abs/2506.02951,model-economy,multi_agent,PRIMARY_ABSTRACT,1
+SISO,https://arxiv.org/abs/2508.18736,model-economy,response_cache,PRIMARY_ABSTRACT,1
+Cross-Attention Router,https://arxiv.org/abs/2509.09782,model-economy,routing,PRIMARY_ABSTRACT,1
+ES-CoT,https://arxiv.org/abs/2509.14004,model-economy,reasoning_budget,PRIMARY_ABSTRACT,1
+Dynamic ReAct,https://arxiv.org/abs/2509.20386,model-economy,tool_selection,PRIMARY_ABSTRACT,1
+AgentDiet,https://arxiv.org/abs/2509.23586,context-references|model-economy,coding_agent_context|reference,PRIMARY_FULL_TEXT|PRIMARY_PUBLICATION_REVIEW_NOT_REPRODUCED,2
+EAT,https://arxiv.org/abs/2509.26522,model-economy,reasoning_budget,PRIMARY_ABSTRACT,1
+ACON,https://arxiv.org/abs/2510.00615,model-economy,coding_agent_context,PRIMARY_ABSTRACT,1
+LMCache paper,https://arxiv.org/abs/2510.09665,model-economy,server_kv,PRIMARY_ABSTRACT,1
+LYNX,https://arxiv.org/abs/2512.05325,model-economy,reasoning_budget,PRIMARY_ABSTRACT,1
+XGrammar 2,https://arxiv.org/abs/2601.04426,model-economy,structured_output,PRIMARY_ABSTRACT,1
+LLMRouterBench,https://arxiv.org/abs/2601.07206,model-economy,routing,PRIMARY_ABSTRACT,1
+SCALE workflow generation,https://arxiv.org/abs/2601.11147,model-economy,deterministic_execution,PRIMARY_ABSTRACT,1
+SWE-Pruner,https://arxiv.org/abs/2601.16746,context-references,reference,PRIMARY_PUBLICATION_REVIEW_NOT_REPRODUCED,1
+EquiRouter,https://arxiv.org/abs/2602.03478,model-economy,routing,PRIMARY_ABSTRACT,1
+ContextBench,https://arxiv.org/abs/2602.05892,context-references,reference,PRIMARY_PUBLICATION_REVIEW_NOT_REPRODUCED,1
+SWE Context Bench,https://arxiv.org/abs/2602.08316,context-references,reference,PRIMARY_PUBLICATION_REVIEW_NOT_REPRODUCED,1
+ESTAR,https://arxiv.org/abs/2602.10004,model-economy,reasoning_budget,PRIMARY_ABSTRACT,1
+TERMINATOR,https://arxiv.org/abs/2603.12529,model-economy,reasoning_budget,PRIMARY_ABSTRACT,1
+Semantic Tool Discovery for MCP,https://arxiv.org/abs/2603.20313,model-economy,tool_selection,PRIMARY_ABSTRACT,1
+Agentic Compilation,https://arxiv.org/abs/2604.09718,model-economy,deterministic_execution,PRIMARY_FULL_TEXT,1
+ToolSpec,https://arxiv.org/abs/2604.13519,model-economy,structured_output,PRIMARY_ABSTRACT,1
+Continuous Semantic Caching,https://arxiv.org/abs/2604.20021,model-economy,response_cache,PRIMARY_ABSTRACT,1
+Large Language Models Decide Early and Explain Later,https://arxiv.org/abs/2604.22266,model-economy,reasoning_budget,PRIMARY_ABSTRACT,1
+LaMR,https://arxiv.org/abs/2605.15315,context-references,reference,PRIMARY_PUBLICATION_REVIEW_NOT_REPRODUCED,1
+Structural Protection KV audit,https://arxiv.org/abs/2605.18053,model-economy,server_kv,PRIMARY_ABSTRACT,1
+SAECache,https://arxiv.org/abs/2605.18825,model-economy,server_kv,PRIMARY_ABSTRACT,1
+ACTS,https://arxiv.org/abs/2606.03965,model-economy,reasoning_budget,PRIMARY_ABSTRACT,1
+CORE-Bench,https://arxiv.org/abs/2606.11864,context-references,reference,PRIMARY_PUBLICATION_REVIEW_NOT_REPRODUCED,1
+LLM-as-Code Agentic Programming,https://arxiv.org/abs/2606.15874,model-economy,deterministic_execution,PRIMARY_ABSTRACT,1
+ACE adaptive context elasticizer,https://arxiv.org/abs/2606.31564,model-economy,coding_agent_context,PRIMARY_ABSTRACT,1
+Tool-Making Self-Evolving Agents,https://arxiv.org/abs/2607.08010,model-economy,deterministic_execution,PRIMARY_FULL_TEXT,1
+Specialist structured workflows,https://arxiv.org/abs/2607.14456,model-economy,deterministic_execution,PRIMARY_ABSTRACT,1
+Scalable LLM Agent Tool Access in the Cloud,https://arxiv.org/abs/2607.15593,model-economy,tool_selection,PRIMARY_ABSTRACT,1
+SWE-Pruner Pro,https://arxiv.org/abs/2607.18213,context-references,reference,PRIMARY_PUBLICATION_REVIEW_NOT_REPRODUCED,1
+Decode-Time Grammars,https://arxiv.org/abs/2607.18357,model-economy,structured_output,PRIMARY_ABSTRACT,1
+Agent Retrieval Bench,https://arxiv.org/abs/2607.24882,context-references,reference,PRIMARY_PUBLICATION_REVIEW_NOT_REPRODUCED,1
+LLMRouter/xRouteBench,https://arxiv.org/abs/2608.06867,model-economy,routing,PRIMARY_ABSTRACT,1
+Paritok-4B,https://arxiv.org/abs/2608.24188,model-economy,coding_agent_context,PRIMARY_FULL_TEXT+PINNED_SOURCE,1
+SABER,https://arxiv.org/abs/2608.27963,model-economy,reasoning_budget,PRIMARY_ABSTRACT,1
+"Stable Answers, Unfinished Reasoning",https://arxiv.org/abs/2609.09989,model-economy,reasoning_budget,PRIMARY_ABSTRACT,1
+DRAG,https://arxiv.org/abs/2609.17709,model-economy,prompt_retrieval,PRIMARY_ABSTRACT,1
+Paritok gateway cost attribution,https://arxiv.org/abs/2609.22114,model-economy,coding_agent_loop,PRIMARY_FULL_TEXT,1
+DTOC,https://arxiv.org/abs/2609.26121,model-economy,coding_agent_context,PRIMARY_FULL_TEXT,1
+Analyzing and Mitigating Cost-Inefficient Behaviors,https://arxiv.org/abs/2609.30725,context-references,reference,PRIMARY_PUBLICATION_REVIEW_NOT_REPRODUCED,1
+Beyond Token Savings,https://arxiv.org/abs/2609.32961,model-economy,coding_agent_context,PRIMARY_FULL_TEXT,1
+KV-Repurpose audit,https://arxiv.org/abs/2610.13060,model-economy,server_kv,PRIMARY_ABSTRACT,1
+TurnCost,https://arxiv.org/abs/2610.15093,model-economy,coding_agent_loop,PRIMARY_FULL_TEXT,1
+TRACER,https://arxiv.org/abs/2610.21267,model-economy,tool_selection,PRIMARY_ABSTRACT,1
+Remote KV tiers slower,https://arxiv.org/abs/2610.21500,model-economy,server_kv,PRIMARY_ABSTRACT,1
+TokenEconomizer,https://arxiv.org/abs/2610.22732,context-references|model-economy,coding_agent_loop|reference,PRIMARY_FULL_TEXT|PRIMARY_PUBLICATION_REVIEW_NOT_REPRODUCED,2
+Early Stopping Survey/Audit,https://arxiv.org/abs/2611.00166,model-economy,reasoning_budget,PRIMARY_ABSTRACT,1
+Context Has a Price,https://arxiv.org/abs/2611.22238,context-references,reference,PRIMARY_PUBLICATION_REVIEW_NOT_REPRODUCED,1
+CARVE,https://arxiv.org/abs/2612.01288,model-economy,server_kv,PRIMARY_ABSTRACT,1
+When Budget Forcing Fails,https://arxiv.org/abs/2612.02436,model-economy,reasoning_budget,PRIMARY_ABSTRACT,1
+AgentMerge,https://arxiv.org/abs/2612.22073,model-economy,multi_agent,PRIMARY_ABSTRACT,1
+LazySweep,https://arxiv.org/abs/2612.28038,model-economy,coding_agent_context,PRIMARY_ABSTRACT_TABLE,1
+AsyncAPI,https://www.asyncapi.com/docs/reference/specification/v3.1.0,structured-data,event contract,PRIMARY_PAGE,1
+Cloudflare Code Mode,https://blog.cloudflare.com/code-mode-mcp,code-context,MCP_TOOL_SURFACE,PRIMARY_PAGE_VERIFIED,1
+Buf Schema Registry,https://buf.build/docs/bsr/,structured-data,protobuf registry,PRIMARY_PAGE,1
+BugsJS,https://bugsjs.github.io/,datasets,repair-benchmark,PRIMARY_SOURCE_SCREEN,1
+CISA KEV catalog,https://www.cisa.gov/known-exploited-vulnerabilities-catalog,structured-data,defensive advisory metadata,BLOCKED_ENDPOINT,1
+clangd,https://clangd.llvm.org/,code-context,LSP,PRIMARY_PAGE_VERIFIED,1
+Unicode CLDR,https://cldr.unicode.org/,structured-data,reference data,PRIMARY_PAGE,1
+Commit0,https://commit-0.github.io/,datasets,repair-benchmark,PRIMARY_SOURCE_SCREEN,1
+Cscope,https://cscope.sourceforge.net/,code-context,STRUCTURE,PRIMARY_PAGE_VERIFIED,1
+CycloneDX,https://cyclonedx.org/specification/overview/,structured-data,software inventory standard,PRIMARY_PAGE,1
+DevDocs,https://devdocs.io/,structured-data,local documentation,PRIMARY_PAGE,1
+OpenAI Batch API,https://developers.openai.com/api/docs/guides/batch,model-economy,provider_billing,OFFICIAL_VENDOR_DOC,1
+OpenAI prompt caching,https://developers.openai.com/api/docs/guides/prompt-caching,model-economy,provider_billing,OFFICIAL_VENDOR_DOC,1
+deps.dev,https://docs.deps.dev/,structured-data,dependency graph|knowledge_catalog,PRIMARY_PAGE,2
+Docs.rs,https://docs.rs/,structured-data,library API docs,PRIMARY_PAGE,1
+Vespa,https://docs.vespa.ai/,code-context,VECTOR_INDEX,PRIMARY_PAGE_VERIFIED,1
+Doxygen,https://www.doxygen.nl/,code-context,GRAPH,PRIMARY_PAGE_VERIFIED,1
+ecosyste.ms,https://ecosyste.ms/,structured-data,package and repository graph,PRIMARY_PAGE,1
+EvalPlus,https://evalplus.github.io/leaderboard.html,datasets,code-benchmark,PRIMARY_SOURCE_SCREEN,1
+openpyxl,https://foss.heptapod.net/openpyxl/openpyxl,deterministic-tools,document_transform,PRIMARY_PAGE,1
+GeoNames,https://www.geonames.org/export/,structured-data,geographic reference|structured_reference,PRIMARY_PAGE,2
+GH Archive,https://www.gharchive.org/,datasets|structured-data,archive-graph|repository event archive,PRIMARY_PAGE|PRIMARY_SOURCE_SCREEN,2
+Git,https://git-scm.com/docs/git-diff,code-context,STRUCTURE_DIFF,PRIMARY_PAGE_VERIFIED,1
+ScanCode toolkit,https://github.com/aboutcode-org/scancode-toolkit,deterministic-tools,supply_chain,REPOSITORY_IDENTITY,1
+ai-context-mcp,https://github.com/accso/ai-context-mcp,code-context,HYBRID_AGENT,PRIMARY_PAGE_VERIFIED,1
+Aider,https://github.com/Aider-AI/aider,code-context,AGENT_RETRIEVAL,PRIMARY_PAGE_VERIFIED,1
+Alive2,https://github.com/AliveToolkit/alive2,deterministic-tools,formal_verification,REPOSITORY_IDENTITY,1
+CrossCodeEval,https://github.com/amazon-science/cceval,datasets,code-benchmark,PRIMARY_SOURCE_SCREEN,1
+Grype,https://github.com/anchore/grype,deterministic-tools,supply_chain,REPOSITORY_IDENTITY,1
+Syft,https://github.com/anchore/syft,deterministic-tools,supply_chain,REPOSITORY_IDENTITY,1
+Airflow,https://github.com/apache/airflow,deterministic-tools,workflow,REPOSITORY_IDENTITY,1
+Arrow,https://github.com/apache/arrow,deterministic-tools,data_transform,REPOSITORY_IDENTITY,1
+Lucene,https://github.com/apache/lucene,deterministic-tools,metadata_store,REPOSITORY_IDENTITY,1
+Maven Archetype,https://github.com/apache/maven-archetype,deterministic-tools,scaffold,REPOSITORY_IDENTITY,1
+Apache Parquet,https://github.com/apache/parquet-java,deterministic-tools,metadata_store,REPOSITORY_IDENTITY,1
+Apache POI,https://github.com/apache/poi,deterministic-tools,document_transform,REPOSITORY_IDENTITY,1
+Apache Thrift,https://github.com/apache/thrift,deterministic-tools,schema_generation,REPOSITORY_IDENTITY,1
+Tika,https://github.com/apache/tika,deterministic-tools,document_transform,REPOSITORY_IDENTITY,1
+Apalache,https://github.com/apalache-mc/apalache,deterministic-tools,formal_verification,REPOSITORY_IDENTITY,1
+APIs.guru,https://github.com/APIs-guru/openapi-directory,deterministic-tools,knowledge_catalog,REPOSITORY_IDENTITY,1
+Pkl,https://github.com/apple/pkl,deterministic-tools,typed_constraints,REPOSITORY_IDENTITY,1
+Argo Workflows,https://github.com/argoproj/argo-workflows,deterministic-tools,workflow,REPOSITORY_IDENTITY,1
+Atlas,https://github.com/ariga/atlas,deterministic-tools,db_generation,REPOSITORY_IDENTITY,1
+MuPDF,https://github.com/ArtifexSoftware/mupdf,deterministic-tools,document_transform,REPOSITORY_IDENTITY,1
+sqlite-vec,https://github.com/asg017/sqlite-vec,code-context,VECTOR_INDEX,PRIMARY_PAGE_VERIFIED,1
+Sketch,https://github.com/asolarlez/sketch-frontend,deterministic-tools,program_synthesis,REPOSITORY_IDENTITY,1
+ast-grep ,https://github.com/ast-grep/ast-grep,code-context|deterministic-tools,STRUCTURE_EDIT|codemod,PRIMARY_PAGE_VERIFIED|REPOSITORY_IDENTITY,2
+Ruff,https://github.com/astral-sh/ruff,code-context|deterministic-tools,OUTPUT_FILTER|codemod,PRIMARY_PAGE_VERIFIED|REPOSITORY_IDENTITY,2
+AutoRest,https://github.com/Azure/autorest,deterministic-tools,schema_generation,REPOSITORY_IDENTITY,1
+Babel,https://github.com/babel/babel,deterministic-tools,codemod,REPOSITORY_IDENTITY,1
+Basic Memory,https://github.com/basicmachines-co/basic-memory,code-context,MEMORY,PRIMARY_PAGE_VERIFIED,1
+Bazel,https://github.com/bazelbuild/bazel,deterministic-tools,build_cache,REPOSITORY_IDENTITY,1
+JSON Schema to TypeScript,https://github.com/bcherny/json-schema-to-typescript,deterministic-tools,schema_generation,REPOSITORY_IDENTITY,1
+Bears,https://github.com/bears-bugs/bears-benchmark,datasets,repair-benchmark,PRIMARY_SOURCE_SCREEN,1
+BLAKE3,https://github.com/BLAKE3-team/BLAKE3,deterministic-tools,storage_compute,REPOSITORY_IDENTITY,1
+Blender,https://github.com/blender/blender,deterministic-tools,graphics_cad,REPOSITORY_IDENTITY,1
+mutmut,https://github.com/boxed/mutmut,deterministic-tools,test_verification,REPOSITORY_IDENTITY,1
+Buf,https://github.com/bufbuild/buf,deterministic-tools,schema_generation,REPOSITORY_IDENTITY,1
+ripgrep,https://github.com/BurntSushi/ripgrep,code-context|deterministic-tools,LEXICAL|file_search,PRIMARY_PAGE_VERIFIED|REPOSITORY_IDENTITY,2
+vtrace,https://github.com/calvinp0/vtrace,code-context,GRAPH_AGENT,PRIMARY_PAGE_VERIFIED,1
+cargo-generate,https://github.com/cargo-generate/cargo-generate,deterministic-tools,scaffold,REPOSITORY_IDENTITY,1
+just,https://github.com/casey/just,deterministic-tools,workflow,REPOSITORY_IDENTITY,1
+ccache,https://github.com/ccache/ccache,deterministic-tools,build_cache,REPOSITORY_IDENTITY,1
+WDL miniwdl,https://github.com/chanzuckerberg/miniwdl,deterministic-tools,workflow,REPOSITORY_IDENTITY,1
+Chroma,https://github.com/chroma-core/chroma,code-context,VECTOR_INDEX,PRIMARY_PAGE_VERIFIED,1
+Cline,https://github.com/cline/cline,code-context,AGENT_HARNESS,PRIMARY_PAGE_VERIFIED,1
+CodeSight MCP,https://github.com/cmillstead/codesight-mcp,code-context,AGENT_RETRIEVAL,PRIMARY_PAGE_VERIFIED,1
+Coccinelle,https://github.com/coccinelle/coccinelle,deterministic-tools,codemod,REPOSITORY_IDENTITY,1
+CodeGraphContext,https://github.com/CodeGraphContext/CodeGraphContext,code-context,GRAPH_AGENT,PRIMARY_PAGE_VERIFIED,1
+Gitingest,https://github.com/coderamp-labs/gitingest,code-context,CONTEXT_PACK,PRIMARY_PAGE_VERIFIED,1
+Comby,https://github.com/comby-tools/comby,code-context|deterministic-tools,STRUCTURE_EDIT|codemod,PRIMARY_PAGE_VERIFIED|REPOSITORY_IDENTITY,2
+CWL reference implementation,https://github.com/common-workflow-language/cwltool,deterministic-tools,workflow,REPOSITORY_IDENTITY,1
+Continue,https://github.com/continuedev/continue,code-context,AGENT_HARNESS,PRIMARY_PAGE_VERIFIED,1
+Cookiecutter,https://github.com/cookiecutter/cookiecutter,deterministic-tools,scaffold,REPOSITORY_IDENTITY,1
+Copier,https://github.com/copier-org/copier,deterministic-tools,scaffold,REPOSITORY_IDENTITY,1
+Cruft,https://github.com/cruft/cruft,deterministic-tools,scaffold,REPOSITORY_IDENTITY,1
+CUE,https://github.com/cue-lang/cue,deterministic-tools,typed_constraints,REPOSITORY_IDENTITY,1
+cvc5,https://github.com/cvc5/cvc5,deterministic-tools,program_synthesis,REPOSITORY_IDENTITY,1
+CVXPY,https://github.com/cvxpy/cvxpy,deterministic-tools,math_compute,REPOSITORY_IDENTITY,1
+CycloneDX,https://github.com/CycloneDX/specification,deterministic-tools,supply_chain,REPOSITORY_IDENTITY,1
+Dafny,https://github.com/dafny-lang/dafny,deterministic-tools,formal_verification,REPOSITORY_IDENTITY,1
+Dagger,https://github.com/dagger/dagger,deterministic-tools,build_cache,REPOSITORY_IDENTITY,1
+Dagster,https://github.com/dagster-io/dagster,deterministic-tools,workflow,REPOSITORY_IDENTITY,1
+datamodel-code-generator,https://github.com/datamodel-code-generator/datamodel-code-generator,deterministic-tools,schema_generation,REPOSITORY_IDENTITY,1
+qsv,https://github.com/dathere/qsv,deterministic-tools,data_transform,REPOSITORY_IDENTITY,1
+SWE-Factory,https://github.com/DeepSoftwareAnalytics/swe-factory,datasets,testable-repair,PRIMARY_SOURCE_SCREEN,1
+DefinitelyTyped,https://github.com/DefinitelyTyped/DefinitelyTyped,structured-data,library API types,PRIMARY_PAGE,1
+Codebase Memory MCP,https://github.com/DeusData/codebase-memory-mcp,code-context,GRAPH_AGENT,PINNED_SOURCE_STATIC_REVIEW,1
+Dhall,https://github.com/dhall-lang/dhall-lang,deterministic-tools,typed_constraints,REPOSITORY_IDENTITY,1
+Diesel,https://github.com/diesel-rs/diesel,deterministic-tools,db_generation,REPOSITORY_IDENTITY,1
+CBMC,https://github.com/diffblue/cbmc,deterministic-tools,formal_verification,REPOSITORY_IDENTITY,2
+Django,https://github.com/django/django,deterministic-tools,scaffold,REPOSITORY_IDENTITY,1
+Dolt,https://github.com/dolthub/dolt,deterministic-tools,data_versioning,REPOSITORY_IDENTITY,1
+MCP Memory Service,https://github.com/doobidoo/mcp-memory-service,code-context,MEMORY,PRIMARY_PAGE_VERIFIED,1
+GraphQL Code Generator,https://github.com/dotansimha/graphql-code-generator,deterministic-tools,schema_generation,REPOSITORY_IDENTITY,1
+Roslyn,https://github.com/dotnet/roslyn,code-context|deterministic-tools,STRUCTURE_EDIT|codemod,PRIMARY_PAGE_VERIFIED|REPOSITORY_IDENTITY,2
+dotnet templating,https://github.com/dotnet/templating,deterministic-tools,scaffold,REPOSITORY_IDENTITY,1
+Doxygen,https://github.com/doxygen/doxygen,deterministic-tools,offline_docs,REPOSITORY_IDENTITY,1
+Drizzle ORM,https://github.com/drizzle-team/drizzle-orm,deterministic-tools,db_generation,REPOSITORY_IDENTITY,1
+ts-morph,https://github.com/dsherret/ts-morph,code-context|deterministic-tools,STRUCTURE_EDIT|codemod,PRIMARY_PAGE_VERIFIED|REPOSITORY_IDENTITY,2
+fast-check,https://github.com/dubzzz/fast-check,deterministic-tools,test_generation,REPOSITORY_IDENTITY,1
+DuckDB,https://github.com/duckdb/duckdb,deterministic-tools,data_transform,REPOSITORY_IDENTITY,1
+Earthly,https://github.com/earthly/earthly,deterministic-tools,build_cache,REPOSITORY_IDENTITY,1
+Eclipse JDT LS,https://github.com/eclipse-jdtls/eclipse.jdt.ls,code-context,LSP,PRIMARY_PAGE_VERIFIED,1
+ecosyste.ms archives,https://github.com/ecosyste-ms/archives,deterministic-tools,knowledge_catalog,REPOSITORY_IDENTITY,1
+ecosyste.ms packages,https://github.com/ecosyste-ms/packages,deterministic-tools,knowledge_catalog,REPOSITORY_IDENTITY,1
+ecosyste.ms repos,https://github.com/ecosyste-ms/repos,deterministic-tools,knowledge_catalog,REPOSITORY_IDENTITY,1
+tzdata,https://github.com/eggert/tz,deterministic-tools,structured_reference,REPOSITORY_IDENTITY,1
+Totem,https://github.com/emiliano-go/totem,code-context,MEMORY,PRIMARY_PAGE_VERIFIED,1
+Rosette,https://github.com/emina/rosette,deterministic-tools,program_synthesis,REPOSITORY_IDENTITY,1
+ent,https://github.com/ent/ent,deterministic-tools,db_generation,REPOSITORY_IDENTITY,1
+HiGHS,https://github.com/ERGO-Code/HiGHS,deterministic-tools,math_compute,REPOSITORY_IDENTITY,1
+CodeCompass,https://github.com/Ericsson/CodeCompass,code-context,GRAPH,PRIMARY_PAGE_VERIFIED,1
+RepoQA,https://github.com/evalplus/repoqa,datasets,code-benchmark,PRIMARY_SOURCE_SCREEN,1
+EvoEval,https://github.com/evo-eval/evoeval,datasets,code-benchmark,PRIMARY_SOURCE_SCREEN,1
+EvoSuite,https://github.com/EvoSuite/evosuite,deterministic-tools,test_generation,REPOSITORY_IDENTITY,1
+Bowler,https://github.com/facebookincubator/Bowler,deterministic-tools,codemod,REPOSITORY_IDENTITY,1
+FAISS,https://github.com/facebookresearch/faiss,code-context,VECTOR_INDEX,PRIMARY_PAGE_VERIFIED,1
+Fern,https://github.com/fern-api/fern,deterministic-tools,schema_generation,REPOSITORY_IDENTITY,1
+FFmpeg,https://github.com/FFmpeg/FFmpeg,deterministic-tools,media_transform,REPOSITORY_IDENTITY,1
+FlagEmbedding,https://github.com/FlagOpen/FlagEmbedding,code-context,LOCAL_EMBED,PRIMARY_PAGE_VERIFIED,1
+Flyway,https://github.com/flyway/flyway,deterministic-tools,db_generation,REPOSITORY_IDENTITY,1
+FreeCAD,https://github.com/FreeCAD/FreeCAD,deterministic-tools,graphics_cad,REPOSITORY_IDENTITY,1
+DevDocs,https://github.com/freeCodeCamp/devdocs,deterministic-tools,offline_docs,REPOSITORY_IDENTITY,1
+REUSE,https://github.com/fsfe/reuse-tool,deterministic-tools,supply_chain,REPOSITORY_IDENTITY,1
+ClassEval,https://github.com/FudanSELab/ClassEval,datasets,code-benchmark,PRIMARY_SOURCE_SCREEN,1
+Can I Use,https://github.com/Fyrd/caniuse,deterministic-tools|structured-data,browser compatibility|structured_reference,PRIMARY_PAGE|REPOSITORY_IDENTITY,2
+ugrep,https://github.com/Genivia/ugrep,code-context|deterministic-tools,LEXICAL|file_search,PRIMARY_PAGE_VERIFIED|REPOSITORY_IDENTITY,2
+Graphiti,https://github.com/getzep/graphiti,code-context,MEMORY,PRIMARY_PAGE_VERIFIED,1
+Git,https://github.com/git/git,deterministic-tools,storage_compute,REPOSITORY_IDENTITY,1
+GitHub Advisory Database,https://github.com/github/advisory-database,structured-data,defensive advisory metadata,PRIMARY_PAGE,1
+quicktype,https://github.com/glideapps/quicktype,deterministic-tools,schema_generation,REPOSITORY_IDENTITY,1
+Task,https://github.com/go-task/task,deterministic-tools,workflow,REPOSITORY_IDENTITY,1
+gopls,https://github.com/golang/tools/blob/master/gopls/doc/index.md,code-context,LSP,PRIMARY_PAGE_VERIFIED,1
+CEL,https://github.com/google/cel-go,deterministic-tools,policy_verification,REPOSITORY_IDENTITY,1
+Jsonnet,https://github.com/google/jsonnet,deterministic-tools,typed_constraints,REPOSITORY_IDENTITY,1
+OR-Tools,https://github.com/google/or-tools,deterministic-tools,math_compute,REPOSITORY_IDENTITY,1
+OSV Scanner,https://github.com/google/osv-scanner,deterministic-tools,supply_chain,REPOSITORY_IDENTITY,1
+OSV,https://github.com/google/osv.dev,deterministic-tools,knowledge_catalog,REPOSITORY_IDENTITY,1
+Souper,https://github.com/google/souper,deterministic-tools,program_synthesis,REPOSITORY_IDENTITY,1
+Gradle,https://github.com/gradle/gradle,deterministic-tools,build_cache,REPOSITORY_IDENTITY,1
+GumTree,https://github.com/GumTreeDiff/gumtree,deterministic-tools,codemod,REPOSITORY_IDENTITY,1
+PIT,https://github.com/hcoles/pitest,deterministic-tools,test_verification,REPOSITORY_IDENTITY,1
+code2prompt,https://github.com/holistic-engineering/code2prompt,code-context,CONTEXT_PACK,PRIMARY_PAGE_VERIFIED,1
+ContextWeaver,https://github.com/hsingjui/ContextWeaver,code-context,HYBRID_AGENT,PRIMARY_PAGE_VERIFIED,1
+Sentence Transformers,https://github.com/huggingface/sentence-transformers,code-context,LOCAL_EMBED,PRIMARY_PAGE_VERIFIED,1
+Hugging Face Tokenizers,https://github.com/huggingface/tokenizers,deterministic-tools,token_accounting,REPOSITORY_IDENTITY,1
+Hypothesis,https://github.com/HypothesisWorks/hypothesis,deterministic-tools,test_generation,REPOSITORY_IDENTITY,1
+API-BLEND,https://github.com/IBM/API-BLEND,datasets,tool-schema,PRIMARY_SOURCE_SCREEN,1
+Project CodeNet,https://github.com/IBM/Project_CodeNet,datasets,tested-code,PRIMARY_SOURCE_SCREEN,1
+GitMCP,https://github.com/idosal/git-mcp,code-context,DOC_RETRIEVAL,PRIMARY_PAGE_VERIFIED,1
+ImageMagick,https://github.com/ImageMagick/ImageMagick,deterministic-tools,media_transform,REPOSITORY_IDENTITY,1
+in-toto,https://github.com/in-toto/in-toto,deterministic-tools,supply_chain,REPOSITORY_IDENTITY,1
+Inkscape,https://github.com/inkscape/inkscape,deterministic-tools,graphics_cad,REPOSITORY_IDENTITY,1
+LibCST,https://github.com/Instagram/LibCST,code-context|deterministic-tools,STRUCTURE_EDIT|codemod,PRIMARY_PAGE_VERIFIED|REPOSITORY_IDENTITY,2
+Pandoc,https://github.com/jgm/pandoc,deterministic-tools,document_transform,REPOSITORY_IDENTITY,1
+jCodeMunch MCP,https://github.com/jgravelle/jcodemunch-mcp,code-context,AGENT_RETRIEVAL,PRIMARY_PAGE_VERIFIED,1
+JHipster,https://github.com/jhipster/generator-jhipster,deterministic-tools,scaffold,REPOSITORY_IDENTITY,1
+QuixBugs,https://github.com/jkoppel/QuixBugs,datasets,repair-benchmark,PRIMARY_SOURCE_SCREEN,1
+jsonschema2pojo,https://github.com/joelittlejohn/jsonschema2pojo,deterministic-tools,schema_generation,REPOSITORY_IDENTITY,1
+Joern,https://github.com/joernio/joern,code-context,GRAPH,PRIMARY_PAGE_VERIFIED,1
+Miller,https://github.com/johnkerl/miller,deterministic-tools,data_transform,REPOSITORY_IDENTITY,1
+Hygen,https://github.com/jondot/hygen,deterministic-tools,scaffold,REPOSITORY_IDENTITY,1
+jOOQ,https://github.com/jOOQ/jOOQ,deterministic-tools,db_generation,REPOSITORY_IDENTITY,1
+jq,https://github.com/jqlang/jq,code-context|deterministic-tools,OUTPUT_FILTER|data_transform,PRIMARY_PAGE_VERIFIED|REPOSITORY_IDENTITY,2
+pdfplumber,https://github.com/jsvine/pdfplumber,deterministic-tools,document_transform,REPOSITORY_IDENTITY,1
+fzf,https://github.com/junegunn/fzf,deterministic-tools,file_search,REPOSITORY_IDENTITY,1
+Kestra,https://github.com/kestra-io/kestra,deterministic-tools,workflow,REPOSITORY_IDENTITY,1
+Kiwix,https://github.com/kiwix/kiwix-tools,deterministic-tools,structured_reference,REPOSITORY_IDENTITY,1
+LanceDB,https://github.com/lancedb/lancedb,code-context,VECTOR_INDEX,PRIMARY_PAGE_VERIFIED,1
+Lean,https://github.com/leanprover/lean4,deterministic-tools,formal_verification,REPOSITORY_IDENTITY,1
+RepoBench,https://github.com/Leolty/repobench,datasets,code-benchmark,PRIMARY_SOURCE_SCREEN,1
+Letta,https://github.com/letta-ai/letta,code-context,MEMORY,PRIMARY_PAGE_VERIFIED,1
+libgit2,https://github.com/libgit2/libgit2,deterministic-tools,storage_compute,REPOSITORY_IDENTITY,1
+Libraries.io,https://github.com/librariesio/libraries.io,deterministic-tools,knowledge_catalog,REPOSITORY_IDENTITY,1
+LibreOffice,https://github.com/LibreOffice/core,deterministic-tools,document_transform,REPOSITORY_IDENTITY,1
+Liquibase,https://github.com/liquibase/liquibase,deterministic-tools,db_generation,REPOSITORY_IDENTITY,1
+LiveCodeBench,https://github.com/LiveCodeBench/LiveCodeBench,datasets,code-benchmark,PRIMARY_SOURCE_SCREEN,1
+Livegrep,https://github.com/livegrep/livegrep,code-context,LEXICAL,PRIMARY_PAGE_VERIFIED,1
+Clang tools,https://github.com/llvm/llvm-project,deterministic-tools,codemod,REPOSITORY_IDENTITY,1
+LMDB,https://github.com/LMDB/lmdb,deterministic-tools,metadata_store,REPOSITORY_IDENTITY,1
+LZ4,https://github.com/lz4/lz4,deterministic-tools,storage_compute,REPOSITORY_IDENTITY,1
+Mage,https://github.com/magefile/mage,deterministic-tools,workflow,REPOSITORY_IDENTITY,1
+Mastra,https://github.com/mastra-ai/mastra,code-context,MEMORY_RUNTIME,PRIMARY_PAGE_VERIFIED,1
+MCPJungle,https://github.com/mcpjungle/MCPJungle,code-context,MCP_TOOL_SURFACE,PRIMARY_PAGE_VERIFIED,1
+MDN browser compat,https://github.com/mdn/browser-compat-data,deterministic-tools|structured-data,browser compatibility|structured_reference,PRIMARY_PAGE|REPOSITORY_IDENTITY,2
+MDN content,https://github.com/mdn/content,deterministic-tools,offline_docs,REPOSITORY_IDENTITY,1
+Meilisearch,https://github.com/meilisearch/meilisearch,deterministic-tools,metadata_store,REPOSITORY_IDENTITY,1
+Mem0,https://github.com/mem0ai/mem0,code-context,MEMORY,PRIMARY_PAGE_VERIFIED,1
+Buck2,https://github.com/meta/buck2,deterministic-tools,build_cache,REPOSITORY_IDENTITY,1
+jscodeshift,https://github.com/meta/jscodeshift,code-context|deterministic-tools,STRUCTURE_EDIT|codemod,PRIMARY_PAGE_VERIFIED|REPOSITORY_IDENTITY,2
+RocksDB,https://github.com/meta/rocksdb,deterministic-tools,metadata_store,REPOSITORY_IDENTITY,1
+Zstandard,https://github.com/meta/zstd,deterministic-tools,storage_compute,REPOSITORY_IDENTITY,1
+MetaMCP,https://github.com/metatool-ai/metamcp,code-context,MCP_TOOL_SURFACE,PRIMARY_PAGE_VERIFIED,1
+RepoEval (RepoCoder),https://github.com/microsoft/CodeT/tree/main/RepoCoder,datasets,code-benchmark,PRIMARY_SOURCE_SCREEN,1
+CodePlan,https://github.com/microsoft/CodePlan,datasets,code-benchmark,PRIMARY_SOURCE_SCREEN,1
+CodeXGLUE,https://github.com/microsoft/CodeXGLUE,datasets,code-benchmark,PRIMARY_SOURCE_SCREEN,1
+Kiota,https://github.com/microsoft/kiota,deterministic-tools,schema_generation,REPOSITORY_IDENTITY,1
+Pyright,https://github.com/microsoft/pyright,code-context,LSP,PRIMARY_PAGE_VERIFIED,1
+RESTler,https://github.com/microsoft/restler-fuzzer,deterministic-tools,test_generation,REPOSITORY_IDENTITY,1
+TypeScript compiler,https://github.com/microsoft/TypeScript,code-context,LSP,PRIMARY_PAGE_VERIFIED,1
+TypeSpec,https://github.com/microsoft/typespec,deterministic-tools,schema_generation,REPOSITORY_IDENTITY,1
+yq,https://github.com/mikefarah/yq,deterministic-tools,data_transform,REPOSITORY_IDENTITY,1
+Model2Vec,https://github.com/MinishLab/model2vec,code-context,LOCAL_EMBED,PRIMARY_PAGE_VERIFIED,1
+Semble,https://github.com/MinishLab/semble,code-context,HYBRID_AGENT,PINNED_SOURCE_STATIC_REVIEW,1
+MkDocs,https://github.com/mkdocs/mkdocs,deterministic-tools,offline_docs,REPOSITORY_IDENTITY,1
+Context Mode,https://github.com/mksglu/context-mode,code-context,OUTPUT_FILTER,PINNED_SOURCE_STATIC_REVIEW,1
+BuildKit,https://github.com/moby/buildkit,deterministic-tools,build_cache,REPOSITORY_IDENTITY,1
+Kani,https://github.com/model-checking/kani,deterministic-tools,formal_verification,REPOSITORY_IDENTITY,1
+sccache,https://github.com/mozilla/sccache,deterministic-tools,build_cache,REPOSITORY_IDENTITY,1
+ezdxf,https://github.com/mozman/ezdxf,deterministic-tools,graphics_cad,REPOSITORY_IDENTITY,1
+mpmath,https://github.com/mpmath/mpmath,deterministic-tools,math_compute,REPOSITORY_IDENTITY,1
+Multi-SWE-bench,https://github.com/multi-swe-bench/multi-swe-bench,datasets,repair-benchmark,PRIMARY_SOURCE_SCREEN,1
+n8n,https://github.com/n8n-io/n8n,deterministic-tools,workflow,REPOSITORY_IDENTITY,1
+Nextflow,https://github.com/nextflow-io/nextflow,deterministic-tools,workflow,REPOSITORY_IDENTITY,1
+QuickCheck,https://github.com/nick8325/quickcheck,deterministic-tools,test_generation,REPOSITORY_IDENTITY,1
+Nickel,https://github.com/nickel-lang/nickel,deterministic-tools,typed_constraints,REPOSITORY_IDENTITY,1
+Ninja,https://github.com/ninja-build/ninja,deterministic-tools,build_cache,REPOSITORY_IDENTITY,1
+Nix,https://github.com/NixOS/nix,deterministic-tools,build_cache,REPOSITORY_IDENTITY,1
+hnswlib,https://github.com/nmslib/hnswlib,code-context,VECTOR_INDEX,PRIMARY_PAGE_VERIFIED,1
+Node-RED,https://github.com/node-red/node-red,deterministic-tools,workflow,REPOSITORY_IDENTITY,1
+Nx,https://github.com/nrwl/nx,deterministic-tools,scaffold,REPOSITORY_IDENTITY,1
+NumPy,https://github.com/numpy/numpy,deterministic-tools,math_compute,REPOSITORY_IDENTITY,1
+MultiPL-E,https://github.com/nuprl/MultiPL-E,datasets,code-benchmark,PRIMARY_SOURCE_SCREEN,1
+Nushell,https://github.com/nushell/nushell,deterministic-tools,data_transform,REPOSITORY_IDENTITY,1
+Natural Earth,https://github.com/nvkelso/natural-earth-vector,deterministic-tools,structured_reference,REPOSITORY_IDENTITY,1
+oapi-codegen,https://github.com/oapi-codegen/oapi-codegen,deterministic-tools,schema_generation,REPOSITORY_IDENTITY,1
+OCRmyPDF,https://github.com/ocrmypdf/OCRmyPDF,deterministic-tools,document_transform,REPOSITORY_IDENTITY,1
+OmniSharp,https://github.com/OmniSharp/omnisharp-roslyn,code-context,LSP,PRIMARY_PAGE_VERIFIED,1
+Open Policy Agent,https://github.com/open-policy-agent/opa,deterministic-tools,policy_verification,REPOSITORY_IDENTITY,1
+tiktoken,https://github.com/openai/tiktoken,deterministic-tools,token_accounting,REPOSITORY_IDENTITY,1
+OpenAPI Generator,https://github.com/OpenAPITools/openapi-generator,deterministic-tools,schema_generation,REPOSITORY_IDENTITY,1
+ToolBench,https://github.com/OpenBMB/ToolBench,datasets,tool-schema,PRIMARY_SOURCE_SCREEN,1
+OpenCV,https://github.com/opencv/opencv,deterministic-tools,media_transform,REPOSITORY_IDENTITY,1
+OpenGrep,https://github.com/opengrep/opengrep,code-context,STRUCTURE_EDIT,PRIMARY_PAGE_VERIFIED,1
+OpenHands,https://github.com/OpenHands/OpenHands,code-context,AGENT_HARNESS,PRIMARY_PAGE_VERIFIED,1
+OpenRewrite,https://github.com/openrewrite/rewrite,code-context|deterministic-tools,STRUCTURE_EDIT|codemod,PRIMARY_PAGE_VERIFIED|REPOSITORY_IDENTITY,2
+OpenRewrite migrations,https://github.com/openrewrite/rewrite-migrate-java,deterministic-tools,codemod,REPOSITORY_IDENTITY,1
+OpenSCAD,https://github.com/openscad/openscad,deterministic-tools,graphics_cad,REPOSITORY_IDENTITY,1
+ZIM library,https://github.com/openzim/libzim,deterministic-tools,structured_reference,REPOSITORY_IDENTITY,1
+Serena,https://github.com/oraios/serena,code-context,AGENT_RETRIEVAL,PRIMARY_PAGE_VERIFIED,1
+Pants,https://github.com/pantsbuild/pants,deterministic-tools,build_cache,REPOSITORY_IDENTITY,1
+tsquery,https://github.com/phenomnomnominal/tsquery,deterministic-tools,codemod,REPOSITORY_IDENTITY,1
+ripgrep-all,https://github.com/phiresky/ripgrep-all,deterministic-tools,file_search,REPOSITORY_IDENTITY,1
+Plop,https://github.com/plopjs/plop,deterministic-tools,scaffold,REPOSITORY_IDENTITY,1
+Polars,https://github.com/pola-rs/polars,deterministic-tools,data_transform,REPOSITORY_IDENTITY,1
+Potpie,https://github.com/potpie-ai/potpie,code-context,GRAPH_AGENT,PRIMARY_PAGE_VERIFIED,1
+FastMCP,https://github.com/PrefectHQ/fastmcp,code-context,MCP_TOOL_SURFACE,PRIMARY_PAGE_VERIFIED,1
+Prefect,https://github.com/PrefectHQ/prefect,deterministic-tools,workflow,REPOSITORY_IDENTITY,1
+Prisma,https://github.com/prisma/orm,deterministic-tools,db_generation,REPOSITORY_IDENTITY,1
+FlashRank,https://github.com/PrithivirajDamodaran/FlashRank,code-context,LOCAL_EMBED,PRIMARY_PAGE_VERIFIED,1
+proptest,https://github.com/proptest-rs/proptest,deterministic-tools,test_generation,REPOSITORY_IDENTITY,1
+Protocol Buffers,https://github.com/protocolbuffers/protobuf,deterministic-tools,schema_generation,REPOSITORY_IDENTITY,1
+pypdf,https://github.com/py-pdf/pypdf,deterministic-tools,document_transform,REPOSITORY_IDENTITY,1
+python-docx,https://github.com/python-openxml/python-docx,deterministic-tools,document_transform,REPOSITORY_IDENTITY,1
+Rope,https://github.com/python-rope/rope,code-context|deterministic-tools,STRUCTURE_EDIT|codemod,PRIMARY_PAGE_VERIFIED|REPOSITORY_IDENTITY,2
+Python docs,https://github.com/python/cpython,deterministic-tools,offline_docs,REPOSITORY_IDENTITY,1
+FastEmbed,https://github.com/qdrant/fastembed,code-context,LOCAL_EMBED,PRIMARY_PAGE_VERIFIED,1
+Tantivy,https://github.com/quickwit-oss/tantivy,code-context|deterministic-tools,LEXICAL_INDEX|metadata_store,PRIMARY_PAGE_VERIFIED|REPOSITORY_IDENTITY,2
+Rails,https://github.com/rails/rails,deterministic-tools,scaffold,REPOSITORY_IDENTITY,1
+Randoop,https://github.com/randoop/randoop,deterministic-tools,test_generation,REPOSITORY_IDENTITY,1
+Rclone,https://github.com/rclone/rclone,deterministic-tools,storage_compute,REPOSITORY_IDENTITY,1
+Restic,https://github.com/restic/restic,deterministic-tools,storage_compute,REPOSITORY_IDENTITY,1
+NSwag,https://github.com/RicoSuter/NSwag,deterministic-tools,schema_generation,REPOSITORY_IDENTITY,1
+Defects4J,https://github.com/rjust/defects4j,datasets,repair-benchmark,PRIMARY_SOURCE_SCREEN,1
+Rocq,https://github.com/rocq-prover/rocq,deterministic-tools,formal_verification,REPOSITORY_IDENTITY,1
+rsync,https://github.com/RsyncProject/rsync,deterministic-tools,storage_compute,REPOSITORY_IDENTITY,1
+RTK,https://github.com/rtk-ai/rtk,code-context,OUTPUT_FILTER,PRIMARY_PAGE_VERIFIED,1
+rustdoc,https://github.com/rust-lang/rust,deterministic-tools,offline_docs,REPOSITORY_IDENTITY,1
+Scalafix,https://github.com/scalacenter/scalafix,deterministic-tools,codemod,REPOSITORY_IDENTITY,1
+python-pptx,https://github.com/scanny/python-pptx,deterministic-tools,document_transform,REPOSITORY_IDENTITY,1
+SchemaStore,https://github.com/SchemaStore/schemastore,deterministic-tools,knowledge_catalog,REPOSITORY_IDENTITY,1
+Schemathesis,https://github.com/schemathesis/schemathesis,deterministic-tools,test_generation,REPOSITORY_IDENTITY,1
+SCIP,https://github.com/scip-code/scip,code-context,GRAPH,PRIMARY_PAGE_VERIFIED,1
+SciPy,https://github.com/scipy/scipy,deterministic-tools,math_compute,REPOSITORY_IDENTITY,1
+Semgrep,https://github.com/semgrep/semgrep,code-context|deterministic-tools,STRUCTURE_EDIT|codemod,PRIMARY_PAGE_VERIFIED|REPOSITORY_IDENTITY,2
+fd,https://github.com/sharkdp/fd,deterministic-tools,file_search,REPOSITORY_IDENTITY,1
+Sigstore Cosign,https://github.com/sigstore/cosign,deterministic-tools,supply_chain,REPOSITORY_IDENTITY,1
+files-to-prompt,https://github.com/simonw/files-to-prompt,code-context,CONTEXT_PACK,PRIMARY_PAGE_VERIFIED,1
+Smithy,https://github.com/smithy-lang/smithy,deterministic-tools,schema_generation,REPOSITORY_IDENTITY,1
+Snakemake,https://github.com/snakemake/snakemake,deterministic-tools,workflow,REPOSITORY_IDENTITY,1
+SCIP TypeScript,https://github.com/sourcegraph/scip-typescript,code-context,GRAPH,PRIMARY_PAGE_VERIFIED,1
+Zoekt,https://github.com/sourcegraph/zoekt,code-context,LEXICAL,PRIMARY_PAGE_VERIFIED,1
+SPDX,https://github.com/spdx/spdx-spec,deterministic-tools,supply_chain,REPOSITORY_IDENTITY,1
+Sphinx,https://github.com/sphinx-doc/sphinx,deterministic-tools,offline_docs,REPOSITORY_IDENTITY,1
+Spring Initializr,https://github.com/spring-io/initializr,deterministic-tools,scaffold,REPOSITORY_IDENTITY,1
+Alembic,https://github.com/sqlalchemy/alembic,deterministic-tools,db_generation,REPOSITORY_IDENTITY,1
+sqlc,https://github.com/sqlc-dev/sqlc,deterministic-tools,schema_generation,REPOSITORY_IDENTITY,1
+Statsmodels,https://github.com/statsmodels/statsmodels,deterministic-tools,math_compute,REPOSITORY_IDENTITY,1
+StrykerJS,https://github.com/stryker-mutator/stryker-js,deterministic-tools,test_verification,REPOSITORY_IDENTITY,1
+Swagger Codegen,https://github.com/swagger-api/swagger-codegen,deterministic-tools,schema_generation,REPOSITORY_IDENTITY,1
+mini-SWE-agent,https://github.com/SWE-agent/mini-swe-agent,code-context,AGENT_HARNESS,PRIMARY_PAGE_VERIFIED,1
+SWE-agent,https://github.com/SWE-agent/SWE-agent,code-context,AGENT_HARNESS,PRIMARY_PAGE_VERIFIED,1
+SymPy,https://github.com/sympy/sympy,deterministic-tools,math_compute,REPOSITORY_IDENTITY,1
+Temporal,https://github.com/temporalio/temporal,deterministic-tools,workflow,REPOSITORY_IDENTITY,1
+Tesseract,https://github.com/tesseract-ocr/tesseract,deterministic-tools,document_transform,REPOSITORY_IDENTITY,1
+Claude-Mem,https://github.com/thedotmack/claude-mem,code-context,MEMORY,PRIMARY_PAGE_VERIFIED,1
+The Update Framework,https://github.com/theupdateframework/python-tuf,deterministic-tools,supply_chain,REPOSITORY_IDENTITY,1
+CoACT,https://github.com/THU-Agent/CoACT,code-context,OUTPUT_FILTER,PRIMARY_PAGE_VERIFIED,1
+TLA+,https://github.com/tlaplus/tlaplus,deterministic-tools,tla_reference,REPOSITORY_IDENTITY,1
+Tree-sitter,https://github.com/tree-sitter/tree-sitter,code-context,STRUCTURE,PRIMARY_PAGE_VERIFIED,1
+DVC,https://github.com/treeverse/dvc,deterministic-tools,data_versioning,REPOSITORY_IDENTITY,1
+lakeFS,https://github.com/treeverse/lakeFS,deterministic-tools,data_versioning,REPOSITORY_IDENTITY,1
+CLDR,https://github.com/unicode-org/cldr,deterministic-tools,structured_reference,REPOSITORY_IDENTITY,1
+ICU,https://github.com/unicode-org/icu,deterministic-tools,structured_reference,REPOSITORY_IDENTITY,1
+Universal Ctags,https://github.com/universal-ctags/ctags,code-context|deterministic-tools,STRUCTURE|file_search,PRIMARY_PAGE_VERIFIED|REPOSITORY_IDENTITY,2
+USearch,https://github.com/unum-cloud/usearch,code-context,VECTOR_INDEX,PRIMARY_PAGE_VERIFIED,1
+holidays,https://github.com/vacanza/holidays,deterministic-tools,structured_reference,REPOSITORY_IDENTITY,1
+Code-Graph-RAG,https://github.com/vitali87/code-graph-rag,code-context,GRAPH_AGENT,PRIMARY_PAGE_VERIFIED,1
+create-vite,https://github.com/vitejs/vite,deterministic-tools,scaffold,REPOSITORY_IDENTITY,1
+W3C webref,https://github.com/w3c/webref,structured-data,web specifications,PRIMARY_PAGE,1
+Difftastic,https://github.com/Wilfred/difftastic,code-context|deterministic-tools,STRUCTURE_DIFF|codemod,PRIMARY_PAGE_VERIFIED|REPOSITORY_IDENTITY,2
+Windmill,https://github.com/windmill-labs/windmill,deterministic-tools,workflow,REPOSITORY_IDENTITY,1
+Repomix,https://github.com/yamadashy/repomix,code-context,CONTEXT_PACK,PRIMARY_PAGE_VERIFIED,1
+Yeoman,https://github.com/yeoman/generator,deterministic-tools,scaffold,REPOSITORY_IDENTITY,1
+Z3,https://github.com/Z3Prover/z3,deterministic-tools,program_synthesis,REPOSITORY_IDENTITY,1
+Zeal,https://github.com/zealdocs/zeal,deterministic-tools,offline_docs,REPOSITORY_IDENTITY,1
+KiCad,https://gitlab.com/kicad/code/kicad,deterministic-tools,graphics_cad,PRIMARY_PAGE,1
+GMP,https://gmplib.org/,deterministic-tools,math_compute,PRIMARY_PAGE,1
+GNU Guix,https://guix.gnu.org/,deterministic-tools,build_cache,BLOCKED_ENDPOINT,1
+Nebius OpenHands trajectory collection,https://huggingface.co/collections/nebius/openhands-trajectories,datasets,agent-traces,PRIMARY_SOURCE_SCREEN,1
+SWE-ZERO-12M,https://huggingface.co/datasets/AlienKevin/SWE-ZERO-12M-trajectories,datasets,agent-traces,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+CodeFeedback,https://huggingface.co/datasets/HuggingFaceH4/Code-Feedback,datasets,agent-traces,PRIMARY_SOURCE_SCREEN,1
+ProgramGen,https://huggingface.co/datasets/Lego-X/ProgramGen,datasets,code-benchmark,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+OSAPRD,https://huggingface.co/datasets/OSAPRD/OSAPRD,datasets,patch-mining,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+R2E-Gym,https://huggingface.co/datasets/R2E-Gym/R2E-Gym-V1,datasets,testable-repair,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+SWE-Gym,https://huggingface.co/datasets/SWE-Gym/SWE-Gym,datasets,testable-repair,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+SWE-bench-Live,https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live,datasets,repair-benchmark,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+SWE-bench,https://huggingface.co/datasets/SWE-bench/SWE-bench,datasets,repair-benchmark,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+SWE-bench Multilingual,https://huggingface.co/datasets/SWE-bench/SWE-bench_Multilingual,datasets,repair-benchmark,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+SWE-bench Multimodal,https://huggingface.co/datasets/SWE-bench/SWE-bench_Multimodal,datasets,repair-benchmark,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+SWE-bench Verified,https://huggingface.co/datasets/SWE-bench/SWE-bench_Verified,datasets,repair-benchmark,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+SWE-smith,https://huggingface.co/datasets/SWE-bench/SWE-smith,datasets,testable-repair,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+SWE-smith Python,https://huggingface.co/datasets/SWE-bench/SWE-smith-py,datasets,testable-repair,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+APIGen-MT-5k,https://huggingface.co/datasets/Salesforce/APIGen-MT-5k,datasets,tool-schema,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+xLAM function-calling 60k,https://huggingface.co/datasets/Salesforce/xlam-function-calling-60k,datasets,tool-schema,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+SWE-bench Pro,https://huggingface.co/datasets/ScaleAI/SWE-bench_Pro,datasets,repair-benchmark,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+GitHub issue PR resolution 10k,https://huggingface.co/datasets/acampi23/github-issue-pr-resolution-10k,datasets,patch-mining,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+BigCodeBench,https://huggingface.co/datasets/bigcode/bigcodebench,datasets,code-benchmark,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+CommitPack,https://huggingface.co/datasets/bigcode/commitpack,datasets,patch-mining,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+CommitPackFT,https://huggingface.co/datasets/bigcode/commitpackft,datasets,patch-mining,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+The Stack,https://huggingface.co/datasets/bigcode/the-stack,datasets,code-corpus,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+The Stack dedup,https://huggingface.co/datasets/bigcode/the-stack-dedup,datasets,code-corpus,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+The Stack v2,https://huggingface.co/datasets/bigcode/the-stack-v2,datasets,code-corpus,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+The Stack v2 dedup,https://huggingface.co/datasets/bigcode/the-stack-v2-dedup,datasets,code-corpus,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+CodeSearchNet,https://huggingface.co/datasets/code-search-net/code_search_net,datasets,code-corpus,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+APPS,https://huggingface.co/datasets/codeparrot/apps,datasets,tested-code,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+CodeParrot GitHub Code,https://huggingface.co/datasets/codeparrot/github-code,datasets,code-corpus,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+CodeContests,https://huggingface.co/datasets/deepmind/code_contests,datasets,tested-code,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+MEnvData-SWE-Trajectory,https://huggingface.co/datasets/ernie-research/MEnvData-SWE-Trajectory,datasets,agent-traces,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+SWE-PRBench,https://huggingface.co/datasets/foundry-ai/swe-prbench,datasets,code-benchmark,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+MBPP,https://huggingface.co/datasets/google-research-datasets/mbpp,datasets,code-benchmark,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+Berkeley Function Calling Leaderboard,https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard,datasets,tool-benchmark,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+AIDev,https://huggingface.co/datasets/hao-li/AIDev,datasets,patch-mining,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+Magicoder OSS-Instruct,https://huggingface.co/datasets/ise-uiuc/Magicoder-OSS-Instruct-75K,datasets,code-corpus,PRIMARY_SOURCE_SCREEN,1
+GitHub-Agentic-PR-Dataset,https://huggingface.co/datasets/mabujadallah/GitHub-Agentic-PR-Dataset,datasets,patch-mining,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+Nebius SWE-agent trajectories,https://huggingface.co/datasets/nebius/SWE-agent-trajectories,datasets,agent-traces,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+SWE-bench-extra,https://huggingface.co/datasets/nebius/SWE-bench-extra,datasets,patch-mining,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+SWE-rebench,https://huggingface.co/datasets/nebius/SWE-rebench,datasets,testable-repair,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+SWE-rebench V2,https://huggingface.co/datasets/nebius/SWE-rebench-V2,datasets,testable-repair,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+SWE-rebench V2 PRs,https://huggingface.co/datasets/nebius/SWE-rebench-V2-PRs,datasets,patch-mining,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+Nemotron-SWE-v1,https://huggingface.co/datasets/nvidia/Nemotron-SWE-v1,datasets,agent-traces,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+Nemotron-Terminal-Corpus,https://huggingface.co/datasets/nvidia/Nemotron-Terminal-Corpus,datasets,agent-traces,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+Open-SWE-Traces,https://huggingface.co/datasets/nvidia/Open-SWE-Traces,datasets,agent-traces,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+OpenCodeInstruct,https://huggingface.co/datasets/nvidia/OpenCodeInstruct,datasets,tested-code,PRIMARY_SOURCE_SCREEN,1
+OpenCodeReasoning,https://huggingface.co/datasets/nvidia/OpenCodeReasoning,datasets,tested-code,PRIMARY_SOURCE_SCREEN,1
+OpenCodeReasoning-2,https://huggingface.co/datasets/nvidia/OpenCodeReasoning-2,datasets,tested-code,PRIMARY_SOURCE_SCREEN,1
+SWE-Zero OpenHands,https://huggingface.co/datasets/nvidia/SWE-Zero-openhands-trajectories,datasets,agent-traces,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+AgentTrove,https://huggingface.co/datasets/open-thoughts/AgentTrove,datasets,agent-traces,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+HumanEval,https://huggingface.co/datasets/openai/openai_humaneval,datasets,code-benchmark,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+Mind2Web,https://huggingface.co/datasets/osunlp/Mind2Web,datasets,tool-benchmark,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+AgentLogs,https://huggingface.co/datasets/risenlab/agentlogs,datasets,agent-traces,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+GitHub CodeReview dataset,https://huggingface.co/datasets/ronantakizawa/github-codereview,datasets,patch-mining,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+SWE-Bench ProMax,https://huggingface.co/datasets/swe-bench-promax/SWE-Bench-ProMax,datasets,repair-benchmark,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+SWE-Interact,https://huggingface.co/datasets/sweinteract/sweinteract,datasets,code-benchmark,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+CoderForge-Preview,https://huggingface.co/datasets/togethercomputer/CoderForge-Preview,datasets,agent-traces,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+DS-1000,https://huggingface.co/datasets/xlangai/DS-1000,datasets,code-benchmark,DIRECT_PUBLIC_METADATA_AND_PRIMARY_SOURCE,1
+IANA Time Zone Database,https://www.iana.org/time-zones,structured-data,reference data,PRIMARY_PAGE,1
+Crates.io sparse index,https://index.crates.io/config.json,structured-data,package registry,BLOCKED_ENDPOINT,1
+Jedi,https://jedi.readthedocs.io/en/latest/,code-context,LSP,PRIMARY_PAGE_VERIFIED,1
+Kythe,https://kythe.io/,code-context,GRAPH,PRIMARY_PAGE_VERIFIED,1
+SWE-QA,https://lailanelkoussy.github.io/swe-qa/,datasets,code-benchmark,PRIMARY_SOURCE_SCREEN,1
+Libraries.io,https://libraries.io/data,structured-data,package registry,BLOCKED_ENDPOINT,1
+Apache Lucene,https://lucene.apache.org/,code-context,LEXICAL_INDEX,PRIMARY_PAGE_VERIFIED,1
+LSP / LSIF,https://microsoft.github.io/language-server-protocol/,code-context,PROTOCOL,PRIMARY_PAGE_VERIFIED,1
+Bugs.jar,https://mir.cs.illinois.edu/winglam/publications/2018/bugs-dot-jar.pdf,datasets,repair-benchmark,PRIMARY_SOURCE_SCREEN,1
+NVD feed,https://nvd.nist.gov/vuln/data-feeds,structured-data,defensive advisory metadata|knowledge_catalog,PRIMARY_PAGE,2
+SWE-Lancer,https://openai.com/index/swe-lancer/,datasets,repair-benchmark,PRIMARY_SOURCE_SCREEN,1
+OpenAPI Initiative,https://openapis.org/,structured-data,standard,PRIMARY_PAGE,1
+OpenGrok,https://oracle.github.io/opengrok/,code-context,STRUCTURE,PRIMARY_PAGE_VERIFIED,1
+OSV,https://osv.dev/docs/,structured-data,defensive advisory metadata,PRIMARY_PAGE,1
+ecosyste.ms Packages,https://packages.ecosyste.ms/,structured-data,package registry,PRIMARY_PAGE,1
+OpenStreetMap,https://planet.openstreetmap.org/,structured-data,geographic reference|structured_reference,PRIMARY_PAGE,2
+Anthropic prompt caching,https://platform.claude.com/docs/en/build-with-claude/prompt-caching,model-economy,provider_billing,OFFICIAL_VENDOR_DOC,1
+Repoformer,https://proceedings.mlr.press/v235/wu24a.html,context-references,reference,PRIMARY_PUBLICATION_REVIEW_NOT_REPRODUCED,1
+Public Suffix List,https://publicsuffix.org/list/,structured-data,reference data,PRIMARY_PAGE,1
+Qdrant,https://qdrant.tech/documentation/,code-context,VECTOR_INDEX,PRIMARY_PAGE_VERIFIED,1
+Software Heritage graph,https://registry.opendata.aws/software-heritage/,datasets,archive-graph,PRIMARY_SOURCE_SCREEN,1
+ManyBugs / IntroClass,https://repairbenchmarks.cs.umass.edu/,datasets,repair-benchmark,PRIMARY_SOURCE_SCREEN,1
+rust-analyzer,https://rust-analyzer.github.io/,code-context,LSP,PRIMARY_PAGE_VERIFIED,1
+Rustdoc JSON,https://rust-lang.github.io/rustdoc-json-types/,structured-data,library API types,BLOCKED_ENDPOINT,1
+SchemaStore,https://www.schemastore.org/,structured-data,configuration schema,DIRECT_METADATA,1
+Multi-SWE-RL,https://seed.bytedance.com/en/public_papers/multi-swe-bench-a-multilingual-benchmark-for-issue-resolving,datasets,testable-repair,PRIMARY_SOURCE_SCREEN,1
+Software Heritage API,https://www.softwareheritage.org/,structured-data,knowledge_catalog|source history archive,PRIMARY_PAGE,2
+SPDX License List,https://spdx.org/licenses/,structured-data,license reference,PRIMARY_PAGE,1
+Spoon,https://spoon.gforge.inria.fr/,code-context,STRUCTURE_EDIT,PRIMARY_PAGE_VERIFIED,1
+SQLite,https://sqlite.org/fts5.html,code-context|deterministic-tools,LEXICAL_INDEX|metadata_store,PRIMARY_PAGE|PRIMARY_PAGE_VERIFIED,2
+srcML,https://www.srcml.org/,code-context,STRUCTURE,PRIMARY_PAGE_VERIFIED,1
+Stack Exchange data dumps,https://stackoverflow.com/help/data-dumps,datasets|structured-data,code-corpus|technical Q and A,PRIMARY_PAGE|PRIMARY_SOURCE_SCREEN,2
+Terminal-Bench,https://www.tbench.ai/,datasets,tool-benchmark,PRIMARY_SOURCE_SCREEN,1
+Wikidata,https://www.wikidata.org/wiki/Wikidata:Database_download,structured-data,entity knowledge base|structured_reference,PRIMARY_PAGE,2
+Xapian,https://xapian.org/,deterministic-tools,metadata_store,PRIMARY_PAGE,1
+Zeal,https://zealdocs.org/,structured-data,local documentation,PRIMARY_PAGE,1
+CodeReviewer,https://zenodo.org/record/6900648,datasets,patch-mining,PRIMARY_SOURCE_SCREEN,1
+ManySStuBs4J,https://zenodo.org/records/3653444,datasets,patch-mining,PRIMARY_SOURCE_SCREEN,1
+Tufano meaningful code changes,https://zenodo.org/records/7482720,datasets,patch-mining,PRIMARY_SOURCE_SCREEN,1

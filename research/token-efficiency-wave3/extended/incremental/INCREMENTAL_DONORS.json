@@ -1,0 +1,116 @@
+[
+  {
+    "donor_id": "NSE-W3-INC-00",
+    "repository_url": "https://github.com/salsa-rs/salsa",
+    "commit_sha": "d9fd956b4a291af20eab355025f4940f8ef7ea8f",
+    "path": "src/function/backdate.rs",
+    "blob_sha": "45aa19fdc5a671286b12163a1a2c6c01af00f927",
+    "symbol": "backdate_if_appropriate",
+    "lines": [
+      15,
+      61
+    ],
+    "evidence": "https://github.com/salsa-rs/salsa/blob/d9fd956b4a291af20eab355025f4940f8ef7ea8f/src/function/backdate.rs#L15-L61",
+    "algorithm": "Preserve the original change revision if values compare equal and durability/cycle rules allow.",
+    "nse_use_and_risk": "Use result equality to retain derived context for a new edit revision. Unsafe behavior under provisional results requires broader refresh.",
+    "review": "PINNED_STATIC_SOURCE",
+    "license_clearance": "NOT_RUN",
+    "runtime_tests": "NOT_RUN",
+    "decision": "BENCHMARK_REQUIRED"
+  },
+  {
+    "donor_id": "NSE-W3-INC-02",
+    "repository_url": "https://github.com/TimelyDataflow/differential-dataflow",
+    "commit_sha": "f9ccd506f45f0802bebee17c806bcbba19c221d5",
+    "path": "differential-dataflow/src/operators/reduce.rs",
+    "blob_sha": "6a08afa496b35b0234c7d46314588cbcce0fa42d",
+    "symbol": "reduce_with_tactic",
+    "lines": [
+      78,
+      140
+    ],
+    "evidence": "https://github.com/TimelyDataflow/differential-dataflow/blob/f9ccd506f45f0802bebee17c806bcbba19c221d5/differential-dataflow/src/operators/reduce.rs#L78-L140",
+    "algorithm": "Process arranged input with logical-time frontiers, track partially complete updates.",
+    "nse_use_and_risk": "Use only if delta graph growth justifies engine and the replay oracle covers deletions and out-of-order updates.",
+    "review": "PINNED_STATIC_SOURCE",
+    "license_clearance": "NOT_RUN",
+    "runtime_tests": "NOT_RUN",
+    "decision": "BENCHMARK_REQUIRED"
+  },
+  {
+    "donor_id": "NSE-W3-INC-03",
+    "repository_url": "https://github.com/rust-lang/datafrog",
+    "commit_sha": "116493370b21c888cc4b3d498a03a535ba2428c0",
+    "path": "src/join.rs",
+    "blob_sha": "2495dd745b32ad71f9ee74c4018afb619c21ad2c",
+    "symbol": "join_delta",
+    "lines": [
+      44,
+      64
+    ],
+    "evidence": "https://github.com/rust-lang/datafrog/blob/116493370b21c888cc4b3d498a03a535ba2428c0/src/join.rs#L44-L64",
+    "algorithm": "Join recent tuples with stable tuples on each side, then combine both recent sets.",
+    "nse_use_and_risk": "Incremental relation enrichment. Requires explicit delete semantics or periodic clean rebuild.",
+    "review": "PINNED_STATIC_SOURCE",
+    "license_clearance": "NOT_RUN",
+    "runtime_tests": "NOT_RUN",
+    "decision": "BENCHMARK_REQUIRED"
+  },
+  {
+    "donor_id": "NSE-W3-INC-04",
+    "repository_url": "https://github.com/apache/datafusion",
+    "commit_sha": "85e8473299397884bec463222a8f6e30d8e7480b",
+    "path": "datafusion/datasource-parquet/src/pruning.rs",
+    "blob_sha": "120bcce7fc20706d7a740a2d3a671080e9a46654",
+    "symbol": "ParquetPruningPredicate::try_new",
+    "lines": [
+      85,
+      121
+    ],
+    "evidence": "https://github.com/apache/datafusion/blob/85e8473299397884bec463222a8f6e30d8e7480b/datafusion/datasource-parquet/src/pruning.rs#L85-L121",
+    "algorithm": "Build predicate from typed file schema. Always-true predicates omit pruning.",
+    "nse_use_and_risk": "A reference for strict pruning, default to retaining candidates when metadata is insufficient.",
+    "review": "PINNED_STATIC_SOURCE",
+    "license_clearance": "NOT_RUN",
+    "runtime_tests": "NOT_RUN",
+    "decision": "BENCHMARK_REQUIRED"
+  },
+  {
+    "donor_id": "NSE-W3-INC-05",
+    "repository_url": "https://github.com/nrwl/nx",
+    "commit_sha": "1678f268224ecefd75e137389f07c4616d14776b",
+    "path": "packages/nx/src/project-graph/affected/affected-project-graph.ts",
+    "blob_sha": "89000b1084fb671a93014c81780ca94ee2a2c79a",
+    "symbol": "filterAffectedProjects",
+    "lines": [
+      43,
+      93
+    ],
+    "evidence": "https://github.com/nrwl/nx/blob/1678f268224ecefd75e137389f07c4616d14776b/packages/nx/src/project-graph/affected/affected-project-graph.ts#L43-L93",
+    "algorithm": "Reverse the dependency graph and use shared visited sets for touched projects.",
+    "nse_use_and_risk": "Use to select reads/tests within a known graph. Confirm affected edges and fall back to broad validation.",
+    "review": "PINNED_STATIC_SOURCE",
+    "license_clearance": "NOT_RUN",
+    "runtime_tests": "NOT_RUN",
+    "decision": "BENCHMARK_REQUIRED"
+  },
+  {
+    "donor_id": "NSE-W3-INC-06",
+    "repository_url": "https://github.com/facebook/watchman",
+    "commit_sha": "db4f1ef9ede33f7f1ef95ce7c7a8564356fd32f6",
+    "path": "watchman/Clock.cpp",
+    "blob_sha": "5bb2182564141c5e915c3cba5f50af9fc087baf6",
+    "symbol": "ClockSpec::evaluate",
+    "lines": [
+      131,
+      185
+    ],
+    "evidence": "https://github.com/facebook/watchman/blob/db4f1ef9ede33f7f1ef95ce7c7a8564356fd32f6/watchman/Clock.cpp#L131-L185",
+    "algorithm": "Classify cursor freshness with root, process and time fences. Expired/incompatible clocks become fresh reads.",
+    "nse_use_and_risk": "Tie local index incremental events to workspace identity and generation. Full scan after cursor invalidation.",
+    "review": "PINNED_STATIC_SOURCE",
+    "license_clearance": "NOT_RUN",
+    "runtime_tests": "NOT_RUN",
+    "decision": "BENCHMARK_REQUIRED"
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "id": "G01",
+    "query": "api code generator in:name,description stars:>10",
+    "page": 1,
+    "per_page": 100
+  },
+  {
+    "id": "G02",
+    "query": "schema code generation in:name,description stars:>10",
+    "page": 1,
+    "per_page": 100
+  },
+  {
+    "id": "G03",
+    "query": "project scaffolding generator in:name,description stars:>5",
+    "page": 1,
+    "per_page": 100
+  },
+  {
+    "id": "G04",
+    "query": "template project generation in:name,description stars:>10",
+    "page": 1,
+    "per_page": 100
+  },
+  {
+    "id": "G05",
+    "query": "codemod refactoring in:name,description stars:>5",
+    "page": 1,
+    "per_page": 100
+  },
+  {
+    "id": "G06",
+    "query": "source code transformation in:name,description stars:>10",
+    "page": 1,
+    "per_page": 100
+  },
+  {
+    "id": "G07",
+    "query": "program synthesis in:name,description stars:>5",
+    "page": 1,
+    "per_page": 100
+  },
+  {
+    "id": "G08",
+    "query": "symbolic synthesis solver in:name,description stars:>5",
+    "page": 1,
+    "per_page": 100
+  },
+  {
+    "id": "G09",
+    "query": "deterministic workflow engine in:name,description stars:>5",
+    "page": 1,
+    "per_page": 100
+  },
+  {
+    "id": "G10",
+    "query": "build cache incremental in:name,description stars:>5",
+    "page": 1,
+    "per_page": 100
+  },
+  {
+    "id": "G11",
+    "query": "content addressed build in:name,description stars:>5",
+    "page": 1,
+    "per_page": 100
+  },
+  {
+    "id": "G12",
+    "query": "automated program repair in:name,description stars:>5",
+    "page": 1,
+    "per_page": 100
+  },
+  {
+    "id": "G13",
+    "query": "test generation property based in:name,description stars:>5",
+    "page": 1,
+    "per_page": 100
+  },
+  {
+    "id": "G14",
+    "query": "dependency graph package registry in:name,description stars:>5",
+    "page": 1,
+    "per_page": 100
+  },
+  {
+    "id": "G15",
+    "query": "offline developer documentation in:name,description stars:>5",
+    "page": 1,
+    "per_page": 100
+  },
+  {
+    "id": "G16",
+    "query": "代码生成 模板 in:name,description stars:>2",
+    "page": 1,
+    "per_page": 100
+  },
+  {
+    "id": "G17",
+    "query": "コード生成 テンプレート in:name,description stars:>2",
+    "page": 1,
+    "per_page": 100
+  },
+  {
+    "id": "G18",
+    "query": "코드 생성 in:name,description stars:>2",
+    "page": 1,
+    "per_page": 100
+  },
+  {
+    "id": "G19",
+    "query": "code generator openapi language:Rust stars:>5",
+    "page": 1,
+    "per_page": 100
+  },
+  {
+    "id": "G20",
+    "query": "code generator openapi language:Go stars:>5",
+    "page": 1,
+    "per_page": 100
+  },
+  {
+    "id": "G21",
+    "query": "codemod language:TypeScript stars:>10",
+    "page": 1,
+    "per_page": 100
+  },
+  {
+    "id": "G22",
+    "query": "program transformation language:Python stars:>5",
+    "page": 1,
+    "per_page": 100
+  },
+  {
+    "id": "G23",
+    "query": "deterministic task runner in:name,description stars:>2",
+    "page": 1,
+    "per_page": 100
+  },
+  {
+    "id": "G24",
+    "query": "code patch dataset in:name,description stars:>2",
+    "page": 1,
+    "per_page": 100
+  },
+  {
+    "id": "G25",
+    "query": "topic:code-generation stars:>5",
+    "page": 1,
+    "per_page": 100
+  },
+  {
+    "id": "G26",
+    "query": "topic:code-generator stars:>5",
+    "page": 1,
+    "per_page": 100
+  },
+  {
+    "id": "G27",
+    "query": "topic:codemod stars:>3",
+    "page": 1,
+    "per_page": 100
+  },
+  {
+    "id": "G28",
+    "query": "topic:program-synthesis stars:>2",
+    "page": 1,
+    "per_page": 100
+  },
+  {
+    "id": "G29",
+    "query": "topic:workflow-engine stars:>10",
+    "page": 1,
+    "per_page": 100
+  },
+  {
+    "id": "G30",
+    "query": "topic:build-system stars:>10",
+    "page": 1,
+    "per_page": 100
+  },
+  {
+    "id": "G31",
+    "query": "topic:formal-verification stars:>5",
+    "page": 1,
+    "per_page": 100
+  },
+  {
+    "id": "G32",
+    "query": "topic:property-based-testing stars:>5",
+    "page": 1,
+    "per_page": 100
+  },
+  {
+    "id": "G33",
+    "query": "topic:static-analysis stars:>15",
+    "page": 1,
+    "per_page": 100
+  },
+  {
+    "id": "G34",
+    "query": "topic:template-engine stars:>10",
+    "page": 1,
+    "per_page": 100
+  },
+  {
+    "id": "G35",
+    "query": "topic:code-refactoring stars:>3",
+    "page": 1,
+    "per_page": 100
+  },
+  {
+    "id": "G36",
+    "query": "topic:dependency-analysis stars:>3",
+    "page": 1,
+    "per_page": 100
+  },
+  {
+    "id": "G37",
+    "query": "topic:code-search stars:>3",
+    "page": 1,
+    "per_page": 100
+  },
+  {
+    "id": "G38",
+    "query": "topic:program-repair stars:>2",
+    "page": 1,
+    "per_page": 100
+  },
+  {
+    "id": "G39",
+    "query": "topic:code-analysis stars:>10",
+    "page": 1,
+    "per_page": 100
+  },
+  {
+    "id": "G40",
+    "query": "topic:api-generator stars:>3",
+    "page": 1,
+    "per_page": 100
+  }
+]

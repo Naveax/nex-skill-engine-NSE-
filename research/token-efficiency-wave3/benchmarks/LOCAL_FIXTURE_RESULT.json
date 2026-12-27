@@ -1,0 +1,108 @@
+{
+  "research_only": true,
+  "workload": "synthetic fixtures",
+  "python": "3.12.16",
+  "platform": "Linux",
+  "sqlite": "3.55.0",
+  "model_calls_in_implementation": 0,
+  "network_isolation_test": "NOT_RUN",
+  "end_to_end_agent_comparison": "NOT_RUN",
+  "token_delta": null,
+  "provider_cost_delta": null,
+  "performance_measurement": "NOT_RUN",
+  "checks": {
+    "exact_table_lookup": {
+      "status": "PASS",
+      "actual": "m1",
+      "expected": "m1"
+    },
+    "normalized_json": {
+      "status": "PASS",
+      "actual": "{\"a\":[3,1],\"b\":2}",
+      "expected": "{\"a\":[3,1],\"b\":2}"
+    },
+    "ast_targeted_read": {
+      "status": "PASS",
+      "actual": {
+        "alpha": [
+          1,
+          2
+        ],
+        "Beta": [
+          4,
+          5
+        ]
+      },
+      "expected": {
+        "alpha": [
+          1,
+          2
+        ],
+        "Beta": [
+          4,
+          5
+        ]
+      }
+    },
+    "csv_aggregation": {
+      "status": "PASS",
+      "actual": {
+        "a": 7,
+        "b": 1
+      },
+      "expected": {
+        "a": 7,
+        "b": 1
+      }
+    },
+    "fts5_lookup": {
+      "status": "PASS",
+      "actual": [
+        [
+          "plan_write"
+        ]
+      ],
+      "expected": [
+        [
+          "plan_write"
+        ]
+      ]
+    },
+    "cache_input_invalidation": {
+      "status": "PASS",
+      "actual": [
+        64,
+        true
+      ],
+      "expected": [
+        64,
+        true
+      ]
+    },
+    "timezone_table": {
+      "status": "PASS",
+      "actual": 10800.0,
+      "expected": 10800
+    },
+    "relative_fixture_path": {
+      "status": "PASS",
+      "actual": "src/main.py",
+      "expected": "src/main.py"
+    },
+    "reject_out_of_scope_path": {
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    "reject_untyped_csv_cells": {
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    "reject_invalid_python": {
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    }
+  }
+}

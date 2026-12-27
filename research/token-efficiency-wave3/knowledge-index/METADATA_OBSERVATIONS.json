@@ -1,0 +1,31 @@
+[
+  {
+    "source": "APIs.guru",
+    "url": "https://api.apis.guru/v2/list.json",
+    "status": "PASS",
+    "response_bytes": 8855894,
+    "response_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+    "distinct_api_keys": 2529,
+    "version_entries": 3992,
+    "preferred_version_entries": 2529,
+    "unique_spec_urls": 3992,
+    "retained_safe_index_rows": 3992,
+    "excluded_url_or_identifier_rows": 0,
+    "content_bodies_downloaded": 0,
+    "license_cleared": false
+  },
+  {
+    "source": "SchemaStore",
+    "url": "https://www.schemastore.org/api/json/catalog.json",
+    "status": "PASS",
+    "response_bytes": 601606,
+    "response_sha256": "2a988d362d797ac4517b2383e84bbddf15a3be688db5c7ac05af2e1e8168981e",
+    "catalog_rows": 1700,
+    "distinct_public_schema_urls": 1695,
+    "file_match_patterns_in_retained_rows": 3223,
+    "retained_safe_index_rows": 1696,
+    "excluded_url_or_identifier_rows": 4,
+    "content_bodies_downloaded": 0,
+    "license_cleared": false
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "fixture": "generated complete direct dependency graph",
+  "platform": "Linux",
+  "python": "3.12.16",
+  "tests": 50000,
+  "files": 4096,
+  "observed_dependency_edges": 200000,
+  "queries": 45,
+  "oracle_matches": 45,
+  "selection_scope": "metadata operations only",
+  "code_test_execution": "NOT_RUN",
+  "index_build_ms": 84.470341,
+  "scan_query_p50_ms": 4.192955,
+  "reverse_lookup_p50_ms": 0.089204,
+  "median_selected_tests_by_change_size": {
+    "1": 51,
+    "4": 193,
+    "32": 1562
+  },
+  "external_model_calls": 0,
+  "nse_api_token_delta": null,
+  "limitations": [
+    "single process, fixed order, warm memory, synthetic dependency completeness",
+    "selected test counts do not prove test savings or integration reliability"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-26",
+  "status": "PARTIAL",
+  "scope": "Metadata and source screening only, no dataset content imported or executed.",
+  "screened_source_records": 98,
+  "distinct_primary_urls": 98,
+  "direct_metadata_responses": 51,
+  "direct_metadata_responses_success": 51,
+  "inventory_rows_with_hf_metadata": 51,
+  "inventory_rows_with_declared_license": 44,
+  "rows_same_primary_url_as_baseline": 1,
+  "rows_primary_url_not_in_baseline": 97,
+  "prior_comparison_scope": [
+    "datasets/DATASET_INVENTORY.json",
+    "skill-expansion-wave2/datasets/CORPUS_INVENTORY.json",
+    "papers/PAPER_INVENTORY.json",
+    "inventories/REPOSITORY_INVENTORY.jsonl"
+  ],
+  "prior_comparison_limitation": "Exact normalized URL comparison only. No cross-platform aliases, DOI/arXiv mapping or source fork equivalence implied.",
+  "category_counts": {
+    "repair-benchmark": 17,
+    "testable-repair": 8,
+    "patch-mining": 13,
+    "code-benchmark": 21,
+    "agent-traces": 12,
+    "code-corpus": 9,
+    "tested-code": 6,
+    "archive-graph": 2,
+    "tool-benchmark": 6,
+    "tool-schema": 4
+  },
+  "decision_counts": {
+    "HOLDOUT": 45,
+    "CONDITIONAL_REUSE": 13,
+    "RESEARCH_CANDIDATE": 29,
+    "METADATA_ONLY_PRIVACY": 1,
+    "METADATA_ONLY_GATED": 6,
+    "METADATA_ONLY": 2,
+    "METADATA_ONLY_TERMS": 1,
+    "BLOCKED_COMMERCIAL": 1
+  },
+  "unique_solution_count": null,
+  "test_verified_solution_count": null,
+  "count_aggregation": "Prohibited: source-specific units, snapshots, derived sets, repeated tasks and overlapping PRs.",
+  "dataset_archive_payload_downloaded": false,
+  "new_skill_installed": 0,
+  "new_production_components": 0,
+  "paid_api_calls": 0,
+  "token_saving_experiments": "NOT_RUN",
+  "source_license_clearance": "NOT_RUN",
+  "endpoint_query_coverage": "Targeted source screening; all 51 requested direct HF metadata endpoints responded, not comprehensive platform census."
+}

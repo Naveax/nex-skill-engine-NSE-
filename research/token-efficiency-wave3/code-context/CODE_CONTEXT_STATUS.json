@@ -1,0 +1,55 @@
+{
+  "status": "PARTIAL_RESEARCH_ONLY",
+  "total_primary_candidates": 93,
+  "unique_primary_urls": 93,
+  "exact_prior_url_matches": 27,
+  "prior_parent_project_matches": 6,
+  "not_matched_by_current_comparison": 60,
+  "not_matched_does_not_prove_new": true,
+  "scoped_static_source_projects": 3,
+  "scoped_static_components": 8,
+  "additional_reference_papers": 15,
+  "publisher_claim_records": 11,
+  "categories": {
+    "STRUCTURE": 5,
+    "LEXICAL": 4,
+    "STRUCTURE_EDIT": 11,
+    "GRAPH": 6,
+    "PROTOCOL": 1,
+    "LSP": 8,
+    "AGENT_RETRIEVAL": 4,
+    "OUTPUT_FILTER": 5,
+    "GRAPH_AGENT": 5,
+    "HYBRID_AGENT": 3,
+    "DOC_RETRIEVAL": 1,
+    "CONTEXT_PACK": 4,
+    "AGENT_HARNESS": 5,
+    "LEXICAL_INDEX": 3,
+    "VECTOR_INDEX": 8,
+    "LOCAL_EMBED": 5,
+    "MEMORY": 7,
+    "MEMORY_RUNTIME": 1,
+    "MCP_TOOL_SURFACE": 5,
+    "STRUCTURE_DIFF": 2
+  },
+  "license_pinned_projects": 3,
+  "runtime_tests": "NOT_RUN",
+  "paid_provider_calls": 0,
+  "bulk_archive_downloads": 0,
+  "failed_source_retrieval": [
+    {
+      "repository": "CodeGraphContext",
+      "target_commit": "4884fc0918c9643d1195a1b5c7231c65c41d5133",
+      "attempted_path": "src/codegraphcontext/core/graph_builder.py",
+      "status": "NOT_FOUND_PATH_UNCONFIRMED",
+      "decision": "Primary page only; no donor inferred."
+    }
+  ],
+  "limitations": [
+    "Primary pages are source-level evidence only when a pinned source file was actually opened. README/website review is not L1-complete metadata or L2 architecture review.",
+    "No external dependencies installed, no test suite or paid API executed.",
+    "No license conclusion for unknown data; no wholesale repository copying.",
+    "Unmatched exact URLs may be known in prior waves or under alternate URLs.",
+    "Cross-references can overlap other teams and must not inflate consolidated totals."
+  ]
+}

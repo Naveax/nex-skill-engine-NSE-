@@ -1,0 +1,33 @@
+APIs.guru OpenAPI Directory	https://apis.guru/	API contract	DIRECT_METADATA	Generate typed client and schema checks from selected pinned specs	Versioned spec URL, generator lock, auth and contract tests, source license per spec
+SchemaStore	https://www.schemastore.org/	configuration schema	DIRECT_METADATA	Detect file format and validate typed configuration	File matches are candidates, resolve references offline and version-pin schema
+OpenAPI Initiative	https://openapis.org/	standard	PRIMARY_PAGE	Conformance, state change and client contract	Spec standard and individual API description terms differ
+AsyncAPI	https://www.asyncapi.com/docs/reference/specification/v3.1.0	event contract	PRIMARY_PAGE	Message envelope schema and generated adapters	Test protocol binding, delivery and replay semantics separately
+Buf Schema Registry	https://buf.build/docs/bsr/	protobuf registry	PRIMARY_PAGE	Reuse pinned message schemas and run compatibility checks	Module license and access vary, isolate generator plugins
+MDN browser-compat-data	https://github.com/mdn/browser-compat-data	browser compatibility	PRIMARY_PAGE	Derive browser compatibility test matrices from structured data	Apply version floor and retain missing versus unsupported distinction
+Can I Use data	https://github.com/Fyrd/caniuse	browser compatibility	PRIMARY_PAGE	Feature support lookup and fallback planning	Check partial support notes, overlaps with browser-compat-data
+W3C webref	https://github.com/w3c/webref	web specifications	PRIMARY_PAGE	Resolve Web IDL types and canonical specification symbols	Pin snapshot, link originating spec, handle draft semantics
+DefinitelyTyped	https://github.com/DefinitelyTyped/DefinitelyTyped	library API types	PRIMARY_PAGE	Targeted declaration lookup and compile-time type verification	Match package semver, verify runtime compatibility
+DevDocs	https://devdocs.io/	local documentation	PRIMARY_PAGE	Lookup official version-matched API fragments	Individual documentation and generated indexes can carry different terms
+Zeal	https://zealdocs.org/	local documentation	PRIMARY_PAGE	Offline docset retrieval by symbol and version	Docset licenses and freshness vary
+Docs.rs	https://docs.rs/	library API docs	PRIMARY_PAGE	Resolve crate documentation at locked version	Compilation features, target and build status matter
+Rustdoc JSON	https://rust-lang.github.io/rustdoc-json-types/	library API types	BLOCKED_ENDPOINT	Candidate for machine-readable definitions and symbol resolution	Pin rustdoc format version and validate stability before use
+Crates.io sparse index	https://index.crates.io/config.json	package registry	BLOCKED_ENDPOINT	Candidate for dependency and version metadata	Use authoritative registry schema and pinned package metadata
+ecosyste.ms	https://ecosyste.ms/	package and repository graph	PRIMARY_PAGE	Map package, project, version and dependency edges	Publisher aggregate counts, underlying data terms vary
+ecosyste.ms Packages	https://packages.ecosyste.ms/	package registry	PRIMARY_PAGE	Resolve registry package metadata with an adapter	Enrich locked dependencies only, check freshness and provenance
+Software Heritage	https://www.softwareheritage.org/	source history archive	PRIMARY_PAGE	Lookup exact source revision and preserve provenance	Origin licenses still apply, archive availability alone cannot clear reuse
+GH Archive	https://www.gharchive.org/	repository event archive	PRIMARY_PAGE	Find event references to historical changes and PRs	Protect identifiers and strings, handle missing source and rights
+Libraries.io	https://libraries.io/data	package registry	BLOCKED_ENDPOINT	Candidate for dependency graph enrichment	Check alternate official documentation and snapshot terms
+deps.dev	https://docs.deps.dev/	dependency graph	PRIMARY_PAGE	Resolve known package versions and license or advisory indicators	Precomputed graph feed change in Dec 2026, missing graph requires fail-closed path
+Stack Exchange data dumps	https://stackoverflow.com/help/data-dumps	technical Q and A	PRIMARY_PAGE	Find candidate explanations or implementation patterns	Versioned terms and attribution apply, do not treat answers as validated patches
+OSV	https://osv.dev/docs/	defensive advisory metadata	PRIMARY_PAGE	Compare exact installed versions with structured vulnerability ranges	Triage findings separately from fix approval, no exploit material
+GitHub Advisory Database	https://github.com/github/advisory-database	defensive advisory metadata	PRIMARY_PAGE	Match affected package ranges and record exact advisory sources	No advisory match does not establish safety
+NIST NVD feeds	https://nvd.nist.gov/vuln/data-feeds	defensive advisory metadata	PRIMARY_PAGE	Enrich a defensive component inventory from versioned feeds	CPE mapping and coverage uncertain, no direct deployment decision
+CISA KEV catalog	https://www.cisa.gov/known-exploited-vulnerabilities-catalog	defensive advisory metadata	BLOCKED_ENDPOINT	Candidate for defensive fix prioritization	Endpoint unavailable in this read, maintain independent official verification
+SPDX License List	https://spdx.org/licenses/	license reference	PRIMARY_PAGE	Normalize identifiers and detect absent or invalid expressions	Identifiers cannot establish row-level rights
+CycloneDX	https://cyclonedx.org/specification/overview/	software inventory standard	PRIMARY_PAGE	Validate SBOM structure, resolve component references and compare snapshots	SBOM completeness and provenance require independent checks
+IANA Time Zone Database	https://www.iana.org/time-zones	reference data	PRIMARY_PAGE	Resolve timezone offsets and ambiguous timestamps locally	Pin tzdata version and reject ambiguous times without policy
+Unicode CLDR	https://cldr.unicode.org/	reference data	PRIMARY_PAGE	Locale-aware formatting, collation and pluralization	Bucket locale fallback and snapshot version
+Public Suffix List	https://publicsuffix.org/list/	reference data	PRIMARY_PAGE	Determine registrable domain labels in controlled parsing workflows	Pin list and define private-section handling, do not replace authorization
+GeoNames	https://www.geonames.org/export/	geographic reference	PRIMARY_PAGE	Use licensed offline place label or code lookup	Preserve attribution, time and coordinate quality
+OpenStreetMap planet	https://planet.openstreetmap.org/	geographic reference	PRIMARY_PAGE	Apply offline structured geographic transformations with selected extracts	ODbL and attribution review, choose scoped derived database
+Wikidata	https://www.wikidata.org/wiki/Wikidata:Database_download	entity knowledge base	PRIMARY_PAGE	Resolve structured entity identifiers and controlled values	Verify entity ambiguity, references and snapshot age

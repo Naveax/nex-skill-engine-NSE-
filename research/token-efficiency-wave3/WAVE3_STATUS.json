@@ -1,0 +1,47 @@
+{
+  "status": "PARTIAL_RESEARCH_CHECKPOINT",
+  "dates_istanbul": [
+    "2026-12-26",
+    "2026-12-27"
+  ],
+  "discovery": {
+    "planned_queries": 40,
+    "successful_queries": 40,
+    "metadata_observations": 2068,
+    "unique_repository_urls": 1917,
+    "first_page_only_queries": 40,
+    "reported_more_than_first_page": 15,
+    "first_ten_new_urls": 331,
+    "last_ten_new_urls": 781,
+    "candidate_prior_baseline_url_matches": 143,
+    "candidate_screened_index_url_matches": 34,
+    "evidence_level": "L0_SEARCH_CANDIDATES_UNSCREENED",
+    "saturation": "NOT_ESTABLISHED: different query families and capped page depth"
+  },
+  "reviewed_source_rows": 560,
+  "distinct_primary_url_keys": 529,
+  "source_groups_distinct_url_keys": {
+    "deterministic-tools": 219,
+    "code-context": 93,
+    "structured-data": 33,
+    "datasets": 98,
+    "context-references": 15,
+    "model-economy": 95
+  },
+  "attempted_tool_use_cases": 226,
+  "distinct_confirmed_deterministic_tool_sources": 218,
+  "blocked_or_unconfirmed_tool_rows": [
+    "GNU Guix"
+  ],
+  "exact_url_comparison_prior_repository_count": 302944,
+  "cross_wave_alias_resolution": "PARTIAL",
+  "pinned_source_components": 24,
+  "pinned_source_repositories": 19,
+  "fully_reviewed_new_l3_repositories": 0,
+  "installed_skills": 0,
+  "integrated_production_components": 0,
+  "external_paid_model_calls": 0,
+  "nse_end_to_end_token_benchmarks": "NOT_RUN",
+  "license_clearance_for_dataset_reuse": "NOT_RUN",
+  "count_rule": "A URL key is a source identity, not a count of solutions or capability functions. Preserve evidence overlaps and provenance."
+}

@@ -1,0 +1,34 @@
+{
+  "date_istanbul": "2026-12-27",
+  "method": "Read-only HTTPS GET, standard Python urllib, 500000 byte cap, no package or source archive request",
+  "observations": [
+    {
+      "url": "https://sources.debian.org/api/src/python3-defaults/",
+      "status": "DIRECT_JSON_METADATA_READ",
+      "sample_package": "python3-defaults",
+      "response_bytes": 699,
+      "top_level_fields": ["package", "path", "pathl", "suite", "type", "versions"],
+      "counted_array": "versions",
+      "array_entries": 9
+    },
+    {
+      "url": "https://snapshot.debian.org/mr/package/python3-defaults/",
+      "status": "DIRECT_JSON_METADATA_READ",
+      "sample_package": "python3-defaults",
+      "response_bytes": 4041,
+      "top_level_fields": ["_comment", "package", "result"],
+      "counted_array": "result",
+      "array_entries": 174
+    },
+    {
+      "url": "https://repology.org/api/v1/project/python",
+      "status": "RESPONSE_EXCEEDED_500000_BYTE_CAP",
+      "sample_package": "python",
+      "response_bytes": null,
+      "array_entries": null
+    }
+  ],
+  "limitations": "Counts are live array lengths for one package on different service scopes. No unique package, historical release exhaustiveness, data usage rights or compatibility claim.",
+  "paid_model_calls": 0,
+  "source_archive_bodies_downloaded": 0
+}
