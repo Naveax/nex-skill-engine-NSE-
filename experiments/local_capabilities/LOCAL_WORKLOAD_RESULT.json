@@ -1,0 +1,17 @@
+{
+  "platform": "Linux",
+  "python": "3.12.16",
+  "fixture_count": 384,
+  "oracle_matches": 384,
+  "expected_statuses_observed": {
+    "LOCAL_SUCCESS": 256,
+    "FALLBACK_REQUIRED": 64,
+    "REJECTED": 64
+  },
+  "model_calls_in_runner": 0,
+  "test_cases_are_synthetic_and_explicitly_typed": true,
+  "success_rate_for_real_agent_tasks": null,
+  "external_api_token_reduction": null,
+  "paid_api_benchmark": "NOT_RUN",
+  "production_readiness": "NOT_ASSESSED"
+}
