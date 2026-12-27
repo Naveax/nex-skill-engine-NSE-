@@ -1,0 +1,118 @@
+{
+  "scope": "public read-only metadata, sampled by named package; no real secrets or payload artifacts",
+  "observed_istanbul_date": "2026-12-27",
+  "artifact_downloads": 0,
+  "model_calls": 0,
+  "rows": [
+    {
+      "registry": "pypi",
+      "url": "https://pypi.org/simple/packaging/",
+      "package": "packaging",
+      "http_status": 200,
+      "status": "PASS",
+      "wire_bytes": 59693,
+      "metadata_bytes": 59693,
+      "wire_content_encoding": "identity",
+      "wire_sha256": "2ec38dacdd2685ec0e14312ddd0ffb89bc20d0ee1de4da683d3dce84b95b004c",
+      "metrics": {
+        "artifact_metadata_rows": 110,
+        "rows_with_sha256": 110,
+        "rows_marked_yanked": 2,
+        "published_version_labels": 55,
+        "metadata_api_version": "1.4"
+      }
+    },
+    {
+      "registry": "cargo",
+      "url": "https://index.crates.io/it/oa/itoa",
+      "package": "itoa",
+      "http_status": 200,
+      "status": "PASS",
+      "wire_bytes": 9919,
+      "metadata_bytes": 9919,
+      "wire_content_encoding": "identity",
+      "wire_sha256": "0997bac1899829d1597b4e7843de9ddf54d2a1c1059e99e78b1aa94350550cef",
+      "metrics": {
+        "release_records": 38,
+        "unique_version_labels": 38,
+        "reported_yanked_versions": 0,
+        "records_with_rust_version": 20
+      }
+    },
+    {
+      "registry": "go",
+      "url": "https://proxy.golang.org/golang.org/x/text/@v/list",
+      "package": "golang.org/x/text",
+      "http_status": 200,
+      "status": "PASS",
+      "wire_bytes": 407,
+      "metadata_bytes": 407,
+      "wire_content_encoding": "identity",
+      "wire_sha256": "fd142c84f1583a3ab2d652cb931ed16a58fd20082a667ed479c6bedb80b75d2a",
+      "metrics": {
+        "tag_labels": 53,
+        "unique_tag_labels": 53
+      }
+    },
+    {
+      "registry": "npm",
+      "url": "https://registry.npmjs.org/semver/latest",
+      "package": "semver",
+      "http_status": 200,
+      "status": "PASS",
+      "wire_bytes": 2736,
+      "metadata_bytes": 2736,
+      "wire_content_encoding": "identity",
+      "wire_sha256": "9d4be8f7cdf8a69f354d8e8d6583b9e017b230cfb0f3578b08385bc88b8dbf59",
+      "metrics": {
+        "version": "7.8.6",
+        "license_metadata": "ISC",
+        "package_dependencies": 0,
+        "node_engine_constraint_reported": true
+      }
+    },
+    {
+      "registry": "nuget",
+      "url": "https://api.nuget.org/v3/registration5-gz-semver2/newtonsoft.json/index.json",
+      "package": "Newtonsoft.Json",
+      "http_status": 200,
+      "status": "DECODED_RESPONSE_BOUND_EXCEEDED",
+      "bound_bytes": 300000,
+      "wire_bytes": 10328,
+      "wire_content_encoding": "gzip",
+      "wire_sha256": "df285390ea580dca82e05c9e19f9a338e5cd39d471352cd8f535c74cbda799ae"
+    },
+    {
+      "registry": "nuget_leaf",
+      "url": "https://api.nuget.org/v3/registration5-gz-semver2/newtonsoft.json/13.0.3.json",
+      "package": "Newtonsoft.Json@13.0.3",
+      "http_status": 200,
+      "status": "PASS",
+      "wire_bytes": 343,
+      "metadata_bytes": 747,
+      "wire_content_encoding": "gzip",
+      "wire_sha256": "cfd0e9794405211ef7a468addbe60f0f2c0f0349bbc56b76a272a558c0f2fc5f",
+      "metrics": {
+        "listed_marker": true,
+        "catalog_entry_reference": true,
+        "package_content_reference": true
+      }
+    },
+    {
+      "registry": "composer",
+      "url": "https://repo.packagist.org/p2/psr/log.json",
+      "package": "psr/log",
+      "http_status": 200,
+      "status": "PASS",
+      "wire_bytes": 6918,
+      "metadata_bytes": 6918,
+      "wire_content_encoding": "identity",
+      "wire_sha256": "d4e9722b22c2d08fb65e891b5786462fea3df79665cafab308880802be09afa1",
+      "metrics": {
+        "release_rows": 12,
+        "minified_metadata": "composer/2.0",
+        "unique_raw_version_labels": 12
+      }
+    }
+  ]
+}

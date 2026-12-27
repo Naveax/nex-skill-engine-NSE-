@@ -1,0 +1,25 @@
+# NSE Dalga 5, maliyet ve görev doğruluğu ampirik kaynakları
+
+39 makale kaydı derlendi. 38'i Dalga 3–4 ile URL veya izlenebilen arXiv kimliği eşleşmesi göstermedi. Önceki dalganın yazar PDF’siyle örtüşen bir yayın karşılaştırma için işaretlendi. Doğrudan açılan özet, doğrudan tam metin, indekslenmiş birincil özet, kopya/indeks erişimi ve engelli kayıtlar ayrı kanıt derecelerinde. Tüm bulgular yayımlanan çalışma koşullarına bağlı. NSE üzerinde model çağrısı, bu deneylerin tekrarı veya harici token ölçümü yapılmadı.
+
+## Araştırma kararları
+
+1. **Görev tarifinin ucuzluğu, giriş boyuyla öngörülmez.** Kimi K3 ile üç thinking ayarı ve 2.700 koşuda tam şartı çıplak kullanıcı hikâyesine indirmek %29,7 daha fazla tokenla ilişkilendirildi. Başka bir deney iki harness, dört ortam ve en fazla 12 modelle aynı işin pahalı koşusunun tipik olarak ucuz koşunun iki katı token kullanabildiğini raporluyor. NSE ilk aşamada görevden doğrulanabilir şartları, girdi/çıktı, izin ve test oracle’ını koruyan kısa bir sözleşme çıkarmalı. Tek koşuya göre bütçe veya model kararı verilmemeli. [Şart deneyi](https://arxiv.org/abs/2608.25399) · [Ön bütçe tahmini](https://arxiv.org/abs/2604.22750)
+
+2. **Kuralları koru, otomatik repo tanıtımını ayrı dene.** AGENTS.md araştırması, içeriğin genel başarıyı artırmadığı koşullarda ortalama %20'nin üzerinde inference maliyeti bildiriyor. Çalışma geliştiricilerin yazdığı ve model üretimi dosyaları karşılaştırıyor. Bu ölçüm yetkilendirme, güvenlik, kod biçimi veya test yükümlülüğü gibi zorunlu maddelerin çıkarılması gerekçesi sağlamaz. NSE'de zorunlu talimatlar korunur. İsteğe bağlı repo tanıtımı, uzun harita ve örnekler ayrı açılır. [Birincil tam metin](https://arxiv.org/html/2602.11988)
+
+3. **Keşif ve düzenleme tüketimini ayrı izle.** FastContext'te özel 4B–30B keşif modelleri dosya adı ve satır aralığı döndürüyor. Mini-SWE-Agent entegrasyonunda yazarlar bazı koşullarda coding-agent tokenlarının %60'a kadar azaldığını bildiriyor. Keşif modelinin CPU/GPU tüketimi, giriş ve çıkışı, ekstra turlar ve yanlış dosya gelirse fallback maliyeti de bütçeye yazılmalı. NSE önce deterministik sembol araması ve BM25, ardından ayrı yerel keşif armını ölçmeli. Düzenlenecek dosya tam kaynak ve revizyon kimliğiyle kullanılır. [Makale](https://arxiv.org/abs/2606.14066) · [Önceki dalgada incelenen tam dosya karşılaştırması](https://borowiecki.dev/pdf/2610.21073)
+
+4. **Türkçe iş niyetiyle tokenizer tasarımını ayır.** Türkçe alt sözcük çalışması morfem sınırı, ek kapsaması, semantik ve sözdizimini ayrı ölçüyor. TR-MMLU çalışması 6.200 çoktan seçmeli soruyla Türkçe token oranı, saflık ve işleme süresini ölçüyor. Bu görevlerden kod değişikliği doğruluğu çıkmaz. Mevcut harici modelin tokenizer’ı girişte değiştirilmez. İş tanımı, komut, kod, diff ve log ayrı sınıflarda sayılmalı. Türkçe ve İngilizce seçenekler eş anlamlılığı bağımsız kontrol edilmiş çiftlerle karşılaştırılmalı. [Türkçe alt sözcük çalışması](https://arxiv.org/abs/2602.06942) · [TR-MMLU tokenizasyon ölçümü](https://arxiv.org/abs/2508.13058) · [Ticari tokenizasyon ve diller](https://arxiv.org/abs/2305.13707)
+
+5. **Fonksiyonel test geçişi, tek başına başarılı görev değildir.** SWE-CC özeti 12 repo, 823 makina-kontrollü kural, 500 katkı görevi ve dört model/iki scaffold bildiriyor. Fonksiyonel olarak doğru patch’lerde geçerli repo kurallarının %43,1'i ihlal edilebildi. Bu bulguyu NSE’ye çevirmek için test, kapsam, izinli yan etki, repo kuralları ve gerekirse MUST maddelerini bağımsız oracle’lar ile kontrol et. Senior SWE-bench 100 görev, 50 tutulan görev ve çözüm-bağımlı doğrulayıcıyla eksik tanımlı iş sınıfı sunuyor. Verifier model çağrısı ayrıca faturalandırılmalı. [SWE-CC](https://arxiv.org/abs/2610.06193) · [Senior SWE-bench](https://arxiv.org/abs/2612.35119)
+
+## Yeniden üretim protokolü
+
+- Her görevde sabit repo commit'i, tool sözleşmesi, cache rejimi, model ve fiyat tarihi. Aynı işin tam şart, kritik maddeleri korunan yapılandırılmış kısa şart ve karşılaştırma armı.
+- Temiz checkout ve yarım yama durumunu ayrı karşılaştır. Altın yama, replay çözümü ve gizli test açıklaması retrieval evreninden ayrılır. Lexical veya AST eşleştirme yalnız aday bulur. Zaman ve repo ailesinden ayrı testset.
+- Her gerçek gönderimde uncached input, cached read, cache write, output, reasoning, çağrı ve fiyat kaydı. Yerel indeksleme, retrieval, parser, katı doğrulayıcı ve varsa keşif modeli için duvar süresi ve CPU/GPU kullanımı. Sunucu prefill ve sağlayıcı faturası farklı ölçüler.
+- Yeterli koşu tekrarında eşlenmiş fark dağılımı ver. Çözümsüz denemelerin token ve süre maliyeti paya girer. Output kısalsa da yeni retry veya başarısızlık yaratan yöntem otomatik kabul edilmez.
+- Hızlı offline encoding deneyi UTF-8 baytı, Unicode karakteri, token sayısı, giriş kayıpsızlığı ve oracle alan önkoşullarını kaydeder. Gerçek model chat şablonu, cache durumu ve ücretli kullanım bu deneyin dışında. Ücretli deney için ayrı yetki ve bütçe kapısı gerekir.
+
+[Makine envanteri](EMPIRICAL_SOURCES.tsv) · [Ölçüm seviyesi ve kapsam](EMPIRICAL_STATUS.json)

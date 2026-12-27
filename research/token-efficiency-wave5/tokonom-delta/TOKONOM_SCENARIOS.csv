@@ -1,0 +1,6 @@
+scenario,full_call_avoided_fraction,json_remaining_fraction,json_saved_within_fraction,structural_remaining_fraction,structural_saved_within_fraction,retry_remaining_fraction,retry_saved_within_fraction,added_external_fraction,net_saved_fraction,tokens_after_per_100k,evidence
+low,0.03,0.08,0.18,0.14,0.15,0.04,0.2,0,0.072098,92790,MODELED_WORKLOAD_ASSUMPTIONS
+mixed,0.1,0.14,0.24,0.23,0.25,0.06,0.25,0,0.19549,80451,MODELED_WORKLOAD_ASSUMPTIONS
+mixed_added_external_4pct,0.1,0.14,0.24,0.23,0.25,0.06,0.25,0.04,0.15549,84451,MODELED_WORKLOAD_ASSUMPTIONS
+mixed_already_compact,0.1,0.14,0,0.23,0.25,0.06,0.25,0,0.16525,83475,MODELED_WORKLOAD_ASSUMPTIONS
+repeat_heavy,0.22,0.17,0.28,0.3,0.34,0.07,0.35,0,0.355798,64420,MODELED_WORKLOAD_ASSUMPTIONS

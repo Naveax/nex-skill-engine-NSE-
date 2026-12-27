@@ -1,0 +1,26 @@
+{
+  "source_rows": 39,
+  "unique_primary_urls": 39,
+  "publication_level_new_candidates": 38,
+  "prior_publication_match_count": {
+    "NO_MATCH_IN_WAVES_3_4": 38,
+    "PRIOR_AUTHOR_PDF_ALIAS": 1
+  },
+  "evidence_distribution": {
+    "PRIMARY_ABSTRACT_OPENED": 19,
+    "PRIMARY_INDEXED_ABSTRACT_OPEN_BLOCKED": 12,
+    "AUTHOR_ABSTRACT_MIRROR_ONLY": 2,
+    "PRIMARY_PUBLISHER_ABSTRACT_OPENED": 2,
+    "PRIMARY_ENDPOINT_BLOCKED": 1,
+    "PRIMARY_FULLTEXT_AND_ABSTRACT_OPENED": 1,
+    "AUTHOR_PDF_INDEX_ONLY": 2
+  },
+  "by_theme": {
+    "language": 10,
+    "tokenizer_design": 7,
+    "cost": 8,
+    "context": 6,
+    "quality": 8
+  },
+  "scope": "Web source evidence only. No remote model calls, paper reproduction, or benchmark execution."
+}

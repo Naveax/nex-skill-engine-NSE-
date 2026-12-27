@@ -1,0 +1,14 @@
+seed	edge	target_repo	commit	relevance	primary_evidence	measurement_type
+B7Kompirine	public_star	melihbozkurt10/rust-blender-mcp	874a43bad3ca8506725e62cab5010d720a71682f	STRONG_LAZY_SCHEMA	https://github.com/melihbozkurt10/rust-blender-mcp/blob/874a43bad3ca8506725e62cab5010d720a71682f/benchmarks/results/latest.json#L280-L424	PUBLISHED_SCHEMA_BYTES_AND_TOKEN_ESTIMATOR
+efesilaydin	public_star	1jehuang/jcode	e3a71d8c95ca0d59e98a5bec760941e43f76d541	STRONG_AGENT_HARNESS	https://github.com/1jehuang/jcode/blob/e3a71d8c95ca0d59e98a5bec760941e43f76d541/docs/HARNESS.md#L141-L198	PINNED_CODE_AND_DOC
+efesilaydin	public_star	AgriciDaniel/claude-obsidian	fa71569952a20445cf2b46a35812e593fe7da8f8	VERIFIED_RETRIEVAL_FRESHNESS	https://github.com/AgriciDaniel/claude-obsidian/blob/fa71569952a20445cf2b46a35812e593fe7da8f8/scripts/retrieve.py#L213-L267	PINNED_CODE
+efesilaydin	public_star	google/ax	f372704ee53298a5f3bc32b3176f226c85f2ea0f	RUNTIME_INFRASTRUCTURE	https://github.com/google/ax/blob/f372704ee53298a5f3bc32b3176f226c85f2ea0f/README.md	DOC_SCREEN
+efesilaydin	public_star	sickn33/agentic-awesome-skills		CATALOG	https://github.com/sickn33/agentic-awesome-skills	DOC_SCREEN
+B7Kompirine	public_star	matlab/matlab-mcp-server		DOMAIN_DETERMINISTIC_TOOL	https://github.com/matlab/matlab-mcp-server	DOC_SCREEN
+B7Kompirine	public_fork_of_muto-atlas	blancodagoat/muto-atlas		FORK_DUPLICATE	https://api.github.com/repos/B7Kompirine/muto-atlas/forks?per_page=100	API_METADATA_RELATION
+B7Kompirine	public_fork_of_muto-atlas	Damen57/muto-atlas		FORK_DUPLICATE	https://api.github.com/repos/B7Kompirine/muto-atlas/forks?per_page=100	API_METADATA_RELATION
+B7Kompirine	public_fork_of_muto-atlas	khonshu5633/muto-atlas		FORK_DUPLICATE	https://api.github.com/repos/B7Kompirine/muto-atlas/forks?per_page=100	API_METADATA_RELATION
+efesilaydin	via_jcode_owner_repo	1jehuang/agentgrep	5148afeadb03b2642e2e86861b0450c32df801b7	STRUCTURED_CODE_SEARCH	https://github.com/1jehuang/agentgrep/blob/5148afeadb03b2642e2e86861b0450c32df801b7/README.md#L500-L533	PUBLISHED_LATENCY_AND_BYTE_EXAMPLES
+efesilaydin	via_jcode_owner_repo	1jehuang/jcode-bench	2a169abadf188b95f263cb28eae3937da3e576b2	REPEATED_VERIFIER_BENCH	https://github.com/1jehuang/jcode-bench/blob/2a169abadf188b95f263cb28eae3937da3e576b2/README.md#L3-L69	DOC_AND_REPORTED_VARIANCE
+B7Kompirine	via_rust_blender_mcp_owner_repo	melihbozkurt10/fivem-dev-plugin	04959aba849ca1fc9c1c807d195bb177be971ed9	DOMAIN_DOC_RETRIEVAL	https://github.com/melihbozkurt10/fivem-dev-plugin/blob/04959aba849ca1fc9c1c807d195bb177be971ed9/README.md#L1-L76	DOC_SCREEN
+efesilaydin	via_claude_obsidian_owner_repo	AgriciDaniel/skill-forge	2872ee9e1be8b81d48d8e6f2fe6c96225885e87b	SKILL_EVALUATION	https://github.com/AgriciDaniel/skill-forge/blob/2872ee9e1be8b81d48d8e6f2fe6c96225885e87b/README.md#L5-L64	DOC_SCREEN

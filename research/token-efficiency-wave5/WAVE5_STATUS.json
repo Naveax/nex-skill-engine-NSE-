@@ -1,0 +1,32 @@
+{
+  "date_istanbul": "2026-12-27/28",
+  "status": "PARTIAL_RESEARCH_ONLY",
+  "research_source_rows": 123,
+  "new_distinct_source_urls_vs_wave4": 121,
+  "combined_scheme_normalized_source_url_keys": 922,
+  "dedup_scope": "exact normalized URL keys, aliases and project families remain partially resolved",
+  "network": {
+    "seed_repos": 227,
+    "scope_handles": 251,
+    "unique_search_repo_urls": 6274,
+    "query_pages": 67,
+    "name_candidates": 149,
+    "name_matches_are_not_source_reviews": true
+  },
+  "token_measurement": {
+    "fixtures": 64,
+    "tokenizer_measurements": 768,
+    "tokenizers": [
+      "cl100k_base",
+      "o200k_base",
+      "qwen2.5-coder"
+    ],
+    "provider_calls": 0,
+    "post_restart_reproduction": "NOT_RUN_MISSING_SCRATCH_ASSETS",
+    "stored_rollup_revalidation": "PASS"
+  },
+  "org_or_vendor_money_experiments": "NOT_RUN",
+  "production_sources_modified": false,
+  "tokonom_live_savings": "UNKNOWN",
+  "tokonom_emulated_savings": "SCENARIO_ONLY"
+}

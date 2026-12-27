@@ -1,0 +1,29 @@
+{
+  "scope": "owned synthetic local fixtures",
+  "external_model_calls": 0,
+  "model_token_or_cost_delta": null,
+  "os_level_network_audit": "NOT_RUN",
+  "checks_passed": 6,
+  "results": {
+    "json_projection": {
+      "tool_version": "jq-1.7",
+      "completed_checks": 3,
+      "fixture_input_bytes": 609,
+      "selected_result_bytes": 33
+    },
+    "document_section": {
+      "tool_version": "pandoc 3.1.11.1",
+      "completed_checks": 2,
+      "full_ast_bytes": 6195,
+      "fixture_input_bytes": 1265,
+      "selected_result_bytes": 14
+    },
+    "graph_topology": {
+      "tool_version": "dot - graphviz version 2.42.4 (0)",
+      "completed_checks": 1,
+      "full_layout_bytes": 746,
+      "fixture_input_bytes": 82,
+      "selected_result_bytes": 80
+    }
+  }
+}

@@ -1,0 +1,637 @@
+{
+  "checked_date_istanbul": "2026-12-28",
+  "status": "PARTIAL_PUBLIC_NETWORK_RESEARCH",
+  "seed_accounts": [
+    {
+      "handle": "B7Kompirine",
+      "repositories": 8,
+      "followers": 3,
+      "following": 1,
+      "evidence": "PUBLIC_REST_LIST"
+    },
+    {
+      "handle": "Gorcc",
+      "repositories": 50,
+      "followers": 7,
+      "following": 6,
+      "evidence": "PUBLIC_REST_LIST"
+    },
+    {
+      "handle": "altaysimsek",
+      "repositories": 49,
+      "followers": 137,
+      "following": 173,
+      "evidence": "PUBLIC_REST_LIST_2_PAGES"
+    },
+    {
+      "handle": "eren5515",
+      "repositories": 26,
+      "followers": 1,
+      "following": 1,
+      "evidence": "PUBLIC_REST_LIST"
+    },
+    {
+      "handle": "canturkmen",
+      "repositories": 34,
+      "followers": 11,
+      "following": 16,
+      "evidence": "PUBLIC_REST_REPOS_PLUS_GITHUB_PROFILE_TABS"
+    },
+    {
+      "handle": "eylltopcu",
+      "repositories": 13,
+      "followers": 8,
+      "following": 8,
+      "evidence": "CONNECTOR_REPOS_PLUS_GITHUB_PROFILE_TABS"
+    },
+    {
+      "handle": "efesilaydin",
+      "repositories": 1,
+      "followers": 3,
+      "following": 16,
+      "evidence": "CONNECTOR_REPOS_PLUS_GITHUB_PROFILE_TABS"
+    },
+    {
+      "handle": "merteor123",
+      "repositories": 0,
+      "followers": 0,
+      "following": 1,
+      "evidence": "GITHUB_PROFILE_AND_REPOSITORY_TABS"
+    },
+    {
+      "handle": "shahbazahmed108",
+      "repositories": 0,
+      "followers": 0,
+      "following": 1,
+      "evidence": "GITHUB_PROFILE_AND_REPOSITORY_TABS"
+    },
+    {
+      "handle": "showhe-dev",
+      "repositories": 46,
+      "followers": null,
+      "following": null,
+      "evidence": "GITHUB_PROFILE_REPOSITORY_TABS_2_PAGES; NO_PUBLIC_FOLLOW_TAB_LINK_OBSERVED"
+    }
+  ],
+  "seed_repository_inventory_count": 227,
+  "seed_accounts_with_two_observed_relation_lists": 9,
+  "public_relation_records": 393,
+  "neighbor_account_handles_in_search_scope": 251,
+  "neighbor_account_handles_with_a_repository_result": 228,
+  "unique_public_repository_search_results": 6274,
+  "nonarchived_name_matches_before_technical_triage": 149,
+  "search_observations": 6274,
+  "search_scope": "public GitHub connector repository search; observed public following/follower account batches; page 1 to 3, up to 100 results per page",
+  "query_pages_returned": 67,
+  "query_pages_with_errors": 0,
+  "batches_ending_on_full_page": 15,
+  "batches_total": 25,
+  "different_edges": [
+    "FOLLOWING",
+    "FOLLOWER",
+    "STAR",
+    "FORK",
+    "SAME_AUTHOR"
+  ],
+  "raw_public_social_graph_in_publication": false,
+  "repository_candidate_level": "L0 for bulk rows; select candidates independently reviewed",
+  "denied_route": "Public users endpoints via executor became unavailable; GitHub connector for repo search and visible profile tabs for missing lists",
+  "query_page_counts": [
+    {
+      "batch": 0,
+      "page": 1,
+      "handles": 11,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 1,
+      "page": 1,
+      "handles": 11,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 2,
+      "page": 1,
+      "handles": 11,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 3,
+      "page": 1,
+      "handles": 11,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 4,
+      "page": 1,
+      "handles": 11,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 5,
+      "page": 1,
+      "handles": 11,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 6,
+      "page": 1,
+      "handles": 11,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 7,
+      "page": 1,
+      "handles": 11,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 8,
+      "page": 1,
+      "handles": 11,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 9,
+      "page": 1,
+      "handles": 11,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 10,
+      "page": 1,
+      "handles": 11,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 11,
+      "page": 1,
+      "handles": 11,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 12,
+      "page": 1,
+      "handles": 11,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 13,
+      "page": 1,
+      "handles": 11,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 14,
+      "page": 1,
+      "handles": 11,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 15,
+      "page": 1,
+      "handles": 11,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 16,
+      "page": 1,
+      "handles": 11,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 17,
+      "page": 1,
+      "handles": 11,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 18,
+      "page": 1,
+      "handles": 11,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 19,
+      "page": 1,
+      "handles": 4,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 20,
+      "page": 1,
+      "handles": 8,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 21,
+      "page": 1,
+      "handles": 8,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 22,
+      "page": 1,
+      "handles": 8,
+      "results": 91,
+      "status": "OK",
+      "returned_limit": false
+    },
+    {
+      "batch": 23,
+      "page": 1,
+      "handles": 8,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 24,
+      "page": 1,
+      "handles": 6,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 0,
+      "page": 2,
+      "handles": 11,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 1,
+      "page": 2,
+      "handles": 11,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 2,
+      "page": 2,
+      "handles": 11,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 3,
+      "page": 2,
+      "handles": 11,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 4,
+      "page": 2,
+      "handles": 11,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 5,
+      "page": 2,
+      "handles": 11,
+      "results": 94,
+      "status": "OK",
+      "returned_limit": false
+    },
+    {
+      "batch": 6,
+      "page": 2,
+      "handles": 11,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 7,
+      "page": 2,
+      "handles": 11,
+      "results": 92,
+      "status": "OK",
+      "returned_limit": false
+    },
+    {
+      "batch": 8,
+      "page": 2,
+      "handles": 11,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 9,
+      "page": 2,
+      "handles": 11,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 10,
+      "page": 2,
+      "handles": 11,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 11,
+      "page": 2,
+      "handles": 11,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 12,
+      "page": 2,
+      "handles": 11,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 13,
+      "page": 2,
+      "handles": 11,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 14,
+      "page": 2,
+      "handles": 11,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 15,
+      "page": 2,
+      "handles": 11,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 16,
+      "page": 2,
+      "handles": 11,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 17,
+      "page": 2,
+      "handles": 11,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 18,
+      "page": 2,
+      "handles": 11,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 19,
+      "page": 2,
+      "handles": 4,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 20,
+      "page": 2,
+      "handles": 8,
+      "results": 23,
+      "status": "OK",
+      "returned_limit": false
+    },
+    {
+      "batch": 21,
+      "page": 2,
+      "handles": 8,
+      "results": 6,
+      "status": "OK",
+      "returned_limit": false
+    },
+    {
+      "batch": 23,
+      "page": 2,
+      "handles": 8,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 24,
+      "page": 2,
+      "handles": 6,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 0,
+      "page": 3,
+      "handles": 11,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 1,
+      "page": 3,
+      "handles": 11,
+      "results": 79,
+      "status": "OK",
+      "returned_limit": false
+    },
+    {
+      "batch": 2,
+      "page": 3,
+      "handles": 11,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 3,
+      "page": 3,
+      "handles": 11,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 4,
+      "page": 3,
+      "handles": 11,
+      "results": 90,
+      "status": "OK",
+      "returned_limit": false
+    },
+    {
+      "batch": 6,
+      "page": 3,
+      "handles": 11,
+      "results": 4,
+      "status": "OK",
+      "returned_limit": false
+    },
+    {
+      "batch": 8,
+      "page": 3,
+      "handles": 11,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 9,
+      "page": 3,
+      "handles": 11,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 10,
+      "page": 3,
+      "handles": 11,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 11,
+      "page": 3,
+      "handles": 11,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 12,
+      "page": 3,
+      "handles": 11,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 13,
+      "page": 3,
+      "handles": 11,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 14,
+      "page": 3,
+      "handles": 11,
+      "results": 18,
+      "status": "OK",
+      "returned_limit": false
+    },
+    {
+      "batch": 15,
+      "page": 3,
+      "handles": 11,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 16,
+      "page": 3,
+      "handles": 11,
+      "results": 77,
+      "status": "OK",
+      "returned_limit": false
+    },
+    {
+      "batch": 17,
+      "page": 3,
+      "handles": 11,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 18,
+      "page": 3,
+      "handles": 11,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    },
+    {
+      "batch": 19,
+      "page": 3,
+      "handles": 4,
+      "results": 100,
+      "status": "OK",
+      "returned_limit": true
+    }
+  ]
+}

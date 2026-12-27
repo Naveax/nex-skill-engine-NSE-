@@ -1,0 +1,188 @@
+{
+  "scope": "GitHub repository metadata labels, not authoritative per-file rights or a licensing review",
+  "request_count": 20,
+  "valid_metadata_responses": 20,
+  "known_spdx_labels": 13,
+  "rows": [
+    {
+      "repository": "JuliaRegistries/General",
+      "metadata_url": "https://api.github.com/repos/JuliaRegistries/General",
+      "status": "METADATA_VALIDATED",
+      "repository_spdx_label": "MIT",
+      "declared_default_branch": "master",
+      "license_endpoint": "https://api.github.com/licenses/mit",
+      "per_file_license_clearance": "NOT_RUN"
+    },
+    {
+      "repository": "OAI/Overlay-Specification",
+      "metadata_url": "https://api.github.com/repos/OAI/Overlay-Specification",
+      "status": "METADATA_VALIDATED",
+      "repository_spdx_label": "Apache-2.0",
+      "declared_default_branch": "main",
+      "license_endpoint": "https://api.github.com/licenses/apache-2.0",
+      "per_file_license_clearance": "NOT_RUN"
+    },
+    {
+      "repository": "SwiftPackageIndex/PackageList",
+      "metadata_url": "https://api.github.com/repos/SwiftPackageIndex/PackageList",
+      "status": "METADATA_VALIDATED",
+      "repository_spdx_label": "Apache-2.0",
+      "declared_default_branch": "main",
+      "license_endpoint": "https://api.github.com/licenses/apache-2.0",
+      "per_file_license_clearance": "NOT_RUN"
+    },
+    {
+      "repository": "clearlydefined/curated-data",
+      "metadata_url": "https://api.github.com/repos/clearlydefined/curated-data",
+      "status": "METADATA_VALIDATED",
+      "repository_spdx_label": "CC0-1.0",
+      "declared_default_branch": "master",
+      "license_endpoint": "https://api.github.com/licenses/cc0-1.0",
+      "per_file_license_clearance": "NOT_RUN"
+    },
+    {
+      "repository": "common-workflow-language/cwl-v1.2",
+      "metadata_url": "https://api.github.com/repos/common-workflow-language/cwl-v1.2",
+      "status": "METADATA_VALIDATED",
+      "repository_spdx_label": "Apache-2.0",
+      "declared_default_branch": "codegen",
+      "license_endpoint": "https://api.github.com/licenses/apache-2.0",
+      "per_file_license_clearance": "NOT_RUN"
+    },
+    {
+      "repository": "dotnet/apisof.net",
+      "metadata_url": "https://api.github.com/repos/dotnet/apisof.net",
+      "status": "METADATA_VALIDATED",
+      "repository_spdx_label": "MIT",
+      "declared_default_branch": "main",
+      "license_endpoint": "https://api.github.com/licenses/mit",
+      "per_file_license_clearance": "NOT_RUN"
+    },
+    {
+      "repository": "dotnet/roslyn-sdk",
+      "metadata_url": "https://api.github.com/repos/dotnet/roslyn-sdk",
+      "status": "METADATA_VALIDATED",
+      "repository_spdx_label": null,
+      "declared_default_branch": "archive",
+      "license_endpoint": null,
+      "per_file_license_clearance": "NOT_RUN"
+    },
+    {
+      "repository": "json-patch/json-patch-tests",
+      "metadata_url": "https://api.github.com/repos/json-patch/json-patch-tests",
+      "status": "METADATA_VALIDATED",
+      "repository_spdx_label": null,
+      "declared_default_branch": "master",
+      "license_endpoint": null,
+      "per_file_license_clearance": "NOT_RUN"
+    },
+    {
+      "repository": "json-schema-org/JSON-Schema-Test-Suite",
+      "metadata_url": "https://api.github.com/repos/json-schema-org/JSON-Schema-Test-Suite",
+      "status": "METADATA_VALIDATED",
+      "repository_spdx_label": "MIT",
+      "declared_default_branch": "main",
+      "license_endpoint": "https://api.github.com/licenses/mit",
+      "per_file_license_clearance": "NOT_RUN"
+    },
+    {
+      "repository": "jsonpath-standard/jsonpath-compliance-test-suite",
+      "metadata_url": "https://api.github.com/repos/jsonpath-standard/jsonpath-compliance-test-suite",
+      "status": "METADATA_VALIDATED",
+      "repository_spdx_label": "NOASSERTION",
+      "declared_default_branch": "main",
+      "license_endpoint": null,
+      "per_file_license_clearance": "NOT_RUN"
+    },
+    {
+      "repository": "max-mapper/csv-spectrum",
+      "metadata_url": "https://api.github.com/repos/max-mapper/csv-spectrum",
+      "status": "METADATA_VALIDATED",
+      "repository_spdx_label": null,
+      "declared_default_branch": "master",
+      "license_endpoint": null,
+      "per_file_license_clearance": "NOT_RUN"
+    },
+    {
+      "repository": "microsoft/TypeScript-DOM-lib-generator",
+      "metadata_url": "https://api.github.com/repos/microsoft/TypeScript-DOM-lib-generator",
+      "status": "METADATA_VALIDATED",
+      "repository_spdx_label": "Apache-2.0",
+      "declared_default_branch": "main",
+      "license_endpoint": "https://api.github.com/licenses/apache-2.0",
+      "per_file_license_clearance": "NOT_RUN"
+    },
+    {
+      "repository": "microsoftgraph/msgraph-metadata",
+      "metadata_url": "https://api.github.com/repos/microsoftgraph/msgraph-metadata",
+      "status": "METADATA_VALIDATED",
+      "repository_spdx_label": "MIT",
+      "declared_default_branch": "master",
+      "license_endpoint": "https://api.github.com/licenses/mit",
+      "per_file_license_clearance": "NOT_RUN"
+    },
+    {
+      "repository": "nst/JSONTestSuite",
+      "metadata_url": "https://api.github.com/repos/nst/JSONTestSuite",
+      "status": "METADATA_VALIDATED",
+      "repository_spdx_label": "MIT",
+      "declared_default_branch": "master",
+      "license_endpoint": "https://api.github.com/licenses/mit",
+      "per_file_license_clearance": "NOT_RUN"
+    },
+    {
+      "repository": "opencontainers/image-spec",
+      "metadata_url": "https://api.github.com/repos/opencontainers/image-spec",
+      "status": "METADATA_VALIDATED",
+      "repository_spdx_label": "Apache-2.0",
+      "declared_default_branch": "main",
+      "license_endpoint": "https://api.github.com/licenses/apache-2.0",
+      "per_file_license_clearance": "NOT_RUN"
+    },
+    {
+      "repository": "python/typeshed",
+      "metadata_url": "https://api.github.com/repos/python/typeshed",
+      "status": "METADATA_VALIDATED",
+      "repository_spdx_label": "NOASSERTION",
+      "declared_default_branch": "main",
+      "license_endpoint": null,
+      "per_file_license_clearance": "NOT_RUN"
+    },
+    {
+      "repository": "tc39/test262",
+      "metadata_url": "https://api.github.com/repos/tc39/test262",
+      "status": "METADATA_VALIDATED",
+      "repository_spdx_label": "NOASSERTION",
+      "declared_default_branch": "main",
+      "license_endpoint": null,
+      "per_file_license_clearance": "NOT_RUN"
+    },
+    {
+      "repository": "toml-lang/toml-test",
+      "metadata_url": "https://api.github.com/repos/toml-lang/toml-test",
+      "status": "METADATA_VALIDATED",
+      "repository_spdx_label": "MIT",
+      "declared_default_branch": "main",
+      "license_endpoint": "https://api.github.com/licenses/mit",
+      "per_file_license_clearance": "NOT_RUN"
+    },
+    {
+      "repository": "web-platform-tests/wpt",
+      "metadata_url": "https://api.github.com/repos/web-platform-tests/wpt",
+      "status": "METADATA_VALIDATED",
+      "repository_spdx_label": "NOASSERTION",
+      "declared_default_branch": "master",
+      "license_endpoint": null,
+      "per_file_license_clearance": "NOT_RUN"
+    },
+    {
+      "repository": "yaml/yaml-test-suite",
+      "metadata_url": "https://api.github.com/repos/yaml/yaml-test-suite",
+      "status": "METADATA_VALIDATED",
+      "repository_spdx_label": "MIT",
+      "declared_default_branch": "main",
+      "license_endpoint": "https://api.github.com/licenses/mit",
+      "per_file_license_clearance": "NOT_RUN"
+    }
+  ]
+}
