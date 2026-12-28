@@ -1,0 +1,223 @@
+{
+  "scope": "External dataset and benchmark pointers only; no ingestion, dataset runs, or license clearance except stated source-reported license.",
+  "datasets": [
+    {
+      "id": "browser_mcp_cost",
+      "repo": "johnisking/tokensave-mcp-diet",
+      "source_urls": [
+        "https://doi.org/10.5281/zenodo.23555401",
+        "https://huggingface.co/datasets/JOHNISKING/browser-mcp-token-cost",
+        "https://tokensave.app/data/browser-mcp-token-cost"
+      ],
+      "scope": "94 reported browser runs, 7 tasks, paired model cost and output-size mismatch; separate 72 Blender runs mentioned; raw data not fetched.",
+      "data_license": "CC-BY-4.0_REPORTED_BY_SOURCE",
+      "evidence": "https://github.com/johnisking/tokensave-mcp-diet/blob/f6ab0dc545aa1c5a1034e2d31179484a289a6c91/README.md",
+      "downloaded": false,
+      "executed": false,
+      "gate": "Pin dataset revision, license, checksum, split; validate schema and privacy before ingest. No third-party data copied."
+    },
+    {
+      "id": "halumem",
+      "repo": "MemTensor/HaluMem",
+      "source_urls": [
+        "https://huggingface.co/datasets/IAAR-Shanghai/HaluMem",
+        "https://arxiv.org/abs/2511.03506"
+      ],
+      "scope": "Memory extraction, update and answer hallucination evaluation",
+      "data_license": "DATA_LICENSE_NOT_VERIFIED",
+      "evidence": "https://github.com/MemTensor/HaluMem/blob/d653749586bfc7d13f5b68e8851f52155b5b1650/README.md",
+      "downloaded": false,
+      "executed": false,
+      "gate": "Pin dataset revision, license, checksum, split; validate schema and privacy before ingest. No third-party data copied."
+    },
+    {
+      "id": "memoryagentbench",
+      "repo": "HUST-AI-HYZ/MemoryAgentBench",
+      "source_urls": [
+        "https://huggingface.co/datasets/ai-hyz/MemoryAgentBench",
+        "https://arxiv.org/abs/2507.05257"
+      ],
+      "scope": "Four memory competencies, chunked multi-turn simulation",
+      "data_license": "DATA_LICENSE_NOT_VERIFIED",
+      "evidence": "https://github.com/HUST-AI-HYZ/MemoryAgentBench/blob/477003a471ba343a0ca54058c5dff2545656aae0/README.md",
+      "downloaded": false,
+      "executed": false,
+      "gate": "Pin dataset revision, license, checksum, split; validate schema and privacy before ingest. No third-party data copied."
+    },
+    {
+      "id": "episodic",
+      "repo": "ahstat/episodic-memory-benchmark",
+      "source_urls": [
+        "https://arxiv.org/abs/2501.13121",
+        "https://github.com/ahstat/episodic-memory-benchmark"
+      ],
+      "scope": "Synthesized episodic narratives, 10k/100k/1M token variants; 686 QA in default long source example",
+      "data_license": "DATA_LICENSE_NOT_VERIFIED",
+      "evidence": "https://github.com/ahstat/episodic-memory-benchmark/blob/892b22af097d4389d4f1b9cd47b5c51fdacd9bef/README.md",
+      "downloaded": false,
+      "executed": false,
+      "gate": "Pin dataset revision, license, checksum, split; validate schema and privacy before ingest. No third-party data copied."
+    },
+    {
+      "id": "memgui",
+      "repo": "lgy0404/MemGUI-Bench",
+      "source_urls": [
+        "https://huggingface.co/datasets/lgy0404/MemGUI-Bench",
+        "https://huggingface.co/datasets/lgy0404/memgui-bench-trajs",
+        "https://arxiv.org/abs/2602.06075"
+      ],
+      "scope": "GUI agent memory tasks and trajectories; visual evidence, state stability",
+      "data_license": "DATA_LICENSE_NOT_VERIFIED",
+      "evidence": "https://github.com/lgy0404/MemGUI-Bench/blob/3fb01b6cc0d13e287c67f488c76f449df7d65558/README.md",
+      "downloaded": false,
+      "executed": false,
+      "gate": "Pin dataset revision, license, checksum, split; validate schema and privacy before ingest. No third-party data copied."
+    },
+    {
+      "id": "beam",
+      "repo": "pastdotdev/benchmarks",
+      "source_urls": [
+        "https://arxiv.org/abs/2510.27246",
+        "https://github.com/pastdotdev/benchmarks/tree/main/beam"
+      ],
+      "scope": "100K–10M token long memory; per-question evidence and baseline results",
+      "data_license": "DATA_LICENSE_NOT_VERIFIED",
+      "evidence": "https://github.com/pastdotdev/benchmarks/blob/6c754d56ea9dea3669b15fbc620c0be15887a62b/README.md",
+      "downloaded": false,
+      "executed": false,
+      "gate": "Pin dataset revision, license, checksum, split; validate schema and privacy before ingest. No third-party data copied."
+    },
+    {
+      "id": "dolphin",
+      "repo": "pastdotdev/benchmarks",
+      "source_urls": [
+        "https://github.com/mem0ai/dolphinbench"
+      ],
+      "scope": "Agent application calls and multi-user history; source-referenced, not independently executed",
+      "data_license": "DATA_LICENSE_NOT_VERIFIED",
+      "evidence": "https://github.com/pastdotdev/benchmarks/blob/6c754d56ea9dea3669b15fbc620c0be15887a62b/README.md",
+      "downloaded": false,
+      "executed": false,
+      "gate": "Pin dataset revision, license, checksum, split; validate schema and privacy before ingest. No third-party data copied."
+    },
+    {
+      "id": "alfworld_controls",
+      "repo": "krapcys1-maker/adaptive-agent-memory-research",
+      "source_urls": [
+        "https://github.com/krapcys1-maker/adaptive-agent-memory-research"
+      ],
+      "scope": "No memory, equal-length placebo, random same-type and retrieved relevant examples; 285 unused train games, 134 unseen, task-success metric",
+      "data_license": "DATA_LICENSE_NOT_VERIFIED",
+      "evidence": "https://github.com/krapcys1-maker/adaptive-agent-memory-research/blob/1f14fc4cfa8de8fd9a83767595730985138f26b6/README.md",
+      "downloaded": false,
+      "executed": false,
+      "gate": "Pin dataset revision, license, checksum, split; validate schema and privacy before ingest. No third-party data copied."
+    },
+    {
+      "id": "sqlite_fixture",
+      "repo": "tonydzi/sqlite-graph-memory",
+      "source_urls": [
+        "https://github.com/tonydzi/sqlite-graph-memory"
+      ],
+      "scope": "Synthetic 91 QA, exact support and superseded decisions",
+      "data_license": "DATA_LICENSE_NOT_VERIFIED",
+      "evidence": "https://github.com/tonydzi/sqlite-graph-memory/blob/1a9bf6ce55a5e20caf5ce71f95bd3aec38754155/bench/README.md",
+      "downloaded": false,
+      "executed": false,
+      "gate": "Pin dataset revision, license, checksum, split; validate schema and privacy before ingest. No third-party data copied."
+    },
+    {
+      "id": "codegraph_matrix",
+      "repo": "colbymchenry/codegraph",
+      "source_urls": [
+        "https://github.com/colbymchenry/codegraph"
+      ],
+      "scope": "37-cell comparison, raw file-read and cost tradeoffs plus residual stock/flow",
+      "data_license": "DATA_LICENSE_NOT_VERIFIED",
+      "evidence": "https://github.com/colbymchenry/codegraph/blob/69ee0301ea20d3eef0391a1c6212bb14b5b5c211/docs/benchmarks/codegraph-ab-matrix.md",
+      "downloaded": false,
+      "executed": false,
+      "gate": "Pin dataset revision, license, checksum, split; validate schema and privacy before ingest. No third-party data copied."
+    },
+    {
+      "id": "cocomem_beam",
+      "repo": "cocoindex-io/cocomem",
+      "source_urls": [
+        "https://github.com/cocoindex-io/cocomem"
+      ],
+      "scope": "Raw-known-path versus blind versus retrieval, LongMemEval and BEAM reports and code",
+      "data_license": "DATA_LICENSE_NOT_VERIFIED",
+      "evidence": "https://github.com/cocoindex-io/cocomem/blob/1a0b7cbc8ddcd6d7feea16bb16927cdf74788831/README.md",
+      "downloaded": false,
+      "executed": false,
+      "gate": "Pin dataset revision, license, checksum, split; validate schema and privacy before ingest. No third-party data copied."
+    },
+    {
+      "id": "longmemeval_reader",
+      "repo": "ClickHouse/loom",
+      "source_urls": [
+        "https://github.com/ClickHouse/loom"
+      ],
+      "scope": "100 paired LongMemEval-S questions; reader-only token count, excludes memory construction",
+      "data_license": "DATA_LICENSE_NOT_VERIFIED",
+      "evidence": "https://github.com/ClickHouse/loom/blob/5e1d73b80a08a951900dd1ce1aeff5545f68dff8/README.md",
+      "downloaded": false,
+      "executed": false,
+      "gate": "Pin dataset revision, license, checksum, split; validate schema and privacy before ingest. No third-party data copied."
+    },
+    {
+      "id": "membench",
+      "repo": "import-myself/Membench",
+      "source_urls": [
+        "https://huggingface.co/datasets/PrestonTan/Membench",
+        "https://arxiv.org/abs/2506.21605"
+      ],
+      "scope": "Memory evaluation dataset pointer verified in README",
+      "data_license": "DATA_LICENSE_NOT_VERIFIED",
+      "evidence": "https://github.com/import-myself/Membench/blob/a04b1abddfc5ac9039d5878e3ff5c1d2c6ea92ef/README.md",
+      "downloaded": false,
+      "executed": false,
+      "gate": "Pin dataset revision, license, checksum, split; validate schema and privacy before ingest. No third-party data copied."
+    },
+    {
+      "id": "poison_lab",
+      "repo": "RishabhPande/memory-poison-lab",
+      "source_urls": [
+        "https://github.com/RishabhPande/memory-poison-lab"
+      ],
+      "scope": "Synthetic scripted defensive fixture, not a real LLM security acceptance",
+      "data_license": "DATA_LICENSE_NOT_VERIFIED",
+      "evidence": "https://github.com/RishabhPande/memory-poison-lab/blob/36b987b2c189d879d33567edc247aa92ec671dd3/README.md",
+      "downloaded": false,
+      "executed": false,
+      "gate": "Pin dataset revision, license, checksum, split; validate schema and privacy before ingest. No third-party data copied."
+    },
+    {
+      "id": "memorybank",
+      "repo": "zhongwanjun/MemoryBank-SiliconFriend",
+      "source_urls": [
+        "https://arxiv.org/abs/2305.10250",
+        "https://github.com/zhongwanjun/MemoryBank-SiliconFriend"
+      ],
+      "scope": "Generated histories/personas, memorybank research; data provenance/license/consent independently required",
+      "data_license": "DATA_LICENSE_NOT_VERIFIED",
+      "evidence": "https://github.com/zhongwanjun/MemoryBank-SiliconFriend/blob/cf61c4196e4cfdb0f2b7a0316249fa40312dc3a9/README.md",
+      "downloaded": false,
+      "executed": false,
+      "gate": "Pin dataset revision, license, checksum, split; validate schema and privacy before ingest. No third-party data copied."
+    },
+    {
+      "id": "graphify_compare",
+      "repo": "Graphify-Labs/graphify",
+      "source_urls": [
+        "https://github.com/Graphify-Labs/graphify"
+      ],
+      "scope": "Matched memory retrieval benchmark and spend ledger, external benchmark licensing separate",
+      "data_license": "DATA_LICENSE_NOT_VERIFIED",
+      "evidence": "https://github.com/Graphify-Labs/graphify/blob/1ecd1cd3829bd02332ef0f11e3ea66ded9602560/BENCHMARKS.md",
+      "downloaded": false,
+      "executed": false,
+      "gate": "Pin dataset revision, license, checksum, split; validate schema and privacy before ingest. No third-party data copied."
+    }
+  ]
+}

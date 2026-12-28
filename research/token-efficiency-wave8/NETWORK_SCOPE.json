@@ -1,0 +1,581 @@
+{
+  "previous": {
+    "list_attempts": 1213,
+    "unique_panels": 1168,
+    "successful_panels": 1104,
+    "complete_panels": 584,
+    "incomplete_panels": 584,
+    "accounts_attempted": 292,
+    "profile_pages": 1268,
+    "successful_pages": 1187,
+    "follow_edges": 19776,
+    "social_accounts_observed": 12696,
+    "star_records": 6904,
+    "starred_repos": 5683,
+    "owned_repos": 6262,
+    "profile_repo_union": 11253,
+    "search_repo_union": 12645,
+    "metadata_repo_union": 19333,
+    "direct_neighbors": 252,
+    "direct_neighbors_both_follow_complete": 92,
+    "direct_neighbors_repos_complete": 148,
+    "direct_neighbors_stars_complete": 102,
+    "seed_panels": {
+      "altaysimsek": {
+        "repositories": "COMPLETE",
+        "following": "COMPLETE",
+        "followers": "COMPLETE",
+        "stars": "COMPLETE"
+      },
+      "b7kompirine": {
+        "repositories": "COMPLETE",
+        "following": "COMPLETE",
+        "followers": "COMPLETE",
+        "stars": "COMPLETE"
+      },
+      "canturkmen": {
+        "repositories": "COMPLETE",
+        "following": "COMPLETE",
+        "followers": "COMPLETE",
+        "stars": "COMPLETE"
+      },
+      "efesilaydin": {
+        "repositories": "COMPLETE",
+        "following": "COMPLETE",
+        "followers": "COMPLETE",
+        "stars": "COMPLETE"
+      },
+      "eren5515": {
+        "repositories": "COMPLETE",
+        "following": "COMPLETE",
+        "followers": "COMPLETE",
+        "stars": "COMPLETE"
+      },
+      "eylltopcu": {
+        "repositories": "COMPLETE",
+        "following": "COMPLETE",
+        "followers": "COMPLETE",
+        "stars": "COMPLETE"
+      },
+      "gorcc": {
+        "repositories": "COMPLETE",
+        "following": "COMPLETE",
+        "followers": "COMPLETE",
+        "stars": "COMPLETE"
+      },
+      "merteor123": {
+        "repositories": "COMPLETE",
+        "following": "COMPLETE",
+        "followers": "COMPLETE",
+        "stars": "COMPLETE"
+      },
+      "shahbazahmed108": {
+        "repositories": "COMPLETE",
+        "following": "COMPLETE",
+        "followers": "COMPLETE",
+        "stars": "COMPLETE"
+      },
+      "showhe-dev": {
+        "repositories": "COMPLETE",
+        "following": "NOT_CONFIRMED",
+        "followers": "NOT_CONFIRMED",
+        "stars": "NOT_CONFIRMED"
+      }
+    },
+    "status_counts": {
+      "OK": 1109,
+      "HTTP_404": 25,
+      "TAB_NOT_CONFIRMED": 79
+    },
+    "complete_by_tab": {
+      "repositories": 175,
+      "followers": 125,
+      "stars": 123,
+      "following": 161
+    },
+    "reachable_hops": {
+      "0": 10,
+      "1": 380,
+      "2": 13164,
+      "3": 2319,
+      "4": 46
+    }
+  },
+  "cumulative": {
+    "list_attempts": 1733,
+    "unique_panels": 1168,
+    "successful_panels": 1104,
+    "complete_panels": 857,
+    "incomplete_panels": 311,
+    "accounts_attempted": 292,
+    "profile_pages": 2317,
+    "successful_pages": 2236,
+    "follow_edges": 43991,
+    "social_accounts_observed": 28076,
+    "star_records": 14517,
+    "starred_repos": 11194,
+    "owned_repos": 10394,
+    "profile_repo_union": 20458,
+    "search_repo_union": 13149,
+    "metadata_repo_union": 25066,
+    "direct_neighbors": 252,
+    "direct_neighbors_both_follow_complete": 166,
+    "direct_neighbors_repos_complete": 225,
+    "direct_neighbors_stars_complete": 144,
+    "seed_panels": {
+      "altaysimsek": {
+        "repositories": "COMPLETE",
+        "following": "COMPLETE",
+        "followers": "COMPLETE",
+        "stars": "COMPLETE"
+      },
+      "b7kompirine": {
+        "repositories": "COMPLETE",
+        "following": "COMPLETE",
+        "followers": "COMPLETE",
+        "stars": "COMPLETE"
+      },
+      "canturkmen": {
+        "repositories": "COMPLETE",
+        "following": "COMPLETE",
+        "followers": "COMPLETE",
+        "stars": "COMPLETE"
+      },
+      "efesilaydin": {
+        "repositories": "COMPLETE",
+        "following": "COMPLETE",
+        "followers": "COMPLETE",
+        "stars": "COMPLETE"
+      },
+      "eren5515": {
+        "repositories": "COMPLETE",
+        "following": "COMPLETE",
+        "followers": "COMPLETE",
+        "stars": "COMPLETE"
+      },
+      "eylltopcu": {
+        "repositories": "COMPLETE",
+        "following": "COMPLETE",
+        "followers": "COMPLETE",
+        "stars": "COMPLETE"
+      },
+      "gorcc": {
+        "repositories": "COMPLETE",
+        "following": "COMPLETE",
+        "followers": "COMPLETE",
+        "stars": "COMPLETE"
+      },
+      "merteor123": {
+        "repositories": "COMPLETE",
+        "following": "COMPLETE",
+        "followers": "COMPLETE",
+        "stars": "COMPLETE"
+      },
+      "shahbazahmed108": {
+        "repositories": "COMPLETE",
+        "following": "COMPLETE",
+        "followers": "COMPLETE",
+        "stars": "COMPLETE"
+      },
+      "showhe-dev": {
+        "repositories": "COMPLETE",
+        "following": "NOT_CONFIRMED",
+        "followers": "NOT_CONFIRMED",
+        "stars": "NOT_CONFIRMED"
+      }
+    },
+    "status_counts": {
+      "OK": 1629,
+      "HTTP_404": 25,
+      "TAB_NOT_CONFIRMED": 79
+    },
+    "complete_by_tab": {
+      "repositories": 256,
+      "following": 243,
+      "followers": 190,
+      "stars": 168
+    },
+    "reachable_hops": {
+      "0": 10,
+      "1": 380,
+      "2": 29939,
+      "3": 4028,
+      "4": 43
+    }
+  },
+  "increment": {
+    "tasks": 0,
+    "ok": 0,
+    "complete": 273,
+    "edge": 24215,
+    "star": 7613,
+    "owned": 4132,
+    "repo": 9205,
+    "allrepo": 5733,
+    "accounts": 0,
+    "pages": 1049,
+    "distinct_search_names_added": 504,
+    "complete_by_tab": {
+      "followers": 65,
+      "following": 82,
+      "repositories": 81,
+      "stars": 45
+    }
+  },
+  "this_wave": {
+    "planned_resume_tasks": 520,
+    "observed_resume_results": 520,
+    "unprocessed_resume_tasks": 0,
+    "results_by_status": {
+      "OK": 520
+    },
+    "end_of_list_this_wave": 273,
+    "still_partial_this_wave": 247,
+    "resume_page_caps": {
+      "repositories": 3,
+      "following": 3,
+      "followers": 3,
+      "stars": 2
+    },
+    "split_search_names": 3032,
+    "split_search": {
+      "owners": [
+        "metecan",
+        "microsoft",
+        "mmertpolat",
+        "moghun",
+        "mstrYoda",
+        "Murat-U-Saglam",
+        "YunusEmreAlps",
+        "yunusemredilber",
+        "yusufozturk",
+        "yy34",
+        "yyx990803",
+        "zaferayan",
+        "serkanbodur",
+        "sevketcakir",
+        "Shazia-Nasreen",
+        "snkd",
+        "ssukru",
+        "standardgalactic"
+      ],
+      "search_logs": [
+        {
+          "owner": "mmertpolat",
+          "page": 1,
+          "extra": "",
+          "n": 12,
+          "matched": 12
+        },
+        {
+          "owner": "moghun",
+          "page": 1,
+          "extra": "",
+          "n": 19,
+          "matched": 19
+        },
+        {
+          "owner": "metecan",
+          "page": 1,
+          "extra": "",
+          "n": 43,
+          "matched": 43
+        },
+        {
+          "owner": "microsoft",
+          "page": 1,
+          "extra": "",
+          "n": 100,
+          "matched": 100
+        },
+        {
+          "owner": "Murat-U-Saglam",
+          "page": 1,
+          "extra": "",
+          "n": 27,
+          "matched": 27
+        },
+        {
+          "owner": "microsoft",
+          "page": 2,
+          "extra": "",
+          "n": 100,
+          "matched": 100
+        },
+        {
+          "owner": "YunusEmreAlps",
+          "page": 1,
+          "extra": "",
+          "n": 92,
+          "matched": 92
+        },
+        {
+          "owner": "mstrYoda",
+          "page": 1,
+          "extra": "",
+          "n": 100,
+          "matched": 100
+        },
+        {
+          "owner": "yunusemredilber",
+          "page": 1,
+          "extra": "",
+          "n": 25,
+          "matched": 25
+        },
+        {
+          "owner": "mstrYoda",
+          "page": 2,
+          "extra": "",
+          "n": 20,
+          "matched": 20
+        },
+        {
+          "owner": "microsoft",
+          "page": 3,
+          "extra": "",
+          "n": 100,
+          "matched": 100
+        },
+        {
+          "owner": "yy34",
+          "page": 1,
+          "extra": "",
+          "n": 26,
+          "matched": 26
+        },
+        {
+          "owner": "yusufozturk",
+          "page": 1,
+          "extra": "",
+          "n": 100,
+          "matched": 100
+        },
+        {
+          "owner": "microsoft",
+          "page": 4,
+          "extra": "",
+          "n": 100,
+          "matched": 100
+        },
+        {
+          "owner": "yyx990803",
+          "page": 1,
+          "extra": "",
+          "n": 100,
+          "matched": 100
+        },
+        {
+          "owner": "yusufozturk",
+          "page": 2,
+          "extra": "",
+          "n": 100,
+          "matched": 100
+        },
+        {
+          "owner": "microsoft",
+          "page": 5,
+          "extra": "",
+          "n": 100,
+          "matched": 100
+        },
+        {
+          "owner": "yyx990803",
+          "page": 2,
+          "extra": "",
+          "n": 98,
+          "matched": 98
+        },
+        {
+          "owner": "yusufozturk",
+          "page": 3,
+          "extra": "",
+          "n": 100,
+          "matched": 100
+        },
+        {
+          "owner": "microsoft",
+          "page": 6,
+          "extra": "",
+          "n": 100,
+          "matched": 100
+        },
+        {
+          "owner": "zaferayan",
+          "page": 1,
+          "extra": "",
+          "n": 100,
+          "matched": 100
+        },
+        {
+          "owner": "yusufozturk",
+          "page": 4,
+          "extra": "",
+          "n": 100,
+          "matched": 100
+        },
+        {
+          "owner": "microsoft",
+          "page": 7,
+          "extra": "",
+          "n": 100,
+          "matched": 100
+        },
+        {
+          "owner": "zaferayan",
+          "page": 2,
+          "extra": "",
+          "n": 100,
+          "matched": 100
+        },
+        {
+          "owner": "microsoft",
+          "page": 8,
+          "extra": "",
+          "n": 100,
+          "matched": 100
+        },
+        {
+          "owner": "yusufozturk",
+          "page": 5,
+          "extra": "",
+          "n": 100,
+          "matched": 100
+        },
+        {
+          "owner": "zaferayan",
+          "page": 3,
+          "extra": "",
+          "n": 100,
+          "matched": 100
+        },
+        {
+          "owner": "zaferayan",
+          "page": 4,
+          "extra": "",
+          "n": 7,
+          "matched": 7
+        },
+        {
+          "owner": "yusufozturk",
+          "page": 6,
+          "extra": "",
+          "n": 34,
+          "matched": 34
+        },
+        {
+          "owner": "serkanbodur",
+          "page": 1,
+          "extra": "",
+          "n": 21,
+          "matched": 21
+        },
+        {
+          "owner": "microsoft",
+          "page": 9,
+          "extra": "",
+          "n": 100,
+          "matched": 100
+        },
+        {
+          "owner": "sevketcakir",
+          "page": 1,
+          "extra": "",
+          "n": 49,
+          "matched": 49
+        },
+        {
+          "owner": "snkd",
+          "page": 1,
+          "extra": "",
+          "error": "{\"error\":\"GitHub API error 422: {\\\"message\\\":\\\"Validation Failed\\\",\\\"errors\\\":[{\\\"message\\\":\\\"The listed users and repositories cannot be searched either because the resources do not exist or you do not have permission to view them.\\\",\\\"res"
+        },
+        {
+          "owner": "Shazia-Nasreen",
+          "page": 1,
+          "extra": "",
+          "n": 52,
+          "matched": 52
+        },
+        {
+          "owner": "ssukru",
+          "page": 1,
+          "extra": "",
+          "n": 7,
+          "matched": 7
+        },
+        {
+          "owner": "microsoft",
+          "page": 10,
+          "extra": "",
+          "n": 100,
+          "matched": 100
+        },
+        {
+          "owner": "standardgalactic",
+          "page": 1,
+          "extra": "",
+          "n": 100,
+          "matched": 100
+        },
+        {
+          "owner": "standardgalactic",
+          "page": 2,
+          "extra": "",
+          "n": 100,
+          "matched": 100
+        },
+        {
+          "owner": "standardgalactic",
+          "page": 3,
+          "extra": "",
+          "n": 100,
+          "matched": 100
+        },
+        {
+          "owner": "standardgalactic",
+          "page": 4,
+          "extra": "",
+          "n": 100,
+          "matched": 100
+        },
+        {
+          "owner": "standardgalactic",
+          "page": 5,
+          "extra": "",
+          "n": 100,
+          "matched": 100
+        },
+        {
+          "owner": "standardgalactic",
+          "page": 6,
+          "extra": "",
+          "error": "{\"error\":\"GitHub API error 403: {\\n  \\\"documentation_url\\\": \\\"https://docs.github.com/free-pro-team@latest/rest/overview/rate-limits-for-the-rest-api#about-secondary-rate-limits\\\",\\n  \\\"message\\\": \\\"You have exceeded a secondary rate limit."
+        }
+      ],
+      "stopped_on_secondary_rate_limit": true,
+      "note": "The repo search cap and errors are not completion; no further search retries."
+    }
+  },
+  "limitations": [
+    "Profile pages are time-varying and may reorder; counts are unions of observed public rows, not a snapshot of every public GitHub account.",
+    "List completion means the crawler reached the last advertised page; no claim of all private/deleted items or all graph nodes.",
+    "Newly seen accounts are not automatically fully crawled.",
+    "Repository discovery from public star and owner lists is metadata-level screening, not source review.",
+    "Repository name search limited by GitHub cap and secondary search rate limit."
+  ],
+  "candidate_screen": {
+    "previous_rows": 793,
+    "dispositions": {
+      "BROAD_METADATA_QUEUE": 392,
+      "PINNED_READ": 54,
+      "PRIOR_INDEX_OR_MENTION": 198,
+      "LOW_SIGNAL_NAME_ONLY": 101,
+      "PINNED_CATALOG_POINTER": 5,
+      "PRIOR_PINNED": 42,
+      "PINNED_NO_FILE": 1
+    },
+    "new_rows": 125,
+    "high_signal_pinned": 9
+  }
+}

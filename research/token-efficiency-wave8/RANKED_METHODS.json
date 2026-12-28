@@ -1,0 +1,1125 @@
+{
+  "scope": "56 evidence-level method or gate records; mechanisms may overlap previous waves and one another; not 56 necessarily novel methods",
+  "methods": [
+    {
+      "id": "W8-M001",
+      "priority": "P0",
+      "mechanism": "Measure end-to-end request bill, not just tool snapshot size; expose table of contents instead of blind truncation",
+      "classification": "REPORTED_BENCHMARK",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "johnisking/tokensave-mcp-diet",
+        "path": "README.md",
+        "sha": "f6ab0dc545aa1c5a1034e2d31179484a289a6c91",
+        "blob": "0a0a582c65a922a657cde59fc67387d8707aee50",
+        "lines": 94,
+        "len": 7371,
+        "start_line": 9,
+        "end_line": 21,
+        "url": "https://github.com/johnisking/tokensave-mcp-diet/blob/f6ab0dc545aa1c5a1034e2d31179484a289a6c91/README.md#L9-L21"
+      },
+      "tokonom_gate": "Paired 94-run dataset replay; count fallback and model output; preserve interaction targets",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M002",
+      "priority": "P0",
+      "mechanism": "Proxy large tool output with detail fetch and bounded retained data",
+      "classification": "CODE",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "johnisking/tokensave-mcp-diet",
+        "sha": "f6ab0dc545aa1c5a1034e2d31179484a289a6c91",
+        "path": "index.js",
+        "blob": "d1b71c556e911c106c198b95ec763e8e2b6a1c5e",
+        "lines": 166,
+        "len": 9431,
+        "start_line": 1,
+        "end_line": 166,
+        "url": "https://github.com/johnisking/tokensave-mcp-diet/blob/f6ab0dc545aa1c5a1034e2d31179484a289a6c91/index.js#L1-L166"
+      },
+      "tokonom_gate": "Verify exact source IDs, original expandable chunks, memory caps, no secrets cross tenant",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M003",
+      "priority": "P1",
+      "mechanism": "Image resolution adaptive to interaction need; do not force compression on small tool outputs",
+      "classification": "REPORTED_BENCHMARK",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "johnisking/tokensave-mcp-diet",
+        "path": "README.md",
+        "sha": "f6ab0dc545aa1c5a1034e2d31179484a289a6c91",
+        "blob": "0a0a582c65a922a657cde59fc67387d8707aee50",
+        "lines": 94,
+        "len": 7371,
+        "start_line": 29,
+        "end_line": 41,
+        "url": "https://github.com/johnisking/tokensave-mcp-diet/blob/f6ab0dc545aa1c5a1034e2d31179484a289a6c91/README.md#L29-L41"
+      },
+      "tokonom_gate": "Pixel/detail A/B on GUI and Blender; full fidelity fallback",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M004",
+      "priority": "P0",
+      "mechanism": "Graph routing selectively for complex exploration; short tasks can cost more",
+      "classification": "NEGATIVE_BENCHMARK",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "colbymchenry/codegraph",
+        "sha": "69ee0301ea20d3eef0391a1c6212bb14b5b5c211",
+        "path": "docs/benchmarks/codegraph-ab-matrix.md",
+        "blob": "db9d0370dfc537f57c2c3f24ea852b925a10a9c3",
+        "lines": 126,
+        "len": 8788,
+        "start_line": 13,
+        "end_line": 30,
+        "url": "https://github.com/colbymchenry/codegraph/blob/69ee0301ea20d3eef0391a1c6212bb14b5b5c211/docs/benchmarks/codegraph-ab-matrix.md#L13-L30"
+      },
+      "tokonom_gate": "Include schema overhead, cached/uncached billing, latency, reads and quality",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M005",
+      "priority": "P0",
+      "mechanism": "Track residual occupancy as stock independent of total contributed retrieval tokens",
+      "classification": "NEGATIVE_BENCHMARK",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "colbymchenry/codegraph",
+        "sha": "69ee0301ea20d3eef0391a1c6212bb14b5b5c211",
+        "path": "docs/benchmarks/residual-context-occupancy.md",
+        "blob": "5a8b6d63286175a52138afee3c93d527da772bc9",
+        "lines": 425,
+        "len": 22770,
+        "start_line": 196,
+        "end_line": 241,
+        "url": "https://github.com/colbymchenry/codegraph/blob/69ee0301ea20d3eef0391a1c6212bb14b5b5c211/docs/benchmarks/residual-context-occupancy.md#L196-L241"
+      },
+      "tokonom_gate": "Maintain end-of-turn occupancy and cumulative flow; verify aggregation signs",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M006",
+      "priority": "P0",
+      "mechanism": "Reject historical measurements when usage parser is faulty",
+      "classification": "MEASUREMENT_GATE",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "colbymchenry/codegraph",
+        "sha": "69ee0301ea20d3eef0391a1c6212bb14b5b5c211",
+        "path": "docs/benchmarks/answer-directly-vs-explore-agent.md",
+        "blob": "f2914ee480a9f4e176819f46042e19ec12c0e302",
+        "lines": 98,
+        "len": 5888,
+        "start_line": 10,
+        "end_line": 20,
+        "url": "https://github.com/colbymchenry/codegraph/blob/69ee0301ea20d3eef0391a1c6212bb14b5b5c211/docs/benchmarks/answer-directly-vs-explore-agent.md#L10-L20"
+      },
+      "tokonom_gate": "Cross-check provider invoice and raw usage records",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M007",
+      "priority": "P1",
+      "mechanism": "Separate explore-phase budget/control from direct-answer path",
+      "classification": "DESIGN",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "colbymchenry/codegraph",
+        "sha": "69ee0301ea20d3eef0391a1c6212bb14b5b5c211",
+        "path": "docs/design/explore-budget-allocation.md",
+        "blob": "83b6b1a523a98d46c617a7e649e5ead3fc1530ee",
+        "lines": 1085,
+        "len": 69047,
+        "start_line": 1,
+        "end_line": 55,
+        "url": "https://github.com/colbymchenry/codegraph/blob/69ee0301ea20d3eef0391a1c6212bb14b5b5c211/docs/design/explore-budget-allocation.md#L1-L55"
+      },
+      "tokonom_gate": "Route only when estimated net utility positive; retain raw grep fallback",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M008",
+      "priority": "P1",
+      "mechanism": "Precision-first graph edge construction with explicit unknown edges",
+      "classification": "REPORTED_BENCHMARK",
+      "prior_source_mentioned": true,
+      "evidence": {
+        "repo": "DeusData/codebase-memory-mcp",
+        "sha": "59ae66b1d01db72c79cf8c28ccc3f8056aa6a1c5",
+        "path": "docs/BENCHMARK.md",
+        "blob": "e46be09db1aac184b83798399664e18cd6c776fb",
+        "lines": 937,
+        "len": 58440,
+        "start_line": 323,
+        "end_line": 356,
+        "url": "https://github.com/DeusData/codebase-memory-mcp/blob/59ae66b1d01db72c79cf8c28ccc3f8056aa6a1c5/docs/BENCHMARK.md#L323-L356"
+      },
+      "tokonom_gate": "Measure recall and wrong-edge rate; refuse fabricated edges",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M009",
+      "priority": "P0",
+      "mechanism": "Bound index worker memory and expose strict failure policy",
+      "classification": "DESIGN",
+      "prior_source_mentioned": true,
+      "evidence": {
+        "repo": "DeusData/codebase-memory-mcp",
+        "sha": "59ae66b1d01db72c79cf8c28ccc3f8056aa6a1c5",
+        "path": "docs/INDEX_RESOURCE_LIMITS.md",
+        "blob": "2a210ebc6fada675ef6fe0caa3b867e2ad2cff3e",
+        "lines": 256,
+        "len": 13022,
+        "start_line": 3,
+        "end_line": 55,
+        "url": "https://github.com/DeusData/codebase-memory-mcp/blob/59ae66b1d01db72c79cf8c28ccc3f8056aa6a1c5/docs/INDEX_RESOURCE_LIMITS.md#L3-L55"
+      },
+      "tokonom_gate": "OOM, cancellation, tenant scope and bounded resource tests",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M010",
+      "priority": "P1",
+      "mechanism": "Compact structural outline rather than entire file; example reports byte reduction only",
+      "classification": "REPORTED_EXAMPLE",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "Ankara-Software/context-squeeze",
+        "path": "README.md",
+        "sha": "38a50e6dce15a0922d9b0ab8db201fe639a20ef0",
+        "blob": "2b1265fe86f1cce4571aa8d0ce261660688b8d94",
+        "lines": 116,
+        "len": 5233,
+        "start_line": 90,
+        "end_line": 116,
+        "url": "https://github.com/Ankara-Software/context-squeeze/blob/38a50e6dce15a0922d9b0ab8db201fe639a20ef0/README.md#L90-L116"
+      },
+      "tokonom_gate": "Parser fidelity differential, language coverage and exact tokenization",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M011",
+      "priority": "P1",
+      "mechanism": "Local lightweight source indexing",
+      "classification": "CODE",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "Ankara-Software/context-squeeze",
+        "sha": "38a50e6dce15a0922d9b0ab8db201fe639a20ef0",
+        "path": "src/indexer.rs",
+        "blob": "e3cb1337a749ba7794329dfa3b0711db5ec76d9d",
+        "lines": 112,
+        "len": 4186,
+        "start_line": 1,
+        "end_line": 112,
+        "url": "https://github.com/Ankara-Software/context-squeeze/blob/38a50e6dce15a0922d9b0ab8db201fe639a20ef0/src/indexer.rs#L1-L112"
+      },
+      "tokonom_gate": "Compare AST parser for incomplete or malformed sources; don't imply correctness from regex",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M012",
+      "priority": "P0",
+      "mechanism": "Stream compaction without losing command semantics",
+      "classification": "DESIGN",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "ahmetegesel/contexture",
+        "sha": "624f5d85a2a021774651fde173d06204149bd517",
+        "path": "docs/the-engine.md",
+        "blob": "bd4cc826652cfc5659d1438848975655b4ec0051",
+        "lines": 347,
+        "len": 68644,
+        "start_line": 99,
+        "end_line": 125,
+        "url": "https://github.com/ahmetegesel/contexture/blob/624f5d85a2a021774651fde173d06204149bd517/docs/the-engine.md#L99-L125"
+      },
+      "tokonom_gate": "Preserve exit code, stderr failures, diagnostics and reversible raw stream",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M013",
+      "priority": "P0",
+      "mechanism": "Explicit refusal versus storage/driver failure through durable ledger",
+      "classification": "DESIGN",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "ahmetegesel/contexture",
+        "sha": "624f5d85a2a021774651fde173d06204149bd517",
+        "path": "docs/the-engine.md",
+        "blob": "bd4cc826652cfc5659d1438848975655b4ec0051",
+        "lines": 347,
+        "len": 68644,
+        "start_line": 159,
+        "end_line": 190,
+        "url": "https://github.com/ahmetegesel/contexture/blob/624f5d85a2a021774651fde173d06204149bd517/docs/the-engine.md#L159-L190"
+      },
+      "tokonom_gate": "Crash/replay, atomic write, schema validation and exit-code parity",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M014",
+      "priority": "P1",
+      "mechanism": "Unified searchable compartments and write-time memory embeddings",
+      "classification": "DESIGN",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "cortexkit/magic-context",
+        "sha": "297e32f13a6d19af84f854084a335f992e5cdce3",
+        "path": "docs/architecture/memory-and-search.md",
+        "blob": "a13dc53a039c83f3b5249f2c4c30821552ce2af5",
+        "lines": 96,
+        "len": 14370,
+        "start_line": 45,
+        "end_line": 80,
+        "url": "https://github.com/cortexkit/magic-context/blob/297e32f13a6d19af84f854084a335f992e5cdce3/docs/architecture/memory-and-search.md#L45-L80"
+      },
+      "tokonom_gate": "Meter embedding maintenance; source-scoped retrieval, budget and fallback",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M015",
+      "priority": "P0",
+      "mechanism": "Versioned context boundary mapping and invalidation",
+      "classification": "CODE",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "cortexkit/magic-context",
+        "sha": "297e32f13a6d19af84f854084a335f992e5cdce3",
+        "path": "crates/mc-store/src/context_boundaries.rs",
+        "blob": "e2c4686f8df508f3f1c9601e9afc869293948869",
+        "lines": 1104,
+        "len": 46927,
+        "start_line": 1,
+        "end_line": 55,
+        "url": "https://github.com/cortexkit/magic-context/blob/297e32f13a6d19af84f854084a335f992e5cdce3/crates/mc-store/src/context_boundaries.rs#L1-L55"
+      },
+      "tokonom_gate": "Invalidate on edits, reorder, stale ordinal, session and revision mismatch",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M016",
+      "priority": "P0",
+      "mechanism": "Bounded session search results with immutable document identity and pagination",
+      "classification": "DESIGN",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "Dicklesworthstone/coding_agent_session_search",
+        "sha": "a0577be02d75a82d4324dd6ffc76a43f5fd4b1a9",
+        "path": "docs/SEARCH_SERVICE.md",
+        "blob": "371ac4c830800b132be58561287c88cecedea4eb",
+        "lines": 666,
+        "len": 37689,
+        "start_line": 65,
+        "end_line": 140,
+        "url": "https://github.com/Dicklesworthstone/coding_agent_session_search/blob/a0577be02d75a82d4324dd6ffc76a43f5fd4b1a9/docs/SEARCH_SERVICE.md#L65-L140"
+      },
+      "tokonom_gate": "Do not truncate provenance identity; stable cursors and query scope",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M017",
+      "priority": "P0",
+      "mechanism": "Bound directory traversal, subprocess output, stderr, per-file and timeout independently",
+      "classification": "DESIGN",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "1jehuang/agentgrep",
+        "path": "README.md",
+        "sha": "5148afeadb03b2642e2e86861b0450c32df801b7",
+        "blob": "ed445dc455c425a5f43e85e26dfec30803a9a714",
+        "lines": 583,
+        "len": 17389,
+        "start_line": 68,
+        "end_line": 95,
+        "url": "https://github.com/1jehuang/agentgrep/blob/5148afeadb03b2642e2e86861b0450c32df801b7/README.md#L68-L95"
+      },
+      "tokonom_gate": "Adversarial wide directories, no-match workload, giant files, truncation marker",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M018",
+      "priority": "P1",
+      "mechanism": "Budget-matched graph vs lexical/vector memory retrieval quality and cost",
+      "classification": "REPORTED_BENCHMARK",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "Graphify-Labs/graphify",
+        "sha": "1ecd1cd3829bd02332ef0f11e3ea66ded9602560",
+        "path": "BENCHMARKS.md",
+        "blob": "cdab7867a2da15e058e46a5d395a2ae9b9031437",
+        "lines": 204,
+        "len": 8887,
+        "start_line": 10,
+        "end_line": 45,
+        "url": "https://github.com/Graphify-Labs/graphify/blob/1ecd1cd3829bd02332ef0f11e3ea66ded9602560/BENCHMARKS.md#L10-L45"
+      },
+      "tokonom_gate": "Reproduce against strong BM25 and hybrid baselines; no claim of universal savings",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M019",
+      "priority": "P2",
+      "mechanism": "Small node summaries to avoid repeated file reads (RFC, not implementation acceptance)",
+      "classification": "PROPOSAL",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "Graphify-Labs/graphify",
+        "sha": "1ecd1cd3829bd02332ef0f11e3ea66ded9602560",
+        "path": "docs/node-summaries-rfc.md",
+        "blob": "af191f3f87c3e7bc7cf6c95c49c23bfb43eff701",
+        "lines": 187,
+        "len": 6629,
+        "start_line": 10,
+        "end_line": 46,
+        "url": "https://github.com/Graphify-Labs/graphify/blob/1ecd1cd3829bd02332ef0f11e3ea66ded9602560/docs/node-summaries-rfc.md#L10-L46"
+      },
+      "tokonom_gate": "Validate summary staleness and no model-generated facts",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M020",
+      "priority": "P0",
+      "mechanism": "Use exact known raw-log and blind baselines; retrieval overhead can exceed no-history costs",
+      "classification": "REPORTED_BENCHMARK",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "cocoindex-io/cocomem",
+        "path": "README.md",
+        "sha": "1a0b7cbc8ddcd6d7feea16bb16927cdf74788831",
+        "blob": "97ef798860114712ea78aeeff2d9e128df0f6471",
+        "lines": 273,
+        "len": 20562,
+        "start_line": 99,
+        "end_line": 118,
+        "url": "https://github.com/cocoindex-io/cocomem/blob/1a0b7cbc8ddcd6d7feea16bb16927cdf74788831/README.md#L99-L118"
+      },
+      "tokonom_gate": "Score success and full bill per solved task; BEAM 10M A/B",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M021",
+      "priority": "P1",
+      "mechanism": "Structured benchmarking harness for conversation history retrieval",
+      "classification": "CODE",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "cocoindex-io/cocomem",
+        "sha": "1a0b7cbc8ddcd6d7feea16bb16927cdf74788831",
+        "path": "bench/longmemeval/compare.py",
+        "blob": "fb419e6a6a65ea74f4ad6a3a230344921ab7adc3",
+        "lines": 508,
+        "len": 20309,
+        "start_line": 1,
+        "end_line": 85,
+        "url": "https://github.com/cocoindex-io/cocomem/blob/1a0b7cbc8ddcd6d7feea16bb16927cdf74788831/bench/longmemeval/compare.py#L1-L85"
+      },
+      "tokonom_gate": "Pin model, prompts, retrieval budget and dataset revision",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M022",
+      "priority": "P1",
+      "mechanism": "Namespace-scoped similarity cache",
+      "classification": "CODE",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "upstash/semantic-cache",
+        "sha": "50894ae555bc90da57d6f19646eac2ddef90681f",
+        "path": "src/semantic-cache.ts",
+        "blob": "62397b85713cb4e52225a40e7e8966d41fb89637",
+        "lines": 109,
+        "len": 3043,
+        "start_line": 1,
+        "end_line": 109,
+        "url": "https://github.com/upstash/semantic-cache/blob/50894ae555bc90da57d6f19646eac2ddef90681f/src/semantic-cache.ts#L1-L109"
+      },
+      "tokonom_gate": "Authorization principal, model/prompt versions, strict similarity gate and collision adversarial tests",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M023",
+      "priority": "P1",
+      "mechanism": "Fetch query-relevant library documentation rather than full documentation",
+      "classification": "DESIGN",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "upstash/context7",
+        "sha": "0787f1a2a0c266cbfe28732cd242aeec6cbc6688",
+        "path": "docs/sdks/ts/commands/get-context.mdx",
+        "blob": "f515e0b665c5eb3e91b1037b829c7cd9a78fcf59",
+        "lines": 164,
+        "len": 3907,
+        "start_line": 1,
+        "end_line": 60,
+        "url": "https://github.com/upstash/context7/blob/0787f1a2a0c266cbfe28732cd242aeec6cbc6688/docs/sdks/ts/commands/get-context.mdx#L1-L60"
+      },
+      "tokonom_gate": "Exact package/version and trusted source; offline fallback",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M024",
+      "priority": "P1",
+      "mechanism": "Selective prompt compression and long-context prioritization",
+      "classification": "REPORTED_BENCHMARK",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "microsoft/LLMLingua",
+        "path": "README.md",
+        "sha": "2c6af3f84b9a8f85d6b0903ec13dbed26b7dccf8",
+        "blob": "1ca17bc04f61ed8cad86d566a924d7e8f36e030a",
+        "lines": 286,
+        "len": 19315,
+        "start_line": 34,
+        "end_line": 53,
+        "url": "https://github.com/microsoft/LLMLingua/blob/2c6af3f84b9a8f85d6b0903ec13dbed26b7dccf8/README.md#L34-L53"
+      },
+      "tokonom_gate": "Tokenizer/model-specific A/B; protect code, constants, instructions, safety and citations",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M025",
+      "priority": "P0",
+      "mechanism": "Persist active project context explicitly",
+      "classification": "CODE",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "serkansmg/smg-claude-memory-mcp",
+        "sha": "58c7221e499edd9cfdd66ec6a10dd500d0b85448",
+        "path": "src/memory_mcp/context.py",
+        "blob": "76e7e3cbaf5b33c1e899806f673af067c39a0b4e",
+        "lines": 113,
+        "len": 2922,
+        "start_line": 1,
+        "end_line": 113,
+        "url": "https://github.com/serkansmg/smg-claude-memory-mcp/blob/58c7221e499edd9cfdd66ec6a10dd500d0b85448/src/memory_mcp/context.py#L1-L113"
+      },
+      "tokonom_gate": "CWD mismatch, workspace isolation and stale context tests",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M026",
+      "priority": "P0",
+      "mechanism": "Per-memory provenance audit trail",
+      "classification": "CODE",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "serkansmg/smg-claude-memory-mcp",
+        "sha": "58c7221e499edd9cfdd66ec6a10dd500d0b85448",
+        "path": "src/memory_mcp/repositories/provenance_repository.py",
+        "blob": "9668bb7a821882c2a909b503289df175161b0f3f",
+        "lines": 51,
+        "len": 1588,
+        "start_line": 1,
+        "end_line": 51,
+        "url": "https://github.com/serkansmg/smg-claude-memory-mcp/blob/58c7221e499edd9cfdd66ec6a10dd500d0b85448/src/memory_mcp/repositories/provenance_repository.py#L1-L51"
+      },
+      "tokonom_gate": "Each retrieval retains source/revision; immutable operation log",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M027",
+      "priority": "P1",
+      "mechanism": "Lightweight memory management; amortize memory construction",
+      "classification": "DESIGN",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "zjunlp/LightMem",
+        "path": "README.md",
+        "sha": "80211869f55e9c2276a7e7f564356d6cb03b7d8c",
+        "blob": "d8ee15a351d2f765eab6311713f4f56918fee86e",
+        "lines": 679,
+        "len": 41160,
+        "start_line": 25,
+        "end_line": 41,
+        "url": "https://github.com/zjunlp/LightMem/blob/80211869f55e9c2276a7e7f564356d6cb03b7d8c/README.md#L25-L41"
+      },
+      "tokonom_gate": "Account for write/read/update costs and quality, compare cold/warm",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M028",
+      "priority": "P1",
+      "mechanism": "Tiered short/mid/long term memory boundaries",
+      "classification": "CODE",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "BAI-LAB/MemoryOS",
+        "sha": "587ed7755c7aed179965792830ff1b5ad9a6fa92",
+        "path": "memoryos-chromadb/memoryos.py",
+        "blob": "b33c6da385ec5502da8a8dd017ce6c8699592c6d",
+        "lines": 395,
+        "len": 18521,
+        "start_line": 9,
+        "end_line": 60,
+        "url": "https://github.com/BAI-LAB/MemoryOS/blob/587ed7755c7aed179965792830ff1b5ad9a6fa92/memoryos-chromadb/memoryos.py#L9-L60"
+      },
+      "tokonom_gate": "Pin TTL, promotion, recency, delete and retention policies",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M029",
+      "priority": "P0",
+      "mechanism": "Record model usage per call and aggregate input/output totals",
+      "classification": "CODE",
+      "prior_source_mentioned": true,
+      "evidence": {
+        "repo": "getzep/graphiti",
+        "sha": "e1ccaabb1f5e08929f885ec1a41fa9310b3fbbd2",
+        "path": "graphiti_core/llm_client/token_tracker.py",
+        "blob": "b9b118ce431f93ed7e64b122b095fc0812fd5317",
+        "lines": 153,
+        "len": 5337,
+        "start_line": 22,
+        "end_line": 90,
+        "url": "https://github.com/getzep/graphiti/blob/e1ccaabb1f5e08929f885ec1a41fa9310b3fbbd2/graphiti_core/llm_client/token_tracker.py#L22-L90"
+      },
+      "tokonom_gate": "Provider-specific cached/reasoning tokens accounted separately; reconcile raw usage",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M030",
+      "priority": "P0",
+      "mechanism": "Ground answers to gold support notes and exact evidence",
+      "classification": "BENCHMARK_FIXTURE",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "tonydzi/sqlite-graph-memory",
+        "sha": "1a9bf6ce55a5e20caf5ce71f95bd3aec38754155",
+        "path": "bench/README.md",
+        "blob": "7e5c9a59f60dc8e52440567ce802a1f3cbff8edd",
+        "lines": 172,
+        "len": 10936,
+        "start_line": 13,
+        "end_line": 30,
+        "url": "https://github.com/tonydzi/sqlite-graph-memory/blob/1a9bf6ce55a5e20caf5ce71f95bd3aec38754155/bench/README.md#L13-L30"
+      },
+      "tokonom_gate": "Use fixture-derived synthetic benchmark only as a regression smoke test",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M031",
+      "priority": "P0",
+      "mechanism": "Superseded decision and temporal correctness gates beyond retrieval recall",
+      "classification": "NEGATIVE_BENCHMARK",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "tonydzi/sqlite-graph-memory",
+        "sha": "1a9bf6ce55a5e20caf5ce71f95bd3aec38754155",
+        "path": "bench/README.md",
+        "blob": "7e5c9a59f60dc8e52440567ce802a1f3cbff8edd",
+        "lines": 172,
+        "len": 10936,
+        "start_line": 70,
+        "end_line": 90,
+        "url": "https://github.com/tonydzi/sqlite-graph-memory/blob/1a9bf6ce55a5e20caf5ce71f95bd3aec38754155/bench/README.md#L70-L90"
+      },
+      "tokonom_gate": "Test contradiction, supersession and answer correctness; recall alone insufficient",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M032",
+      "priority": "P0",
+      "mechanism": "Cursor advances only through fully accepted data under item and character budgets",
+      "classification": "TEST_SOURCE",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "mnemoverse/mcp-memory-server",
+        "sha": "cea833bbd94ae991f2155dde9295c2cfbe07d314",
+        "path": "test/list-recent-budget.test.ts",
+        "blob": "e85f11c0cf5c8c9f53aa7279b5d395794c7f9d6d",
+        "lines": 402,
+        "len": 16846,
+        "start_line": 1,
+        "end_line": 30,
+        "url": "https://github.com/mnemoverse/mcp-memory-server/blob/cea833bbd94ae991f2155dde9295c2cfbe07d314/test/list-recent-budget.test.ts#L1-L30"
+      },
+      "tokonom_gate": "No skipped entries, duplicates, infinite cursor, oversized record; additionally tokenize",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M033",
+      "priority": "P0",
+      "mechanism": "Separate memory extraction, update and answer hallucination evaluation",
+      "classification": "BENCHMARK",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "MemTensor/HaluMem",
+        "sha": "d653749586bfc7d13f5b68e8851f52155b5b1650",
+        "path": "eval/README.md",
+        "blob": "ec0f9ed1c14a2b9cf02c85f58bf8db5d6564b97b",
+        "lines": 144,
+        "len": 8493,
+        "start_line": 96,
+        "end_line": 144,
+        "url": "https://github.com/MemTensor/HaluMem/blob/d653749586bfc7d13f5b68e8851f52155b5b1650/eval/README.md#L96-L144"
+      },
+      "tokonom_gate": "Use dataset revision/license checks and exact source attribution",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M034",
+      "priority": "P1",
+      "mechanism": "Test multiple memory competencies on chunked multi-turn data",
+      "classification": "BENCHMARK",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "HUST-AI-HYZ/MemoryAgentBench",
+        "path": "README.md",
+        "sha": "477003a471ba343a0ca54058c5dff2545656aae0",
+        "blob": "b09a77858a47fd50869f78052f377be91c1f7264",
+        "lines": 209,
+        "len": 6857,
+        "start_line": 12,
+        "end_line": 25,
+        "url": "https://github.com/HUST-AI-HYZ/MemoryAgentBench/blob/477003a471ba343a0ca54058c5dff2545656aae0/README.md#L12-L25"
+      },
+      "tokonom_gate": "Include selective forgetting and conflict updates; compare task quality",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M035",
+      "priority": "P1",
+      "mechanism": "Long episodic narrative and query benchmark (200 chapters, 100k tokens, 686 QA source claim)",
+      "classification": "BENCHMARK",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "ahstat/episodic-memory-benchmark",
+        "path": "README.md",
+        "sha": "892b22af097d4389d4f1b9cd47b5c51fdacd9bef",
+        "blob": "f2cbcaf1672ad375a7af434f2f0f1407f1399081",
+        "lines": 247,
+        "len": 14295,
+        "start_line": 55,
+        "end_line": 66,
+        "url": "https://github.com/ahstat/episodic-memory-benchmark/blob/892b22af097d4389d4f1b9cd47b5c51fdacd9bef/README.md#L55-L66"
+      },
+      "tokonom_gate": "Check benchmark generator bias, temporal order, multi-cue and exact answer",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M036",
+      "priority": "P1",
+      "mechanism": "GUI-specific agent memory evaluation benchmark",
+      "classification": "BENCHMARK",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "lgy0404/MemGUI-Bench",
+        "path": "README.md",
+        "sha": "3fb01b6cc0d13e287c67f488c76f449df7d65558",
+        "blob": "d2d0c2de18132e732b759b75b60852aca150b32f",
+        "lines": 523,
+        "len": 26325,
+        "start_line": 1,
+        "end_line": 26,
+        "url": "https://github.com/lgy0404/MemGUI-Bench/blob/3fb01b6cc0d13e287c67f488c76f449df7d65558/README.md#L1-L26"
+      },
+      "tokonom_gate": "Keep state, screenshot evidence, task success and vision token budget",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M037",
+      "priority": "P0",
+      "mechanism": "Relevant solved examples versus no memory, equal-length placebo and random examples",
+      "classification": "REPORTED_BENCHMARK",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "krapcys1-maker/adaptive-agent-memory-research",
+        "path": "README.md",
+        "sha": "1f14fc4cfa8de8fd9a83767595730985138f26b6",
+        "blob": "9f3b03cbf29655d07074f5b2f4984df4e480fcb7",
+        "lines": 493,
+        "len": 68919,
+        "start_line": 29,
+        "end_line": 42,
+        "url": "https://github.com/krapcys1-maker/adaptive-agent-memory-research/blob/1f14fc4cfa8de8fd9a83767595730985138f26b6/README.md#L29-L42"
+      },
+      "tokonom_gate": "Hold task/step budget fixed; use disjoint family/room tests; success not token savings",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M038",
+      "priority": "P1",
+      "mechanism": "Dated event notes to resolve stale instruction precedence",
+      "classification": "REPORTED_BENCHMARK",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "krapcys1-maker/adaptive-agent-memory-research",
+        "sha": "1f14fc4cfa8de8fd9a83767595730985138f26b6",
+        "path": "data/lab/alfworld-dated-notes-217-qwen3-4b/README.md",
+        "blob": "b614955c2bf076a83f20d669442b44c2b22547e0",
+        "lines": 112,
+        "len": 8482,
+        "start_line": 1,
+        "end_line": 20,
+        "url": "https://github.com/krapcys1-maker/adaptive-agent-memory-research/blob/1f14fc4cfa8de8fd9a83767595730985138f26b6/data/lab/alfworld-dated-notes-217-qwen3-4b/README.md#L1-L20"
+      },
+      "tokonom_gate": "Versioned note chronology, stale contradictions and controls; not cost claim",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M039",
+      "priority": "P0",
+      "mechanism": "Memory writes are untrusted inputs; synthetic defensive lab",
+      "classification": "DEFENSIVE_FIXTURE",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "RishabhPande/memory-poison-lab",
+        "path": "README.md",
+        "sha": "36b987b2c189d879d33567edc247aa92ec671dd3",
+        "blob": "dfeb2bc528e89bdf92b1efb9f911d717b9c332db",
+        "lines": 150,
+        "len": 13178,
+        "start_line": 5,
+        "end_line": 13,
+        "url": "https://github.com/RishabhPande/memory-poison-lab/blob/36b987b2c189d879d33567edc247aa92ec671dd3/README.md#L5-L13"
+      },
+      "tokonom_gate": "Isolate write trust, provenance, expiry, tenant permissions; never certify real agent from scripted fixture",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M040",
+      "priority": "P1",
+      "mechanism": "Verbatim quote/source-linked memory instead of untraceable summary",
+      "classification": "DESIGN",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "QuoteMem/QuoteMem",
+        "path": "README.md",
+        "sha": "0b34987118623bbbb5f4b9b39360ba1709cb3b20",
+        "blob": "e56cae9159531158e6da6bb73f16a917115421ee",
+        "lines": 302,
+        "len": 16694,
+        "start_line": 19,
+        "end_line": 45,
+        "url": "https://github.com/QuoteMem/QuoteMem/blob/0b34987118623bbbb5f4b9b39360ba1709cb3b20/README.md#L19-L45"
+      },
+      "tokonom_gate": "Quote verification and exact source range; scrutinize license and PII",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M041",
+      "priority": "P1",
+      "mechanism": "Use published benchmark prompts and per-question evidence",
+      "classification": "BENCHMARK",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "pastdotdev/benchmarks",
+        "sha": "6c754d56ea9dea3669b15fbc620c0be15887a62b",
+        "path": "beam/README.md",
+        "blob": "b726aacc02c7bd97922162c76ed7ab01c251a473",
+        "lines": 145,
+        "len": 7685,
+        "start_line": 7,
+        "end_line": 40,
+        "url": "https://github.com/pastdotdev/benchmarks/blob/6c754d56ea9dea3669b15fbc620c0be15887a62b/beam/README.md#L7-L40"
+      },
+      "tokonom_gate": "Verify model/judge and dataset revision, report per split",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M042",
+      "priority": "P1",
+      "mechanism": "Retrieve prior workflow by task similarity rather than regenerate it",
+      "classification": "CODE",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "zorazrw/agent-workflow-memory",
+        "sha": "8c0ff8cd11d648c8fceb99e4e42f37e3b75381b1",
+        "path": "mind2web/workflow/retrieve.py",
+        "blob": "0f2b1268550daff4d11205a30d35e306ce8c88b6",
+        "lines": 179,
+        "len": 6851,
+        "start_line": 57,
+        "end_line": 95,
+        "url": "https://github.com/zorazrw/agent-workflow-memory/blob/8c0ff8cd11d648c8fceb99e4e42f37e3b75381b1/mind2web/workflow/retrieve.py#L57-L95"
+      },
+      "tokonom_gate": "Require current state, authorization and workflow schema validation",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M043",
+      "priority": "P0",
+      "mechanism": "Fail-closed evaluators with latency, cost, token and no-PII thresholds",
+      "classification": "CODE_DOC",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "caveman-ai/agent-sdk",
+        "sha": "03a7e406c52232f8f19f5fc545269442da3262ac",
+        "path": "docs/evals.mdx",
+        "blob": "7a8a1d10a7c93baf32f688548236ed354544ae50",
+        "lines": 36,
+        "len": 1454,
+        "start_line": 1,
+        "end_line": 36,
+        "url": "https://github.com/caveman-ai/agent-sdk/blob/03a7e406c52232f8f19f5fc545269442da3262ac/docs/evals.mdx#L1-L36"
+      },
+      "tokonom_gate": "Operational gates separately from task success; verify actual provider usage",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M044",
+      "priority": "P1",
+      "mechanism": "Real-time TPS and TTFT instrumentation without mistaking throughput for savings",
+      "classification": "DESIGN",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "gsanhueza/pi-token-speed",
+        "path": "README.md",
+        "sha": "58f5392aef1467d5d7cef9520148de23e4cf55dc",
+        "blob": "205b201e448c5331149918e9ecf60dedfb7252b5",
+        "lines": 451,
+        "len": 23613,
+        "start_line": 7,
+        "end_line": 20,
+        "url": "https://github.com/gsanhueza/pi-token-speed/blob/58f5392aef1467d5d7cef9520148de23e4cf55dc/README.md#L7-L20"
+      },
+      "tokonom_gate": "Distinguish latency, output speed, cumulative tokens and invoice",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M045",
+      "priority": "P2",
+      "mechanism": "AST cache microbenchmark with mock nodes",
+      "classification": "CODE_BENCHMARK",
+      "prior_source_mentioned": true,
+      "evidence": {
+        "repo": "vitali87/code-graph-rag",
+        "sha": "8011ec173d83d1820451782ae1c8a562aee8a40b",
+        "path": "benchmarks/bench_ast_cache.py",
+        "blob": "52093cc2b9773c223b986de90f277975725839ca",
+        "lines": 117,
+        "len": 3352,
+        "start_line": 1,
+        "end_line": 35,
+        "url": "https://github.com/vitali87/code-graph-rag/blob/8011ec173d83d1820451782ae1c8a562aee8a40b/benchmarks/bench_ast_cache.py#L1-L35"
+      },
+      "tokonom_gate": "Real parser workload and memory hit/miss; do not infer token reduction",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M046",
+      "priority": "P0",
+      "mechanism": "Range/message compaction, duplicate tool call pruning, preserve errors while remove obsolete huge arguments; immutable session log",
+      "classification": "DESIGN",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "Tarquinen/opencode-dynamic-context-pruning",
+        "path": "README.md",
+        "sha": "4ceee97d8ad7dc1b776f13128a9e9a5fdd8d0d0a",
+        "blob": "d5b3ec87f26de4c6dda41b39073772663525dfbc",
+        "lines": 243,
+        "len": 11054,
+        "start_line": 33,
+        "end_line": 54,
+        "url": "https://github.com/Tarquinen/opencode-dynamic-context-pruning/blob/4ceee97d8ad7dc1b776f13128a9e9a5fdd8d0d0a/README.md#L33-L54"
+      },
+      "tokonom_gate": "Preserve user instructions, hash tool arguments, cache-hit A/B and exact recovery",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M047",
+      "priority": "P1",
+      "mechanism": "Collapse completed autonomous task to handoff while retaining full session tree",
+      "classification": "DESIGN",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "nicobailon/pi-boomerang",
+        "path": "README.md",
+        "sha": "f58630033b53b81692c846620aee3b851bf758a3",
+        "blob": "5334c0d29f107f88484af639f590d1d6d0e4de37",
+        "lines": 248,
+        "len": 9968,
+        "start_line": 7,
+        "end_line": 41,
+        "url": "https://github.com/nicobailon/pi-boomerang/blob/f58630033b53b81692c846620aee3b851bf758a3/README.md#L7-L41"
+      },
+      "tokonom_gate": "Cross-task facts and edits preserved; recovery; no savings from illustrative example",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M048",
+      "priority": "P1",
+      "mechanism": "Structured compact notation with tokenizer-aware evaluation; example 89 to 49 tokens",
+      "classification": "REPORTED_EXAMPLE",
+      "prior_source_mentioned": true,
+      "evidence": {
+        "repo": "f/tonl",
+        "path": "README.md",
+        "sha": "e908ebb8e2c1e11a1729c75ef7b822d712e1a73e",
+        "blob": "228a59b2d89e63f98391d7e958f8796985ad8d67",
+        "lines": 657,
+        "len": 19126,
+        "start_line": 154,
+        "end_line": 190,
+        "url": "https://github.com/f/tonl/blob/e908ebb8e2c1e11a1729c75ef7b822d712e1a73e/README.md#L154-L190"
+      },
+      "tokonom_gate": "Compare JSON compact, TOON, TONL, schema overhead and exact roundtrip on real tokenizer",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M049",
+      "priority": "P1",
+      "mechanism": "Agent lifecycle hooks, orchestration, state and token telemetry",
+      "classification": "DESIGN",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "deepset-ai/haystack",
+        "path": "README.md",
+        "sha": "d80afe6208c15355a4a247f4d4c3b273657e690a",
+        "blob": "cca2f55ddc31e5ea498dbcc5c73c93cb3141dd81",
+        "lines": 121,
+        "len": 13758,
+        "start_line": 53,
+        "end_line": 65,
+        "url": "https://github.com/deepset-ai/haystack/blob/d80afe6208c15355a4a247f4d4c3b273657e690a/README.md#L53-L65"
+      },
+      "tokonom_gate": "Instrument stages; explicit budgets and scoped state",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M050",
+      "priority": "P2",
+      "mechanism": "Model-specific extreme retrieval compression via a learned representation, not portable textual pruning",
+      "classification": "RESEARCH_MODEL",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "Hannibal046/xRAG",
+        "sha": "121fa4180a8c1fa0ec1af5901d879452e5c9ce89",
+        "path": "README.md",
+        "blob": "b93620826ed7e660e3944b7e0add069b34f45b18",
+        "lines": 82,
+        "len": 2834,
+        "start_line": 1,
+        "end_line": 16,
+        "url": "https://github.com/Hannibal046/xRAG/blob/121fa4180a8c1fa0ec1af5901d879452e5c9ce89/README.md#L1-L16"
+      },
+      "tokonom_gate": "Requires model compatibility and actual accuracy/e2e cost; do not use with closed APIs by assumption",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M051",
+      "priority": "P1",
+      "mechanism": "Structural source summaries and resident index; archived project, not production dependency",
+      "classification": "REPORTED_CLAIM",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "parcadei/llm-tldr",
+        "sha": "c6494afdbe617b56c04ce562651117f9dd437d38",
+        "path": "README.md",
+        "blob": "6a50af2f128a7c1649f8ce094b67d96883f51372",
+        "lines": 401,
+        "len": 11233,
+        "start_line": 14,
+        "end_line": 45,
+        "url": "https://github.com/parcadei/llm-tldr/blob/c6494afdbe617b56c04ce562651117f9dd437d38/README.md#L14-L45"
+      },
+      "tokonom_gate": "Treat 95% as README claim until benchmark reproduces; verify parser and raw-source access",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M052",
+      "priority": "P1",
+      "mechanism": "Local durable project memory containing decisions, plans, context and evidence",
+      "classification": "DESIGN",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "open-gsd/gsd-pi",
+        "sha": "40a90edbffd5350425b855efaa64a0107783f238",
+        "path": "README.md",
+        "blob": "7abf844fc54077cfb73bd5b01e0f9eb4f59293f1",
+        "lines": 248,
+        "len": 9549,
+        "start_line": 16,
+        "end_line": 32,
+        "url": "https://github.com/open-gsd/gsd-pi/blob/40a90edbffd5350425b855efaa64a0107783f238/README.md#L16-L32"
+      },
+      "tokonom_gate": "Revision pin, retention and task ledger; source is successor of archived GSD 2",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M053",
+      "priority": "P0",
+      "mechanism": "Agent-created checkpoints, timeline inspection and context compaction with full transcript available",
+      "classification": "DESIGN",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "ttttmr/pi-context",
+        "sha": "8552dbb8f5983aa90e4a5eca6110f5327320d190",
+        "path": "README.md",
+        "blob": "53f5187a1210dc0a95b3b02dde04415f383f339b",
+        "lines": 76,
+        "len": 4557,
+        "start_line": 3,
+        "end_line": 36,
+        "url": "https://github.com/ttttmr/pi-context/blob/8552dbb8f5983aa90e4a5eca6110f5327320d190/README.md#L3-L36"
+      },
+      "tokonom_gate": "Validate branch boundaries, resume, exact raw recovery, cache and context budget",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M054",
+      "priority": "P1",
+      "mechanism": "Provider-specific tokenizer integration",
+      "classification": "DESIGN",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "IgorSidorov/gigachat-tokenizer-starter",
+        "sha": "e75b54678ceffb0f9ec973d76f1d0e094759792b",
+        "path": "README.md",
+        "blob": "e98d842b3dbb1e99463892a06c53be0206d5b8f0",
+        "lines": 78,
+        "len": 2802,
+        "start_line": 1,
+        "end_line": 18,
+        "url": "https://github.com/IgorSidorov/gigachat-tokenizer-starter/blob/e75b54678ceffb0f9ec973d76f1d0e094759792b/README.md#L1-L18"
+      },
+      "tokonom_gate": "Use official tokenizer behavior and exact provider reconciliation; never substitute bytes",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M055",
+      "priority": "P1",
+      "mechanism": "Shared memory server across agent harnesses",
+      "classification": "DESIGN",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "TencentCloud/TencentDB-Agent-Memory",
+        "sha": "0854b0694f43bbcfc20496f7730b50a9f42c702a",
+        "path": "README.md",
+        "blob": "7ec506d69c0008cd97efe4ca125b0bdd25605fc7",
+        "lines": 396,
+        "len": 24157,
+        "start_line": 32,
+        "end_line": 84,
+        "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory/blob/0854b0694f43bbcfc20496f7730b50a9f42c702a/README.md#L32-L84"
+      },
+      "tokonom_gate": "Explicit identity, tenant and project segregation; migration and separate proxy/memory model costs",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "W8-M056",
+      "priority": "P2",
+      "mechanism": "Memory relevance and dynamic retention inspired by forgetting",
+      "classification": "DESIGN",
+      "prior_source_mentioned": false,
+      "evidence": {
+        "repo": "zhongwanjun/MemoryBank-SiliconFriend",
+        "sha": "cf61c4196e4cfdb0f2b7a0316249fa40312dc3a9",
+        "path": "README.md",
+        "blob": "5ecf67ffcdff5dca5d2c244030bedeb51b648715",
+        "lines": 110,
+        "len": 6914,
+        "start_line": 4,
+        "end_line": 26,
+        "url": "https://github.com/zhongwanjun/MemoryBank-SiliconFriend/blob/cf61c4196e4cfdb0f2b7a0316249fa40312dc3a9/README.md#L4-L26"
+      },
+      "tokonom_gate": "Personalization is not blanket permission; retention/delete and task correctness gates",
+      "implementation_status": "RESEARCH_ONLY"
+    }
+  ]
+}

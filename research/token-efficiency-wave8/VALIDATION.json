@@ -1,0 +1,36 @@
+{
+  "checks": {
+    "source_line_range_and_blob_refs": "PASS",
+    "hash_shape": "PASS",
+    "unique_file_records": "PASS",
+    "prior_candidate_rows": "PASS",
+    "resume_queue_accounting": "PASS",
+    "new_strong_candidate_pin_coverage": "PASS",
+    "prior_exact_pin_membership": "PASS"
+  },
+  "counts": {
+    "repos": 71,
+    "with_files": 70,
+    "files": 143,
+    "non_readme_files": 73,
+    "source_like_files": 31,
+    "tree_inventory_success": 38,
+    "method_records": 56,
+    "previous_candidate_dispositions": {
+      "BROAD_METADATA_QUEUE": 392,
+      "PINNED_READ": 54,
+      "PRIOR_INDEX_OR_MENTION": 198,
+      "LOW_SIGNAL_NAME_ONLY": 101,
+      "PINNED_CATALOG_POINTER": 5,
+      "PRIOR_PINNED": 42,
+      "PINNED_NO_FILE": 1
+    },
+    "datasets": 16,
+    "source_paths": 71
+  },
+  "source_execution": "NOT_RUN",
+  "dataset_replay": "NOT_RUN",
+  "tokonom_runtime_changes": "NONE",
+  "tokonom_production_acceptance": "NO_GO",
+  "limitations": "Source license metadata on additional pins may be null. Correctness was not independently tested; no claim of live token savings."
+}

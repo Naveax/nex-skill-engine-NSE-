@@ -1,0 +1,2465 @@
+{
+  "scope": "Commit-pinned selected sources; not exhaustive code review. Extra pins use connector repository lookup and exact branch commit; tree, license and fork fields may be absent. No third-party code copied or executed.",
+  "counts": {
+    "repos": 71,
+    "with_files": 70,
+    "files": 143,
+    "non_readme_files": 73,
+    "source_like_files": 31,
+    "tree_inventory_success": 38
+  },
+  "donors": [
+    {
+      "query": "deusdata/codebase-memory-mcp",
+      "repo": "DeusData/codebase-memory-mcp",
+      "sha": "59ae66b1d01db72c79cf8c28ccc3f8056aa6a1c5",
+      "tree": "9d702d18a832f1f793c1580564ee68c386cab7a7",
+      "branch": "main",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "desc": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
+      "archived": false,
+      "stars": 50429,
+      "files": [
+        {
+          "repo": "DeusData/codebase-memory-mcp",
+          "path": "README.md",
+          "sha": "59ae66b1d01db72c79cf8c28ccc3f8056aa6a1c5",
+          "blob": "807da8a9e9c95a0057f391f99fa51ac93002a965",
+          "lines": 1275,
+          "len": 129122
+        },
+        {
+          "repo": "DeusData/codebase-memory-mcp",
+          "sha": "59ae66b1d01db72c79cf8c28ccc3f8056aa6a1c5",
+          "path": "docs/BENCHMARK.md",
+          "blob": "e46be09db1aac184b83798399664e18cd6c776fb",
+          "lines": 937,
+          "len": 58440
+        },
+        {
+          "repo": "DeusData/codebase-memory-mcp",
+          "sha": "59ae66b1d01db72c79cf8c28ccc3f8056aa6a1c5",
+          "path": "docs/INDEX_RESOURCE_LIMITS.md",
+          "blob": "2a210ebc6fada675ef6fe0caa3b867e2ad2cff3e",
+          "lines": 256,
+          "len": 13022
+        },
+        {
+          "repo": "DeusData/codebase-memory-mcp",
+          "sha": "59ae66b1d01db72c79cf8c28ccc3f8056aa6a1c5",
+          "path": "docs/EVALUATION_PLAN.md",
+          "blob": "17b3701f996718e5298d53afb9fd1680113f6ad7",
+          "lines": 11134,
+          "len": 885794
+        }
+      ],
+      "prior_index_reference": true,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "ahmetegesel/contexture",
+      "repo": "ahmetegesel/contexture",
+      "sha": "624f5d85a2a021774651fde173d06204149bd517",
+      "tree": "78ce51c4d552d2d5acf8d5922cbe03f8768930ef",
+      "branch": "main",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "desc": "A convention that keeps coding-agent work alive across context compactions.",
+      "archived": false,
+      "stars": 7,
+      "files": [
+        {
+          "repo": "ahmetegesel/contexture",
+          "path": "README.md",
+          "sha": "624f5d85a2a021774651fde173d06204149bd517",
+          "blob": "e31ff7bb1667f5d448ea09ef66ba200be2383d96",
+          "lines": 171,
+          "len": 26049
+        },
+        {
+          "repo": "ahmetegesel/contexture",
+          "sha": "624f5d85a2a021774651fde173d06204149bd517",
+          "path": "tests/ledger/README.md",
+          "blob": "13a37663fb064e6aae9f3ec56a829eae89b1d5f0",
+          "lines": 924,
+          "len": 89815
+        },
+        {
+          "repo": "ahmetegesel/contexture",
+          "sha": "624f5d85a2a021774651fde173d06204149bd517",
+          "path": "docs/the-engine.md",
+          "blob": "bd4cc826652cfc5659d1438848975655b4ec0051",
+          "lines": 347,
+          "len": 68644
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "ankara-software/context-squeeze",
+      "repo": "Ankara-Software/context-squeeze",
+      "sha": "38a50e6dce15a0922d9b0ab8db201fe639a20ef0",
+      "tree": "f91feea013255b1763feb1a46b7e4fda59ac88e0",
+      "branch": "master",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "desc": "MCP server that gives AI agents a compact symbol map of a codebase (Rust)",
+      "archived": false,
+      "stars": 1,
+      "files": [
+        {
+          "repo": "Ankara-Software/context-squeeze",
+          "path": "README.md",
+          "sha": "38a50e6dce15a0922d9b0ab8db201fe639a20ef0",
+          "blob": "2b1265fe86f1cce4571aa8d0ce261660688b8d94",
+          "lines": 116,
+          "len": 5233
+        },
+        {
+          "repo": "Ankara-Software/context-squeeze",
+          "sha": "38a50e6dce15a0922d9b0ab8db201fe639a20ef0",
+          "path": "Cargo.toml",
+          "blob": "c8832fd21b11d77ee964f188ebeb315eda9542f9",
+          "lines": 16,
+          "len": 430
+        },
+        {
+          "repo": "Ankara-Software/context-squeeze",
+          "sha": "38a50e6dce15a0922d9b0ab8db201fe639a20ef0",
+          "path": "src/indexer.rs",
+          "blob": "e3cb1337a749ba7794329dfa3b0711db5ec76d9d",
+          "lines": 112,
+          "len": 4186
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "cortexkit/magic-context",
+      "repo": "cortexkit/magic-context",
+      "sha": "297e32f13a6d19af84f854084a335f992e5cdce3",
+      "tree": "c3d27503f679004dcad58496457c89e0c95fb21d",
+      "branch": "master",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "desc": "Unbounded context. Memory that manages itself. One session, for life. The hippocampus for coding agents, part of CortexKit.",
+      "archived": false,
+      "stars": 2740,
+      "files": [
+        {
+          "repo": "cortexkit/magic-context",
+          "path": "README.md",
+          "sha": "297e32f13a6d19af84f854084a335f992e5cdce3",
+          "blob": "534bde2876daa648de7f4571457cd5d5498e9d8c",
+          "lines": 384,
+          "len": 27965
+        },
+        {
+          "repo": "cortexkit/magic-context",
+          "sha": "297e32f13a6d19af84f854084a335f992e5cdce3",
+          "path": "docs/architecture/memory-and-search.md",
+          "blob": "a13dc53a039c83f3b5249f2c4c30821552ce2af5",
+          "lines": 96,
+          "len": 14370
+        },
+        {
+          "repo": "cortexkit/magic-context",
+          "sha": "297e32f13a6d19af84f854084a335f992e5cdce3",
+          "path": "crates/mc-store/src/context_boundaries.rs",
+          "blob": "e2c4686f8df508f3f1c9601e9afc869293948869",
+          "lines": 1104,
+          "len": 46927
+        },
+        {
+          "repo": "cortexkit/magic-context",
+          "sha": "297e32f13a6d19af84f854084a335f992e5cdce3",
+          "path": "crates/mc-module/src/memory_render.rs",
+          "blob": "7bc98e292f634472e5e10ed176b5f8d56a78bd2f",
+          "lines": 761,
+          "len": 30616
+        },
+        {
+          "repo": "cortexkit/magic-context",
+          "sha": "297e32f13a6d19af84f854084a335f992e5cdce3",
+          "path": "packages/cli/src/lib/rerank-summary.ts",
+          "blob": "d2d758c8d475554cf2a1a316c41fbf9e2ffcb561",
+          "lines": 19,
+          "len": 935
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "dicklesworthstone/coding_agent_session_search",
+      "repo": "Dicklesworthstone/coding_agent_session_search",
+      "sha": "a0577be02d75a82d4324dd6ffc76a43f5fd4b1a9",
+      "tree": "aeda6354b5849129159a86f00912510b99649138",
+      "branch": "main",
+      "license": "NOASSERTION",
+      "fork": false,
+      "parent": null,
+      "desc": "Unified TUI and CLI to index and search your local coding agent session history across 30+ providers (Codex, Claude Code, Gemini, Cursor, Aider, Copilot, and more) into one searchable timeline. Hybrid search plus robot/JSON output for agents.",
+      "archived": false,
+      "stars": 1378,
+      "files": [
+        {
+          "repo": "Dicklesworthstone/coding_agent_session_search",
+          "path": "README.md",
+          "sha": "a0577be02d75a82d4324dd6ffc76a43f5fd4b1a9",
+          "blob": "d41bf25f7ed587b692f14d687bbba8adc0d0f0ae",
+          "lines": 4562,
+          "len": 318000
+        },
+        {
+          "repo": "Dicklesworthstone/coding_agent_session_search",
+          "sha": "a0577be02d75a82d4324dd6ffc76a43f5fd4b1a9",
+          "path": "docs/SEARCH_SERVICE.md",
+          "blob": "371ac4c830800b132be58561287c88cecedea4eb",
+          "lines": 666,
+          "len": 37689
+        },
+        {
+          "repo": "Dicklesworthstone/coding_agent_session_search",
+          "sha": "a0577be02d75a82d4324dd6ffc76a43f5fd4b1a9",
+          "path": "docs/LEXICAL_IPC_BENCHMARK.md",
+          "blob": "50bbf8bce1d30fecd112b7c73e12ee6bb599cf02",
+          "lines": 81,
+          "len": 4187
+        },
+        {
+          "repo": "Dicklesworthstone/coding_agent_session_search",
+          "sha": "a0577be02d75a82d4324dd6ffc76a43f5fd4b1a9",
+          "path": "docs/RECOVERY.md",
+          "blob": "3cde744aeff2e23deee94bca9f41242fd5d77bcc",
+          "lines": 397,
+          "len": 11676
+        },
+        {
+          "repo": "Dicklesworthstone/coding_agent_session_search",
+          "sha": "a0577be02d75a82d4324dd6ffc76a43f5fd4b1a9",
+          "path": "docs/artifacts/migration-baseline/BASELINE_SUMMARY.md",
+          "blob": "7e9f248a62b70a658c8e3680eb5dd8426b31a48d",
+          "lines": 175,
+          "len": 5845
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "1jehuang/agentgrep",
+      "repo": "1jehuang/agentgrep",
+      "sha": "5148afeadb03b2642e2e86861b0450c32df801b7",
+      "tree": "1972640f1e8600cce1b2dec813d149f5ed4fd688",
+      "branch": "master",
+      "license": null,
+      "fork": false,
+      "parent": null,
+      "desc": "CLI-first code search and retrieval for agents",
+      "archived": false,
+      "stars": 59,
+      "files": [
+        {
+          "repo": "1jehuang/agentgrep",
+          "path": "README.md",
+          "sha": "5148afeadb03b2642e2e86861b0450c32df801b7",
+          "blob": "ed445dc455c425a5f43e85e26dfec30803a9a714",
+          "lines": 583,
+          "len": 17389
+        },
+        {
+          "repo": "1jehuang/agentgrep",
+          "sha": "5148afeadb03b2642e2e86861b0450c32df801b7",
+          "path": "bench-results/STATUS-2026-07-05.md",
+          "blob": "4013eb79e1afdb33a35da38f8b5def05fbb3b5b9",
+          "lines": 38,
+          "len": 2047
+        },
+        {
+          "repo": "1jehuang/agentgrep",
+          "sha": "5148afeadb03b2642e2e86861b0450c32df801b7",
+          "path": "docs/BENCHMARKS.md",
+          "blob": "aaababb3189bffca212dda530d75efc532b69de9",
+          "lines": 204,
+          "len": 7723
+        },
+        {
+          "repo": "1jehuang/agentgrep",
+          "sha": "5148afeadb03b2642e2e86861b0450c32df801b7",
+          "path": "bench-results/bench_vs_rg.json",
+          "blob": "ea6dfcaa2c117c87bfee7aac90d3cf07c16ec973",
+          "lines": 711,
+          "len": 33670
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "colbymchenry/codegraph",
+      "repo": "colbymchenry/codegraph",
+      "sha": "69ee0301ea20d3eef0391a1c6212bb14b5b5c211",
+      "tree": "c54c8adb727a4800cb827da99acee07a3c310d26",
+      "branch": "main",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "desc": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local",
+      "archived": false,
+      "stars": 81353,
+      "files": [
+        {
+          "repo": "colbymchenry/codegraph",
+          "path": "README.md",
+          "sha": "69ee0301ea20d3eef0391a1c6212bb14b5b5c211",
+          "blob": "947e7bcd480ee19a725d72036c1634bd03761cf1",
+          "lines": 1009,
+          "len": 80915
+        },
+        {
+          "repo": "colbymchenry/codegraph",
+          "sha": "69ee0301ea20d3eef0391a1c6212bb14b5b5c211",
+          "path": "docs/benchmarks/residual-context-occupancy.md",
+          "blob": "5a8b6d63286175a52138afee3c93d527da772bc9",
+          "lines": 425,
+          "len": 22770
+        },
+        {
+          "repo": "colbymchenry/codegraph",
+          "sha": "69ee0301ea20d3eef0391a1c6212bb14b5b5c211",
+          "path": "docs/benchmarks/answer-directly-vs-explore-agent.md",
+          "blob": "f2914ee480a9f4e176819f46042e19ec12c0e302",
+          "lines": 98,
+          "len": 5888
+        },
+        {
+          "repo": "colbymchenry/codegraph",
+          "sha": "69ee0301ea20d3eef0391a1c6212bb14b5b5c211",
+          "path": "docs/benchmarks/explore-displacement-guard-ab-cg31.md",
+          "blob": "3c8638ec59b36d49fa6f7f08541c3459e3284f41",
+          "lines": 141,
+          "len": 8403
+        },
+        {
+          "repo": "colbymchenry/codegraph",
+          "sha": "69ee0301ea20d3eef0391a1c6212bb14b5b5c211",
+          "path": "docs/benchmarks/codegraph-ab-matrix.md",
+          "blob": "db9d0370dfc537f57c2c3f24ea852b925a10a9c3",
+          "lines": 126,
+          "len": 8788
+        },
+        {
+          "repo": "colbymchenry/codegraph",
+          "sha": "69ee0301ea20d3eef0391a1c6212bb14b5b5c211",
+          "path": "docs/design/explore-budget-allocation.md",
+          "blob": "83b6b1a523a98d46c617a7e649e5ead3fc1530ee",
+          "lines": 1085,
+          "len": 69047
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "graphify-labs/graphify",
+      "repo": "Graphify-Labs/graphify",
+      "sha": "1ecd1cd3829bd02332ef0f11e3ea66ded9602560",
+      "tree": "444316ebc22c6e63c93bcaab76a48e2741638db8",
+      "branch": "v8",
+      "license": "Apache-2.0",
+      "fork": false,
+      "parent": null,
+      "desc": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+      "archived": false,
+      "stars": 165782,
+      "files": [
+        {
+          "repo": "Graphify-Labs/graphify",
+          "path": "README.md",
+          "sha": "1ecd1cd3829bd02332ef0f11e3ea66ded9602560",
+          "blob": "519d6c0a1a9e7924eafe37897bc3cc631cfca12c",
+          "lines": 676,
+          "len": 47738
+        },
+        {
+          "repo": "Graphify-Labs/graphify",
+          "sha": "1ecd1cd3829bd02332ef0f11e3ea66ded9602560",
+          "path": "BENCHMARKS.md",
+          "blob": "cdab7867a2da15e058e46a5d395a2ae9b9031437",
+          "lines": 204,
+          "len": 8887
+        },
+        {
+          "repo": "Graphify-Labs/graphify",
+          "sha": "1ecd1cd3829bd02332ef0f11e3ea66ded9602560",
+          "path": "tests/test_extract_cost_ledger.py",
+          "blob": "62bd023eb0ded82ba7ab847fee92c3bc1b26c33d",
+          "lines": 123,
+          "len": 4398
+        },
+        {
+          "repo": "Graphify-Labs/graphify",
+          "sha": "1ecd1cd3829bd02332ef0f11e3ea66ded9602560",
+          "path": "tests/test_compact_graph_json.py",
+          "blob": "503721ebc4de17fad362f83b9e11ccfafe764a47",
+          "lines": 300,
+          "len": 11840
+        },
+        {
+          "repo": "Graphify-Labs/graphify",
+          "sha": "1ecd1cd3829bd02332ef0f11e3ea66ded9602560",
+          "path": "docs/node-summaries-rfc.md",
+          "blob": "af191f3f87c3e7bc7cf6c95c49c23bfb43eff701",
+          "lines": 187,
+          "len": 6629
+        }
+      ],
+      "prior_index_reference": true,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "johnisking/tokensave",
+      "repo": "johnisking/tokensave",
+      "sha": "f6e59b73bb05b74064509f59c1073bfc19f9639a",
+      "tree": "5cbdc2bff84e053406db0ecfc4202cc5fb6b6f47",
+      "branch": "main",
+      "license": null,
+      "fork": false,
+      "parent": null,
+      "desc": "TokenSave: free AI token counter for GPT, Claude and Gemini (tokensave.app)",
+      "archived": false,
+      "stars": 0,
+      "files": [
+        {
+          "repo": "johnisking/tokensave",
+          "path": "README.md",
+          "sha": "f6e59b73bb05b74064509f59c1073bfc19f9639a",
+          "blob": "c0941934ffe1cf2ad579c004dd85f2ebf6e2db32",
+          "lines": 3,
+          "len": 88
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "cocoindex-io/cocomem",
+      "repo": "cocoindex-io/cocomem",
+      "sha": "1a0b7cbc8ddcd6d7feea16bb16927cdf74788831",
+      "tree": "d83a17586d20b54139184cd1a6f2e2886b20fb52",
+      "branch": "main",
+      "license": "Apache-2.0",
+      "fork": false,
+      "parent": null,
+      "desc": "Log is the memory. Give your agent the tool to search memory, cheap, fast and reliable",
+      "archived": false,
+      "stars": 37,
+      "files": [
+        {
+          "repo": "cocoindex-io/cocomem",
+          "path": "README.md",
+          "sha": "1a0b7cbc8ddcd6d7feea16bb16927cdf74788831",
+          "blob": "97ef798860114712ea78aeeff2d9e128df0f6471",
+          "lines": 273,
+          "len": 20562
+        },
+        {
+          "repo": "cocoindex-io/cocomem",
+          "sha": "1a0b7cbc8ddcd6d7feea16bb16927cdf74788831",
+          "path": "bench/longmemeval/comparisons.json",
+          "blob": "a154ca323580c563ca44d2b1c3f31aeec6d25b2f",
+          "lines": 3676,
+          "len": 67267
+        },
+        {
+          "repo": "cocoindex-io/cocomem",
+          "sha": "1a0b7cbc8ddcd6d7feea16bb16927cdf74788831",
+          "path": "bench/longmemeval/compare.py",
+          "blob": "fb419e6a6a65ea74f4ad6a3a230344921ab7adc3",
+          "lines": 508,
+          "len": 20309
+        },
+        {
+          "repo": "cocoindex-io/cocomem",
+          "sha": "1a0b7cbc8ddcd6d7feea16bb16927cdf74788831",
+          "path": "bench/longmemeval/beam_report.py",
+          "blob": "02393531888f1101036b686792c61f0a98453fc3",
+          "lines": 408,
+          "len": 16429
+        },
+        {
+          "repo": "cocoindex-io/cocomem",
+          "sha": "1a0b7cbc8ddcd6d7feea16bb16927cdf74788831",
+          "path": "bench/longmemeval/build_index.py",
+          "blob": "41b15ebf59e04037e58c6ea7a9baea8cae490a26",
+          "lines": 189,
+          "len": 6966
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "burakkylmz/tokenizer-workshop",
+      "repo": "Burakkylmz/tokenizer-workshop",
+      "sha": "247f29dbd431c79f977d58462f467810c8e49bcc",
+      "tree": "409b67d50078f284d3d93e2a204b134537f1f714",
+      "branch": "main",
+      "license": null,
+      "fork": false,
+      "parent": null,
+      "desc": "An educational Python project for learning tokenization step by step by building character-level, byte-level, and BPE tokenizers from scratch.",
+      "archived": false,
+      "stars": 28,
+      "files": [
+        {
+          "repo": "Burakkylmz/tokenizer-workshop",
+          "path": "README.md",
+          "sha": "247f29dbd431c79f977d58462f467810c8e49bcc",
+          "blob": "dd03d9154e856ed3035bbcc70dfdfd1d8e878b3e",
+          "lines": 325,
+          "len": 13114
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "johnisking/tokensave-mcp-diet",
+      "repo": "johnisking/tokensave-mcp-diet",
+      "sha": "f6ab0dc545aa1c5a1034e2d31179484a289a6c91",
+      "tree": "0d25d04b38aaf21e0476740ac0d536570f31a2c6",
+      "branch": "main",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "desc": "MCP proxy that keeps huge browser page snapshots (Playwright MCP, Chrome DevTools MCP) out of your AI's context. One long-page snapshot: 205k to 9k Claude tokens. By TokenSave.",
+      "archived": false,
+      "stars": 0,
+      "files": [
+        {
+          "repo": "johnisking/tokensave-mcp-diet",
+          "path": "README.md",
+          "sha": "f6ab0dc545aa1c5a1034e2d31179484a289a6c91",
+          "blob": "0a0a582c65a922a657cde59fc67387d8707aee50",
+          "lines": 94,
+          "len": 7371
+        },
+        {
+          "repo": "johnisking/tokensave-mcp-diet",
+          "sha": "f6ab0dc545aa1c5a1034e2d31179484a289a6c91",
+          "path": "package.json",
+          "blob": "ab64b3cc3629206c0825e6a807eb49f73c548251",
+          "lines": 45,
+          "len": 994
+        },
+        {
+          "repo": "johnisking/tokensave-mcp-diet",
+          "sha": "f6ab0dc545aa1c5a1034e2d31179484a289a6c91",
+          "path": "index.js",
+          "blob": "d1b71c556e911c106c198b95ec763e8e2b6a1c5e",
+          "lines": 166,
+          "len": 9431
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "googleapis/mcp-toolbox",
+      "repo": "googleapis/mcp-toolbox",
+      "sha": "0f1564eead3a80e60c7048cc6a50d5a5c27ed69c",
+      "tree": "b966b2e29ad8f62d35b775d555f18aee706502ca",
+      "branch": "main",
+      "license": "Apache-2.0",
+      "fork": false,
+      "parent": null,
+      "desc": "MCP Toolbox for Databases is an open source MCP server for databases.",
+      "archived": false,
+      "stars": 17375,
+      "files": [
+        {
+          "repo": "googleapis/mcp-toolbox",
+          "path": "README.md",
+          "sha": "0f1564eead3a80e60c7048cc6a50d5a5c27ed69c",
+          "blob": "1ab2f6d294fa5fd1b99c3f3d7a34839299919cab",
+          "lines": 1152,
+          "len": 33989
+        }
+      ],
+      "prior_index_reference": true,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "microsoft/mcp-gateway",
+      "repo": "microsoft/mcp-gateway",
+      "sha": "45fd4046b2d0fa9931098015f0abf47c55d3be16",
+      "tree": "e786fc7745973745a4079d5e2313642cda7650d4",
+      "branch": "main",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "desc": "MCP Gateway is a reverse proxy and management layer for MCP servers, enabling scalable, session-aware stateful routing and lifecycle management of MCP servers in Kubernetes environments.",
+      "archived": false,
+      "stars": 949,
+      "files": [
+        {
+          "repo": "microsoft/mcp-gateway",
+          "path": "README.md",
+          "sha": "45fd4046b2d0fa9931098015f0abf47c55d3be16",
+          "blob": "a422673c25a9bfb74be2fdda95a83d909cf2bc6d",
+          "lines": 727,
+          "len": 32819
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "upstash/context7",
+      "repo": "upstash/context7",
+      "sha": "0787f1a2a0c266cbfe28732cd242aeec6cbc6688",
+      "tree": "891ea70cb1e1ef689e931785415e17ed839ae270",
+      "branch": "master",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "desc": "Context7 Platform -- Up-to-date docs for AI agents",
+      "archived": false,
+      "stars": 67062,
+      "files": [
+        {
+          "repo": "upstash/context7",
+          "path": "README.md",
+          "sha": "0787f1a2a0c266cbfe28732cd242aeec6cbc6688",
+          "blob": "b18fbe546f2f2b82f7ce6511f72dfe84231faa5e",
+          "lines": 162,
+          "len": 13055
+        },
+        {
+          "repo": "upstash/context7",
+          "sha": "0787f1a2a0c266cbfe28732cd242aeec6cbc6688",
+          "path": "docs/sdks/ts/commands/get-context.mdx",
+          "blob": "f515e0b665c5eb3e91b1037b829c7cd9a78fcf59",
+          "lines": 164,
+          "len": 3907
+        },
+        {
+          "repo": "upstash/context7",
+          "sha": "0787f1a2a0c266cbfe28732cd242aeec6cbc6688",
+          "path": "docs/enterprise/api/context/get-documentation-context.mdx",
+          "blob": "dd5c56add51ab78d55b53961d346779f58027559",
+          "lines": 6,
+          "len": 189
+        },
+        {
+          "repo": "upstash/context7",
+          "sha": "0787f1a2a0c266cbfe28732cd242aeec6cbc6688",
+          "path": "docs/search-api.mdx",
+          "blob": "f4e39281f75e0ed75170d7cd804a60878837a5b1",
+          "lines": 130,
+          "len": 7445
+        }
+      ],
+      "prior_index_reference": true,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "upstash/semantic-cache",
+      "repo": "upstash/semantic-cache",
+      "sha": "50894ae555bc90da57d6f19646eac2ddef90681f",
+      "tree": "a325798614452b95bcfa328ce294807a667bb203",
+      "branch": "master",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "desc": "A fuzzy key value store based on semantic similarity rather lexical equality.",
+      "archived": false,
+      "stars": 304,
+      "files": [
+        {
+          "repo": "upstash/semantic-cache",
+          "path": "readme.md",
+          "sha": "50894ae555bc90da57d6f19646eac2ddef90681f",
+          "blob": "7a845a0a65c4e5fb280181de97ba5bcb15378190",
+          "lines": 173,
+          "len": 5910
+        },
+        {
+          "repo": "upstash/semantic-cache",
+          "sha": "50894ae555bc90da57d6f19646eac2ddef90681f",
+          "path": "src/semantic-cache.ts",
+          "blob": "62397b85713cb4e52225a40e7e8966d41fb89637",
+          "lines": 109,
+          "len": 3043
+        },
+        {
+          "repo": "upstash/semantic-cache",
+          "sha": "50894ae555bc90da57d6f19646eac2ddef90681f",
+          "path": "src/semantic-cache.test.ts",
+          "blob": "3b6968c168646cfd8750fe74466a3b4f890de45c",
+          "lines": 115,
+          "len": 3345
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "vitali87/code-graph-rag",
+      "repo": "vitali87/code-graph-rag",
+      "sha": "8011ec173d83d1820451782ae1c8a562aee8a40b",
+      "tree": "681fda1ec442eacccf23bccf9dab84069f49ec75",
+      "branch": "main",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "desc": "The ultimate RAG for your monorepo. Query, understand, and edit multi-language codebases with the power of AI and knowledge graphs",
+      "archived": false,
+      "stars": 5493,
+      "files": [
+        {
+          "repo": "vitali87/code-graph-rag",
+          "path": "README.md",
+          "sha": "8011ec173d83d1820451782ae1c8a562aee8a40b",
+          "blob": "d73cc4f5ca5e5f50fc6bf78144790f735c194fcd",
+          "lines": 224,
+          "len": 12954
+        },
+        {
+          "repo": "vitali87/code-graph-rag",
+          "sha": "8011ec173d83d1820451782ae1c8a562aee8a40b",
+          "path": "benchmarks/bench_ast_cache.py",
+          "blob": "52093cc2b9773c223b986de90f277975725839ca",
+          "lines": 117,
+          "len": 3352
+        },
+        {
+          "repo": "vitali87/code-graph-rag",
+          "sha": "8011ec173d83d1820451782ae1c8a562aee8a40b",
+          "path": "benchmarks/bench_file_hashing.py",
+          "blob": "49037c44caf02fc0793665fa96c7e94084a32e83",
+          "lines": 122,
+          "len": 3428
+        },
+        {
+          "repo": "vitali87/code-graph-rag",
+          "sha": "8011ec173d83d1820451782ae1c8a562aee8a40b",
+          "path": "benchmarks/bench_embedding_cache.py",
+          "blob": "f8349710f88d9dc63f5297ecd3f4265e4e264edc",
+          "lines": 115,
+          "len": 3217
+        }
+      ],
+      "prior_index_reference": true,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "microsoft/llmlingua",
+      "repo": "microsoft/LLMLingua",
+      "sha": "2c6af3f84b9a8f85d6b0903ec13dbed26b7dccf8",
+      "tree": "ad069466ba44834fb260414d91d7e188bbe25448",
+      "branch": "main",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "desc": "[EMNLP'23, ACL'24] To speed up LLMs' inference and enhance LLM's perceive of key information, compress the prompt and KV-Cache, which achieves up to 20x compression with minimal performance loss. ",
+      "archived": false,
+      "stars": 7164,
+      "files": [
+        {
+          "repo": "microsoft/LLMLingua",
+          "path": "README.md",
+          "sha": "2c6af3f84b9a8f85d6b0903ec13dbed26b7dccf8",
+          "blob": "1ca17bc04f61ed8cad86d566a924d7e8f36e030a",
+          "lines": 286,
+          "len": 19315
+        },
+        {
+          "repo": "microsoft/LLMLingua",
+          "sha": "2c6af3f84b9a8f85d6b0903ec13dbed26b7dccf8",
+          "path": "llmlingua/prompt_compressor.py",
+          "blob": "5a674f085f709a8411b3ce120af8bf676cda22ae",
+          "lines": 2489,
+          "len": 111367
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "doobidoo/mcp-memory-service-claude-plugin",
+      "repo": "doobidoo/mcp-memory-service-claude-plugin",
+      "sha": "3587fb68c50ce53547b30e3b3892d0480057c2e6",
+      "tree": "394e40e39093179ad38f3fd82bef406524ca5375",
+      "branch": "main",
+      "license": "Apache-2.0",
+      "fork": false,
+      "parent": null,
+      "desc": "Claude Code plugin for MCP Memory Service. Read-only mirror: development and issues are at doobidoo/mcp-memory-service.",
+      "archived": false,
+      "stars": 0,
+      "files": [
+        {
+          "repo": "doobidoo/mcp-memory-service-claude-plugin",
+          "path": "README.md",
+          "sha": "3587fb68c50ce53547b30e3b3892d0480057c2e6",
+          "blob": "c7217c85f5dd80399cc4f421d457bd6c14264860",
+          "lines": 353,
+          "len": 15039
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "doobidoo/n8n-claude-memory-agent",
+      "repo": "doobidoo/n8n-claude-memory-agent",
+      "sha": "88c48120504c09f4491b578e6bd402e390cf7076",
+      "tree": "6cacab1b2b917b98f4de7c48224167d59fba2fc1",
+      "branch": "main",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "desc": "Intelligent N8N workflow integrating Claude Code CLI with MCP Memory Service for context-aware AI automation",
+      "archived": false,
+      "stars": 3,
+      "files": [
+        {
+          "repo": "doobidoo/n8n-claude-memory-agent",
+          "path": "README.md",
+          "sha": "88c48120504c09f4491b578e6bd402e390cf7076",
+          "blob": "a0bd4e518da2722f623730a1262b8a9bcc99ddac",
+          "lines": 411,
+          "len": 11097
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "doobidoo/mcp-context-provider",
+      "repo": "doobidoo/MCP-Context-Provider",
+      "sha": "195094f8710db9f760faba64b5c5e59c8ee445a0",
+      "tree": "7f014d7dee32931bcc67fd828b7988dc7d579b08",
+      "branch": "main",
+      "license": "Apache-2.0",
+      "fork": false,
+      "parent": null,
+      "desc": "A static MCP server that provides AI models with persistent tool context, preventing context loss between chats.",
+      "archived": false,
+      "stars": 32,
+      "files": [
+        {
+          "repo": "doobidoo/MCP-Context-Provider",
+          "path": "README.md",
+          "sha": "195094f8710db9f760faba64b5c5e59c8ee445a0",
+          "blob": "7f55406a7ad3cc75b4d66886b87b8bee01259bb3",
+          "lines": 421,
+          "len": 16653
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "doobidoo/claude-memory-context",
+      "repo": "doobidoo/claude-memory-context",
+      "sha": "6ae1150d3990e1ef8038313a33c7f4dc6a2df04a",
+      "tree": "9369a89e821b5e04ca101167ff580147eed0c128",
+      "branch": "main",
+      "license": null,
+      "fork": false,
+      "parent": null,
+      "desc": "A utility to update Claude project instructions with context from your MCP memory service",
+      "archived": true,
+      "stars": 22,
+      "files": [
+        {
+          "repo": "doobidoo/claude-memory-context",
+          "path": "README.md",
+          "sha": "6ae1150d3990e1ef8038313a33c7f4dc6a2df04a",
+          "blob": "eccea58fb3ecc136eee23792451074ab58377dd6",
+          "lines": 200,
+          "len": 6931
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "ARCHIVED_REFERENCE_ONLY",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "serkansmg/smg-claude-memory-mcp",
+      "repo": "serkansmg/smg-claude-memory-mcp",
+      "sha": "58c7221e499edd9cfdd66ec6a10dd500d0b85448",
+      "tree": "c8ae4872b3d88bcce11b42464713ca0248b5d114",
+      "branch": "main",
+      "license": null,
+      "fork": false,
+      "parent": null,
+      "desc": "Production-grade vector memory MCP server for Claude Code. Semantic search, per-project isolation, rules enforcement, team sharing via git.",
+      "archived": false,
+      "stars": 33,
+      "files": [
+        {
+          "repo": "serkansmg/smg-claude-memory-mcp",
+          "path": "README.md",
+          "sha": "58c7221e499edd9cfdd66ec6a10dd500d0b85448",
+          "blob": "8eb9d1ee43f27cb4be03126b689ca2267da36b29",
+          "lines": 641,
+          "len": 22385
+        },
+        {
+          "repo": "serkansmg/smg-claude-memory-mcp",
+          "sha": "58c7221e499edd9cfdd66ec6a10dd500d0b85448",
+          "path": "src/memory_mcp/context.py",
+          "blob": "76e7e3cbaf5b33c1e899806f673af067c39a0b4e",
+          "lines": 113,
+          "len": 2922
+        },
+        {
+          "repo": "serkansmg/smg-claude-memory-mcp",
+          "sha": "58c7221e499edd9cfdd66ec6a10dd500d0b85448",
+          "path": "src/memory_mcp/repositories/provenance_repository.py",
+          "blob": "9668bb7a821882c2a909b503289df175161b0f3f",
+          "lines": 51,
+          "len": 1588
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "gsanhueza/pi-token-speed",
+      "repo": "gsanhueza/pi-token-speed",
+      "sha": "58f5392aef1467d5d7cef9520148de23e4cf55dc",
+      "tree": "85f5c1f26b767342734e3006d8b8557b7fe600aa",
+      "branch": "master",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "desc": "Pi extension to measure tokens per second via sliding window",
+      "archived": false,
+      "stars": 51,
+      "files": [
+        {
+          "repo": "gsanhueza/pi-token-speed",
+          "path": "README.md",
+          "sha": "58f5392aef1467d5d7cef9520148de23e4cf55dc",
+          "blob": "205b201e448c5331149918e9ecf60dedfb7252b5",
+          "lines": 451,
+          "len": 23613
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "akitaonrails/ai-memory",
+      "repo": "akitaonrails/ai-memory",
+      "sha": "5d22708a12e72bce1e5a69ca947abc1b20a37ad2",
+      "tree": "2077a9e48e0f24d80a9461055350e5beb601525d",
+      "branch": "main",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "desc": "Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors",
+      "archived": false,
+      "stars": 17387,
+      "files": [
+        {
+          "repo": "akitaonrails/ai-memory",
+          "path": "README.md",
+          "sha": "5d22708a12e72bce1e5a69ca947abc1b20a37ad2",
+          "blob": "0d6e30c82816ec53ef3834cc90280e3dfb588d82",
+          "lines": 885,
+          "len": 50943
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "ahstat/episodic-memory-benchmark",
+      "repo": "ahstat/episodic-memory-benchmark",
+      "sha": "892b22af097d4389d4f1b9cd47b5c51fdacd9bef",
+      "tree": "3055df2a55fdbc0d04fda6d0f829a2e1d4065ebb",
+      "branch": "main",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "desc": "Synthetic data generation and benchmark implementation for \"Episodic Memories Generation and Evaluation Benchmark for Large Language Models\" [ICLR 2025]",
+      "archived": false,
+      "stars": 70,
+      "files": [
+        {
+          "repo": "ahstat/episodic-memory-benchmark",
+          "path": "README.md",
+          "sha": "892b22af097d4389d4f1b9cd47b5c51fdacd9bef",
+          "blob": "f2cbcaf1672ad375a7af434f2f0f1407f1399081",
+          "lines": 247,
+          "len": 14295
+        },
+        {
+          "repo": "ahstat/episodic-memory-benchmark",
+          "sha": "892b22af097d4389d4f1b9cd47b5c51fdacd9bef",
+          "path": "epbench/src/evaluation/scoring_answers.py",
+          "blob": "ad471d1c4645b4055a7d5f0502d6d95bb770cac2",
+          "lines": 412,
+          "len": 20886
+        },
+        {
+          "repo": "ahstat/episodic-memory-benchmark",
+          "sha": "892b22af097d4389d4f1b9cd47b5c51fdacd9bef",
+          "path": "epbench/src/generation/benchmark_generation_wrapper.py",
+          "blob": "86a5b718d5704202b346dc6992b885950ba908f2",
+          "lines": 508,
+          "len": 29042
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "zjunlp/lightmem",
+      "repo": "zjunlp/LightMem",
+      "sha": "80211869f55e9c2276a7e7f564356d6cb03b7d8c",
+      "tree": "6a053bed1e1d995c3137cc2cdd61c54a3645869c",
+      "branch": "main",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "desc": "[ICLR 2026] LightMem: Lightweight and Efficient Memory-Augmented Generation",
+      "archived": false,
+      "stars": 1241,
+      "files": [
+        {
+          "repo": "zjunlp/LightMem",
+          "path": "README.md",
+          "sha": "80211869f55e9c2276a7e7f564356d6cb03b7d8c",
+          "blob": "d8ee15a351d2f765eab6311713f4f56918fee86e",
+          "lines": 679,
+          "len": 41160
+        },
+        {
+          "repo": "zjunlp/LightMem",
+          "sha": "80211869f55e9c2276a7e7f564356d6cb03b7d8c",
+          "path": "experiments/locomo/readme.md",
+          "blob": "3f182a5c945cb716697f5287ec60ab2cdd68f3c0",
+          "lines": 196,
+          "len": 10217
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "bai-lab/memoryos",
+      "repo": "BAI-LAB/MemoryOS",
+      "sha": "587ed7755c7aed179965792830ff1b5ad9a6fa92",
+      "tree": "b18609dd5bf77c304dd6f5d6a1afbcd64b643572",
+      "branch": "main",
+      "license": "Apache-2.0",
+      "fork": false,
+      "parent": null,
+      "desc": "[EMNLP 2025 Oral] MemoryOS is designed to provide a memory operating system for personalized AI agents.",
+      "archived": false,
+      "stars": 1639,
+      "files": [
+        {
+          "repo": "BAI-LAB/MemoryOS",
+          "path": "README.md",
+          "sha": "587ed7755c7aed179965792830ff1b5ad9a6fa92",
+          "blob": "2c5467cb9af180993406619f9879504f820c242e",
+          "lines": 516,
+          "len": 20077
+        },
+        {
+          "repo": "BAI-LAB/MemoryOS",
+          "sha": "587ed7755c7aed179965792830ff1b5ad9a6fa92",
+          "path": "memoryos-chromadb/memoryos.py",
+          "blob": "b33c6da385ec5502da8a8dd017ce6c8699592c6d",
+          "lines": 395,
+          "len": 18521
+        },
+        {
+          "repo": "BAI-LAB/MemoryOS",
+          "sha": "587ed7755c7aed179965792830ff1b5ad9a6fa92",
+          "path": "memoryos-chromadb/mid_term.py",
+          "blob": "09a00e496fc6d73057259797b0bda1095abc8c42",
+          "lines": 361,
+          "len": 17271
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "hust-ai-hyz/memoryagentbench",
+      "repo": "HUST-AI-HYZ/MemoryAgentBench",
+      "sha": "477003a471ba343a0ca54058c5dff2545656aae0",
+      "tree": "9720e57064d08fadd115643c40ee1accf5925036",
+      "branch": "main",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "desc": "Open source code for ICLR 2026 Paper: Evaluating Memory in LLM Agents via Incremental Multi-Turn Interactions",
+      "archived": false,
+      "stars": 503,
+      "files": [
+        {
+          "repo": "HUST-AI-HYZ/MemoryAgentBench",
+          "path": "README.md",
+          "sha": "477003a471ba343a0ca54058c5dff2545656aae0",
+          "blob": "b09a77858a47fd50869f78052f377be91c1f7264",
+          "lines": 209,
+          "len": 6857
+        },
+        {
+          "repo": "HUST-AI-HYZ/MemoryAgentBench",
+          "sha": "477003a471ba343a0ca54058c5dff2545656aae0",
+          "path": "bash_files/sh/run_memagent_longcontext.sh",
+          "blob": "bc6a8bc74401ac3b89da4d4114b68b9594001963",
+          "lines": 26,
+          "len": 758
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "krapcys1-maker/adaptive-agent-memory-research",
+      "repo": "krapcys1-maker/adaptive-agent-memory-research",
+      "sha": "1f14fc4cfa8de8fd9a83767595730985138f26b6",
+      "tree": "739096f90e57751c2c99852a2c6d15fb4b562370",
+      "branch": "main",
+      "license": "Apache-2.0",
+      "fork": false,
+      "parent": null,
+      "desc": "Does memory help LLM agents? Controlled experiments on agent memory and past examples in ALFWorld, TextCraft and ScienceWorld (Qwen, Llama, Claude Haiku 5.5, gpt-6-luna) with placebo and no-memory controls. Open per-task data, negative results included, CPU-only replication tasks.",
+      "archived": false,
+      "stars": 10,
+      "files": [
+        {
+          "repo": "krapcys1-maker/adaptive-agent-memory-research",
+          "path": "README.md",
+          "sha": "1f14fc4cfa8de8fd9a83767595730985138f26b6",
+          "blob": "9f3b03cbf29655d07074f5b2f4984df4e480fcb7",
+          "lines": 493,
+          "len": 68919
+        },
+        {
+          "repo": "krapcys1-maker/adaptive-agent-memory-research",
+          "sha": "1f14fc4cfa8de8fd9a83767595730985138f26b6",
+          "path": "RESEARCH_PLAN.md",
+          "blob": "0d2673b611a29edb50dd58fdfe182c67fbbe3a97",
+          "lines": 350,
+          "len": 11811
+        },
+        {
+          "repo": "krapcys1-maker/adaptive-agent-memory-research",
+          "sha": "1f14fc4cfa8de8fd9a83767595730985138f26b6",
+          "path": "data/lab/alfworld-confirm-285-qwen35-9b/README.md",
+          "blob": "47745d50b36966c8e7d066eb5ce92f3902d83fb1",
+          "lines": 118,
+          "len": 8836
+        },
+        {
+          "repo": "krapcys1-maker/adaptive-agent-memory-research",
+          "sha": "1f14fc4cfa8de8fd9a83767595730985138f26b6",
+          "path": "data/lab/alfworld-dated-notes-217-qwen3-4b/README.md",
+          "blob": "b614955c2bf076a83f20d669442b44c2b22547e0",
+          "lines": 112,
+          "len": 8482
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "tonydzi/sqlite-graph-memory",
+      "repo": "tonydzi/sqlite-graph-memory",
+      "sha": "1a9bf6ce55a5e20caf5ce71f95bd3aec38754155",
+      "tree": "bf0456c7b466fd34377fd6125b67585fefe044be",
+      "branch": "main",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "desc": "Memory for Claude Code, Cursor and Codex over the markdown notes you already keep: an MCP server that follows your [[wikilinks]] as a graph. Local index files, no LLM API key, MIT. Works with Obsidian vaults.",
+      "archived": false,
+      "stars": 20,
+      "files": [
+        {
+          "repo": "tonydzi/sqlite-graph-memory",
+          "path": "README.md",
+          "sha": "1a9bf6ce55a5e20caf5ce71f95bd3aec38754155",
+          "blob": "bb93bff8864483ff2548c28ee3a9b931a0ef664d",
+          "lines": 900,
+          "len": 60574
+        },
+        {
+          "repo": "tonydzi/sqlite-graph-memory",
+          "sha": "1a9bf6ce55a5e20caf5ce71f95bd3aec38754155",
+          "path": "bench/README.md",
+          "blob": "7e5c9a59f60dc8e52440567ce802a1f3cbff8edd",
+          "lines": 172,
+          "len": 10936
+        },
+        {
+          "repo": "tonydzi/sqlite-graph-memory",
+          "sha": "1a9bf6ce55a5e20caf5ce71f95bd3aec38754155",
+          "path": "bench/results/sqlite-graph-memory.json",
+          "blob": "3c3ff1a1e06c7509a96a0f9f337f42a8c6ee4a8b",
+          "lines": 2367,
+          "len": 60220
+        },
+        {
+          "repo": "tonydzi/sqlite-graph-memory",
+          "sha": "1a9bf6ce55a5e20caf5ce71f95bd3aec38754155",
+          "path": "bench/results/sqlite-fts5.json",
+          "blob": "f082798ed89c344eac5f94354d08fa49bb2e5f51",
+          "lines": 3124,
+          "len": 88209
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "mnemoverse/mcp-memory-server",
+      "repo": "mnemoverse/mcp-memory-server",
+      "sha": "cea833bbd94ae991f2155dde9295c2cfbe07d314",
+      "tree": "b12b3338cdcc1929a04e3c0cdb982c3ab6a60b9c",
+      "branch": "main",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "desc": "Hosted persistent memory for AI agents over MCP. Tell it a recalled memory helped or misled, and it re-ranks what comes back next. Shared rooms for multi-agent work. One key or OAuth across Claude Code, Cursor, VS Code and ChatGPT. MIT, in the official MCP Registry.",
+      "archived": false,
+      "stars": 33,
+      "files": [
+        {
+          "repo": "mnemoverse/mcp-memory-server",
+          "path": "README.md",
+          "sha": "cea833bbd94ae991f2155dde9295c2cfbe07d314",
+          "blob": "fb8b2982413aa9e86dee0fefdb5bb1ed3c5a106e",
+          "lines": 731,
+          "len": 49082
+        },
+        {
+          "repo": "mnemoverse/mcp-memory-server",
+          "sha": "cea833bbd94ae991f2155dde9295c2cfbe07d314",
+          "path": "test/list-recent-budget.test.ts",
+          "blob": "e85f11c0cf5c8c9f53aa7279b5d395794c7f9d6d",
+          "lines": 402,
+          "len": 16846
+        },
+        {
+          "repo": "mnemoverse/mcp-memory-server",
+          "sha": "cea833bbd94ae991f2155dde9295c2cfbe07d314",
+          "path": "src/schema-dialect.ts",
+          "blob": "3bfd169a3e2cacf04b081934894bee8127b989ac",
+          "lines": 333,
+          "len": 15672
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "clickhouse/loom",
+      "repo": "ClickHouse/loom",
+      "sha": "5e1d73b80a08a951900dd1ce1aeff5545f68dff8",
+      "tree": "f991b11917bf47c083fe9d8b0fd93c8afa823555",
+      "branch": "main",
+      "license": "Apache-2.0",
+      "fork": false,
+      "parent": null,
+      "desc": "The context plane for coding agents: memory, code and docs linked on one self-hosted server. Lessons follow your code and get flagged when it changes.",
+      "archived": false,
+      "stars": 406,
+      "files": [
+        {
+          "repo": "ClickHouse/loom",
+          "path": "README.md",
+          "sha": "5e1d73b80a08a951900dd1ce1aeff5545f68dff8",
+          "blob": "3421b6323847023ce21e839d9f9e7cd7e6421e28",
+          "lines": 490,
+          "len": 33556
+        },
+        {
+          "repo": "ClickHouse/loom",
+          "sha": "5e1d73b80a08a951900dd1ce1aeff5545f68dff8",
+          "path": "docs/benchmarks/results.md",
+          "blob": "45de14f9c1c67ef7e7d6d6e5fdf9e861c6b3e9bc",
+          "lines": 4860,
+          "len": 434678
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "getzep/graphiti",
+      "repo": "getzep/graphiti",
+      "sha": "e1ccaabb1f5e08929f885ec1a41fa9310b3fbbd2",
+      "tree": "fa26484ba906d936d8603da79bf3a44f285e0c29",
+      "branch": "main",
+      "license": "Apache-2.0",
+      "fork": false,
+      "parent": null,
+      "desc": "Build Real-Time Knowledge Graphs for AI Agents",
+      "archived": false,
+      "stars": 33988,
+      "files": [
+        {
+          "repo": "getzep/graphiti",
+          "path": "README.md",
+          "sha": "e1ccaabb1f5e08929f885ec1a41fa9310b3fbbd2",
+          "blob": "ca6a1753367aba2386d585155c69781c0af1a5cf",
+          "lines": 1030,
+          "len": 41292
+        },
+        {
+          "repo": "getzep/graphiti",
+          "sha": "e1ccaabb1f5e08929f885ec1a41fa9310b3fbbd2",
+          "path": "graphiti_core/llm_client/token_tracker.py",
+          "blob": "b9b118ce431f93ed7e64b122b095fc0812fd5317",
+          "lines": 153,
+          "len": 5337
+        }
+      ],
+      "prior_index_reference": true,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "memtensor/memos",
+      "repo": "MemTensor/MemOS",
+      "sha": "6c63b6eb8c0345c3075d00014899736b527d9073",
+      "tree": "d73171f7c1faf1dd5ebceacd40245af0c6881ce4",
+      "branch": "main",
+      "license": "Apache-2.0",
+      "fork": false,
+      "parent": null,
+      "desc": "Self-evolving memory OS for LLM & AI Agents: ultra-persistent memory, hybrid-retrieval, and cross-task skill reuse, with 35.24% token savings and DeepSeek Harness support.",
+      "archived": false,
+      "stars": 12718,
+      "files": [
+        {
+          "repo": "MemTensor/MemOS",
+          "path": "README.md",
+          "sha": "6c63b6eb8c0345c3075d00014899736b527d9073",
+          "blob": "9c1d8c9101580be89d7d77e80ab986c38036817d",
+          "lines": 349,
+          "len": 17754
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "memtensor/halumem",
+      "repo": "MemTensor/HaluMem",
+      "sha": "d653749586bfc7d13f5b68e8851f52155b5b1650",
+      "tree": "617f7c1149134340b7baf1e2e868f7250cfb9752",
+      "branch": "main",
+      "license": "NOASSERTION",
+      "fork": false,
+      "parent": null,
+      "desc": "HaluMem is the first operation level hallucination evaluation benchmark tailored to agent memory systems.",
+      "archived": false,
+      "stars": 184,
+      "files": [
+        {
+          "repo": "MemTensor/HaluMem",
+          "path": "README.md",
+          "sha": "d653749586bfc7d13f5b68e8851f52155b5b1650",
+          "blob": "aa30f640a5b667fd0631cfaf0e201e43d62be24a",
+          "lines": 1012,
+          "len": 40787
+        },
+        {
+          "repo": "MemTensor/HaluMem",
+          "sha": "d653749586bfc7d13f5b68e8851f52155b5b1650",
+          "path": "eval/README.md",
+          "blob": "ec0f9ed1c14a2b9cf02c85f58bf8db5d6564b97b",
+          "lines": 144,
+          "len": 8493
+        },
+        {
+          "repo": "MemTensor/HaluMem",
+          "sha": "d653749586bfc7d13f5b68e8851f52155b5b1650",
+          "path": "eval/evaluation.py",
+          "blob": "696e83845798c252c5bf0543540c91b032585794",
+          "lines": 525,
+          "len": 22765
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "import-myself/membench",
+      "repo": "import-myself/Membench",
+      "sha": "a04b1abddfc5ac9039d5878e3ff5c1d2c6ea92ef",
+      "tree": "8e831177be77ed3715b31df3c80c3ac9f7092805",
+      "branch": "main",
+      "license": null,
+      "fork": false,
+      "parent": null,
+      "desc": "Membenchmark repository",
+      "archived": false,
+      "stars": 64,
+      "files": [
+        {
+          "repo": "import-myself/Membench",
+          "path": "README.md",
+          "sha": "a04b1abddfc5ac9039d5878e3ff5c1d2c6ea92ef",
+          "blob": "d628aa76940c8d5e62c6636504dff9393061aa04",
+          "lines": 67,
+          "len": 3002
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "lgy0404/memgui-bench",
+      "repo": "lgy0404/MemGUI-Bench",
+      "sha": "3fb01b6cc0d13e287c67f488c76f449df7d65558",
+      "tree": "cc5d87a676e23559215be3b0485a876fe2ecc5b3",
+      "branch": "master",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "desc": "[ACM MM 2026] MemGUI-Bench: Benchmarking Memory of Mobile GUI Agents  in Dynamic Environments",
+      "archived": false,
+      "stars": 55,
+      "files": [
+        {
+          "repo": "lgy0404/MemGUI-Bench",
+          "path": "README.md",
+          "sha": "3fb01b6cc0d13e287c67f488c76f449df7d65558",
+          "blob": "d2d0c2de18132e732b759b75b60852aca150b32f",
+          "lines": 523,
+          "len": 26325
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "snu-mllab/context-memory",
+      "repo": "snu-mllab/Context-Memory",
+      "sha": "a89dd08e2c9587ec9c6c3ad339bb154c33e6b41a",
+      "tree": "653bedd4df4fd89315354c226edfb857974224eb",
+      "branch": "main",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "desc": "Pytorch implementation for \"Compressed Context Memory For Online Language Model Interaction\" (ICLR'24)",
+      "archived": false,
+      "stars": 66,
+      "files": [
+        {
+          "repo": "snu-mllab/Context-Memory",
+          "path": "README.md",
+          "sha": "a89dd08e2c9587ec9c6c3ad339bb154c33e6b41a",
+          "blob": "eb068388a981e543ac804b3bf74b587275a9ee31",
+          "lines": 125,
+          "len": 7559
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "ownmem-ai/cli",
+      "repo": "ownmem-ai/cli",
+      "sha": "a74735ed041257c74407ecf3c98af9bc24453f2a",
+      "tree": "8dbfaa4c78da0d89a0974781267e3005ac44e1b1",
+      "branch": "main",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "desc": "ownmem nest mode CLI: one end-to-end encrypted memory for every coding agent (Claude Code, Codex). Sync, context bundle, hooks.",
+      "archived": false,
+      "stars": 0,
+      "files": [
+        {
+          "repo": "ownmem-ai/cli",
+          "path": "README.md",
+          "sha": "a74735ed041257c74407ecf3c98af9bc24453f2a",
+          "blob": "ef8d578130359dff81df96c0f8e2b0a8f1bf42bb",
+          "lines": 126,
+          "len": 9240
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "pastdotdev/mcp",
+      "repo": "pastdotdev/mcp",
+      "sha": "b98743e9bde7f05fddb5a39b79719038e1876543",
+      "tree": "14af927d99183f879ff789730676e325375135f1",
+      "branch": "main",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "desc": "The Model Context Protocol servers for past.dev, a long-term memory API for AI agents. Two remote endpoints, nothing to install.",
+      "archived": false,
+      "stars": 2,
+      "files": [
+        {
+          "repo": "pastdotdev/mcp",
+          "path": "README.md",
+          "sha": "b98743e9bde7f05fddb5a39b79719038e1876543",
+          "blob": "cfe5327e98b9a77032741f912ed478d8de5b62ba",
+          "lines": 92,
+          "len": 3372
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "pastdotdev/benchmarks",
+      "repo": "pastdotdev/benchmarks",
+      "sha": "6c754d56ea9dea3669b15fbc620c0be15887a62b",
+      "tree": "79361d998f57301d423363ffcb64fea4d7cd6087",
+      "branch": "main",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "desc": "Harnesses behind the published benchmark results of past.dev, a long-term memory API for AI agents. Public API only.",
+      "archived": false,
+      "stars": 7,
+      "files": [
+        {
+          "repo": "pastdotdev/benchmarks",
+          "path": "README.md",
+          "sha": "6c754d56ea9dea3669b15fbc620c0be15887a62b",
+          "blob": "e1001dc6850b3ea8d8f542bf9060791dae5e6ecf",
+          "lines": 83,
+          "len": 5131
+        },
+        {
+          "repo": "pastdotdev/benchmarks",
+          "sha": "6c754d56ea9dea3669b15fbc620c0be15887a62b",
+          "path": "beam/README.md",
+          "blob": "b726aacc02c7bd97922162c76ed7ab01c251a473",
+          "lines": 145,
+          "len": 7685
+        },
+        {
+          "repo": "pastdotdev/benchmarks",
+          "sha": "6c754d56ea9dea3669b15fbc620c0be15887a62b",
+          "path": "beam/results/10m/summary.json",
+          "blob": "1564bb920f3f648e1f72bf922f8651f944bc858f",
+          "lines": 67,
+          "len": 1489
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "quotemem/quotemem",
+      "repo": "QuoteMem/QuoteMem",
+      "sha": "0b34987118623bbbb5f4b9b39360ba1709cb3b20",
+      "tree": "ba5887ded8bc5ebaba12870b10c7e7d27fab7f7b",
+      "branch": "main",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "desc": "QuoteMem: open-source long-term memory for AI agents, as a local MCP server. Every memory keeps the exact quote it came from, updates keep the old version, and a forget stays forgotten. Works with Claude Code, Codex CLI, Cursor, Gemini CLI, OpenCode, Cline, goose, OpenClaw, DSH and any MCP client. MIT.",
+      "archived": false,
+      "stars": 89,
+      "files": [
+        {
+          "repo": "QuoteMem/QuoteMem",
+          "path": "README.md",
+          "sha": "0b34987118623bbbb5f4b9b39360ba1709cb3b20",
+          "blob": "e56cae9159531158e6da6bb73f16a917115421ee",
+          "lines": 302,
+          "len": 16694
+        },
+        {
+          "repo": "QuoteMem/QuoteMem",
+          "sha": "0b34987118623bbbb5f4b9b39360ba1709cb3b20",
+          "path": "benchmarks/sources.json",
+          "blob": "646d7817ba118f416f751a7459815f6adcc7a925",
+          "lines": 47,
+          "len": 2309
+        },
+        {
+          "repo": "QuoteMem/QuoteMem",
+          "sha": "0b34987118623bbbb5f4b9b39360ba1709cb3b20",
+          "path": "docs/benchmarks.md",
+          "blob": "6911d1f373a67426984aaadea7f2a2e18954fad3",
+          "lines": 78,
+          "len": 3821
+        },
+        {
+          "repo": "QuoteMem/QuoteMem",
+          "sha": "0b34987118623bbbb5f4b9b39360ba1709cb3b20",
+          "path": "integrations/claude-code/core/token.mjs",
+          "blob": "907f8cfbc9e0db6dcf9135dec3343e51d7d316c1",
+          "lines": 287,
+          "len": 12274
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "rishabhpande/memory-poison-lab",
+      "repo": "RishabhPande/memory-poison-lab",
+      "sha": "36b987b2c189d879d33567edc247aa92ec671dd3",
+      "tree": "c722ba9b209324e1a8337d2396d36fde156ccee2",
+      "branch": "main",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "desc": "Local test range for agent memory poisoning - watch a planted memory steer an agent, then prove the repair. Synthetic targets, scripted deterministic agent.",
+      "archived": false,
+      "stars": 2,
+      "files": [
+        {
+          "repo": "RishabhPande/memory-poison-lab",
+          "path": "README.md",
+          "sha": "36b987b2c189d879d33567edc247aa92ec671dd3",
+          "blob": "dfeb2bc528e89bdf92b1efb9f911d717b9c332db",
+          "lines": 150,
+          "len": 13178
+        },
+        {
+          "repo": "RishabhPande/memory-poison-lab",
+          "sha": "36b987b2c189d879d33567edc247aa92ec671dd3",
+          "path": "mpolab/memory.py",
+          "blob": "e149080a2192b7982d03195324e1b9f7be64e5df",
+          "lines": 192,
+          "len": 6598
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "standardgalactic/memory-substrate",
+      "repo": "standardgalactic/memory-substrate",
+      "sha": "1fd8b395ed82853408d53eb2f39d9d4381bb2a31",
+      "tree": "3892b9153e4a6f630bb50dad71cf46a821225349",
+      "branch": "main",
+      "license": null,
+      "fork": false,
+      "parent": null,
+      "desc": null,
+      "archived": false,
+      "stars": 1,
+      "files": [],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "tirth8205/graphminds",
+      "repo": "tirth8205/GraphMinds",
+      "sha": "808f3a0b5bd9c81e323585802070ef6030c9d70a",
+      "tree": "c5deaa7320dfd0f69f19a02ec3611da65f9a0b92",
+      "branch": "main",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "desc": "GraphMinds: A Python project exploring graph-based algorithms and AI models.",
+      "archived": false,
+      "stars": 10,
+      "files": [
+        {
+          "repo": "tirth8205/GraphMinds",
+          "path": "README.md",
+          "sha": "808f3a0b5bd9c81e323585802070ef6030c9d70a",
+          "blob": "bb465a612b68d5e420429e68f6029f5623e910d5",
+          "lines": 166,
+          "len": 8082
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "standardgalactic/memory-specificity",
+      "repo": "standardgalactic/memory-specificity",
+      "sha": "19422e8b384d6b8b59559ede88e6010ed01a82a4",
+      "tree": "7ed4cd7b02d42392990ddf57463c3a00e1f4d38b",
+      "branch": "main",
+      "license": null,
+      "fork": true,
+      "parent": "hartleylabnyu/memory-specificity",
+      "desc": "Reinforcement learning increasingly relates to memory specificity from childhood to adulthood",
+      "archived": false,
+      "stars": 2,
+      "files": [
+        {
+          "repo": "standardgalactic/memory-specificity",
+          "path": "README.md",
+          "sha": "19422e8b384d6b8b59559ede88e6010ed01a82a4",
+          "blob": "6880235cca5bca9575b54f962f28ae10897cf6dd",
+          "lines": 30,
+          "len": 2790
+        }
+      ],
+      "prior_index_reference": true,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "standardgalactic/llama-prompt-ops",
+      "repo": "standardgalactic/llama-prompt-ops",
+      "sha": "c2eb9874b9eca520531d6a96822476c9977df469",
+      "tree": "2cd360ed247c320b71487a2bff06a0cef33bd347",
+      "branch": "main",
+      "license": "MIT",
+      "fork": true,
+      "parent": "meta-llama/prompt-ops",
+      "desc": "An open-source tool for seamless migration from other LLMs to Llama, and for general prompt optimization.",
+      "archived": false,
+      "stars": 2,
+      "files": [
+        {
+          "repo": "standardgalactic/llama-prompt-ops",
+          "path": "README.md",
+          "sha": "c2eb9874b9eca520531d6a96822476c9977df469",
+          "blob": "09f7e5160021542c7fec42986fc56e6a06581aa3",
+          "lines": 193,
+          "len": 10388
+        }
+      ],
+      "prior_index_reference": true,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "standardgalactic/graph-id-core",
+      "repo": "standardgalactic/graph-id-core",
+      "sha": "94ee6253d36def2272bc365fd00cfccd3134255e",
+      "tree": "6d8a3291b8bfccb7ac34ca63934441da28441299",
+      "branch": "main",
+      "license": null,
+      "fork": true,
+      "parent": "kmu/graph-id-core",
+      "desc": null,
+      "archived": false,
+      "stars": 2,
+      "files": [
+        {
+          "repo": "standardgalactic/graph-id-core",
+          "path": "README.md",
+          "sha": "94ee6253d36def2272bc365fd00cfccd3134255e",
+          "blob": "da99b84639ae5cc6ddbab86773341e241a30bb78",
+          "lines": 183,
+          "len": 5359
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "standardgalactic/high-entropy-minority-tokens-rlvr",
+      "repo": "standardgalactic/high-entropy-minority-tokens-rlvr",
+      "sha": "7542b6dc36915d5de419fa5b9cdf861a9afbb4a3",
+      "tree": "e3842cacddcc79b21ab412971880b4a3d080b139",
+      "branch": "main",
+      "license": null,
+      "fork": false,
+      "parent": null,
+      "desc": null,
+      "archived": false,
+      "stars": 3,
+      "files": [
+        {
+          "repo": "standardgalactic/high-entropy-minority-tokens-rlvr",
+          "path": "README.md",
+          "sha": "7542b6dc36915d5de419fa5b9cdf861a9afbb4a3",
+          "blob": "aae658ceb1063c37f15ef6a62df3cd4ef4b00f84",
+          "lines": 8,
+          "len": 571
+        }
+      ],
+      "prior_index_reference": true,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "zorazrw/agent-workflow-memory",
+      "repo": "zorazrw/agent-workflow-memory",
+      "sha": "8c0ff8cd11d648c8fceb99e4e42f37e3b75381b1",
+      "tree": "e6ad9e84142d7ae96740969453bb9f59b2bedfd5",
+      "branch": "main",
+      "license": "Apache-2.0",
+      "fork": false,
+      "parent": null,
+      "desc": "AWM: Agent Workflow Memory",
+      "archived": false,
+      "stars": 494,
+      "files": [
+        {
+          "repo": "zorazrw/agent-workflow-memory",
+          "path": "README.md",
+          "sha": "8c0ff8cd11d648c8fceb99e4e42f37e3b75381b1",
+          "blob": "db66912510622311334fcff1451a469283c1f1e7",
+          "lines": 80,
+          "len": 2499
+        },
+        {
+          "repo": "zorazrw/agent-workflow-memory",
+          "sha": "8c0ff8cd11d648c8fceb99e4e42f37e3b75381b1",
+          "path": "mind2web/memory.py",
+          "blob": "6d24e2b1be3524ccd0fca0f655cc0c4a52b054c7",
+          "lines": 195,
+          "len": 7376
+        },
+        {
+          "repo": "zorazrw/agent-workflow-memory",
+          "sha": "8c0ff8cd11d648c8fceb99e4e42f37e3b75381b1",
+          "path": "mind2web/workflow/retrieve.py",
+          "blob": "0f2b1268550daff4d11205a30d35e306ce8c88b6",
+          "lines": 179,
+          "len": 6851
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "query": "caveman-ai/agent-sdk",
+      "repo": "caveman-ai/agent-sdk",
+      "sha": "03a7e406c52232f8f19f5fc545269442da3262ac",
+      "tree": "4bc3cc58199cdd601f3a0a7f95ecb5e8a0d43469",
+      "branch": "main",
+      "license": "Apache-2.0",
+      "fork": false,
+      "parent": null,
+      "desc": "More work per agent, per dollar. TypeScript agent framework: markdown-folder agents, priced receipts, enforced budgets, eval-gated compilation.",
+      "archived": false,
+      "stars": 12,
+      "files": [
+        {
+          "repo": "caveman-ai/agent-sdk",
+          "path": "README.md",
+          "sha": "03a7e406c52232f8f19f5fc545269442da3262ac",
+          "blob": "dfb06edd02673e132622b24a9a1b02b0e0c43a9a",
+          "lines": 284,
+          "len": 14324
+        },
+        {
+          "repo": "caveman-ai/agent-sdk",
+          "sha": "03a7e406c52232f8f19f5fc545269442da3262ac",
+          "path": "packages/harness/src/tools/compact.ts",
+          "blob": "a75958420f186c193bff7412e53e3028b62a5176",
+          "lines": 558,
+          "len": 31439
+        },
+        {
+          "repo": "caveman-ai/agent-sdk",
+          "sha": "03a7e406c52232f8f19f5fc545269442da3262ac",
+          "path": "docs/evals.mdx",
+          "blob": "7a8a1d10a7c93baf32f688548236ed354544ae50",
+          "lines": 36,
+          "len": 1454
+        },
+        {
+          "repo": "caveman-ai/agent-sdk",
+          "sha": "03a7e406c52232f8f19f5fc545269442da3262ac",
+          "path": "packages/harness/loadouts/placebo-compact-v0-plain.json",
+          "blob": "2f4be3d71894b9a67898fb53d09f205c1bfc78c9",
+          "lines": 20,
+          "len": 608
+        }
+      ],
+      "prior_index_reference": true,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "repo": "f/tonl",
+      "sha": "e908ebb8e2c1e11a1729c75ef7b822d712e1a73e",
+      "branch": "main",
+      "license": null,
+      "desc": null,
+      "fork": null,
+      "parent": null,
+      "archived": false,
+      "files": [
+        {
+          "repo": "f/tonl",
+          "path": "README.md",
+          "sha": "e908ebb8e2c1e11a1729c75ef7b822d712e1a73e",
+          "blob": "228a59b2d89e63f98391d7e958f8796985ad8d67",
+          "lines": 657,
+          "len": 19126
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": true
+    },
+    {
+      "repo": "nicobailon/pi-boomerang",
+      "sha": "f58630033b53b81692c846620aee3b851bf758a3",
+      "branch": "main",
+      "license": null,
+      "desc": null,
+      "fork": null,
+      "parent": null,
+      "archived": false,
+      "files": [
+        {
+          "repo": "nicobailon/pi-boomerang",
+          "path": "README.md",
+          "sha": "f58630033b53b81692c846620aee3b851bf758a3",
+          "blob": "5334c0d29f107f88484af639f590d1d6d0e4de37",
+          "lines": 248,
+          "len": 9968
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "repo": "Tarquinen/opencode-dynamic-context-pruning",
+      "sha": "4ceee97d8ad7dc1b776f13128a9e9a5fdd8d0d0a",
+      "branch": "master",
+      "license": null,
+      "desc": null,
+      "fork": null,
+      "parent": null,
+      "archived": false,
+      "files": [
+        {
+          "repo": "Tarquinen/opencode-dynamic-context-pruning",
+          "path": "README.md",
+          "sha": "4ceee97d8ad7dc1b776f13128a9e9a5fdd8d0d0a",
+          "blob": "d5b3ec87f26de4c6dda41b39073772663525dfbc",
+          "lines": 243,
+          "len": 11054
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "repo": "gsd-build/gsd-2",
+      "sha": "33c00aaffa56e5d394bccce1c8df59fb842e84c5",
+      "branch": "main",
+      "license": null,
+      "desc": null,
+      "fork": null,
+      "parent": null,
+      "archived": true,
+      "files": [
+        {
+          "repo": "gsd-build/gsd-2",
+          "path": "README.md",
+          "sha": "33c00aaffa56e5d394bccce1c8df59fb842e84c5",
+          "blob": "6379585090b37b843f1bdf701fccc0ed6220d4bb",
+          "lines": 16,
+          "len": 425
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "ARCHIVED_REFERENCE_ONLY",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "repo": "docker/mcp-gateway",
+      "sha": "4b5180c5ba8e1b456c53b36b7f90f17964131a16",
+      "branch": "main",
+      "license": null,
+      "desc": null,
+      "fork": null,
+      "parent": null,
+      "archived": true,
+      "files": [
+        {
+          "repo": "docker/mcp-gateway",
+          "path": "README.md",
+          "sha": "4b5180c5ba8e1b456c53b36b7f90f17964131a16",
+          "blob": "275b4458be666417931c83b826f8e4b978e8725d",
+          "lines": 344,
+          "len": 11785
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "ARCHIVED_REFERENCE_ONLY",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "repo": "ComposioHQ/composio",
+      "sha": "0d8e73bbcbcf60ffa84a57d1c581d5f45c601c6d",
+      "branch": "next",
+      "license": null,
+      "desc": null,
+      "fork": null,
+      "parent": null,
+      "archived": false,
+      "files": [
+        {
+          "repo": "ComposioHQ/composio",
+          "path": "README.md",
+          "sha": "0d8e73bbcbcf60ffa84a57d1c581d5f45c601c6d",
+          "blob": "2ac373e8915f9575c74d1ce8edb8392491c33042",
+          "lines": 195,
+          "len": 9831
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "repo": "deepset-ai/haystack",
+      "sha": "d80afe6208c15355a4a247f4d4c3b273657e690a",
+      "branch": "main",
+      "license": null,
+      "desc": null,
+      "fork": null,
+      "parent": null,
+      "archived": false,
+      "files": [
+        {
+          "repo": "deepset-ai/haystack",
+          "path": "README.md",
+          "sha": "d80afe6208c15355a4a247f4d4c3b273657e690a",
+          "blob": "cca2f55ddc31e5ea498dbcc5c73c93cb3141dd81",
+          "lines": 121,
+          "len": 13758
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "repo": "Hannibal046/xRAG",
+      "sha": "121fa4180a8c1fa0ec1af5901d879452e5c9ce89",
+      "branch": "main",
+      "license": null,
+      "desc": null,
+      "fork": null,
+      "parent": null,
+      "archived": false,
+      "files": [
+        {
+          "repo": "Hannibal046/xRAG",
+          "sha": "121fa4180a8c1fa0ec1af5901d879452e5c9ce89",
+          "path": "README.md",
+          "blob": "b93620826ed7e660e3944b7e0add069b34f45b18",
+          "lines": 82,
+          "len": 2834
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "repo": "parcadei/llm-tldr",
+      "sha": "c6494afdbe617b56c04ce562651117f9dd437d38",
+      "branch": "main",
+      "license": null,
+      "desc": null,
+      "fork": null,
+      "parent": null,
+      "archived": true,
+      "files": [
+        {
+          "repo": "parcadei/llm-tldr",
+          "sha": "c6494afdbe617b56c04ce562651117f9dd437d38",
+          "path": "README.md",
+          "blob": "6a50af2f128a7c1649f8ce094b67d96883f51372",
+          "lines": 401,
+          "len": 11233
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "ARCHIVED_REFERENCE_ONLY",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "repo": "open-gsd/gsd-pi",
+      "sha": "40a90edbffd5350425b855efaa64a0107783f238",
+      "branch": "main",
+      "license": null,
+      "desc": null,
+      "fork": null,
+      "parent": null,
+      "archived": false,
+      "files": [
+        {
+          "repo": "open-gsd/gsd-pi",
+          "sha": "40a90edbffd5350425b855efaa64a0107783f238",
+          "path": "README.md",
+          "blob": "7abf844fc54077cfb73bd5b01e0f9eb4f59293f1",
+          "lines": 248,
+          "len": 9549
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "repo": "ttttmr/pi-context",
+      "sha": "8552dbb8f5983aa90e4a5eca6110f5327320d190",
+      "branch": "main",
+      "license": null,
+      "desc": null,
+      "fork": null,
+      "parent": null,
+      "archived": false,
+      "files": [
+        {
+          "repo": "ttttmr/pi-context",
+          "sha": "8552dbb8f5983aa90e4a5eca6110f5327320d190",
+          "path": "README.md",
+          "blob": "53f5187a1210dc0a95b3b02dde04415f383f339b",
+          "lines": 76,
+          "len": 4557
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "repo": "IgorSidorov/gigachat-tokenizer-starter",
+      "sha": "e75b54678ceffb0f9ec973d76f1d0e094759792b",
+      "branch": "master",
+      "license": null,
+      "desc": null,
+      "fork": null,
+      "parent": null,
+      "archived": false,
+      "files": [
+        {
+          "repo": "IgorSidorov/gigachat-tokenizer-starter",
+          "sha": "e75b54678ceffb0f9ec973d76f1d0e094759792b",
+          "path": "README.md",
+          "blob": "e98d842b3dbb1e99463892a06c53be0206d5b8f0",
+          "lines": 78,
+          "len": 2802
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "repo": "nuster1128/LLM_Agent_Memory_Survey",
+      "sha": "b2d97c3f992281c093f297b7b14263803e0b1520",
+      "branch": "master",
+      "license": null,
+      "desc": null,
+      "fork": null,
+      "parent": null,
+      "archived": false,
+      "files": [
+        {
+          "repo": "nuster1128/LLM_Agent_Memory_Survey",
+          "sha": "b2d97c3f992281c093f297b7b14263803e0b1520",
+          "path": "README.md",
+          "blob": "1b6bd41197d7e78f5acfb8f0317d515c8f795c5c",
+          "lines": 99,
+          "len": 7016
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "CATALOG_POINTER_ONLY",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "repo": "AgentMemoryWorld/Awesome-Agent-Memory",
+      "sha": "cd601e4fa066c7b717b3a027d492c7106d1ead4e",
+      "branch": "main",
+      "license": null,
+      "desc": null,
+      "fork": null,
+      "parent": null,
+      "archived": false,
+      "files": [
+        {
+          "repo": "AgentMemoryWorld/Awesome-Agent-Memory",
+          "sha": "cd601e4fa066c7b717b3a027d492c7106d1ead4e",
+          "path": "README.md",
+          "blob": "d87e0a8b123f53ffee70550987c25857f9329846",
+          "lines": 291,
+          "len": 27834
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "CATALOG_POINTER_ONLY",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "repo": "TeleAI-UAGI/Awesome-Agent-Memory",
+      "sha": "1573d66a9be4a8981eac82f6677affe92083c9ea",
+      "branch": "main",
+      "license": null,
+      "desc": null,
+      "fork": null,
+      "parent": null,
+      "archived": false,
+      "files": [
+        {
+          "repo": "TeleAI-UAGI/Awesome-Agent-Memory",
+          "sha": "1573d66a9be4a8981eac82f6677affe92083c9ea",
+          "path": "README.md",
+          "blob": "3022fdb3c771f0ca1ee8a489f18ceb896d8e057b",
+          "lines": 2854,
+          "len": 181781
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "CATALOG_POINTER_ONLY",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "repo": "Shichun-Liu/Agent-Memory-Paper-List",
+      "sha": "4b451283144ef66150273b51e7702de79a9239f3",
+      "branch": "main",
+      "license": null,
+      "desc": null,
+      "fork": null,
+      "parent": null,
+      "archived": false,
+      "files": [
+        {
+          "repo": "Shichun-Liu/Agent-Memory-Paper-List",
+          "sha": "4b451283144ef66150273b51e7702de79a9239f3",
+          "path": "README.md",
+          "blob": "b57aae99b6e68a42bd701a18357453410d0898b7",
+          "lines": 308,
+          "len": 33358
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "CATALOG_POINTER_ONLY",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "repo": "TencentCloud/TencentDB-Agent-Memory",
+      "sha": "0854b0694f43bbcfc20496f7730b50a9f42c702a",
+      "branch": "feat/server_team",
+      "license": null,
+      "desc": null,
+      "fork": null,
+      "parent": null,
+      "archived": false,
+      "files": [
+        {
+          "repo": "TencentCloud/TencentDB-Agent-Memory",
+          "sha": "0854b0694f43bbcfc20496f7730b50a9f42c702a",
+          "path": "README.md",
+          "blob": "7ec506d69c0008cd97efe4ca125b0bdd25605fc7",
+          "lines": 396,
+          "len": 24157
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "repo": "zhongwanjun/MemoryBank-SiliconFriend",
+      "sha": "cf61c4196e4cfdb0f2b7a0316249fa40312dc3a9",
+      "branch": "main",
+      "license": null,
+      "desc": null,
+      "fork": null,
+      "parent": null,
+      "archived": false,
+      "files": [
+        {
+          "repo": "zhongwanjun/MemoryBank-SiliconFriend",
+          "sha": "cf61c4196e4cfdb0f2b7a0316249fa40312dc3a9",
+          "path": "README.md",
+          "blob": "5ecf67ffcdff5dca5d2c244030bedeb51b648715",
+          "lines": 110,
+          "len": 6914
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "RESEARCH_CANDIDATE",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    },
+    {
+      "repo": "yyyujintang/Awesome-Agent-Memory-Papers",
+      "sha": "e2fb9cac9ee0cafc7ad9158e66d76c2ae4332a64",
+      "branch": "main",
+      "license": null,
+      "desc": null,
+      "fork": null,
+      "parent": null,
+      "archived": false,
+      "files": [
+        {
+          "repo": "yyyujintang/Awesome-Agent-Memory-Papers",
+          "sha": "e2fb9cac9ee0cafc7ad9158e66d76c2ae4332a64",
+          "path": "README.md",
+          "blob": "19a5e71da0e3370657e4089f76b9ec1c028fa6b4",
+          "lines": 360,
+          "len": 20137
+        }
+      ],
+      "prior_index_reference": false,
+      "decision": "CATALOG_POINTER_ONLY",
+      "prior_exact_wave6_pin": false,
+      "prior_exact_wave7_pin": false
+    }
+  ],
+  "errors": [
+    {
+      "repo": "memtether/memtether",
+      "error": "Error: {\"error\":\"GitHub API error 404: {\\\"message\\\":\\\"Not Found\\\",\\\"documentation_url\\\":\\\"https://docs.github.com/rest/repos/repos#get-a-repository\\\",\\\"status\\\":\\\"404\\\"}\",\"error_code\":\"NOT_FOUND\",\"error_data\":{\"message\":\"Not Found\",\"documentation_"
+    },
+    {
+      "repo": "standardgalactic/memory-substrate",
+      "path": "README.md",
+      "error": "Error: {\"error\":\"GitHub API error 404: {\\\"message\\\":\\\"Not Found\\\",\\\"documentation_url\\\":\\\"https://docs.github.com/rest/repos/contents#get-repository-content\\"
+    },
+    {
+      "repo": "zjunlp/LightMem",
+      "sha": "80211869f55e9c2276a7e7f564356d6cb03b7d8c",
+      "path": "dataset/longmemeval.py",
+      "error": "Error: {\"content\":\"\",\"encoding\":\"utf-8\",\"sha\":\"e69de29bb2d1d6434b8b29ae775ad8c2e48c5391\",\"display_url\":\"https://github.com/zjunlp/LightMem/blob/80211869f55e9c2276a7e7f"
+    }
+  ]
+}

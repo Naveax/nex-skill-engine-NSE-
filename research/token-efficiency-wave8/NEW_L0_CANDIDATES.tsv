@@ -1,0 +1,126 @@
+repo	tier	sources	description	current_read_status
+agentclientprotocol/agent-client-protocol	BROAD	STARS	A protocol for connecting any editor to any agent	METADATA_ONLY
+aigc-apps/pai-rag	BROAD	STARS	An easy-to-use framework for modular RAG	METADATA_ONLY
+amoghtolay/information-retrieval-system	BROAD	STARS	This is a basic IR system built as part of a curriculum based project.	METADATA_ONLY
+argoproj-labs/mcp-for-argocd	BROAD	STARS	An implementation of Model Context Protocol (MCP) server for Argo CD.	METADATA_ONLY
+aws-samples/sample-amazon-bedrock-agentic-rag-with-data-automation	BROAD	STARS		METADATA_ONLY
+awslabs/cli-agent-orchestrator	BROAD	STARS	Multi-agent orchestration for AI coding CLIs — Claude Code, Kiro, Codex, and more, coordinated in isolated tmux sessions	METADATA_ONLY
+baranadali/prompt-ai	BROAD	STARS	AI prompt sharing platform.	METADATA_ONLY
+beckettlab/beckett-godot-mcp	BROAD	STARS	Zero-sidecar MCP server inside the Godot editor. AI agents (Claude Code, Cursor) inspect, author, run and SEE your game. GDScript + C#, validate-before-write, no Node.js. Godot 4.2+. Free Lite; Ful…	METADATA_ONLY
+blackbelttechnology/pi-agent-dashboard	BROAD	STARS	Real-time web dashboard for pi coding-agent sessions. Multi-session view, live chat mirroring, integrated terminal, diff viewer, pi-flows execution, and mobile-first remote control via mDNS or zrok…	METADATA_ONLY
+boraerenerdem/nlp-llm-works	BROAD	STARS	NLP and LLM studies at Google Academy	METADATA_ONLY
+bytedance/trae-agent	BROAD	STARS	Trae Agent is an LLM-based agent for general purpose software engineering tasks.	METADATA_ONLY
+cagataycali/async-agentic-tools	BROAD	REPOSITORIES	True async agentic tools — the model keeps talking while tools run in the background	METADATA_ONLY
+cagataycali/job-search-agent	BROAD	REPOSITORIES	An agent built with Strands deployed to Amazon Bedrock AgentCore to aid in the job hunt	METADATA_ONLY
+cagataycali/llm-tracekit	BROAD	REPOSITORIES		METADATA_ONLY
+cagataycali/strands-agent-template	BROAD	REPOSITORIES	A template repo for boilerplate to get started with strands agents	METADATA_ONLY
+cagataycali/strands-agents-mcp	BROAD	REPOSITORIES	An MCP server to execute agents through MCP	METADATA_ONLY
+cagataycali/strands-research-agent	BROAD	REPOSITORIES	Fork of strands-agents/samples to share research agent sample	METADATA_ONLY
+carlini/yet-another-applied-llm-benchmark	BROAD	STARS	A benchmark to evaluate language models on questions I've previously asked them to solve.	METADATA_ONLY
+chlp/timestamp-context-menu	BROAD	STARS	Converts selected timestamp to local date and time and inserts it into the context menu	METADATA_ONLY
+composiohq/composio	HIGH_SIGNAL	STARS	The integration layer for AI agents, with 2,500+ toolkits, managed authentication, tool search, and sandboxed execution.	PINNED_READ
+containers/kubernetes-mcp-server	BROAD	STARS	Model Context Protocol (MCP) server for Kubernetes and OpenShift	METADATA_ONLY
+coplaydev/unity-mcp	BROAD	STARS	Unity MCP acts as a bridge between AI assistants and your Unity Editor. Give your LLM tools to manage assets, control scenes, edit scripts, and automate tasks within Unity.	METADATA_ONLY
+couchbase/mcp-server-couchbase	BROAD	STARS	Model Context Protocol server for Couchbase - connect AI agents and LLMs like Claude, Cursor, and Copilot to Couchbase/Capella	METADATA_ONLY
+czlonkowski/n8n-mcp	BROAD	STARS	MCP server that lets Claude, ChatGPT, Cursor and other AI assistants operate n8n: debug, edit, validate, test and build workflows on any n8n instance	METADATA_ONLY
+davidosherdiagnostica/genomics-clinical-mcp-server	BROAD	STARS		METADATA_ONLY
+davis7dotsh/better-context	BROAD	STARS	A better way to get up to date context on libraries/technologies in your projects	METADATA_ONLY
+deepseek-ai/deepseek-llm	BROAD	STARS	DeepSeek LLM: Let there be answers	METADATA_ONLY
+deepset-ai/haystack	HIGH_SIGNAL	STARS	Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agent workflows with explicit control over retrieval, routing…	PINNED_READ
+dicklesworthstone/mcp_agent_mail_rust	BROAD	STARS	Rust MCP server for coordinating AI coding agents: messaging, inboxes and threads, advisory file locks, a Git-backed archive with SQLite indexing, a TUI, a web UI, and an agent-first robot CLI.	METADATA_ONLY
+dicklesworthstone/pi_agent_rust	BROAD	STARS	High-performance AI coding agent CLI written in Rust with zero unsafe code	METADATA_ONLY
+dillionverma/llm.report	BROAD	STARS	📊 llm.report is an open-source logging and analytics platform for OpenAI: Log your ChatGPT API requests, analyze costs, and improve your prompts.	METADATA_ONLY
+docker/hub-mcp	BROAD	STARS	Docker Hub MCP Server	METADATA_ONLY
+docker/mcp-gateway	HIGH_SIGNAL	STARS	docker mcp CLI plugin / MCP Gateway	PINNED_READ
+docker/mcp-registry	BROAD	STARS	Official Docker MCP registry	METADATA_ONLY
+erfg12/memory.dll	BROAD	STARS	C# Hacking library for making PC game trainers.	METADATA_ONLY
+f/awesome-mcp-devtools	BROAD	REPOSITORIES	A curated list of developer tools, SDKs, libraries, and testing utilities for Model Context Protocol (MCP) server development.	METADATA_ONLY
+f/awesome-mcp-servers	BROAD	REPOSITORIES	A collection of MCP servers.	METADATA_ONLY
+f/ihale-mcp	BROAD	REPOSITORIES	MCP Server for Turkish Government Tenders	METADATA_ONLY
+f/llm-viz-tr	BROAD	REPOSITORIES		METADATA_ONLY
+f/mcp-startup-boilerplate	BROAD	REPOSITORIES		METADATA_ONLY
+f/sentry-mcp	BROAD	REPOSITORIES	An MCP server for interacting with Sentry via LLMs.	METADATA_ONLY
+f/teslamate-mcp	BROAD	REPOSITORIES	A Model Context Protocol (MCP) server that provides access to your TeslaMate database, allowing AI assistants to query Tesla vehicle data and analytics.	METADATA_ONLY
+f/tonl	HIGH_SIGNAL	REPOSITORIES	TONL (Token-Optimized Notation Language)	PINNED_READ
+falcondev-oss/github-actions-cache-server	BROAD	STARS	Fast, memory-efficient self-hosted GitHub Actions cache server written in Rust. Drop-in replacement for the official cache, works with actions/cache unchanged. Supports S3, GCS, Azure Blob or files…	METADATA_ONLY
+fareedkhan-dev/rag-ecosystem	BROAD	STARS	Understand and code every important component of RAG architecture	METADATA_ONLY
+fitchmultz/pi-agent-browser-native	BROAD	STARS	Automate a real browser from Pi, reuse signed-in profiles, and search the web with Exa or Brave.	METADATA_ONLY
+gezmisozkan/embedding-portfolio-optimization	BROAD	STARS		METADATA_ONLY
+google/flutter-desktop-embedding	BROAD	STARS	Experimental plugins for Flutter for Desktop	METADATA_ONLY
+grafana-cold-storage/agent	BROAD	STARS	Vendor-neutral programmable observability pipelines.	METADATA_ONLY
+gsd-build/gsd-2	HIGH_SIGNAL	STARS	A powerful meta-prompting, context engineering and spec-driven development system that enables agents to work for long periods of time autonomously without losing track of the big picture	PINNED_READ
+hangwin/mcp-chrome	BROAD	STARS	Chrome MCP Server is a Chrome extension-based Model Context Protocol (MCP) server that exposes your Chrome browser functionality to AI assistants like Claude, enabling complex browser automation, c…	METADATA_ONLY
+hannibal046/awesome-llm	BROAD	STARS	Awesome-LLM: a curated list of Large Language Model	METADATA_ONLY
+hannibal046/xrag	HIGH_SIGNAL	STARS	[Neurips2024] Source code for xRAG: Extreme Context Compression for Retrieval-augmented Generation with One Token	PINNED_READ
+hasmcp/gmail-mcp-server	BROAD	STARS	Gmail MCP Server	METADATA_ONLY
+hkuds/rag-anything	BROAD	STARS	"RAG-Anything: All-in-One RAG Framework"	METADATA_ONLY
+indriesandrei/react-context-api	BROAD	STARS	React Context API	METADATA_ONLY
+instructure/idb-cache	BROAD	STARS	IndexedDB-based caching library with encryption and chunked storage, designed for performance and security. Implements AsyncStorage interface.	METADATA_ONLY
+ipekgulsencelik/ai-engineer-interview-agent	BROAD	STARS	Semantic and adaptive AI interview engine for AI Engineer technical interviews.	METADATA_ONLY
+itsdecodingai/building-a-coding-agent-from-scratch-course	BROAD	STARS	Learn harness engineering by building Claude Code from scratch. Free, open-source course: 8 articles, 6 videos, 1 codebase.	METADATA_ONLY
+ivanmurzak/unity-mcp	BROAD	STARS	AI Skills, MCP Tools, and CLI for Unity Engine. Full AI develop and test loop. Use cli for quick setup. Efficient token usage, advanced tools. Any C# method may be turned into a tool by a single li…	METADATA_ONLY
+jacob-bd/perplexity-web-mcp	BROAD	STARS	MCP server and Anthropic API-compatible interface for Perplexity AI web interface	METADATA_ONLY
+jasonraz/cmux-browser-mcp	BROAD	STARS	MCP server that gives Claude Code full control of cmux's embedded browser	METADATA_ONLY
+joanrod/star-vector	BROAD	STARS	StarVector is a foundation model for SVG generation that transforms vectorization into a code generation task. Using a vision-language modeling architecture, StarVector processes both visual and te…	METADATA_ONLY
+jupediaz/chatgpt-prompt-splitter	BROAD	STARS	ChatGPT PROMPTs Splitter. Tool for safely process chunks of up to 15,000 characters per request	METADATA_ONLY
+kalyanks-nlp/rag-zero-to-hero-guide	BROAD	STARS	Comprehensive guide to learn RAG from basics to advanced.	METADATA_ONLY
+kooroshkz/dsai-knowledge-book	BROAD	STARS	The DSAI Knowledge Book allows students to collectively contribute and update lecture notes and exam resources, fostering a collaborative learning environment.	METADATA_ONLY
+latitude-dev/latitude-llm	BROAD	STARS	Open-source observability for AI agents. Find where your agents fail, dispatch your coding agent to fix it, and verify the fix against real traces.	METADATA_ONLY
+linshenkx/prompt-optimizer	BROAD	STARS	An AI prompt optimizer for writing better prompts and getting better AI results.	METADATA_ONLY
+luckyone7777/llm-trading-lab	BROAD	STARS	This repo powers my experiment where ChatGPT manages a real-money micro-cap stock portfolio.	METADATA_ONLY
+millionco/debug-agent	BROAD	STARS	Debugging skill for AI agents	METADATA_ONLY
+mlabonne/llm-course	BROAD	STARS	Course to get into Large Language Models (LLMs) with roadmaps and Colab notebooks.	METADATA_ONLY
+mlc-ai/web-llm	BROAD	STARS	High-performance In-browser LLM Inference Engine	METADATA_ONLY
+mozilla-ai/any-agent	BROAD	STARS	A single interface to use and evaluate different agent frameworks	METADATA_ONLY
+mozilla-ai/any-llm	BROAD	STARS	Communicate with an LLM provider using a single interface	METADATA_ONLY
+mpiannucci/react-native-context-menu-view	BROAD	STARS	Use native context menus in React Native	METADATA_ONLY
+multiagentcognition/cmux-agent-mcp	BROAD	STARS	cmux-agent-mcp	METADATA_ONLY
+nagstler/mcp_on_ruby	BROAD	STARS	💎 Make your Rails app usable by AI agents	METADATA_ONLY
+newrelic/newrelic-browser-agent	BROAD	STARS	New Relic Browser Agent	METADATA_ONLY
+nicobailon/pi-boomerang	HIGH_SIGNAL	STARS	Token-efficient autonomous task execution with context collapse for pi coding agent	PINNED_READ
+normster/llm_rules	BROAD	STARS	RuLES: a benchmark for evaluating rule-following in language models	METADATA_ONLY
+oblador/react-native-vector-icons	BROAD	STARS	Customizable Icons for React Native with support for image source and full styling.	METADATA_ONLY
+openclaw/agent-skills	BROAD	STARS	Useful skills for agents and claws.	METADATA_ONLY
+packtpublishing/llm-engineers-handbook	BROAD	STARS	The LLM's practical guide: From the fundamentals to deploying advanced LLM and RAG apps to AWS using LLMOps best practices	METADATA_ONLY
+parcadei/llm-tldr	HIGH_SIGNAL	STARS	95% token savings. 155x faster queries. 16 languages. LLMs can't read your entire codebase. TLDR extracts structure, traces dependencies, and gives them exactly what they need.	PINNED_READ
+pranavp10/video-compress	BROAD	STARS	Compress Videos for Free. Forever. Say goodbye to bulky files! Crush video sizes by 90% with no quality loss, even offline. And the best part? It's free!	METADATA_ONLY
+primeintellect-ai/prime-agent	BROAD	STARS	A self-improving RLM agent for coding workflows and long-running autonomous tasks.	METADATA_ONLY
+promptslab/awesome-prompt-engineering	BROAD	STARS	This repository contains a hand-curated resources for Prompt Engineering with a focus on Generative Pre-trained Transformer (GPT), ChatGPT, PaLM etc	METADATA_ONLY
+pstrzalk/mcp-on-rails	BROAD	STARS	A Rails application template for bootstrapping Rails + MCP applications	METADATA_ONLY
+pydaxing/clip_blip_embedding_rag	BROAD	STARS	在RAG技术中，嵌入向量的生成和匹配是关键环节。本文介绍了一种基于CLIP/BLIP模型的嵌入服务，该服务支持文本和图像的嵌入生成与相似度计算，为多模态信息检索提供了基础能力。	METADATA_ONLY
+riedlerm/multimodal_rag_for_industry	BROAD	STARS	Implementation and evaluation of multimodal RAG with text and image inputs for industrial applications	METADATA_ONLY
+rvc-project/retrieval-based-voice-conversion-webui	BROAD	STARS	Easily train a good VC model with voice data <= 10 mins!	METADATA_ONLY
+seuros/action_mcp	BROAD	STARS	Rails Engine with MCP compliant Spec.	METADATA_ONLY
+skyzh/tiny-llm	BROAD	STARS	learn LLM inference system on Apple Silicon for systems engineers: build a tiny vLLM + Qwen	METADATA_ONLY
+sqreen/go-agent	BROAD	STARS	Sqreen's Application Security Management for the Go language	METADATA_ONLY
+steipete/agent-scripts	BROAD	STARS	Scripts for agents, shared between my repositories.	METADATA_ONLY
+stickerdaniel/linkedin-mcp-server	BROAD	STARS	Open-source MCP server for LinkedIn. Give any MCP-compatible AI agent access to profiles, companies, jobs, and messages.	METADATA_ONLY
+tangxu-group/cross-modal-remote-sensing-image-and-text-retrieval-models	BROAD	STARS		METADATA_ONLY
+tarquinen/opencode-dynamic-context-pruning	HIGH_SIGNAL	STARS	Dynamic context pruning plugin for OpenCode - intelligently manages conversation context to optimize token usage	PINNED_READ
+the-pr-agent/pr-agent	BROAD	STARS	🚀 PR Agent: The Original Open-Source PR Reviewer. This project is not the Qodo free tier.	METADATA_ONLY
+theagentrouter/agent-router	BROAD	STARS	Manages Unified Access to Generative AI Services built on Envoy Gateway	METADATA_ONLY
+transitive-bullshit/agentic	BROAD	STARS	Your API ⇒ Paid MCP. Instantly.	METADATA_ONLY
+trymeka/agent	BROAD	STARS	state of the art browsing agent (WebArena 72.7%)	METADATA_ONLY
+tufantunc/ssh-mcp	BROAD	STARS	MCP server exposing SSH control for Linux servers via Model Context Protocol.	METADATA_ONLY
+ulasgulhan/rag-system	BROAD	STARS		METADATA_ONLY
+upstash/hacker-news-x-agent	BROAD	STARS		METADATA_ONLY
+validatedpatterns/rag-llm-gitops	BROAD	STARS		METADATA_ONLY
+vercel-labs/agent-desktop	BROAD	STARS	Computer use CLI for AI agents	METADATA_ONLY
+wassim249/fastapi-langgraph-agent-production-ready-template	BROAD	STARS	A production-ready FastAPI template for building AI agent applications with LangGraph integration. This template provides a robust foundation for building scalable, secure, and maintainable AI agen…	METADATA_ONLY
+xncbf/chatgpt-mcp	BROAD	STARS	MCP server enabling interaction between macOS ChatGPT desktop app and MCP-compatible AI assistants.	METADATA_ONLY
+yahskapar/personal-health-insights-agent	BROAD	STARS	Personal Health Insights Agent (PHIA)	METADATA_ONLY
+yigitkonur/agent-bridge	BROAD	REPOSITORIES	A local bridge for bidirectional collaboration between Claude Code and Codex. 连接 Claude Code 与 Codex 的本地实时协作桥接工具。	METADATA_ONLY
+yigitkonur/agent-browser-remote	BROAD	REPOSITORIES	Run agent-browser as a remote, multi-session Docker service. One container, multiple isolated browser sessions, accessible via a simple HTTP API.	METADATA_ONLY
+yigitkonur/docs-mcp-advanced-best-practices	BROAD	REPOSITORIES	113 battle-tested patterns for building MCP servers that LLMs actually use correctly. Validated against Anthropic docs, MCP spec, 30+ Reddit threads, and production experience.	METADATA_ONLY
+yigitkonur/example-mcp-sse	BROAD	REPOSITORIES	reference MCP server over SSE transport — calculator domain, teaching patterns	METADATA_ONLY
+yigitkonur/example-mcp-stateful	BROAD	REPOSITORIES	stateful MCP server with Redis sessions, event sourcing, and horizontal scaling	METADATA_ONLY
+yigitkonur/mcp-better-vibe-kanban	BROAD	REPOSITORIES	MCP server for Vibe Kanban — manage tasks and sessions from your AI editor	METADATA_ONLY
+yigitkonur/mcp-delve-think-tool	BROAD	REPOSITORIES	a think tool for ai agents. makes them stop and question what they're actually assuming before they commit to an answer.	METADATA_ONLY
+yigitkonur/mcp-greasyfork-scripts	BROAD	REPOSITORIES	MCP server for Greasy Fork — search userscripts and fetch source code as context for your coding agents	METADATA_ONLY
+yigitkonur/mcp-skills-as-context	BROAD	REPOSITORIES	mcp server for skills.sh — search and fetch skill files from github as agent context	METADATA_ONLY
+yigitkonur/mcp-supersubagents	BROAD	REPOSITORIES	MCP server for spawning and managing parallel AI agents. Run multiple autonomous Copilot sessions as background tasks with isolated workspaces and multi-account PAT rotation.	METADATA_ONLY
+yigitkonur/proxy-http-cache	BROAD	REPOSITORIES	transparent HTTP cache proxy with Redis — deduplicate API calls, save costs	METADATA_ONLY
+yjacquin/fast-mcp	BROAD	STARS	A Ruby Implementation of the Model Context Protocol	METADATA_ONLY
+yusufozturk/coroot-node-agent	BROAD	REPOSITORIES|SPLIT_SEARCH	A Prometheus exporter based on eBPF that gathers comprehensive container metrics	METADATA_ONLY
+zaferayan/semantic-web-analysis	BROAD	SPLIT_SEARCH		METADATA_ONLY
+zhu-yakun/rag	BROAD	STARS	2025年春 同济大学 中文信息处理 课程期末作业 NLP领域知识学习的RAG系统	METADATA_ONLY

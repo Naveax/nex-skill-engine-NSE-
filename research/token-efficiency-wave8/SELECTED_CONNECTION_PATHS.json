@@ -1,0 +1,1734 @@
+{
+  "scope": "Observed paths from seed accounts to research-relevant project owners/observed repositories; null path means unconfirmed. Reverse edges are labeled with observed_on when necessary. Not a full social graph.",
+  "paths": {
+    "deusdata/codebase-memory-mcp": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "to": "abdullahkavakli",
+          "relation": "FOLLOWING"
+        },
+        {
+          "from": "abdullahkavakli",
+          "to": "deusdata",
+          "relation": "STAR_OWNER",
+          "repo": "deusdata/codebase-memory-mcp"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "to": "barisdalyan",
+              "relation": "FOLLOWING"
+            }
+          ],
+          "via_account": "barisdalyan",
+          "relation": "STARS",
+          "repo": "deusdata/codebase-memory-mcp"
+        },
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "to": "abdullahkavakli",
+              "relation": "FOLLOWING"
+            }
+          ],
+          "via_account": "abdullahkavakli",
+          "relation": "STARS",
+          "repo": "deusdata/codebase-memory-mcp"
+        },
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "to": "anilcan-kara",
+              "relation": "FOLLOWERS"
+            }
+          ],
+          "via_account": "anilcan-kara",
+          "relation": "STARS",
+          "repo": "deusdata/codebase-memory-mcp"
+        },
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "to": "muratmirgun",
+              "relation": "FOLLOWING"
+            }
+          ],
+          "via_account": "muratmirgun",
+          "relation": "STARS",
+          "repo": "deusdata/codebase-memory-mcp"
+        }
+      ],
+      "split_search_observed": false,
+      "profile_observed": true
+    },
+    "ahmetegesel/contexture": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "to": "selimdoyranli",
+          "relation": "FOLLOWING"
+        },
+        {
+          "from": "selimdoyranli",
+          "to": "ahmetegesel",
+          "relation": "FOLLOWERS"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "to": "selimdoyranli",
+              "relation": "FOLLOWING"
+            }
+          ],
+          "via_account": "selimdoyranli",
+          "relation": "STARS",
+          "repo": "ahmetegesel/contexture"
+        }
+      ],
+      "split_search_observed": false,
+      "profile_observed": true
+    },
+    "ankara-software/context-squeeze": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "to": "anilcan-kara",
+          "relation": "FOLLOWERS"
+        },
+        {
+          "from": "anilcan-kara",
+          "to": "ankara-software",
+          "relation": "STAR_OWNER",
+          "repo": "ankara-software/linux-soft-cleaner"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "to": "anilcan-kara",
+              "relation": "FOLLOWERS"
+            }
+          ],
+          "via_account": "anilcan-kara",
+          "relation": "STARS",
+          "repo": "ankara-software/context-squeeze"
+        }
+      ],
+      "split_search_observed": false,
+      "profile_observed": true
+    },
+    "cortexkit/magic-context": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "to": "esmaydogdu",
+          "relation": "FOLLOWING"
+        },
+        {
+          "from": "esmaydogdu",
+          "to": "cortexkit",
+          "relation": "STAR_OWNER",
+          "repo": "cortexkit/magic-context"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "to": "esmaydogdu",
+              "relation": "FOLLOWING"
+            }
+          ],
+          "via_account": "esmaydogdu",
+          "relation": "STARS",
+          "repo": "cortexkit/magic-context"
+        }
+      ],
+      "split_search_observed": false,
+      "profile_observed": true
+    },
+    "dicklesworthstone/coding_agent_session_search": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "to": "altaywtf",
+          "relation": "FOLLOWING"
+        },
+        {
+          "from": "altaywtf",
+          "to": "dicklesworthstone",
+          "relation": "STAR_OWNER",
+          "repo": "dicklesworthstone/coding_agent_session_search"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "to": "altaywtf",
+              "relation": "FOLLOWING"
+            }
+          ],
+          "via_account": "altaywtf",
+          "relation": "STARS",
+          "repo": "dicklesworthstone/coding_agent_session_search"
+        }
+      ],
+      "split_search_observed": false,
+      "profile_observed": true
+    },
+    "1jehuang/agentgrep": {
+      "owner_path": [
+        {
+          "from": "efesilaydin",
+          "to": "1jehuang",
+          "relation": "STAR_OWNER",
+          "repo": "1jehuang/jcode"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "efesilaydin",
+              "to": "1jehuang",
+              "relation": "STAR_OWNER",
+              "repo": "1jehuang/jcode"
+            }
+          ],
+          "via_account": "1jehuang",
+          "relation": "REPOSITORIES",
+          "repo": "1jehuang/agentgrep"
+        }
+      ],
+      "split_search_observed": false,
+      "profile_observed": true
+    },
+    "colbymchenry/codegraph": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "to": "yourcasualdev",
+          "relation": "FOLLOWERS"
+        },
+        {
+          "from": "yourcasualdev",
+          "to": "colbymchenry",
+          "relation": "STAR_OWNER",
+          "repo": "colbymchenry/codegraph"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "to": "yourcasualdev",
+              "relation": "FOLLOWERS"
+            }
+          ],
+          "via_account": "yourcasualdev",
+          "relation": "STARS",
+          "repo": "colbymchenry/codegraph"
+        }
+      ],
+      "split_search_observed": false,
+      "profile_observed": true
+    },
+    "graphify-labs/graphify": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "to": "abdullahkavakli",
+          "relation": "FOLLOWING"
+        },
+        {
+          "from": "abdullahkavakli",
+          "to": "graphify-labs",
+          "relation": "STAR_OWNER",
+          "repo": "graphify-labs/graphify"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "eylltopcu",
+              "to": "barandev",
+              "relation": "FOLLOWERS"
+            }
+          ],
+          "via_account": "barandev",
+          "relation": "STARS",
+          "repo": "graphify-labs/graphify"
+        },
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "to": "beyyzgur",
+              "relation": "FOLLOWING"
+            }
+          ],
+          "via_account": "beyyzgur",
+          "relation": "STARS",
+          "repo": "graphify-labs/graphify"
+        },
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "to": "dogukanatakul",
+              "relation": "FOLLOWERS"
+            }
+          ],
+          "via_account": "dogukanatakul",
+          "relation": "STARS",
+          "repo": "graphify-labs/graphify"
+        },
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "to": "eraygundogmus",
+              "relation": "FOLLOWING"
+            }
+          ],
+          "via_account": "eraygundogmus",
+          "relation": "STARS",
+          "repo": "graphify-labs/graphify"
+        }
+      ],
+      "split_search_observed": false,
+      "profile_observed": true
+    },
+    "johnisking/tokensave": {
+      "owner_path": null,
+      "source_paths": [],
+      "split_search_observed": false,
+      "profile_observed": true
+    },
+    "cocoindex-io/cocomem": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "to": "abdullahkavakli",
+          "relation": "FOLLOWING"
+        },
+        {
+          "from": "abdullahkavakli",
+          "to": "uurtech",
+          "relation": "FOLLOWERS"
+        },
+        {
+          "from": "uurtech",
+          "to": "cocoindex-io",
+          "relation": "STAR_OWNER",
+          "repo": "cocoindex-io/cocoindex"
+        }
+      ],
+      "source_paths": [],
+      "split_search_observed": false,
+      "profile_observed": false
+    },
+    "burakkylmz/tokenizer-workshop": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "to": "brrna",
+          "relation": "FOLLOWERS"
+        },
+        {
+          "from": "brrna",
+          "to": "burakkylmz",
+          "relation": "FOLLOWING"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "to": "brrna",
+              "relation": "FOLLOWERS"
+            }
+          ],
+          "via_account": "brrna",
+          "relation": "STARS",
+          "repo": "burakkylmz/tokenizer-workshop"
+        },
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "to": "brrna",
+              "relation": "FOLLOWERS"
+            },
+            {
+              "from": "brrna",
+              "to": "burakkylmz",
+              "relation": "FOLLOWING"
+            }
+          ],
+          "via_account": "burakkylmz",
+          "relation": "REPOSITORIES",
+          "repo": "burakkylmz/tokenizer-workshop"
+        },
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "to": "brrna",
+              "relation": "FOLLOWERS"
+            },
+            {
+              "from": "brrna",
+              "to": "burakkylmz",
+              "relation": "FOLLOWING"
+            }
+          ],
+          "via_account": "burakkylmz",
+          "relation": "STARS",
+          "repo": "burakkylmz/tokenizer-workshop"
+        }
+      ],
+      "split_search_observed": false,
+      "profile_observed": true
+    },
+    "johnisking/tokensave-mcp-diet": {
+      "owner_path": null,
+      "source_paths": [],
+      "split_search_observed": false,
+      "profile_observed": true
+    },
+    "googleapis/mcp-toolbox": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "to": "aykutsarac",
+          "relation": "FOLLOWING"
+        },
+        {
+          "from": "aykutsarac",
+          "to": "googleapis",
+          "relation": "STAR_OWNER",
+          "repo": "googleapis/release-please"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "to": "alpercun",
+              "relation": "FOLLOWING"
+            },
+            {
+              "from": "alpercun",
+              "to": "juliusbrussee",
+              "relation": "STAR_OWNER",
+              "repo": "juliusbrussee/caveman"
+            }
+          ],
+          "via_account": "juliusbrussee",
+          "relation": "STARS",
+          "repo": "googleapis/mcp-toolbox"
+        }
+      ],
+      "split_search_observed": false,
+      "profile_observed": true
+    },
+    "microsoft/mcp-gateway": {
+      "owner_path": [
+        {
+          "from": "efesilaydin",
+          "to": "microsoft",
+          "relation": "FOLLOWING"
+        }
+      ],
+      "source_paths": [],
+      "split_search_observed": true,
+      "profile_observed": false
+    },
+    "upstash/context7": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "to": "ademilter",
+          "relation": "FOLLOWING"
+        },
+        {
+          "from": "ademilter",
+          "to": "upstash",
+          "relation": "FOLLOWING"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "to": "ademilter",
+              "relation": "FOLLOWING"
+            }
+          ],
+          "via_account": "ademilter",
+          "relation": "STARS",
+          "repo": "upstash/context7"
+        },
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "to": "joschan21",
+              "relation": "FOLLOWING"
+            }
+          ],
+          "via_account": "joschan21",
+          "relation": "STARS",
+          "repo": "upstash/context7"
+        },
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "to": "tarikguney",
+              "relation": "FOLLOWING"
+            }
+          ],
+          "via_account": "tarikguney",
+          "relation": "STARS",
+          "repo": "upstash/context7"
+        },
+        {
+          "chain": [
+            {
+              "from": "canturkmen",
+              "to": "yigitkaantonkaz",
+              "relation": "FOLLOWERS"
+            }
+          ],
+          "via_account": "yigitkaantonkaz",
+          "relation": "STARS",
+          "repo": "upstash/context7"
+        }
+      ],
+      "split_search_observed": false,
+      "profile_observed": true
+    },
+    "upstash/semantic-cache": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "to": "ademilter",
+          "relation": "FOLLOWING"
+        },
+        {
+          "from": "ademilter",
+          "to": "upstash",
+          "relation": "FOLLOWING"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "to": "ademilter",
+              "relation": "FOLLOWING"
+            }
+          ],
+          "via_account": "ademilter",
+          "relation": "STARS",
+          "repo": "upstash/semantic-cache"
+        }
+      ],
+      "split_search_observed": false,
+      "profile_observed": true
+    },
+    "vitali87/code-graph-rag": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "to": "barisdalyan",
+          "relation": "FOLLOWING"
+        },
+        {
+          "from": "barisdalyan",
+          "to": "vitali87",
+          "relation": "STAR_OWNER",
+          "repo": "vitali87/code-graph-rag"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "to": "barisdalyan",
+              "relation": "FOLLOWING"
+            }
+          ],
+          "via_account": "barisdalyan",
+          "relation": "STARS",
+          "repo": "vitali87/code-graph-rag"
+        }
+      ],
+      "split_search_observed": false,
+      "profile_observed": true
+    },
+    "microsoft/llmlingua": {
+      "owner_path": [
+        {
+          "from": "efesilaydin",
+          "to": "microsoft",
+          "relation": "FOLLOWING"
+        }
+      ],
+      "source_paths": [],
+      "split_search_observed": true,
+      "profile_observed": false
+    },
+    "doobidoo/mcp-memory-service-claude-plugin": {
+      "owner_path": [
+        {
+          "from": "efesilaydin",
+          "to": "anthropics",
+          "relation": "STAR_OWNER",
+          "repo": "anthropics/claude-quickstarts"
+        },
+        {
+          "from": "anthropics",
+          "to": "doobidoo",
+          "relation": "FOLLOWERS",
+          "observed_on": "doobidoo"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "efesilaydin",
+              "to": "anthropics",
+              "relation": "STAR_OWNER",
+              "repo": "anthropics/claude-quickstarts"
+            },
+            {
+              "from": "anthropics",
+              "to": "doobidoo",
+              "relation": "FOLLOWERS",
+              "observed_on": "doobidoo"
+            }
+          ],
+          "via_account": "doobidoo",
+          "relation": "REPOSITORIES",
+          "repo": "doobidoo/mcp-memory-service-claude-plugin"
+        }
+      ],
+      "split_search_observed": false,
+      "profile_observed": true
+    },
+    "doobidoo/n8n-claude-memory-agent": {
+      "owner_path": [
+        {
+          "from": "efesilaydin",
+          "to": "anthropics",
+          "relation": "STAR_OWNER",
+          "repo": "anthropics/claude-quickstarts"
+        },
+        {
+          "from": "anthropics",
+          "to": "doobidoo",
+          "relation": "FOLLOWERS",
+          "observed_on": "doobidoo"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "efesilaydin",
+              "to": "anthropics",
+              "relation": "STAR_OWNER",
+              "repo": "anthropics/claude-quickstarts"
+            },
+            {
+              "from": "anthropics",
+              "to": "doobidoo",
+              "relation": "FOLLOWERS",
+              "observed_on": "doobidoo"
+            }
+          ],
+          "via_account": "doobidoo",
+          "relation": "REPOSITORIES",
+          "repo": "doobidoo/n8n-claude-memory-agent"
+        }
+      ],
+      "split_search_observed": false,
+      "profile_observed": true
+    },
+    "doobidoo/mcp-context-provider": {
+      "owner_path": [
+        {
+          "from": "efesilaydin",
+          "to": "anthropics",
+          "relation": "STAR_OWNER",
+          "repo": "anthropics/claude-quickstarts"
+        },
+        {
+          "from": "anthropics",
+          "to": "doobidoo",
+          "relation": "FOLLOWERS",
+          "observed_on": "doobidoo"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "efesilaydin",
+              "to": "anthropics",
+              "relation": "STAR_OWNER",
+              "repo": "anthropics/claude-quickstarts"
+            },
+            {
+              "from": "anthropics",
+              "to": "doobidoo",
+              "relation": "FOLLOWERS",
+              "observed_on": "doobidoo"
+            }
+          ],
+          "via_account": "doobidoo",
+          "relation": "REPOSITORIES",
+          "repo": "doobidoo/mcp-context-provider"
+        }
+      ],
+      "split_search_observed": false,
+      "profile_observed": true
+    },
+    "doobidoo/claude-memory-context": {
+      "owner_path": [
+        {
+          "from": "efesilaydin",
+          "to": "anthropics",
+          "relation": "STAR_OWNER",
+          "repo": "anthropics/claude-quickstarts"
+        },
+        {
+          "from": "anthropics",
+          "to": "doobidoo",
+          "relation": "FOLLOWERS",
+          "observed_on": "doobidoo"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "efesilaydin",
+              "to": "anthropics",
+              "relation": "STAR_OWNER",
+              "repo": "anthropics/claude-quickstarts"
+            },
+            {
+              "from": "anthropics",
+              "to": "doobidoo",
+              "relation": "FOLLOWERS",
+              "observed_on": "doobidoo"
+            }
+          ],
+          "via_account": "doobidoo",
+          "relation": "REPOSITORIES",
+          "repo": "doobidoo/claude-memory-context"
+        }
+      ],
+      "split_search_observed": false,
+      "profile_observed": true
+    },
+    "serkansmg/smg-claude-memory-mcp": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "to": "oemurlu",
+          "relation": "FOLLOWING"
+        },
+        {
+          "from": "oemurlu",
+          "to": "serkansmg",
+          "relation": "STAR_OWNER",
+          "repo": "serkansmg/smg-claude-memory-mcp"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "to": "oemurlu",
+              "relation": "FOLLOWING"
+            }
+          ],
+          "via_account": "oemurlu",
+          "relation": "STARS",
+          "repo": "serkansmg/smg-claude-memory-mcp"
+        }
+      ],
+      "split_search_observed": false,
+      "profile_observed": true
+    },
+    "gsanhueza/pi-token-speed": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "to": "muratmirgun",
+          "relation": "FOLLOWING"
+        },
+        {
+          "from": "muratmirgun",
+          "to": "gsanhueza",
+          "relation": "STAR_OWNER",
+          "repo": "gsanhueza/pi-token-speed"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "to": "muratmirgun",
+              "relation": "FOLLOWING"
+            }
+          ],
+          "via_account": "muratmirgun",
+          "relation": "STARS",
+          "repo": "gsanhueza/pi-token-speed"
+        }
+      ],
+      "split_search_observed": false,
+      "profile_observed": true
+    },
+    "akitaonrails/ai-memory": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "to": "rkaya21",
+          "relation": "FOLLOWING"
+        },
+        {
+          "from": "rkaya21",
+          "to": "akitaonrails",
+          "relation": "STAR_OWNER",
+          "repo": "akitaonrails/ai-memory"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "to": "rkaya21",
+              "relation": "FOLLOWING"
+            }
+          ],
+          "via_account": "rkaya21",
+          "relation": "STARS",
+          "repo": "akitaonrails/ai-memory"
+        }
+      ],
+      "split_search_observed": false,
+      "profile_observed": true
+    },
+    "ahstat/episodic-memory-benchmark": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "to": "standardgalactic",
+          "relation": "FOLLOWERS"
+        },
+        {
+          "from": "standardgalactic",
+          "to": "zycyc",
+          "relation": "FOLLOWING",
+          "observed_on": "zycyc"
+        },
+        {
+          "from": "zycyc",
+          "to": "ahstat",
+          "relation": "STAR_OWNER",
+          "repo": "ahstat/episodic-memory-benchmark"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "to": "standardgalactic",
+              "relation": "FOLLOWERS"
+            },
+            {
+              "from": "standardgalactic",
+              "to": "zycyc",
+              "relation": "FOLLOWING",
+              "observed_on": "zycyc"
+            }
+          ],
+          "via_account": "zycyc",
+          "relation": "STARS",
+          "repo": "ahstat/episodic-memory-benchmark"
+        }
+      ],
+      "split_search_observed": false,
+      "profile_observed": true
+    },
+    "zjunlp/lightmem": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "to": "standardgalactic",
+          "relation": "FOLLOWERS"
+        },
+        {
+          "from": "standardgalactic",
+          "to": "ylr9933",
+          "relation": "FOLLOWING",
+          "observed_on": "ylr9933"
+        },
+        {
+          "from": "ylr9933",
+          "to": "zjunlp",
+          "relation": "FOLLOWING"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "to": "standardgalactic",
+              "relation": "FOLLOWERS"
+            },
+            {
+              "from": "standardgalactic",
+              "to": "ylr9933",
+              "relation": "FOLLOWING",
+              "observed_on": "ylr9933"
+            }
+          ],
+          "via_account": "ylr9933",
+          "relation": "STARS",
+          "repo": "zjunlp/lightmem"
+        }
+      ],
+      "split_search_observed": false,
+      "profile_observed": true
+    },
+    "bai-lab/memoryos": {
+      "owner_path": null,
+      "source_paths": [],
+      "split_search_observed": false,
+      "profile_observed": false
+    },
+    "hust-ai-hyz/memoryagentbench": {
+      "owner_path": null,
+      "source_paths": [],
+      "split_search_observed": false,
+      "profile_observed": false
+    },
+    "krapcys1-maker/adaptive-agent-memory-research": {
+      "owner_path": null,
+      "source_paths": [],
+      "split_search_observed": false,
+      "profile_observed": false
+    },
+    "tonydzi/sqlite-graph-memory": {
+      "owner_path": [
+        {
+          "from": "efesilaydin",
+          "to": "anthropics",
+          "relation": "STAR_OWNER",
+          "repo": "anthropics/claude-quickstarts"
+        },
+        {
+          "from": "anthropics",
+          "to": "doobidoo",
+          "relation": "FOLLOWERS",
+          "observed_on": "doobidoo"
+        },
+        {
+          "from": "doobidoo",
+          "to": "tonydzi",
+          "relation": "FOLLOWING"
+        }
+      ],
+      "source_paths": [],
+      "split_search_observed": false,
+      "profile_observed": false
+    },
+    "mnemoverse/mcp-memory-server": {
+      "owner_path": null,
+      "source_paths": [],
+      "split_search_observed": false,
+      "profile_observed": false
+    },
+    "clickhouse/loom": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "to": "aidenybai",
+          "relation": "FOLLOWING"
+        },
+        {
+          "from": "aidenybai",
+          "to": "clickhouse",
+          "relation": "STAR_OWNER",
+          "repo": "clickhouse/clickhouse-js"
+        }
+      ],
+      "source_paths": [],
+      "split_search_observed": false,
+      "profile_observed": false
+    },
+    "getzep/graphiti": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "to": "ssukru",
+          "relation": "FOLLOWING"
+        },
+        {
+          "from": "ssukru",
+          "to": "getzep",
+          "relation": "STAR_OWNER",
+          "repo": "getzep/graphiti"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "to": "ssukru",
+              "relation": "FOLLOWING"
+            }
+          ],
+          "via_account": "ssukru",
+          "relation": "STARS",
+          "repo": "getzep/graphiti"
+        }
+      ],
+      "split_search_observed": false,
+      "profile_observed": true
+    },
+    "memtensor/memos": {
+      "owner_path": null,
+      "source_paths": [],
+      "split_search_observed": false,
+      "profile_observed": false
+    },
+    "memtensor/halumem": {
+      "owner_path": null,
+      "source_paths": [],
+      "split_search_observed": false,
+      "profile_observed": false
+    },
+    "import-myself/membench": {
+      "owner_path": null,
+      "source_paths": [],
+      "split_search_observed": false,
+      "profile_observed": false
+    },
+    "lgy0404/memgui-bench": {
+      "owner_path": null,
+      "source_paths": [],
+      "split_search_observed": false,
+      "profile_observed": false
+    },
+    "snu-mllab/context-memory": {
+      "owner_path": null,
+      "source_paths": [],
+      "split_search_observed": false,
+      "profile_observed": false
+    },
+    "ownmem-ai/cli": {
+      "owner_path": null,
+      "source_paths": [],
+      "split_search_observed": false,
+      "profile_observed": false
+    },
+    "pastdotdev/mcp": {
+      "owner_path": null,
+      "source_paths": [],
+      "split_search_observed": false,
+      "profile_observed": false
+    },
+    "pastdotdev/benchmarks": {
+      "owner_path": null,
+      "source_paths": [],
+      "split_search_observed": false,
+      "profile_observed": false
+    },
+    "quotemem/quotemem": {
+      "owner_path": null,
+      "source_paths": [],
+      "split_search_observed": false,
+      "profile_observed": false
+    },
+    "rishabhpande/memory-poison-lab": {
+      "owner_path": null,
+      "source_paths": [],
+      "split_search_observed": false,
+      "profile_observed": false
+    },
+    "standardgalactic/memory-substrate": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "to": "standardgalactic",
+          "relation": "FOLLOWERS"
+        }
+      ],
+      "source_paths": [],
+      "split_search_observed": false,
+      "profile_observed": false
+    },
+    "tirth8205/graphminds": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "to": "barisdalyan",
+          "relation": "FOLLOWING"
+        },
+        {
+          "from": "barisdalyan",
+          "to": "tirth8205",
+          "relation": "STAR_OWNER",
+          "repo": "tirth8205/code-review-graph"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "to": "barisdalyan",
+              "relation": "FOLLOWING"
+            },
+            {
+              "from": "barisdalyan",
+              "to": "tirth8205",
+              "relation": "STAR_OWNER",
+              "repo": "tirth8205/code-review-graph"
+            }
+          ],
+          "via_account": "tirth8205",
+          "relation": "REPOSITORIES",
+          "repo": "tirth8205/graphminds"
+        }
+      ],
+      "split_search_observed": false,
+      "profile_observed": true
+    },
+    "standardgalactic/memory-specificity": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "to": "standardgalactic",
+          "relation": "FOLLOWERS"
+        }
+      ],
+      "source_paths": [],
+      "split_search_observed": false,
+      "profile_observed": false
+    },
+    "standardgalactic/llama-prompt-ops": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "to": "standardgalactic",
+          "relation": "FOLLOWERS"
+        }
+      ],
+      "source_paths": [],
+      "split_search_observed": true,
+      "profile_observed": false
+    },
+    "standardgalactic/graph-id-core": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "to": "standardgalactic",
+          "relation": "FOLLOWERS"
+        }
+      ],
+      "source_paths": [],
+      "split_search_observed": true,
+      "profile_observed": false
+    },
+    "standardgalactic/high-entropy-minority-tokens-rlvr": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "to": "standardgalactic",
+          "relation": "FOLLOWERS"
+        }
+      ],
+      "source_paths": [],
+      "split_search_observed": true,
+      "profile_observed": false
+    },
+    "zorazrw/agent-workflow-memory": {
+      "owner_path": null,
+      "source_paths": [],
+      "split_search_observed": false,
+      "profile_observed": false
+    },
+    "caveman-ai/agent-sdk": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "to": "alpercun",
+          "relation": "FOLLOWING"
+        },
+        {
+          "from": "alpercun",
+          "to": "juliusbrussee",
+          "relation": "STAR_OWNER",
+          "repo": "juliusbrussee/caveman"
+        },
+        {
+          "from": "juliusbrussee",
+          "to": "caveman-ai",
+          "relation": "FOLLOWING"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "to": "alpercun",
+              "relation": "FOLLOWING"
+            },
+            {
+              "from": "alpercun",
+              "to": "juliusbrussee",
+              "relation": "STAR_OWNER",
+              "repo": "juliusbrussee/caveman"
+            }
+          ],
+          "via_account": "juliusbrussee",
+          "relation": "STARS",
+          "repo": "caveman-ai/agent-sdk"
+        }
+      ],
+      "split_search_observed": false,
+      "profile_observed": true
+    },
+    "f/tonl": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "to": "f",
+          "relation": "FOLLOWING"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "to": "f",
+              "relation": "FOLLOWING"
+            }
+          ],
+          "via_account": "f",
+          "relation": "REPOSITORIES",
+          "repo": "f/tonl"
+        }
+      ],
+      "split_search_observed": false,
+      "profile_observed": true
+    },
+    "nicobailon/pi-boomerang": {
+      "owner_path": [
+        {
+          "from": "efesilaydin",
+          "to": "openai",
+          "relation": "STAR_OWNER",
+          "repo": "openai/swarm"
+        },
+        {
+          "from": "openai",
+          "to": "gannonh",
+          "relation": "FOLLOWERS",
+          "observed_on": "gannonh"
+        },
+        {
+          "from": "gannonh",
+          "to": "nicobailon",
+          "relation": "STAR_OWNER",
+          "repo": "nicobailon/pi-boomerang"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "efesilaydin",
+              "to": "openai",
+              "relation": "STAR_OWNER",
+              "repo": "openai/swarm"
+            },
+            {
+              "from": "openai",
+              "to": "gannonh",
+              "relation": "FOLLOWERS",
+              "observed_on": "gannonh"
+            }
+          ],
+          "via_account": "gannonh",
+          "relation": "STARS",
+          "repo": "nicobailon/pi-boomerang"
+        }
+      ],
+      "split_search_observed": false,
+      "profile_observed": true
+    },
+    "tarquinen/opencode-dynamic-context-pruning": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "to": "anilcan-kara",
+          "relation": "FOLLOWERS"
+        },
+        {
+          "from": "anilcan-kara",
+          "to": "tarquinen",
+          "relation": "STAR_OWNER",
+          "repo": "tarquinen/opencode-dynamic-context-pruning"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "to": "anilcan-kara",
+              "relation": "FOLLOWERS"
+            }
+          ],
+          "via_account": "anilcan-kara",
+          "relation": "STARS",
+          "repo": "tarquinen/opencode-dynamic-context-pruning"
+        }
+      ],
+      "split_search_observed": false,
+      "profile_observed": true
+    },
+    "gsd-build/gsd-2": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "to": "ahmetb",
+          "relation": "FOLLOWING"
+        },
+        {
+          "from": "ahmetb",
+          "to": "gsd-build",
+          "relation": "STAR_OWNER",
+          "repo": "gsd-build/get-shit-done"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "to": "batuhank",
+              "relation": "FOLLOWING"
+            }
+          ],
+          "via_account": "batuhank",
+          "relation": "STARS",
+          "repo": "gsd-build/gsd-2"
+        },
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "to": "rkaya21",
+              "relation": "FOLLOWING"
+            }
+          ],
+          "via_account": "rkaya21",
+          "relation": "STARS",
+          "repo": "gsd-build/gsd-2"
+        }
+      ],
+      "split_search_observed": false,
+      "profile_observed": true
+    },
+    "docker/mcp-gateway": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "to": "ahmetb",
+          "relation": "FOLLOWING"
+        },
+        {
+          "from": "ahmetb",
+          "to": "docker",
+          "relation": "STAR_OWNER",
+          "repo": "docker/docker-agent"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "to": "developer-guy",
+              "relation": "FOLLOWING"
+            }
+          ],
+          "via_account": "developer-guy",
+          "relation": "STARS",
+          "repo": "docker/mcp-gateway"
+        }
+      ],
+      "split_search_observed": false,
+      "profile_observed": true
+    },
+    "composiohq/composio": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "to": "bekmarc",
+          "relation": "FOLLOWERS"
+        },
+        {
+          "from": "bekmarc",
+          "to": "composiohq",
+          "relation": "STAR_OWNER",
+          "repo": "composiohq/composio"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "to": "bekmarc",
+              "relation": "FOLLOWERS"
+            }
+          ],
+          "via_account": "bekmarc",
+          "relation": "STARS",
+          "repo": "composiohq/composio"
+        }
+      ],
+      "split_search_observed": false,
+      "profile_observed": true
+    },
+    "deepset-ai/haystack": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "to": "acanguven",
+          "relation": "FOLLOWING"
+        },
+        {
+          "from": "acanguven",
+          "to": "deepset-ai",
+          "relation": "STAR_OWNER",
+          "repo": "deepset-ai/haystack"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "to": "acanguven",
+              "relation": "FOLLOWING"
+            }
+          ],
+          "via_account": "acanguven",
+          "relation": "STARS",
+          "repo": "deepset-ai/haystack"
+        },
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "to": "yusufozturk",
+              "relation": "FOLLOWING"
+            }
+          ],
+          "via_account": "yusufozturk",
+          "relation": "STARS",
+          "repo": "deepset-ai/haystack"
+        }
+      ],
+      "split_search_observed": false,
+      "profile_observed": true
+    },
+    "hannibal046/xrag": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "to": "omermertkaya",
+          "relation": "FOLLOWERS"
+        },
+        {
+          "from": "omermertkaya",
+          "to": "hannibal046",
+          "relation": "STAR_OWNER",
+          "repo": "hannibal046/awesome-llm"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "to": "standardgalactic",
+              "relation": "FOLLOWERS"
+            },
+            {
+              "from": "standardgalactic",
+              "to": "ylr9933",
+              "relation": "FOLLOWING",
+              "observed_on": "ylr9933"
+            }
+          ],
+          "via_account": "ylr9933",
+          "relation": "STARS",
+          "repo": "hannibal046/xrag"
+        }
+      ],
+      "split_search_observed": false,
+      "profile_observed": true
+    },
+    "parcadei/llm-tldr": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "to": "k61b",
+          "relation": "FOLLOWING"
+        },
+        {
+          "from": "k61b",
+          "to": "parcadei",
+          "relation": "STAR_OWNER",
+          "repo": "parcadei/llm-tldr"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "to": "k61b",
+              "relation": "FOLLOWING"
+            }
+          ],
+          "via_account": "k61b",
+          "relation": "STARS",
+          "repo": "parcadei/llm-tldr"
+        }
+      ],
+      "split_search_observed": false,
+      "profile_observed": true
+    },
+    "open-gsd/gsd-pi": {
+      "owner_path": null,
+      "source_paths": [],
+      "split_search_observed": false,
+      "profile_observed": false
+    },
+    "ttttmr/pi-context": {
+      "owner_path": null,
+      "source_paths": [],
+      "split_search_observed": false,
+      "profile_observed": false
+    },
+    "igorsidorov/gigachat-tokenizer-starter": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "to": "esin",
+          "relation": "FOLLOWERS"
+        },
+        {
+          "from": "esin",
+          "to": "igorsidorov",
+          "relation": "FOLLOWING"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "to": "esin",
+              "relation": "FOLLOWERS"
+            }
+          ],
+          "via_account": "esin",
+          "relation": "STARS",
+          "repo": "igorsidorov/gigachat-tokenizer-starter"
+        }
+      ],
+      "split_search_observed": false,
+      "profile_observed": true
+    },
+    "nuster1128/llm_agent_memory_survey": {
+      "owner_path": null,
+      "source_paths": [],
+      "split_search_observed": false,
+      "profile_observed": false
+    },
+    "agentmemoryworld/awesome-agent-memory": {
+      "owner_path": null,
+      "source_paths": [],
+      "split_search_observed": false,
+      "profile_observed": false
+    },
+    "teleai-uagi/awesome-agent-memory": {
+      "owner_path": [
+        {
+          "from": "efesilaydin",
+          "to": "anthropics",
+          "relation": "STAR_OWNER",
+          "repo": "anthropics/claude-quickstarts"
+        },
+        {
+          "from": "anthropics",
+          "to": "doobidoo",
+          "relation": "FOLLOWERS",
+          "observed_on": "doobidoo"
+        },
+        {
+          "from": "doobidoo",
+          "to": "teleai-uagi",
+          "relation": "STAR_OWNER",
+          "repo": "teleai-uagi/telemem"
+        }
+      ],
+      "source_paths": [],
+      "split_search_observed": false,
+      "profile_observed": false
+    },
+    "shichun-liu/agent-memory-paper-list": {
+      "owner_path": null,
+      "source_paths": [],
+      "split_search_observed": false,
+      "profile_observed": false
+    },
+    "tencentcloud/tencentdb-agent-memory": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "to": "ahmetb",
+          "relation": "FOLLOWING"
+        },
+        {
+          "from": "ahmetb",
+          "to": "tencentcloud",
+          "relation": "STAR_OWNER",
+          "repo": "tencentcloud/cubesandbox"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "to": "muratmirgun",
+              "relation": "FOLLOWING"
+            }
+          ],
+          "via_account": "muratmirgun",
+          "relation": "STARS",
+          "repo": "tencentcloud/tencentdb-agent-memory"
+        },
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "to": "obegendi",
+              "relation": "FOLLOWING"
+            }
+          ],
+          "via_account": "obegendi",
+          "relation": "STARS",
+          "repo": "tencentcloud/tencentdb-agent-memory"
+        },
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "to": "mstryoda",
+              "relation": "FOLLOWING"
+            }
+          ],
+          "via_account": "mstryoda",
+          "relation": "STARS",
+          "repo": "tencentcloud/tencentdb-agent-memory"
+        }
+      ],
+      "split_search_observed": false,
+      "profile_observed": true
+    },
+    "zhongwanjun/memorybank-siliconfriend": {
+      "owner_path": null,
+      "source_paths": [],
+      "split_search_observed": false,
+      "profile_observed": false
+    },
+    "yyyujintang/awesome-agent-memory-papers": {
+      "owner_path": null,
+      "source_paths": [],
+      "split_search_observed": false,
+      "profile_observed": false
+    }
+  },
+  "source_links": [
+    {
+      "from": "gsd-build/gsd-2",
+      "to": "open-gsd/gsd-pi",
+      "relation": "ARCHIVED_README_REDIRECT"
+    },
+    {
+      "from": "nicobailon/pi-boomerang",
+      "to": "ttttmr/pi-context",
+      "relation": "README_COMPARISON"
+    },
+    {
+      "from": "Tarquinen/opencode-dynamic-context-pruning",
+      "to": "https://sleev.ai",
+      "relation": "README_SUCCESSOR_POINTER"
+    },
+    {
+      "from": "zjunlp/LightMem",
+      "to": "zjunlp/MemBase",
+      "relation": "README_BENCHMARK_POINTER"
+    }
+  ]
+}
