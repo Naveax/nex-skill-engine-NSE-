@@ -1,0 +1,1385 @@
+{
+  "scope": "35 exact repo commit pins; 29 repositories with 82 retrieved files; 27 source-code files; no execution. Exact pins do not imply independent methods.",
+  "donors": [
+    {
+      "repo": "JuliusBrussee/caveman-browse",
+      "branch": "main",
+      "sha": "2d0dbd25a2e681e8d75a2a3eaa575b2b39107c50",
+      "tree": "4e396bc9cb32d1ddce942b2bf56211139182e591",
+      "license": "Apache-2.0",
+      "fork": false,
+      "parent": null,
+      "desc": "Token-efficient browser automation for coding agents: compressed accessibility snapshots, uid actions, byte-exact recovery. A Playwright MCP alternative.",
+      "stars": 56,
+      "archived": false,
+      "previous_wave6_deep_pin": false,
+      "previous_wave6_l0": true,
+      "previous_index_hits": [],
+      "tree_file_count": 58,
+      "files": [
+        {
+          "repo": "JuliusBrussee/caveman-browse",
+          "path": "README.md",
+          "sha": "2d0dbd25a2e681e8d75a2a3eaa575b2b39107c50",
+          "blob": "ccca21f9d6d0db434612d587694018a1f6034dbc",
+          "lines": 118,
+          "len": 5201,
+          "url": "https://github.com/JuliusBrussee/caveman-browse/blob/2d0dbd25a2e681e8d75a2a3eaa575b2b39107c50/README.md"
+        },
+        {
+          "repo": "JuliusBrussee/caveman-browse",
+          "path": "benchmarks/agentloop/RESULTS.md",
+          "sha": "2d0dbd25a2e681e8d75a2a3eaa575b2b39107c50",
+          "blob": "8b6438d0178fb19b33677cad9d885fdd5690d24b",
+          "lines": 63,
+          "len": 2975,
+          "url": "https://github.com/JuliusBrussee/caveman-browse/blob/2d0dbd25a2e681e8d75a2a3eaa575b2b39107c50/benchmarks/agentloop/RESULTS.md"
+        },
+        {
+          "repo": "JuliusBrussee/caveman-browse",
+          "path": "BENCHMARK.md",
+          "sha": "2d0dbd25a2e681e8d75a2a3eaa575b2b39107c50",
+          "blob": "de97bac6d0ab152f9e60640536a7037372880729",
+          "lines": 123,
+          "len": 6055,
+          "url": "https://github.com/JuliusBrussee/caveman-browse/blob/2d0dbd25a2e681e8d75a2a3eaa575b2b39107c50/BENCHMARK.md"
+        },
+        {
+          "repo": "JuliusBrussee/caveman-browse",
+          "path": "benchmarks/snapshot/RESULTS.md",
+          "sha": "2d0dbd25a2e681e8d75a2a3eaa575b2b39107c50",
+          "blob": "797c5b82c0ab91676f1b08c7c14e8c730b7bb2b9",
+          "lines": 64,
+          "len": 2956,
+          "url": "https://github.com/JuliusBrussee/caveman-browse/blob/2d0dbd25a2e681e8d75a2a3eaa575b2b39107c50/benchmarks/snapshot/RESULTS.md"
+        },
+        {
+          "repo": "JuliusBrussee/caveman-browse",
+          "path": "session.go",
+          "sha": "2d0dbd25a2e681e8d75a2a3eaa575b2b39107c50",
+          "blob": "25c1c53ede1b2ada7586873d45b22a02f0a0d653",
+          "lines": 468,
+          "len": 15621,
+          "url": "https://github.com/JuliusBrussee/caveman-browse/blob/2d0dbd25a2e681e8d75a2a3eaa575b2b39107c50/session.go"
+        }
+      ],
+      "classification": "RESEARCH_METHOD_OR_MEASUREMENT"
+    },
+    {
+      "repo": "tonl-dev/tonl",
+      "branch": "main",
+      "sha": "865391eccf9a0e4e2d0dc3f2fc595c58b4d3d797",
+      "tree": "41f4175c57cc6f42678c0eac021435c91cd548f9",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "desc": "TONL (Token-Optimized Notation Language)",
+      "stars": 829,
+      "archived": false,
+      "previous_wave6_deep_pin": false,
+      "previous_wave6_l0": true,
+      "previous_index_hits": [],
+      "tree_file_count": 447,
+      "files": [
+        {
+          "repo": "tonl-dev/tonl",
+          "path": "docs/SCHEMA_SPECIFICATION.md",
+          "sha": "865391eccf9a0e4e2d0dc3f2fc595c58b4d3d797",
+          "blob": "36665f28090a0761719bd46b59b1b918a287f16d",
+          "lines": 634,
+          "len": 13427,
+          "url": "https://github.com/tonl-dev/tonl/blob/865391eccf9a0e4e2d0dc3f2fc595c58b4d3d797/docs/SCHEMA_SPECIFICATION.md"
+        },
+        {
+          "repo": "tonl-dev/tonl",
+          "path": "bench/bench-tokens.ts",
+          "sha": "865391eccf9a0e4e2d0dc3f2fc595c58b4d3d797",
+          "blob": "114959a9217caa29222854686df6957907cab4ae",
+          "lines": 166,
+          "len": 5492,
+          "url": "https://github.com/tonl-dev/tonl/blob/865391eccf9a0e4e2d0dc3f2fc595c58b4d3d797/bench/bench-tokens.ts"
+        },
+        {
+          "repo": "tonl-dev/tonl",
+          "path": "src/decode.ts",
+          "sha": "865391eccf9a0e4e2d0dc3f2fc595c58b4d3d797",
+          "blob": "90d4c78017c6bf1a982437d222c1a3b2aa2be8cb",
+          "lines": 162,
+          "len": 5100,
+          "url": "https://github.com/tonl-dev/tonl/blob/865391eccf9a0e4e2d0dc3f2fc595c58b4d3d797/src/decode.ts"
+        },
+        {
+          "repo": "tonl-dev/tonl",
+          "path": "README.md",
+          "sha": "865391eccf9a0e4e2d0dc3f2fc595c58b4d3d797",
+          "blob": "fa824f52c91a2a3fd7c9c17adc602e331d9c129b",
+          "lines": 749,
+          "len": 22987,
+          "url": "https://github.com/tonl-dev/tonl/blob/865391eccf9a0e4e2d0dc3f2fc595c58b4d3d797/README.md"
+        },
+        {
+          "repo": "tonl-dev/tonl",
+          "path": "src/encode.ts",
+          "sha": "865391eccf9a0e4e2d0dc3f2fc595c58b4d3d797",
+          "blob": "d58d143f5ad3837741fcecb41918b99853304301",
+          "lines": 900,
+          "len": 35547,
+          "url": "https://github.com/tonl-dev/tonl/blob/865391eccf9a0e4e2d0dc3f2fc595c58b4d3d797/src/encode.ts"
+        },
+        {
+          "repo": "tonl-dev/tonl",
+          "path": "examples/benchmark-data/README-en.md",
+          "sha": "865391eccf9a0e4e2d0dc3f2fc595c58b4d3d797",
+          "blob": "e9263a5d880f857bbb98e3112086f9c9ff8aefe2",
+          "lines": 158,
+          "len": 4584,
+          "url": "https://github.com/tonl-dev/tonl/blob/865391eccf9a0e4e2d0dc3f2fc595c58b4d3d797/examples/benchmark-data/README-en.md"
+        }
+      ],
+      "classification": "RESEARCH_METHOD_OR_MEASUREMENT"
+    },
+    {
+      "repo": "f/tonl",
+      "branch": "main",
+      "sha": "e908ebb8e2c1e11a1729c75ef7b822d712e1a73e",
+      "tree": "64a3aafd764b411ababfeffc0eca0855d90f40cc",
+      "license": "MIT",
+      "fork": true,
+      "parent": "tonl-dev/tonl",
+      "desc": "TONL (Token-Optimized Notation Language)",
+      "stars": 5,
+      "archived": false,
+      "previous_wave6_deep_pin": false,
+      "previous_wave6_l0": false,
+      "previous_index_hits": [],
+      "tree_file_count": null,
+      "files": [],
+      "classification": "UPSTREAM_OR_FORK_TRACE"
+    },
+    {
+      "repo": "headroomlabs-ai/headroom",
+      "branch": "main",
+      "sha": "3249bb0de80f23eec91e6c68a50ac537c7b05844",
+      "tree": "8d95dd761ae2da9fd83d4c581a539c726abd1ed2",
+      "license": "Apache-2.0",
+      "fork": false,
+      "parent": null,
+      "desc": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+      "stars": 82686,
+      "archived": false,
+      "previous_wave6_deep_pin": false,
+      "previous_wave6_l0": false,
+      "previous_index_hits": [],
+      "tree_file_count": 3083,
+      "files": [
+        {
+          "repo": "headroomlabs-ai/headroom",
+          "path": "docs/content/docs/limitations.mdx",
+          "sha": "3249bb0de80f23eec91e6c68a50ac537c7b05844",
+          "blob": "0ed85ad9cd8e049d3dc7c7c73d8d3fa3b615c062",
+          "lines": 186,
+          "len": 10505,
+          "url": "https://github.com/headroomlabs-ai/headroom/blob/3249bb0de80f23eec91e6c68a50ac537c7b05844/docs/content/docs/limitations.mdx"
+        },
+        {
+          "repo": "headroomlabs-ai/headroom",
+          "path": "headroom/compression/handlers/json_handler.py",
+          "sha": "3249bb0de80f23eec91e6c68a50ac537c7b05844",
+          "blob": "9c54908baa841339f155c96905c9a0b7c457a395",
+          "lines": 439,
+          "len": 15165,
+          "url": "https://github.com/headroomlabs-ai/headroom/blob/3249bb0de80f23eec91e6c68a50ac537c7b05844/headroom/compression/handlers/json_handler.py"
+        },
+        {
+          "repo": "headroomlabs-ai/headroom",
+          "path": "README.md",
+          "sha": "3249bb0de80f23eec91e6c68a50ac537c7b05844",
+          "blob": "7cba3333642d442b8119e30aa0b5f793d901aa17",
+          "lines": 750,
+          "len": 36794,
+          "url": "https://github.com/headroomlabs-ai/headroom/blob/3249bb0de80f23eec91e6c68a50ac537c7b05844/README.md"
+        },
+        {
+          "repo": "headroomlabs-ai/headroom",
+          "path": "wiki/benchmarks.md",
+          "sha": "3249bb0de80f23eec91e6c68a50ac537c7b05844",
+          "blob": "c2751af155c4f82ce570c6280bde67b7a1f6e48b",
+          "lines": 231,
+          "len": 8766,
+          "url": "https://github.com/headroomlabs-ai/headroom/blob/3249bb0de80f23eec91e6c68a50ac537c7b05844/wiki/benchmarks.md"
+        },
+        {
+          "repo": "headroomlabs-ai/headroom",
+          "path": "headroom/cache/compression_store.py",
+          "sha": "3249bb0de80f23eec91e6c68a50ac537c7b05844",
+          "blob": "1e54af30171b781e432a06a078c90f345e141221",
+          "lines": 1786,
+          "len": 76560,
+          "url": "https://github.com/headroomlabs-ai/headroom/blob/3249bb0de80f23eec91e6c68a50ac537c7b05844/headroom/cache/compression_store.py"
+        },
+        {
+          "repo": "headroomlabs-ai/headroom",
+          "path": "headroom/cache_economics.py",
+          "sha": "3249bb0de80f23eec91e6c68a50ac537c7b05844",
+          "blob": "76be1e40dd7a1eb491fd61c223af136d34ff3ff0",
+          "lines": 33,
+          "len": 1038,
+          "url": "https://github.com/headroomlabs-ai/headroom/blob/3249bb0de80f23eec91e6c68a50ac537c7b05844/headroom/cache_economics.py"
+        },
+        {
+          "repo": "headroomlabs-ai/headroom",
+          "path": "benchmarks/results/index_proof_table.txt",
+          "sha": "3249bb0de80f23eec91e6c68a50ac537c7b05844",
+          "blob": "683cbf7e31873ab9bce7af78108b6f85897d1abc",
+          "lines": 23,
+          "len": 1068,
+          "url": "https://github.com/headroomlabs-ai/headroom/blob/3249bb0de80f23eec91e6c68a50ac537c7b05844/benchmarks/results/index_proof_table.txt"
+        }
+      ],
+      "classification": "RESEARCH_METHOD_OR_MEASUREMENT"
+    },
+    {
+      "repo": "xerj-org/awesome-agent-memory",
+      "branch": "main",
+      "sha": "5b8336c25d644f5d1f6c14fe093394be499726b1",
+      "tree": "f68265ea85bfdd923d136185a04b897529ea2497",
+      "license": null,
+      "fork": true,
+      "parent": "OpenDataBox/awesome-agent-memory",
+      "desc": "Paper List of Agent Memory Systems along Four Axes",
+      "stars": 3,
+      "archived": false,
+      "previous_wave6_deep_pin": false,
+      "previous_wave6_l0": false,
+      "previous_index_hits": [],
+      "tree_file_count": 2,
+      "files": [
+        {
+          "repo": "xerj-org/awesome-agent-memory",
+          "path": "README.md",
+          "sha": "5b8336c25d644f5d1f6c14fe093394be499726b1",
+          "blob": "b5a02af5830cd9b0b4f8506dab42fe69bc130e3e",
+          "lines": 2520,
+          "len": 278123,
+          "url": "https://github.com/xerj-org/awesome-agent-memory/blob/5b8336c25d644f5d1f6c14fe093394be499726b1/README.md"
+        }
+      ],
+      "classification": "UPSTREAM_OR_FORK_TRACE"
+    },
+    {
+      "repo": "yigitkonur/plugin-sentry-cli",
+      "branch": "main",
+      "sha": "1831d3d8655d43cf2a33765f0dfab4964e652072",
+      "tree": "a07a5470744e6421ff89bf7a0917b059ee729edc",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "desc": "claude code plugin: debug production via the new sentry cli — a token-efficient funnel for ai agents (issues, logs, perf, replays, seer ai)",
+      "stars": 0,
+      "archived": true,
+      "previous_wave6_deep_pin": false,
+      "previous_wave6_l0": false,
+      "previous_index_hits": [],
+      "tree_file_count": 8,
+      "files": [
+        {
+          "repo": "yigitkonur/plugin-sentry-cli",
+          "path": "README.md",
+          "sha": "1831d3d8655d43cf2a33765f0dfab4964e652072",
+          "blob": "af9cd451b4b0e1a49e4313da6e8191608804a557",
+          "lines": 114,
+          "len": 6869,
+          "url": "https://github.com/yigitkonur/plugin-sentry-cli/blob/1831d3d8655d43cf2a33765f0dfab4964e652072/README.md"
+        }
+      ],
+      "classification": "RESEARCH_METHOD_OR_MEASUREMENT"
+    },
+    {
+      "repo": "alperhankendi/graph-aided-search",
+      "branch": "master",
+      "sha": "e46d461825444bfdb50cf13309b4ade7811f351d",
+      "tree": "c6783a27941375e69b9d79a54a43a36060831095",
+      "license": null,
+      "fork": true,
+      "parent": "graphaware/graph-aided-search",
+      "desc": "Elasticsearch plugin offering Neo4j integration for Personalized Search",
+      "stars": 0,
+      "archived": false,
+      "previous_wave6_deep_pin": false,
+      "previous_wave6_l0": false,
+      "previous_index_hits": [],
+      "tree_file_count": null,
+      "files": [],
+      "classification": "UPSTREAM_OR_FORK_TRACE"
+    },
+    {
+      "repo": "alperhankendi/local-coding-llm",
+      "branch": "main",
+      "sha": "a5328fc6621a491af4b5a6087e63f4dadd526d55",
+      "tree": "6c23fe4950f85dd7495f8f91d2bebcef1a4f6cf3",
+      "license": null,
+      "fork": false,
+      "parent": null,
+      "desc": "Reproducible scripts and tests for running a local coding LLM on Windows with NVIDIA GPU, served by Ollama and consumed by Cline in VSCode.",
+      "stars": 0,
+      "archived": false,
+      "previous_wave6_deep_pin": false,
+      "previous_wave6_l0": false,
+      "previous_index_hits": [],
+      "tree_file_count": null,
+      "files": [],
+      "classification": "METADATA_ONLY_NO_INDEPENDENT_METHOD"
+    },
+    {
+      "repo": "oguzsh/semantica",
+      "branch": "main",
+      "sha": "734ea5f454150697c6d3d372a546e021a75c9119",
+      "tree": "695087ad3f01711791b727db89aeec62909665de",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "desc": "Semantica lets you upload any PDF, convert it into searchable chunks, and retrieve answers with semantic precision.",
+      "stars": 2,
+      "archived": false,
+      "previous_wave6_deep_pin": false,
+      "previous_wave6_l0": false,
+      "previous_index_hits": [],
+      "tree_file_count": 10,
+      "files": [
+        {
+          "repo": "oguzsh/semantica",
+          "path": "README.md",
+          "sha": "734ea5f454150697c6d3d372a546e021a75c9119",
+          "blob": "c8c7844c0ca672f4f6fc445e4c2cf62873ac9649",
+          "lines": 114,
+          "len": 2433,
+          "url": "https://github.com/oguzsh/semantica/blob/734ea5f454150697c6d3d372a546e021a75c9119/README.md"
+        }
+      ],
+      "classification": "RESEARCH_METHOD_OR_MEASUREMENT"
+    },
+    {
+      "repo": "oguzsh/claudey",
+      "branch": "main",
+      "sha": "8c9b050820918073ce6c9e57e38f219580a732e9",
+      "tree": "7c087936ccc2a8dfcab569ee871f641c509c4d52",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "desc": "Claude Code configuration with Rust - skills, hooks, commands, rules.",
+      "stars": 5,
+      "archived": false,
+      "previous_wave6_deep_pin": false,
+      "previous_wave6_l0": false,
+      "previous_index_hits": [],
+      "tree_file_count": 95,
+      "files": [
+        {
+          "repo": "oguzsh/claudey",
+          "path": "docs/hooks.md",
+          "sha": "8c9b050820918073ce6c9e57e38f219580a732e9",
+          "blob": "f2fc63967c70ebda7a01e719eb5e0363555fdd47",
+          "lines": 114,
+          "len": 6326,
+          "url": "https://github.com/oguzsh/claudey/blob/8c9b050820918073ce6c9e57e38f219580a732e9/docs/hooks.md"
+        },
+        {
+          "repo": "oguzsh/claudey",
+          "path": "src/hooks/suggest_compact.rs",
+          "sha": "8c9b050820918073ce6c9e57e38f219580a732e9",
+          "blob": "1b492dc3526a9f199cde54a9e37898af1065ace0",
+          "lines": 123,
+          "len": 3529,
+          "url": "https://github.com/oguzsh/claudey/blob/8c9b050820918073ce6c9e57e38f219580a732e9/src/hooks/suggest_compact.rs"
+        },
+        {
+          "repo": "oguzsh/claudey",
+          "path": "src/hooks/pre_compact.rs",
+          "sha": "8c9b050820918073ce6c9e57e38f219580a732e9",
+          "blob": "c3c58600846a3c525e7fad2a6ebf62f2e183247e",
+          "lines": 33,
+          "len": 1099,
+          "url": "https://github.com/oguzsh/claudey/blob/8c9b050820918073ce6c9e57e38f219580a732e9/src/hooks/pre_compact.rs"
+        }
+      ],
+      "classification": "RESEARCH_METHOD_OR_MEASUREMENT"
+    },
+    {
+      "repo": "oguzsh/ozi-claude",
+      "branch": "main",
+      "sha": "b6218f51e53b08b4a34181125ebdd75eba1cb8f1",
+      "tree": "6f55e9784894e38133112977d9e7054dfabe6742",
+      "license": null,
+      "fork": false,
+      "parent": null,
+      "desc": "This is just my personal claude code minimal setup, it's still in WIP phase",
+      "stars": 1,
+      "archived": false,
+      "previous_wave6_deep_pin": false,
+      "previous_wave6_l0": false,
+      "previous_index_hits": [],
+      "tree_file_count": null,
+      "files": [],
+      "classification": "METADATA_ONLY_NO_INDEPENDENT_METHOD"
+    },
+    {
+      "repo": "f/mcptools",
+      "branch": "master",
+      "sha": "e7bd7246118384095ba22fd219ff38a1bf1cb792",
+      "tree": "49c29a5297df632c9c5f895b36d813161dda3612",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "desc": "A command-line interface for interacting with MCP (Model Context Protocol) servers using both stdio and HTTP transport.",
+      "stars": 1641,
+      "archived": false,
+      "previous_wave6_deep_pin": false,
+      "previous_wave6_l0": true,
+      "previous_index_hits": [],
+      "tree_file_count": 68,
+      "files": [
+        {
+          "repo": "f/mcptools",
+          "path": "README.md",
+          "sha": "e7bd7246118384095ba22fd219ff38a1bf1cb792",
+          "blob": "b3a56af093de3762c062fd1a70fbd90893dcec0c",
+          "lines": 893,
+          "len": 28112,
+          "url": "https://github.com/f/mcptools/blob/e7bd7246118384095ba22fd219ff38a1bf1cb792/README.md"
+        }
+      ],
+      "classification": "RESEARCH_METHOD_OR_MEASUREMENT"
+    },
+    {
+      "repo": "f/agent-glow",
+      "branch": "main",
+      "sha": "dc3bced37265699a521d09c25a7780f92749d399",
+      "tree": "06401e728b4c8f5b7277c77502c6ddb96708e737",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "desc": "Blink your keyboard's RGB when Claude Code, Codex or GitHub Copilot is waiting for you (QMK/VIA, Omnitype)",
+      "stars": 9,
+      "archived": false,
+      "previous_wave6_deep_pin": false,
+      "previous_wave6_l0": true,
+      "previous_index_hits": [],
+      "tree_file_count": null,
+      "files": [],
+      "classification": "METADATA_ONLY_NO_INDEPENDENT_METHOD"
+    },
+    {
+      "repo": "cagataycali/llm-tracekit",
+      "branch": "master",
+      "sha": "88a14efc91aa4132c788d13a0c7a593ad31c1a25",
+      "tree": "987968491a402bd9f096263a9d7e5a4580173a2b",
+      "license": "Apache-2.0",
+      "fork": true,
+      "parent": "coralogix/llm-tracekit",
+      "desc": null,
+      "stars": 0,
+      "archived": false,
+      "previous_wave6_deep_pin": false,
+      "previous_wave6_l0": false,
+      "previous_index_hits": [],
+      "tree_file_count": 372,
+      "files": [
+        {
+          "repo": "cagataycali/llm-tracekit",
+          "path": "README.md",
+          "sha": "88a14efc91aa4132c788d13a0c7a593ad31c1a25",
+          "blob": "76af19ef92c1699747a8d5cbee122fc2a3ebd9f5",
+          "lines": 111,
+          "len": 4296,
+          "url": "https://github.com/cagataycali/llm-tracekit/blob/88a14efc91aa4132c788d13a0c7a593ad31c1a25/README.md"
+        },
+        {
+          "repo": "cagataycali/llm-tracekit",
+          "path": "core/src/llm_tracekit/core/_metrics.py",
+          "sha": "88a14efc91aa4132c788d13a0c7a593ad31c1a25",
+          "blob": "c115d14f75e01bf9ebb0297d77a70467ddd967ed",
+          "lines": 67,
+          "len": 1790,
+          "url": "https://github.com/cagataycali/llm-tracekit/blob/88a14efc91aa4132c788d13a0c7a593ad31c1a25/core/src/llm_tracekit/core/_metrics.py"
+        }
+      ],
+      "classification": "UPSTREAM_OR_FORK_TRACE"
+    },
+    {
+      "repo": "aykutkardas/dynamic-prompt",
+      "branch": "main",
+      "sha": "daf30eb52d85cbbe98c088354e7f41a8b3596bfe",
+      "tree": "548a356745d95190cffff2929b64e7c0ff63a9f2",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "desc": "This component allows you to dynamically render text fields and select inputs based on the provided data.",
+      "stars": 110,
+      "archived": false,
+      "previous_wave6_deep_pin": false,
+      "previous_wave6_l0": false,
+      "previous_index_hits": [],
+      "tree_file_count": null,
+      "files": [],
+      "classification": "METADATA_ONLY_NO_INDEPENDENT_METHOD"
+    },
+    {
+      "repo": "cagataycali/async-agentic-tools",
+      "branch": "main",
+      "sha": "08e7c6d76cb3c24c4e2f82b2eb791b51be8e3b7b",
+      "tree": "db005673766cdedfd411bce03a95f0f235f94c3c",
+      "license": "MIT-0",
+      "fork": true,
+      "parent": "mikegc-aws/async-agentic-tools",
+      "desc": "True async agentic tools —    the model keeps talking while tools run in the background",
+      "stars": 0,
+      "archived": false,
+      "previous_wave6_deep_pin": false,
+      "previous_wave6_l0": false,
+      "previous_index_hits": [],
+      "tree_file_count": 19,
+      "files": [
+        {
+          "repo": "cagataycali/async-agentic-tools",
+          "path": "README.md",
+          "sha": "08e7c6d76cb3c24c4e2f82b2eb791b51be8e3b7b",
+          "blob": "750ca35636049589722f8d8479db4eeadd919844",
+          "lines": 146,
+          "len": 6514,
+          "url": "https://github.com/cagataycali/async-agentic-tools/blob/08e7c6d76cb3c24c4e2f82b2eb791b51be8e3b7b/README.md"
+        }
+      ],
+      "classification": "UPSTREAM_OR_FORK_TRACE"
+    },
+    {
+      "repo": "OpenDataBox/MemoryData",
+      "sha": "facf8696bc92b12aa8dfd58087c0f7c335babd6a",
+      "tree": "adb514d8340e7d3a076a82299f2613c886355b01",
+      "branch": "main",
+      "license": "Apache-2.0",
+      "fork": false,
+      "parent": null,
+      "desc": "A Unified Memory Benchmark Suite for Memory-Augmented Agents",
+      "archived": false,
+      "previous_wave6_deep_pin": false,
+      "previous_wave6_l0": false,
+      "previous_index_hits": [],
+      "tree_file_count": 2653,
+      "files": [
+        {
+          "repo": "OpenDataBox/MemoryData",
+          "path": "benchmark/lifelongagentbench/source/README.MemoryData.md",
+          "sha": "facf8696bc92b12aa8dfd58087c0f7c335babd6a",
+          "blob": "a3c2ca880d7a6aecc7aaa58d69d4fb4a9fd24442",
+          "lines": 9,
+          "len": 457,
+          "url": "https://github.com/OpenDataBox/MemoryData/blob/facf8696bc92b12aa8dfd58087c0f7c335babd6a/benchmark/lifelongagentbench/source/README.MemoryData.md"
+        },
+        {
+          "repo": "OpenDataBox/MemoryData",
+          "path": "README.md",
+          "sha": "facf8696bc92b12aa8dfd58087c0f7c335babd6a",
+          "blob": "2beb70a5658983e8f8d28445c4b7a0a62ecf880f",
+          "lines": 385,
+          "len": 26595,
+          "url": "https://github.com/OpenDataBox/MemoryData/blob/facf8696bc92b12aa8dfd58087c0f7c335babd6a/README.md"
+        },
+        {
+          "repo": "OpenDataBox/MemoryData",
+          "path": "benchmark/README.md",
+          "sha": "facf8696bc92b12aa8dfd58087c0f7c335babd6a",
+          "blob": "a6a6228314b483583adb5d0f5838d52dd5e15d93",
+          "lines": 303,
+          "len": 19294,
+          "url": "https://github.com/OpenDataBox/MemoryData/blob/facf8696bc92b12aa8dfd58087c0f7c335babd6a/benchmark/README.md"
+        }
+      ],
+      "classification": "RESEARCH_METHOD_OR_MEASUREMENT"
+    },
+    {
+      "repo": "OpenDataBox/awesome-agent-memory",
+      "sha": "67eb6f1c254ef4118dafd6076382d63aa32359d4",
+      "tree": "373674cb8b3e09ff68853f395d3e85f260642503",
+      "branch": "main",
+      "license": null,
+      "fork": false,
+      "parent": null,
+      "desc": "Awesome Paper List of Agent Memory Systems along Four Axes  (Curated collection of papers, systems, and benchmarks)",
+      "archived": false,
+      "previous_wave6_deep_pin": false,
+      "previous_wave6_l0": false,
+      "previous_index_hits": [],
+      "tree_file_count": 2,
+      "files": [
+        {
+          "repo": "OpenDataBox/awesome-agent-memory",
+          "path": "README.md",
+          "sha": "67eb6f1c254ef4118dafd6076382d63aa32359d4",
+          "blob": "1e052ec1f4386f28b46ac0f335635884fe99f620",
+          "lines": 2639,
+          "len": 291997,
+          "url": "https://github.com/OpenDataBox/awesome-agent-memory/blob/67eb6f1c254ef4118dafd6076382d63aa32359d4/README.md"
+        }
+      ],
+      "classification": "SUPPORTING_REFERENCE"
+    },
+    {
+      "repo": "coralogix/llm-tracekit",
+      "sha": "bef5da0e5a91737f283a0b743543b47514182b96",
+      "tree": "5e35455a11485ee829c6510ca86defabc5265622",
+      "branch": "master",
+      "license": "Apache-2.0",
+      "fork": false,
+      "parent": null,
+      "desc": null,
+      "archived": false,
+      "previous_wave6_deep_pin": false,
+      "previous_wave6_l0": false,
+      "previous_index_hits": [],
+      "tree_file_count": 376,
+      "files": [
+        {
+          "repo": "coralogix/llm-tracekit",
+          "path": "core/src/llm_tracekit/core/_metrics.py",
+          "sha": "bef5da0e5a91737f283a0b743543b47514182b96",
+          "blob": "c115d14f75e01bf9ebb0297d77a70467ddd967ed",
+          "lines": 67,
+          "len": 1790,
+          "url": "https://github.com/coralogix/llm-tracekit/blob/bef5da0e5a91737f283a0b743543b47514182b96/core/src/llm_tracekit/core/_metrics.py"
+        }
+      ],
+      "classification": "RESEARCH_METHOD_OR_MEASUREMENT"
+    },
+    {
+      "repo": "mikegc-aws/async-agentic-tools",
+      "sha": "354f88484bdb053862313867fe3c825572ed83cf",
+      "tree": "20ba621fed527986742b822bf7b9a467b99b33d2",
+      "branch": "main",
+      "license": "MIT-0",
+      "fork": false,
+      "parent": null,
+      "desc": "True async agentic tools —    the model keeps talking while tools run in the background",
+      "archived": false,
+      "previous_wave6_deep_pin": false,
+      "previous_wave6_l0": false,
+      "previous_index_hits": [],
+      "tree_file_count": 19,
+      "files": [
+        {
+          "repo": "mikegc-aws/async-agentic-tools",
+          "path": "README.md",
+          "sha": "354f88484bdb053862313867fe3c825572ed83cf",
+          "blob": "3f1362eb75abf87a5c85d64c03f606209c2a49a1",
+          "lines": 148,
+          "len": 8294,
+          "url": "https://github.com/mikegc-aws/async-agentic-tools/blob/354f88484bdb053862313867fe3c825572ed83cf/README.md"
+        }
+      ],
+      "classification": "RESEARCH_METHOD_OR_MEASUREMENT"
+    },
+    {
+      "repo": "Shweta-Mishra-ai/tokenmizer",
+      "sha": "a32d27a10bcb653fc3c5b8ce93417ff33b30156e",
+      "tree": "82e5df6dc7feb7ff0781ffa31eb692a2b31b7e24",
+      "branch": "main",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "desc": "Graph memory for AI agents — decisions, context, and session history that survive across every conversation. Works with any LLM.",
+      "archived": false,
+      "previous_wave6_deep_pin": false,
+      "previous_wave6_l0": false,
+      "previous_index_hits": [],
+      "tree_file_count": 314,
+      "files": [
+        {
+          "repo": "Shweta-Mishra-ai/tokenmizer",
+          "path": "docs/architecture.md",
+          "sha": "a32d27a10bcb653fc3c5b8ce93417ff33b30156e",
+          "blob": "687c255155cbda78adf429a3ba6166a8128fc0a8",
+          "lines": 323,
+          "len": 12804,
+          "url": "https://github.com/Shweta-Mishra-ai/tokenmizer/blob/a32d27a10bcb653fc3c5b8ce93417ff33b30156e/docs/architecture.md"
+        },
+        {
+          "repo": "Shweta-Mishra-ai/tokenmizer",
+          "path": "README.md",
+          "sha": "a32d27a10bcb653fc3c5b8ce93417ff33b30156e",
+          "blob": "9cfb5936bcf717a1438d9b989da005419da358e0",
+          "lines": 611,
+          "len": 31969,
+          "url": "https://github.com/Shweta-Mishra-ai/tokenmizer/blob/a32d27a10bcb653fc3c5b8ce93417ff33b30156e/README.md"
+        },
+        {
+          "repo": "Shweta-Mishra-ai/tokenmizer",
+          "path": "benchmarks/eval/corpus/fastapi_auth.json",
+          "sha": "a32d27a10bcb653fc3c5b8ce93417ff33b30156e",
+          "blob": "949d93cac09ce1fdece1b467c4227b3c98721904",
+          "lines": 116,
+          "len": 3542,
+          "url": "https://github.com/Shweta-Mishra-ai/tokenmizer/blob/a32d27a10bcb653fc3c5b8ce93417ff33b30156e/benchmarks/eval/corpus/fastapi_auth.json"
+        },
+        {
+          "repo": "Shweta-Mishra-ai/tokenmizer",
+          "path": "benchmarks/eval/metrics.py",
+          "sha": "a32d27a10bcb653fc3c5b8ce93417ff33b30156e",
+          "blob": "f697a59f77e4cd47864c1e7040024ef904ca1dcd",
+          "lines": 245,
+          "len": 9639,
+          "url": "https://github.com/Shweta-Mishra-ai/tokenmizer/blob/a32d27a10bcb653fc3c5b8ce93417ff33b30156e/benchmarks/eval/metrics.py"
+        }
+      ],
+      "classification": "RESEARCH_METHOD_OR_MEASUREMENT"
+    },
+    {
+      "repo": "zjunlp/LightRSI",
+      "sha": "9f0f19308a30445438779efbf3108a7d965a55c7",
+      "tree": "48906c824652e2eccc4b6529ddce5ee7533bcc9b",
+      "branch": "main",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "desc": "[EMNLP 2026] LightRSI is a modular runtime for lightly deploying recursive self-improvement loops in long-horizon LLM agents. ",
+      "archived": false,
+      "previous_wave6_deep_pin": false,
+      "previous_wave6_l0": false,
+      "previous_index_hits": [],
+      "tree_file_count": 986,
+      "files": [
+        {
+          "repo": "zjunlp/LightRSI",
+          "path": "components/adapters/claude-code/src/cache-audit.ts",
+          "sha": "9f0f19308a30445438779efbf3108a7d965a55c7",
+          "blob": "d88bd08bc77cb210a11be393ad7ac996ef1c6175",
+          "lines": 57,
+          "len": 1760,
+          "url": "https://github.com/zjunlp/LightRSI/blob/9f0f19308a30445438779efbf3108a7d965a55c7/components/adapters/claude-code/src/cache-audit.ts"
+        },
+        {
+          "repo": "zjunlp/LightRSI",
+          "path": "components/adapters/claude-code/src/context-rewrite/archive.ts",
+          "sha": "9f0f19308a30445438779efbf3108a7d965a55c7",
+          "blob": "21635b50d5a9e97ca74b7839d49b8fdfeb8f4643",
+          "lines": 145,
+          "len": 4935,
+          "url": "https://github.com/zjunlp/LightRSI/blob/9f0f19308a30445438779efbf3108a7d965a55c7/components/adapters/claude-code/src/context-rewrite/archive.ts"
+        },
+        {
+          "repo": "zjunlp/LightRSI",
+          "path": "website/plugin-catalog/tokenpilot/overview.md",
+          "sha": "9f0f19308a30445438779efbf3108a7d965a55c7",
+          "blob": "280f63502da599477239f922910efa8e763ef636",
+          "lines": 57,
+          "len": 3361,
+          "url": "https://github.com/zjunlp/LightRSI/blob/9f0f19308a30445438779efbf3108a7d965a55c7/website/plugin-catalog/tokenpilot/overview.md"
+        },
+        {
+          "repo": "zjunlp/LightRSI",
+          "path": "components/adapters/claude-code/src/eviction.ts",
+          "sha": "9f0f19308a30445438779efbf3108a7d965a55c7",
+          "blob": "a7cc944680b01e594b8b3c4a842491355c845040",
+          "lines": 337,
+          "len": 11109,
+          "url": "https://github.com/zjunlp/LightRSI/blob/9f0f19308a30445438779efbf3108a7d965a55c7/components/adapters/claude-code/src/eviction.ts"
+        }
+      ],
+      "classification": "RESEARCH_METHOD_OR_MEASUREMENT"
+    },
+    {
+      "repo": "Ylr9933/TokenPilot",
+      "sha": "3d50c2786864d8e3a586c1341e8d1385dfaeb0e5",
+      "tree": "e010afa532eaa740f181fe658304d0616c28c411",
+      "branch": "main",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "desc": "TokenPilot: Lightweight and Efficient Context Management for Lifelong Agents",
+      "archived": false,
+      "previous_wave6_deep_pin": false,
+      "previous_wave6_l0": false,
+      "previous_index_hits": [],
+      "tree_file_count": 1702,
+      "files": [
+        {
+          "repo": "Ylr9933/TokenPilot",
+          "path": "README.md",
+          "sha": "3d50c2786864d8e3a586c1341e8d1385dfaeb0e5",
+          "blob": "7a23659b79dde031b18167d1d0ed220479df5751",
+          "lines": 557,
+          "len": 22565,
+          "url": "https://github.com/Ylr9933/TokenPilot/blob/3d50c2786864d8e3a586c1341e8d1385dfaeb0e5/README.md"
+        },
+        {
+          "repo": "Ylr9933/TokenPilot",
+          "path": "components/tokenpilot/README.md",
+          "sha": "3d50c2786864d8e3a586c1341e8d1385dfaeb0e5",
+          "blob": "8524d14410ec00ec97259700d652c1c7475c5e85",
+          "lines": 331,
+          "len": 13771,
+          "url": "https://github.com/Ylr9933/TokenPilot/blob/3d50c2786864d8e3a586c1341e8d1385dfaeb0e5/components/tokenpilot/README.md"
+        }
+      ],
+      "classification": "SUPPORTING_REFERENCE"
+    },
+    {
+      "repo": "Shweta-Mishra-ai/tokenmizer-research",
+      "sha": "b5fa18f2867ad25b5c2e6f92a26e324c4d486a6a",
+      "tree": "5f63ce702b923c64103f87ff89e331851bfee436",
+      "branch": "main",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "desc": "Research repository for TokenMizer, a graph-structured session-memory system for long-horizon LLM context management. This repository contains the benchmark suite, the labelled evaluation corpus, all raw results, and the manuscript for the associated paper. ",
+      "archived": false,
+      "previous_wave6_deep_pin": false,
+      "previous_wave6_l0": false,
+      "previous_index_hits": [],
+      "tree_file_count": 616,
+      "files": [
+        {
+          "repo": "Shweta-Mishra-ai/tokenmizer-research",
+          "path": "benchmarks/README.md",
+          "sha": "b5fa18f2867ad25b5c2e6f92a26e324c4d486a6a",
+          "blob": "88982e141809471dc1e3ca5b50af076d0ea5e63b",
+          "lines": 51,
+          "len": 2239,
+          "url": "https://github.com/Shweta-Mishra-ai/tokenmizer-research/blob/b5fa18f2867ad25b5c2e6f92a26e324c4d486a6a/benchmarks/README.md"
+        },
+        {
+          "repo": "Shweta-Mishra-ai/tokenmizer-research",
+          "path": "README.md",
+          "sha": "b5fa18f2867ad25b5c2e6f92a26e324c4d486a6a",
+          "blob": "7ad75c97a64533c4629a16fa4b60018a72e3badc",
+          "lines": 303,
+          "len": 14817,
+          "url": "https://github.com/Shweta-Mishra-ai/tokenmizer-research/blob/b5fa18f2867ad25b5c2e6f92a26e324c4d486a6a/README.md"
+        },
+        {
+          "repo": "Shweta-Mishra-ai/tokenmizer-research",
+          "path": "benchmarks/corpus/data_migration.json",
+          "sha": "b5fa18f2867ad25b5c2e6f92a26e324c4d486a6a",
+          "blob": "5385729f9ea7cdfe7dfa10b5af06b5a47368e54c",
+          "lines": 73,
+          "len": 2050,
+          "url": "https://github.com/Shweta-Mishra-ai/tokenmizer-research/blob/b5fa18f2867ad25b5c2e6f92a26e324c4d486a6a/benchmarks/corpus/data_migration.json"
+        },
+        {
+          "repo": "Shweta-Mishra-ai/tokenmizer-research",
+          "path": "benchmarks/memorybench/run.py",
+          "sha": "b5fa18f2867ad25b5c2e6f92a26e324c4d486a6a",
+          "blob": "23f75381ebd672e872257757e6ea39483a6f221e",
+          "lines": 380,
+          "len": 15506,
+          "url": "https://github.com/Shweta-Mishra-ai/tokenmizer-research/blob/b5fa18f2867ad25b5c2e6f92a26e324c4d486a6a/benchmarks/memorybench/run.py"
+        },
+        {
+          "repo": "Shweta-Mishra-ai/tokenmizer-research",
+          "path": "benchmarks/realworld/budget_sweep.py",
+          "sha": "b5fa18f2867ad25b5c2e6f92a26e324c4d486a6a",
+          "blob": "fcd057f5ae16f1789114b24fbc095d7d8fa4bf03",
+          "lines": 214,
+          "len": 8774,
+          "url": "https://github.com/Shweta-Mishra-ai/tokenmizer-research/blob/b5fa18f2867ad25b5c2e6f92a26e324c4d486a6a/benchmarks/realworld/budget_sweep.py"
+        },
+        {
+          "repo": "Shweta-Mishra-ai/tokenmizer-research",
+          "path": "benchmarks/results/REPORT_2026-12_cache_aware.md",
+          "sha": "b5fa18f2867ad25b5c2e6f92a26e324c4d486a6a",
+          "blob": "410f6a9b160df25175489ab6ad5bfe97b57d76ba",
+          "lines": 199,
+          "len": 9818,
+          "url": "https://github.com/Shweta-Mishra-ai/tokenmizer-research/blob/b5fa18f2867ad25b5c2e6f92a26e324c4d486a6a/benchmarks/results/REPORT_2026-12_cache_aware.md"
+        }
+      ],
+      "classification": "RESEARCH_METHOD_OR_MEASUREMENT"
+    },
+    {
+      "repo": "tao-hpu/cog-canvas",
+      "sha": "173d9d4f50d029bcda3fc7eeb019f14e18292482",
+      "tree": "ed0815d232ab4263ef796d0b543ac3693d20de87",
+      "branch": "master",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "desc": "CogCanvas is a training-free framework for maintaining long-term memory in LLM conversations.",
+      "archived": false,
+      "previous_wave6_deep_pin": false,
+      "previous_wave6_l0": false,
+      "previous_index_hits": [],
+      "tree_file_count": 241,
+      "files": [
+        {
+          "repo": "tao-hpu/cog-canvas",
+          "path": "experiments/README.md",
+          "sha": "173d9d4f50d029bcda3fc7eeb019f14e18292482",
+          "blob": "4aede4845a81515e632254fdcb93646e6b4e8e77",
+          "lines": 31,
+          "len": 869,
+          "url": "https://github.com/tao-hpu/cog-canvas/blob/173d9d4f50d029bcda3fc7eeb019f14e18292482/experiments/README.md"
+        },
+        {
+          "repo": "tao-hpu/cog-canvas",
+          "path": "README.md",
+          "sha": "173d9d4f50d029bcda3fc7eeb019f14e18292482",
+          "blob": "37c68471ba3a48459f70cae5f69d2846158b1f05",
+          "lines": 269,
+          "len": 8068,
+          "url": "https://github.com/tao-hpu/cog-canvas/blob/173d9d4f50d029bcda3fc7eeb019f14e18292482/README.md"
+        },
+        {
+          "repo": "tao-hpu/cog-canvas",
+          "path": "experiments/eval_retrieval_recall.py",
+          "sha": "173d9d4f50d029bcda3fc7eeb019f14e18292482",
+          "blob": "4280c58a6f5a3fe2918145d88476beaa414eb65a",
+          "lines": 486,
+          "len": 16516,
+          "url": "https://github.com/tao-hpu/cog-canvas/blob/173d9d4f50d029bcda3fc7eeb019f14e18292482/experiments/eval_retrieval_recall.py"
+        }
+      ],
+      "classification": "RESEARCH_METHOD_OR_MEASUREMENT"
+    },
+    {
+      "repo": "zycyc/SUMER",
+      "sha": "9d486f66f1d7576ed0c796a160bf1a6ec338b43a",
+      "tree": "43d4c753ecc6212ee2971e739d156816db02cb1e",
+      "branch": "main",
+      "license": null,
+      "fork": false,
+      "parent": null,
+      "desc": "Goal-Directed Search Outperforms Goal-Agnostic Memory Compression in Long-Context Memory Tasks",
+      "archived": false,
+      "previous_wave6_deep_pin": false,
+      "previous_wave6_l0": false,
+      "previous_index_hits": [],
+      "tree_file_count": 2627,
+      "files": [
+        {
+          "repo": "zycyc/SUMER",
+          "path": "README.md",
+          "sha": "9d486f66f1d7576ed0c796a160bf1a6ec338b43a",
+          "blob": "5df557f8253e8f6a9077ac0b4e3e26c43d2d9f0c",
+          "lines": 117,
+          "len": 5385,
+          "url": "https://github.com/zycyc/SUMER/blob/9d486f66f1d7576ed0c796a160bf1a6ec338b43a/README.md"
+        }
+      ],
+      "classification": "RESEARCH_METHOD_OR_MEASUREMENT"
+    },
+    {
+      "repo": "microsoft/TokenEconomizer",
+      "sha": "7cdeb264383e9600445b1d86a6d5a4304a540ead",
+      "tree": "d1e1d5468b8bcab2a79a6bec8787cb012208f01c",
+      "branch": "main",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "desc": "Experience-Driven Black-Box Cost Control for Coding Agents",
+      "archived": false,
+      "previous_wave6_deep_pin": false,
+      "previous_wave6_l0": false,
+      "previous_index_hits": [],
+      "tree_file_count": 324,
+      "files": [
+        {
+          "repo": "microsoft/TokenEconomizer",
+          "path": "experiments/README.md",
+          "sha": "7cdeb264383e9600445b1d86a6d5a4304a540ead",
+          "blob": "3e0fa39bc8b3031c4b5449d79b49c768f81da8b0",
+          "lines": 183,
+          "len": 9368,
+          "url": "https://github.com/microsoft/TokenEconomizer/blob/7cdeb264383e9600445b1d86a6d5a4304a540ead/experiments/README.md"
+        },
+        {
+          "repo": "microsoft/TokenEconomizer",
+          "path": "tokeneconomizer/ledger.py",
+          "sha": "7cdeb264383e9600445b1d86a6d5a4304a540ead",
+          "blob": "7e781e870391e55e7da486da4304cd1e41152fbc",
+          "lines": 42,
+          "len": 1834,
+          "url": "https://github.com/microsoft/TokenEconomizer/blob/7cdeb264383e9600445b1d86a6d5a4304a540ead/tokeneconomizer/ledger.py"
+        },
+        {
+          "repo": "microsoft/TokenEconomizer",
+          "path": "tokeneconomizer/microskills/README.md",
+          "sha": "7cdeb264383e9600445b1d86a6d5a4304a540ead",
+          "blob": "b24e60ff2930c760ca429427990eeba1e236fd71",
+          "lines": 41,
+          "len": 2841,
+          "url": "https://github.com/microsoft/TokenEconomizer/blob/7cdeb264383e9600445b1d86a6d5a4304a540ead/tokeneconomizer/microskills/README.md"
+        },
+        {
+          "repo": "microsoft/TokenEconomizer",
+          "path": "tokeneconomizer/loopguard/README.md",
+          "sha": "7cdeb264383e9600445b1d86a6d5a4304a540ead",
+          "blob": "c746b006afb41b41c29a87458776c8e4e3ab982f",
+          "lines": 36,
+          "len": 2000,
+          "url": "https://github.com/microsoft/TokenEconomizer/blob/7cdeb264383e9600445b1d86a6d5a4304a540ead/tokeneconomizer/loopguard/README.md"
+        },
+        {
+          "repo": "microsoft/TokenEconomizer",
+          "path": "README.md",
+          "sha": "7cdeb264383e9600445b1d86a6d5a4304a540ead",
+          "blob": "e63f385a8c2efe40f2e32629ba24a5bfe6b8188e",
+          "lines": 631,
+          "len": 40098,
+          "url": "https://github.com/microsoft/TokenEconomizer/blob/7cdeb264383e9600445b1d86a6d5a4304a540ead/README.md"
+        },
+        {
+          "repo": "microsoft/TokenEconomizer",
+          "path": "tokeneconomizer/loopguard/rules.py",
+          "sha": "7cdeb264383e9600445b1d86a6d5a4304a540ead",
+          "blob": "a9c6801d28d834509c821de616baa1d86e093196",
+          "lines": 199,
+          "len": 11702,
+          "url": "https://github.com/microsoft/TokenEconomizer/blob/7cdeb264383e9600445b1d86a6d5a4304a540ead/tokeneconomizer/loopguard/rules.py"
+        }
+      ],
+      "classification": "RESEARCH_METHOD_OR_MEASUREMENT"
+    },
+    {
+      "repo": "aidenybai/ai-sdk-prompt-cache",
+      "sha": "3f21755c9330c266746350925ea52cd689a8126f",
+      "tree": "1de3ffbbf73df3d25f6d9367703cb330447d4014",
+      "branch": "main",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "desc": null,
+      "archived": false,
+      "previous_wave6_deep_pin": false,
+      "previous_wave6_l0": false,
+      "previous_index_hits": [],
+      "tree_file_count": 5,
+      "files": [
+        {
+          "repo": "aidenybai/ai-sdk-prompt-cache",
+          "path": "prompt-cache.ts",
+          "sha": "3f21755c9330c266746350925ea52cd689a8126f",
+          "blob": "979ef618e63f4ff00d3a4c21b5eb6342cd53cdab",
+          "lines": 67,
+          "len": 21019,
+          "url": "https://github.com/aidenybai/ai-sdk-prompt-cache/blob/3f21755c9330c266746350925ea52cd689a8126f/prompt-cache.ts"
+        }
+      ],
+      "classification": "RESEARCH_METHOD_OR_MEASUREMENT"
+    },
+    {
+      "repo": "laanwj/mcp-memory-service",
+      "sha": "61f89db41ffe9f5da56b5f616e48459b4adae4d6",
+      "tree": "e31789802efa2fd2be8987fbc5c82fe06cd92996",
+      "branch": "main",
+      "license": "Apache-2.0",
+      "fork": true,
+      "parent": "doobidoo/mcp-memory-service",
+      "desc": "fork",
+      "archived": false,
+      "previous_wave6_deep_pin": false,
+      "previous_wave6_l0": false,
+      "previous_index_hits": [],
+      "tree_file_count": 1409,
+      "files": [
+        {
+          "repo": "laanwj/mcp-memory-service",
+          "path": "docs/BENCHMARKS.md",
+          "sha": "61f89db41ffe9f5da56b5f616e48459b4adae4d6",
+          "blob": "6752c22ca864dbe997a4f49200ace6d7b9ae8007",
+          "lines": 118,
+          "len": 4942,
+          "url": "https://github.com/laanwj/mcp-memory-service/blob/61f89db41ffe9f5da56b5f616e48459b4adae4d6/docs/BENCHMARKS.md"
+        },
+        {
+          "repo": "laanwj/mcp-memory-service",
+          "path": "docs/guides/token-efficient-retrieval.md",
+          "sha": "61f89db41ffe9f5da56b5f616e48459b4adae4d6",
+          "blob": "5feb4d9fd89653fc8929ed748ac5e8c660b8b1ab",
+          "lines": 134,
+          "len": 5779,
+          "url": "https://github.com/laanwj/mcp-memory-service/blob/61f89db41ffe9f5da56b5f616e48459b4adae4d6/docs/guides/token-efficient-retrieval.md"
+        }
+      ],
+      "classification": "UPSTREAM_OR_FORK_TRACE"
+    },
+    {
+      "repo": "doobidoo/mcp-memory-service",
+      "sha": "59fa91dbdb1b9b6361ef09982c0c36d9588f6d86",
+      "tree": "f1ba377351de875b02b6ae4455f0e8d77b535fae",
+      "branch": "main",
+      "license": "Apache-2.0",
+      "fork": false,
+      "parent": null,
+      "desc": "Open-source persistent memory for AI agent pipelines (LangGraph, CrewAI, AutoGen) and Claude. REST API + knowledge graph + autonomous consolidation.",
+      "archived": false,
+      "previous_wave6_deep_pin": false,
+      "previous_wave6_l0": false,
+      "previous_index_hits": [
+        "research/token-efficiency-wave3/SOURCE_INDEX.csv"
+      ],
+      "tree_file_count": 2045,
+      "files": [
+        {
+          "repo": "doobidoo/mcp-memory-service",
+          "path": "docs/BENCHMARKS.md",
+          "sha": "59fa91dbdb1b9b6361ef09982c0c36d9588f6d86",
+          "blob": "aa7182104a11b39083b9ae98e7623dd893c2fa91",
+          "lines": 193,
+          "len": 9285,
+          "url": "https://github.com/doobidoo/mcp-memory-service/blob/59fa91dbdb1b9b6361ef09982c0c36d9588f6d86/docs/BENCHMARKS.md"
+        },
+        {
+          "repo": "doobidoo/mcp-memory-service",
+          "path": "docs/guides/token-efficient-retrieval.md",
+          "sha": "59fa91dbdb1b9b6361ef09982c0c36d9588f6d86",
+          "blob": "d078fd97a69cc47db53423244b43081961865d28",
+          "lines": 349,
+          "len": 17410,
+          "url": "https://github.com/doobidoo/mcp-memory-service/blob/59fa91dbdb1b9b6361ef09982c0c36d9588f6d86/docs/guides/token-efficient-retrieval.md"
+        }
+      ],
+      "classification": "RESEARCH_METHOD_OR_MEASUREMENT"
+    },
+    {
+      "repo": "Burakkylmz/llm-token-economics-lab",
+      "sha": "5a65edeb93e35d9a2671f2b2bf30648e728d9821",
+      "tree": "766d5132baaa56bc61f905ebfddc16d53d05c587",
+      "branch": "master",
+      "license": null,
+      "fork": false,
+      "parent": null,
+      "desc": "An experiment-driven LLM engineering lab with 9 reproducible Python experiments exploring token economics, API costs, caching, context growth, latency, model routing, rate limits, concurrency, and batching using Groq.",
+      "archived": false,
+      "previous_wave6_deep_pin": false,
+      "previous_wave6_l0": false,
+      "previous_index_hits": [],
+      "tree_file_count": 325,
+      "files": [
+        {
+          "repo": "Burakkylmz/llm-token-economics-lab",
+          "path": "data/lab09/golden_batch_dataset_v1.json",
+          "sha": "5a65edeb93e35d9a2671f2b2bf30648e728d9821",
+          "blob": "ab5f0917bf7c1b279421dba9464fa8a051044415",
+          "lines": 135,
+          "len": 6803,
+          "url": "https://github.com/Burakkylmz/llm-token-economics-lab/blob/5a65edeb93e35d9a2671f2b2bf30648e728d9821/data/lab09/golden_batch_dataset_v1.json"
+        },
+        {
+          "repo": "Burakkylmz/llm-token-economics-lab",
+          "path": "docs/experiment-validation.md",
+          "sha": "5a65edeb93e35d9a2671f2b2bf30648e728d9821",
+          "blob": "7eacc74ef95225d9a12cbecaece62cc9a01b69fa",
+          "lines": 144,
+          "len": 7059,
+          "url": "https://github.com/Burakkylmz/llm-token-economics-lab/blob/5a65edeb93e35d9a2671f2b2bf30648e728d9821/docs/experiment-validation.md"
+        },
+        {
+          "repo": "Burakkylmz/llm-token-economics-lab",
+          "path": "src/labs/lab03_prompt_caching/cache_cost.py",
+          "sha": "5a65edeb93e35d9a2671f2b2bf30648e728d9821",
+          "blob": "2c1ae7c5dbac1618c3081745b5715914601610b7",
+          "lines": 101,
+          "len": 4654,
+          "url": "https://github.com/Burakkylmz/llm-token-economics-lab/blob/5a65edeb93e35d9a2671f2b2bf30648e728d9821/src/labs/lab03_prompt_caching/cache_cost.py"
+        },
+        {
+          "repo": "Burakkylmz/llm-token-economics-lab",
+          "path": "docs/experiment-comparison.md",
+          "sha": "5a65edeb93e35d9a2671f2b2bf30648e728d9821",
+          "blob": "973f95ba8c2e957e771a67534369dd250b10f793",
+          "lines": 141,
+          "len": 7366,
+          "url": "https://github.com/Burakkylmz/llm-token-economics-lab/blob/5a65edeb93e35d9a2671f2b2bf30648e728d9821/docs/experiment-comparison.md"
+        },
+        {
+          "repo": "Burakkylmz/llm-token-economics-lab",
+          "path": "README.md",
+          "sha": "5a65edeb93e35d9a2671f2b2bf30648e728d9821",
+          "blob": "44c8ad1d3377f2ad1251816ad625b135b67e9431",
+          "lines": 315,
+          "len": 16078,
+          "url": "https://github.com/Burakkylmz/llm-token-economics-lab/blob/5a65edeb93e35d9a2671f2b2bf30648e728d9821/README.md"
+        },
+        {
+          "repo": "Burakkylmz/llm-token-economics-lab",
+          "path": "docs/benchmark-methodology.md",
+          "sha": "5a65edeb93e35d9a2671f2b2bf30648e728d9821",
+          "blob": "91e13f3b22e69d868ba3c871f5c92a2315fae8de",
+          "lines": 239,
+          "len": 11914,
+          "url": "https://github.com/Burakkylmz/llm-token-economics-lab/blob/5a65edeb93e35d9a2671f2b2bf30648e728d9821/docs/benchmark-methodology.md"
+        },
+        {
+          "repo": "Burakkylmz/llm-token-economics-lab",
+          "path": "src/labs/lab05_model_routing/golden_dataset.json",
+          "sha": "5a65edeb93e35d9a2671f2b2bf30648e728d9821",
+          "blob": "8f3adff98cf3cb6283bd65eb6442f7366a57ce66",
+          "lines": 155,
+          "len": 7717,
+          "url": "https://github.com/Burakkylmz/llm-token-economics-lab/blob/5a65edeb93e35d9a2671f2b2bf30648e728d9821/src/labs/lab05_model_routing/golden_dataset.json"
+        }
+      ],
+      "classification": "RESEARCH_METHOD_OR_MEASUREMENT"
+    },
+    {
+      "repo": "fport/aimai-kit",
+      "sha": "5418486b70181b5ed4d40c98a6753efd6a3b6f26",
+      "tree": "0dbc14e533ac6d107502556d7c760f582a602b78",
+      "branch": "main",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "desc": "A framework-free LLM engineering toolkit in one Python package: provider adapters, prompt and context engineering, structured outputs, a tool layer, a bounded agent loop, and a harness for long-running work.",
+      "archived": false,
+      "previous_wave6_deep_pin": false,
+      "previous_wave6_l0": false,
+      "previous_index_hits": [],
+      "tree_file_count": 163,
+      "files": [
+        {
+          "repo": "fport/aimai-kit",
+          "path": "README.md",
+          "sha": "5418486b70181b5ed4d40c98a6753efd6a3b6f26",
+          "blob": "922cab3052f2d87ce12f574410d7d27661237944",
+          "lines": 251,
+          "len": 10345,
+          "url": "https://github.com/fport/aimai-kit/blob/5418486b70181b5ed4d40c98a6753efd6a3b6f26/README.md"
+        },
+        {
+          "repo": "fport/aimai-kit",
+          "path": "src/aimai_kit/harness/context.py",
+          "sha": "5418486b70181b5ed4d40c98a6753efd6a3b6f26",
+          "blob": "df250084b6beb0608f2b39ca13da89d6f539e0dd",
+          "lines": 134,
+          "len": 4769,
+          "url": "https://github.com/fport/aimai-kit/blob/5418486b70181b5ed4d40c98a6753efd6a3b6f26/src/aimai_kit/harness/context.py"
+        },
+        {
+          "repo": "fport/aimai-kit",
+          "path": "src/aimai_kit/harness/memory.py",
+          "sha": "5418486b70181b5ed4d40c98a6753efd6a3b6f26",
+          "blob": "3b74c9ce2875cb2c077250b8ba3a439de9d51a45",
+          "lines": 231,
+          "len": 8110,
+          "url": "https://github.com/fport/aimai-kit/blob/5418486b70181b5ed4d40c98a6753efd6a3b6f26/src/aimai_kit/harness/memory.py"
+        }
+      ],
+      "classification": "RESEARCH_METHOD_OR_MEASUREMENT"
+    },
+    {
+      "repo": "hindsightai/hindsight",
+      "sha": "fc7ea87f381ddba852e4038da6d8fb1539415ec7",
+      "tree": "d40e17181ab5d880eaee97d5fe781adc112e2423",
+      "branch": "main",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "desc": "Hindsight: Agent Memory That Learns",
+      "archived": false,
+      "previous_wave6_deep_pin": false,
+      "previous_wave6_l0": false,
+      "previous_index_hits": [],
+      "tree_file_count": 6090,
+      "files": [
+        {
+          "repo": "hindsightai/hindsight",
+          "path": "README.md",
+          "sha": "fc7ea87f381ddba852e4038da6d8fb1539415ec7",
+          "blob": "698e2be0065d012e8d69d788cbdb439fafd2fc77",
+          "lines": 464,
+          "len": 25953,
+          "url": "https://github.com/hindsightai/hindsight/blob/fc7ea87f381ddba852e4038da6d8fb1539415ec7/README.md"
+        }
+      ],
+      "classification": "RESEARCH_METHOD_OR_MEASUREMENT"
+    },
+    {
+      "repo": "haruntuncay/get-shit-done",
+      "sha": "3fddd62d50ed8ec7abf15474cae924319be2c282",
+      "tree": "0acdecadb0fbdaf56e15b28a3f1a9ab73257badf",
+      "branch": "main",
+      "license": "MIT",
+      "fork": true,
+      "parent": "gsd-build/get-shit-done",
+      "desc": "A light-weight and powerful meta-prompting, context engineering and spec-driven development system for Claude Code and OpenCode.",
+      "archived": false,
+      "previous_wave6_deep_pin": false,
+      "previous_wave6_l0": false,
+      "previous_index_hits": [],
+      "tree_file_count": 170,
+      "files": [
+        {
+          "repo": "haruntuncay/get-shit-done",
+          "path": "hooks/gsd-context-monitor.js",
+          "sha": "3fddd62d50ed8ec7abf15474cae924319be2c282",
+          "blob": "f86ac2f59184312b21da0ea12cee6b2c21526cc9",
+          "lines": 123,
+          "len": 4262,
+          "url": "https://github.com/haruntuncay/get-shit-done/blob/3fddd62d50ed8ec7abf15474cae924319be2c282/hooks/gsd-context-monitor.js"
+        },
+        {
+          "repo": "haruntuncay/get-shit-done",
+          "path": "docs/context-monitor.md",
+          "sha": "3fddd62d50ed8ec7abf15474cae924319be2c282",
+          "blob": "b312bd8340e565bf8991f13df0f4a6d4ff2672af",
+          "lines": 97,
+          "len": 2703,
+          "url": "https://github.com/haruntuncay/get-shit-done/blob/3fddd62d50ed8ec7abf15474cae924319be2c282/docs/context-monitor.md"
+        }
+      ],
+      "classification": "RESEARCH_METHOD_OR_MEASUREMENT"
+    },
+    {
+      "repo": "Shweta-Mishra-ai/cortex",
+      "sha": "69ffa847bb4182da4cc090098b7a2ce943dd537e",
+      "tree": "7d8ad71e4f0a610ecc9af3c0ba7ae9880072b336",
+      "branch": "main",
+      "license": "MIT",
+      "fork": false,
+      "parent": null,
+      "desc": "Context Optimization via Repository Token EXclusion",
+      "archived": false,
+      "previous_wave6_deep_pin": false,
+      "previous_wave6_l0": false,
+      "previous_index_hits": [],
+      "tree_file_count": 121,
+      "files": [
+        {
+          "repo": "Shweta-Mishra-ai/cortex",
+          "path": "experiments/results/README.md",
+          "sha": "69ffa847bb4182da4cc090098b7a2ce943dd537e",
+          "blob": "76bb77e1072dc2f691cc06bca956986cb5d6c494",
+          "lines": 22,
+          "len": 655,
+          "url": "https://github.com/Shweta-Mishra-ai/cortex/blob/69ffa847bb4182da4cc090098b7a2ce943dd537e/experiments/results/README.md"
+        },
+        {
+          "repo": "Shweta-Mishra-ai/cortex",
+          "path": "src/python/prompt/compressor.py",
+          "sha": "69ffa847bb4182da4cc090098b7a2ce943dd537e",
+          "blob": "b47f123b5b4f2a63cc2296515e0ce9a23643b528",
+          "lines": 570,
+          "len": 20778,
+          "url": "https://github.com/Shweta-Mishra-ai/cortex/blob/69ffa847bb4182da4cc090098b7a2ce943dd537e/src/python/prompt/compressor.py"
+        },
+        {
+          "repo": "Shweta-Mishra-ai/cortex",
+          "path": "README.md",
+          "sha": "69ffa847bb4182da4cc090098b7a2ce943dd537e",
+          "blob": "4ef0a7e54a5409a3b0ad2c9e932cd42180281918",
+          "lines": 314,
+          "len": 9993,
+          "url": "https://github.com/Shweta-Mishra-ai/cortex/blob/69ffa847bb4182da4cc090098b7a2ce943dd537e/README.md"
+        },
+        {
+          "repo": "Shweta-Mishra-ai/cortex",
+          "path": "src/python/swe/context.py",
+          "sha": "69ffa847bb4182da4cc090098b7a2ce943dd537e",
+          "blob": "957c7ea56fbd6ae9298bcc87f33cbfb0103a5069",
+          "lines": 509,
+          "len": 18928,
+          "url": "https://github.com/Shweta-Mishra-ai/cortex/blob/69ffa847bb4182da4cc090098b7a2ce943dd537e/src/python/swe/context.py"
+        }
+      ],
+      "classification": "RESEARCH_METHOD_OR_MEASUREMENT"
+    }
+  ]
+}

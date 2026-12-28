@@ -1,0 +1,255 @@
+{
+  "source": "OpenDataBox/awesome-agent-memory",
+  "source_commit": "67eb6f1c254ef4118dafd6076382d63aa32359d4",
+  "title_entry_count": 625,
+  "unique_linked_github_repo_urls": 102,
+  "github_repo_urls": [
+    "https://github.com/agentmemoryworld/awesome-agent-memory",
+    "https://github.com/agiresearch/a-mem",
+    "https://github.com/airi-institute/arigraph",
+    "https://github.com/akariasai/self-rag",
+    "https://github.com/amodaresi/memllm",
+    "https://github.com/atrislabs/atris",
+    "https://github.com/bai-lab/memoryos",
+    "https://github.com/bingreeky/gmemory",
+    "https://github.com/boheumd/ma-lmm",
+    "https://github.com/bytedtsinghua-sia/memagent",
+    "https://github.com/caixd-220529/lifelongagentbench",
+    "https://github.com/clickhouse/loom",
+    "https://github.com/cocoindex-io/cocomem",
+    "https://github.com/craftjarvis/jarvis-1",
+    "https://github.com/deep-polyu/awesome-graphmemory",
+    "https://github.com/dreamarkinc/remembrance-skills",
+    "https://github.com/elvin-yiming-du/survey_memory_in_ai",
+    "https://github.com/facebookresearch/contriever",
+    "https://github.com/getzep/graphiti",
+    "https://github.com/hejunqing/madial-bench",
+    "https://github.com/hermes-labs-ai/fidelis",
+    "https://github.com/hiagent2024/hiagent",
+    "https://github.com/hjqcan/goodmemory",
+    "https://github.com/hotpotqa/hotpot",
+    "https://github.com/hust-ai-hyz/memoryagentbench",
+    "https://github.com/iaar-shanghai/awesome-ai-memory",
+    "https://github.com/ibm/larimar",
+    "https://github.com/import-myself/membench",
+    "https://github.com/jihoontack/mac",
+    "https://github.com/jiutian-vl/optimus-1",
+    "https://github.com/joonspk-research/generative_agents",
+    "https://github.com/krapcys1-maker/adaptive-agent-memory-research",
+    "https://github.com/kzkz137806/aethmere",
+    "https://github.com/leaplabthu/expel",
+    "https://github.com/letta-ai/letta",
+    "https://github.com/lgy0404/memgui-bench",
+    "https://github.com/ltzheng/synapse",
+    "https://github.com/lujunru/memochat",
+    "https://github.com/mem0ai/mem0",
+    "https://github.com/memtensor/halumem",
+    "https://github.com/memtensor/memos",
+    "https://github.com/memtether/memtether",
+    "https://github.com/microsoft/graphrag",
+    "https://github.com/mirix-ai/mirix",
+    "https://github.com/mit-han-lab/streaming-llm",
+    "https://github.com/mit-mi/mem1",
+    "https://github.com/mnemoverse/mcp-memory-server",
+    "https://github.com/noahshinn/reflexion",
+    "https://github.com/nuochenpku/comedy",
+    "https://github.com/nuster1128/llm_agent_memory_survey",
+    "https://github.com/nuster1128/memsim",
+    "https://github.com/nvidia/ruler",
+    "https://github.com/openbmb/infinitebench",
+    "https://github.com/openbmb/parammute",
+    "https://github.com/opendatabox/awesome-agent-memory",
+    "https://github.com/opendatabox/memorydata",
+    "https://github.com/openloft-ai/nmafc",
+    "https://github.com/osu-nlp-group/hipporag",
+    "https://github.com/ownmem-ai/cli",
+    "https://github.com/parthsarthi03/raptor",
+    "https://github.com/pastdotdev/benchmarks",
+    "https://github.com/pastdotdev/mcp",
+    "https://github.com/pipiku915/finmem-llm-stocktrading",
+    "https://github.com/qhjqhj00/memorag",
+    "https://github.com/quotemem/quotemem",
+    "https://github.com/rishabhpande/memory-poison-lab",
+    "https://github.com/sebastiaanboon/cloud-alter-ego",
+    "https://github.com/shadow-weave/pmm",
+    "https://github.com/shichun-liu/agent-memory-paper-list",
+    "https://github.com/snap-research/locomo",
+    "https://github.com/snu-mllab/context-memory",
+    "https://github.com/stream-bench/stream-bench",
+    "https://github.com/synapcores/synapcores-releases",
+    "https://github.com/teleai-uagi/awesome-agent-memory",
+    "https://github.com/thudm/agentbench",
+    "https://github.com/thudm/longbench",
+    "https://github.com/thunlp/infllm",
+    "https://github.com/tonydzi/sqlite-graph-memory",
+    "https://github.com/tsinghuac3i/awesome-memory-for-agents",
+    "https://github.com/valorbrain/valorbrain-amb",
+    "https://github.com/valorbrain/valorbrain-cli",
+    "https://github.com/victorwz/longmem",
+    "https://github.com/vincentporquet777/neocore",
+    "https://github.com/vostride/agent-qa",
+    "https://github.com/voxmastery/fluctlightdb",
+    "https://github.com/vshulcz/deja-vu",
+    "https://github.com/wangyu-ustc/memoryllm",
+    "https://github.com/web-arena-x/webarena",
+    "https://github.com/xerj-org/xerj",
+    "https://github.com/xiaowu0162/longmemeval",
+    "https://github.com/xlang-ai/osworld",
+    "https://github.com/yagobski/evoprivacy",
+    "https://github.com/yangling0818/buffer-of-thought-llm",
+    "https://github.com/ysymyth/awesome-language-agents",
+    "https://github.com/ysymyth/react",
+    "https://github.com/yuefan1014/videoagent",
+    "https://github.com/yyyujintang/awesome-agent-memory-papers",
+    "https://github.com/zhongwanjun/memorybank-siliconfriend",
+    "https://github.com/zju-omniai/embodied-omni",
+    "https://github.com/zjunlp/easyedit",
+    "https://github.com/zjunlp/lightmem",
+    "https://github.com/zorazrw/agent-workflow-memory"
+  ],
+  "targeted_title_matches": [
+    {
+      "line": 116,
+      "title": "1. **TokenPilot: Cache-Efficient Context Management for LLM Agents**\\",
+      "urls": [
+        "https://arxiv.org/abs/2606.17016"
+      ]
+    },
+    {
+      "line": 244,
+      "title": "1. **TSUBASA: Improving Long-Horizon Personalization via Evolving Memory and Self-Learning with Context Distillation**\\",
+      "urls": [
+        "https://arxiv.org/abs/2604.07894"
+      ]
+    },
+    {
+      "line": 272,
+      "title": "1. **Structured Distillation for Personalized Agent Memory: 11x Token Reduction with Retrieval Preservation**\\",
+      "urls": [
+        "https://arxiv.org/abs/2603.13017"
+      ]
+    },
+    {
+      "line": 348,
+      "title": "1. **Clustering-driven Memory Compression for On-device Large Language Models**\\",
+      "urls": [
+        "https://arxiv.org/abs/2601.17443"
+      ]
+    },
+    {
+      "line": 376,
+      "title": "1. **Active Context Compression: Autonomous Memory Management in LLM Agents**\\",
+      "urls": [
+        "https://arxiv.org/abs/2601.07190"
+      ]
+    },
+    {
+      "line": 456,
+      "title": "1. **Verbatim Chunks Beat Extracted Artifacts: A Controlled Ablation of Memory Representations for Long LLM Conversations**\\",
+      "urls": [
+        "https://arxiv.org/abs/2601.00821"
+      ]
+    },
+    {
+      "line": 484,
+      "title": "1. **Solving Context Window Overflow in AI Agents**\\",
+      "urls": [
+        "https://arxiv.org/abs/2511.22729"
+      ]
+    },
+    {
+      "line": 488,
+      "title": "1. **Goal-Directed Search Outperforms Goal-Agnostic Memory Compression in Long-Context Memory Tasks**\\",
+      "urls": [
+        "https://arxiv.org/abs/2511.21726"
+      ]
+    },
+    {
+      "line": 548,
+      "title": "1. **ACON: Optimizing Context Compression for Long-horizon LLM Agents**\\",
+      "urls": [
+        "https://arxiv.org/abs/2510.00615"
+      ]
+    },
+    {
+      "line": 600,
+      "title": "1. **Agentic Plan Caching: Test-Time Memory for Fast and Cost-Efficient LLM Agents**\\",
+      "urls": [
+        "https://arxiv.org/abs/2506.14852"
+      ]
+    },
+    {
+      "line": 674,
+      "title": "1. **TokMem: One-Token Procedural Memory for Large Language Models**\\",
+      "urls": [
+        "https://arxiv.org/abs/2510.00444"
+      ]
+    },
+    {
+      "line": 798,
+      "title": "1. **Memory Retrieval and Consolidation in Large Language Models through Function Tokens**\\",
+      "urls": [
+        "https://arxiv.org/abs/2510.08203"
+      ]
+    },
+    {
+      "line": 958,
+      "title": "1. **TokenMizer: Graph-Structured Session Memory for Long-Horizon LLM Context Management**\\",
+      "urls": [
+        "https://arxiv.org/abs/2606.06337"
+      ]
+    },
+    {
+      "line": 1410,
+      "title": "1. **MARC: Memory-Augmented RL Token Compression for Efficient Video Understanding**\\",
+      "urls": [
+        "https://arxiv.org/abs/2510.07915"
+      ]
+    },
+    {
+      "line": 1514,
+      "title": "1. **StreamMeCo: Long-Term Agent Memory Compression for Efficient Streaming Video Understanding**\\",
+      "urls": [
+        "https://arxiv.org/abs/2604.09000"
+      ]
+    },
+    {
+      "line": 1570,
+      "title": "1. **MEMO: Memory-Augmented Model Context Optimization for Robust Multi-Turn Multi-Agent LLM Games**\\",
+      "urls": [
+        "https://arxiv.org/abs/2603.09022"
+      ]
+    },
+    {
+      "line": 1778,
+      "title": "1. **Livia: An Emotion-Aware AR Companion Powered by Modular AI Agents and Progressive Memory Compression**\\",
+      "urls": [
+        "https://arxiv.org/abs/2509.05298"
+      ]
+    },
+    {
+      "line": 2268,
+      "title": "1. **∞Bench: Extending Long Context Evaluation Beyond 100K Tokens**\\",
+      "urls": [
+        "https://arxiv.org/abs/2402.13718",
+        "https://github.com/OpenBMB/InfiniteBench",
+        "https://github.com/OpenBMB/InfiniteBench"
+      ]
+    },
+    {
+      "line": 2368,
+      "title": "1. **Beyond the Context Window: A Cost-Performance Analysis of Fact-Based Memory vs. Long-Context LLMs for Persistent Agents**\\",
+      "urls": [
+        "https://arxiv.org/abs/2603.04814"
+      ]
+    },
+    {
+      "line": 2388,
+      "title": "1. **Beyond a Million Tokens: Benchmarking and Enhancing Long-Term Memory in LLMs**\\",
+      "urls": [
+        "https://arxiv.org/abs/2510.27246"
+      ]
+    }
+  ],
+  "scope_note": "L0 title/link screen, only separately pinned sources have deeper evidence. Not 625 separately verified papers."
+}

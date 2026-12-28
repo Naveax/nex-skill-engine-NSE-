@@ -1,0 +1,899 @@
+{
+  "definitions": {
+    "FOLLOWERS": "destination follows source",
+    "FOLLOWING": "source follows destination",
+    "STAR_OWNER": "source starred the named repository, destination is its owner; not a follow edge",
+    "REPOSITORIES": "project listed on profile's public repository tab",
+    "STARS": "project listed on profile's public stars tab"
+  },
+  "current_observed_paths": {
+    "haruntuncay/get-shit-done": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWING",
+          "to": "haruntuncay",
+          "url": "https://github.com/altaysimsek?tab=following"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWING",
+              "to": "haruntuncay",
+              "url": "https://github.com/altaysimsek?tab=following"
+            }
+          ],
+          "source_account": "haruntuncay",
+          "relation": "REPOSITORIES",
+          "repository": "haruntuncay/get-shit-done"
+        }
+      ]
+    },
+    "f/tonl": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWING",
+          "to": "f",
+          "url": "https://github.com/altaysimsek?tab=following"
+        }
+      ],
+      "source_paths": []
+    },
+    "aykutkardas/dynamic-prompt": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWING",
+          "to": "aykutkardas",
+          "url": "https://github.com/altaysimsek?tab=following"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWING",
+              "to": "aykutkardas",
+              "url": "https://github.com/altaysimsek?tab=following"
+            }
+          ],
+          "source_account": "aykutkardas",
+          "relation": "REPOSITORIES",
+          "repository": "aykutkardas/dynamic-prompt"
+        }
+      ]
+    },
+    "alperhankendi/graph-aided-search": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWING",
+          "to": "alperhankendi",
+          "url": "https://github.com/altaysimsek?tab=following"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWING",
+              "to": "alperhankendi",
+              "url": "https://github.com/altaysimsek?tab=following"
+            }
+          ],
+          "source_account": "alperhankendi",
+          "relation": "REPOSITORIES",
+          "repository": "alperhankendi/graph-aided-search"
+        }
+      ]
+    },
+    "oguzsh/semantica": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWING",
+          "to": "oguzsh",
+          "url": "https://github.com/altaysimsek?tab=following"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWING",
+              "to": "oguzsh",
+              "url": "https://github.com/altaysimsek?tab=following"
+            }
+          ],
+          "source_account": "oguzsh",
+          "relation": "REPOSITORIES",
+          "repository": "oguzsh/semantica"
+        }
+      ]
+    },
+    "mikegc-aws/async-agentic-tools": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWING",
+          "to": "cagataycali",
+          "url": "https://github.com/altaysimsek?tab=following"
+        },
+        {
+          "from": "cagataycali",
+          "relation": "FOLLOWING",
+          "to": "mikegc-aws",
+          "url": "https://github.com/cagataycali?tab=following"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWING",
+              "to": "cagataycali",
+              "url": "https://github.com/altaysimsek?tab=following"
+            },
+            {
+              "from": "cagataycali",
+              "relation": "FOLLOWING",
+              "to": "mikegc-aws",
+              "url": "https://github.com/cagataycali?tab=following"
+            }
+          ],
+          "source_account": "mikegc-aws",
+          "relation": "REPOSITORIES",
+          "repository": "mikegc-aws/async-agentic-tools"
+        },
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWING",
+              "to": "cagataycali",
+              "url": "https://github.com/altaysimsek?tab=following"
+            },
+            {
+              "from": "cagataycali",
+              "relation": "FOLLOWING",
+              "to": "mikegc-aws",
+              "url": "https://github.com/cagataycali?tab=following"
+            }
+          ],
+          "source_account": "mikegc-aws",
+          "relation": "STARS",
+          "repository": "mikegc-aws/async-agentic-tools"
+        }
+      ]
+    },
+    "oguzsh/claudey": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWING",
+          "to": "oguzsh",
+          "url": "https://github.com/altaysimsek?tab=following"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWING",
+              "to": "oguzsh",
+              "url": "https://github.com/altaysimsek?tab=following"
+            }
+          ],
+          "source_account": "oguzsh",
+          "relation": "REPOSITORIES",
+          "repository": "oguzsh/claudey"
+        }
+      ]
+    },
+    "aidenybai/ai-sdk-prompt-cache": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWING",
+          "to": "aidenybai",
+          "url": "https://github.com/altaysimsek?tab=following"
+        }
+      ],
+      "source_paths": []
+    },
+    "tonl-dev/tonl": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWING",
+          "to": "metecan",
+          "url": "https://github.com/altaysimsek?tab=following"
+        },
+        {
+          "from": "metecan",
+          "relation": "STAR_OWNER",
+          "to": "tonl-dev",
+          "repo": "tonl-dev/tonl",
+          "url": "https://github.com/metecan?tab=stars"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWING",
+              "to": "metecan",
+              "url": "https://github.com/altaysimsek?tab=following"
+            }
+          ],
+          "source_account": "metecan",
+          "relation": "STARS",
+          "repository": "tonl-dev/tonl"
+        }
+      ]
+    },
+    "fport/aimai-kit": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWING",
+          "to": "fport",
+          "url": "https://github.com/altaysimsek?tab=following"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWING",
+              "to": "fport",
+              "url": "https://github.com/altaysimsek?tab=following"
+            }
+          ],
+          "source_account": "fport",
+          "relation": "REPOSITORIES",
+          "repository": "fport/aimai-kit"
+        }
+      ]
+    },
+    "alperhankendi/local-coding-llm": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWING",
+          "to": "alperhankendi",
+          "url": "https://github.com/altaysimsek?tab=following"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWING",
+              "to": "alperhankendi",
+              "url": "https://github.com/altaysimsek?tab=following"
+            }
+          ],
+          "source_account": "alperhankendi",
+          "relation": "REPOSITORIES",
+          "repository": "alperhankendi/local-coding-llm"
+        }
+      ]
+    },
+    "cagataycali/async-agentic-tools": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWING",
+          "to": "cagataycali",
+          "url": "https://github.com/altaysimsek?tab=following"
+        }
+      ],
+      "source_paths": []
+    },
+    "laanwj/mcp-memory-service": {
+      "owner_path": [
+        {
+          "from": "efesilaydin",
+          "relation": "FOLLOWING",
+          "to": "laanwj",
+          "url": "https://github.com/efesilaydin?tab=following"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "efesilaydin",
+              "relation": "FOLLOWING",
+              "to": "laanwj",
+              "url": "https://github.com/efesilaydin?tab=following"
+            }
+          ],
+          "source_account": "laanwj",
+          "relation": "REPOSITORIES",
+          "repository": "laanwj/mcp-memory-service"
+        },
+        {
+          "chain": [
+            {
+              "from": "efesilaydin",
+              "relation": "FOLLOWING",
+              "to": "laanwj",
+              "url": "https://github.com/efesilaydin?tab=following"
+            }
+          ],
+          "source_account": "laanwj",
+          "relation": "REPOSITORIES",
+          "repository": "laanwj/mcp-memory-service"
+        }
+      ]
+    },
+    "juliusbrussee/caveman-browse": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWING",
+          "to": "alpercun",
+          "url": "https://github.com/altaysimsek?tab=following"
+        },
+        {
+          "from": "alpercun",
+          "relation": "STAR_OWNER",
+          "to": "juliusbrussee",
+          "repo": "juliusbrussee/caveman",
+          "url": "https://github.com/alpercun?tab=stars"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWING",
+              "to": "alpercun",
+              "url": "https://github.com/altaysimsek?tab=following"
+            },
+            {
+              "from": "alpercun",
+              "relation": "STAR_OWNER",
+              "to": "juliusbrussee",
+              "repo": "juliusbrussee/caveman",
+              "url": "https://github.com/alpercun?tab=stars"
+            }
+          ],
+          "source_account": "juliusbrussee",
+          "relation": "REPOSITORIES",
+          "repository": "juliusbrussee/caveman-browse"
+        },
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWING",
+              "to": "alpercun",
+              "url": "https://github.com/altaysimsek?tab=following"
+            },
+            {
+              "from": "alpercun",
+              "relation": "STAR_OWNER",
+              "to": "juliusbrussee",
+              "repo": "juliusbrussee/caveman",
+              "url": "https://github.com/alpercun?tab=stars"
+            }
+          ],
+          "source_account": "juliusbrussee",
+          "relation": "STARS",
+          "repository": "juliusbrussee/caveman-browse"
+        }
+      ]
+    },
+    "cagataycali/llm-tracekit": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWING",
+          "to": "cagataycali",
+          "url": "https://github.com/altaysimsek?tab=following"
+        }
+      ],
+      "source_paths": []
+    },
+    "xerj-org/awesome-agent-memory": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWING",
+          "to": "muratmirgun",
+          "url": "https://github.com/altaysimsek?tab=following"
+        },
+        {
+          "from": "muratmirgun",
+          "relation": "STAR_OWNER",
+          "to": "xerj-org",
+          "repo": "xerj-org/xerj",
+          "url": "https://github.com/muratmirgun?tab=stars"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWING",
+              "to": "muratmirgun",
+              "url": "https://github.com/altaysimsek?tab=following"
+            },
+            {
+              "from": "muratmirgun",
+              "relation": "STAR_OWNER",
+              "to": "xerj-org",
+              "repo": "xerj-org/xerj",
+              "url": "https://github.com/muratmirgun?tab=stars"
+            }
+          ],
+          "source_account": "xerj-org",
+          "relation": "REPOSITORIES",
+          "repository": "xerj-org/awesome-agent-memory"
+        }
+      ]
+    },
+    "f/mcptools": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWING",
+          "to": "f",
+          "url": "https://github.com/altaysimsek?tab=following"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWING",
+              "to": "fatih",
+              "url": "https://github.com/altaysimsek?tab=following"
+            }
+          ],
+          "source_account": "fatih",
+          "relation": "STARS",
+          "repository": "f/mcptools"
+        }
+      ]
+    },
+    "hindsightai/hindsight": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWING",
+          "to": "fport",
+          "url": "https://github.com/altaysimsek?tab=following"
+        },
+        {
+          "from": "fport",
+          "relation": "STAR_OWNER",
+          "to": "hindsightai",
+          "repo": "hindsightai/hindsight",
+          "url": "https://github.com/fport?tab=stars"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWING",
+              "to": "fport",
+              "url": "https://github.com/altaysimsek?tab=following"
+            }
+          ],
+          "source_account": "fport",
+          "relation": "STARS",
+          "repository": "hindsightai/hindsight"
+        }
+      ]
+    },
+    "oguzsh/ozi-claude": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWING",
+          "to": "oguzsh",
+          "url": "https://github.com/altaysimsek?tab=following"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWING",
+              "to": "oguzsh",
+              "url": "https://github.com/altaysimsek?tab=following"
+            }
+          ],
+          "source_account": "oguzsh",
+          "relation": "REPOSITORIES",
+          "repository": "oguzsh/ozi-claude"
+        }
+      ]
+    },
+    "burakkylmz/llm-token-economics-lab": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWERS",
+          "to": "brrna",
+          "url": "https://github.com/altaysimsek?tab=followers"
+        },
+        {
+          "from": "brrna",
+          "relation": "FOLLOWING",
+          "to": "burakkylmz",
+          "url": "https://github.com/brrna?tab=following"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWERS",
+              "to": "brrna",
+              "url": "https://github.com/altaysimsek?tab=followers"
+            }
+          ],
+          "source_account": "brrna",
+          "relation": "STARS",
+          "repository": "burakkylmz/llm-token-economics-lab"
+        },
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWERS",
+              "to": "brrna",
+              "url": "https://github.com/altaysimsek?tab=followers"
+            },
+            {
+              "from": "brrna",
+              "relation": "FOLLOWING",
+              "to": "burakkylmz",
+              "url": "https://github.com/brrna?tab=following"
+            }
+          ],
+          "source_account": "burakkylmz",
+          "relation": "REPOSITORIES",
+          "repository": "burakkylmz/llm-token-economics-lab"
+        }
+      ]
+    },
+    "headroomlabs-ai/headroom": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWERS",
+          "to": "omermertkaya",
+          "url": "https://github.com/altaysimsek?tab=followers"
+        },
+        {
+          "from": "omermertkaya",
+          "relation": "STAR_OWNER",
+          "to": "headroomlabs-ai",
+          "repo": "headroomlabs-ai/headroom",
+          "url": "https://github.com/omermertkaya?tab=stars"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "efesilaydin",
+              "relation": "FOLLOWING",
+              "to": "buraksenyurt",
+              "url": "https://github.com/efesilaydin?tab=following"
+            }
+          ],
+          "source_account": "buraksenyurt",
+          "relation": "STARS",
+          "repository": "headroomlabs-ai/headroom"
+        },
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWERS",
+              "to": "omermertkaya",
+              "url": "https://github.com/altaysimsek?tab=followers"
+            }
+          ],
+          "source_account": "omermertkaya",
+          "relation": "STARS",
+          "repository": "headroomlabs-ai/headroom"
+        }
+      ]
+    },
+    "doobidoo/mcp-memory-service": {
+      "owner_path": [
+        {
+          "from": "efesilaydin",
+          "relation": "FOLLOWING",
+          "to": "laanwj",
+          "url": "https://github.com/efesilaydin?tab=following"
+        },
+        {
+          "from": "laanwj",
+          "relation": "FOLLOWERS",
+          "to": "doobidoo",
+          "url": "https://github.com/laanwj?tab=followers"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "efesilaydin",
+              "relation": "FOLLOWING",
+              "to": "laanwj",
+              "url": "https://github.com/efesilaydin?tab=following"
+            }
+          ],
+          "source_account": "laanwj",
+          "relation": "STARS",
+          "repository": "doobidoo/mcp-memory-service"
+        },
+        {
+          "chain": [
+            {
+              "from": "efesilaydin",
+              "relation": "FOLLOWING",
+              "to": "laanwj",
+              "url": "https://github.com/efesilaydin?tab=following"
+            },
+            {
+              "from": "laanwj",
+              "relation": "FOLLOWERS",
+              "to": "doobidoo",
+              "url": "https://github.com/laanwj?tab=followers"
+            }
+          ],
+          "source_account": "doobidoo",
+          "relation": "REPOSITORIES",
+          "repository": "doobidoo/mcp-memory-service"
+        },
+        {
+          "chain": [
+            {
+              "from": "efesilaydin",
+              "relation": "FOLLOWING",
+              "to": "laanwj",
+              "url": "https://github.com/efesilaydin?tab=following"
+            },
+            {
+              "from": "laanwj",
+              "relation": "FOLLOWERS",
+              "to": "doobidoo",
+              "url": "https://github.com/laanwj?tab=followers"
+            }
+          ],
+          "source_account": "doobidoo",
+          "relation": "STARS",
+          "repository": "doobidoo/mcp-memory-service"
+        },
+        {
+          "chain": [
+            {
+              "from": "efesilaydin",
+              "relation": "FOLLOWING",
+              "to": "laanwj",
+              "url": "https://github.com/efesilaydin?tab=following"
+            }
+          ],
+          "source_account": "laanwj",
+          "relation": "STARS",
+          "repository": "doobidoo/mcp-memory-service"
+        }
+      ]
+    },
+    "f/agent-glow": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWING",
+          "to": "f",
+          "url": "https://github.com/altaysimsek?tab=following"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWING",
+              "to": "f",
+              "url": "https://github.com/altaysimsek?tab=following"
+            }
+          ],
+          "source_account": "f",
+          "relation": "REPOSITORIES",
+          "repository": "f/agent-glow"
+        },
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWING",
+              "to": "f",
+              "url": "https://github.com/altaysimsek?tab=following"
+            }
+          ],
+          "source_account": "f",
+          "relation": "STARS",
+          "repository": "f/agent-glow"
+        }
+      ]
+    },
+    "yigitkonur/plugin-sentry-cli": {
+      "owner_path": [
+        {
+          "from": "altaysimsek",
+          "relation": "FOLLOWING",
+          "to": "yigitkonur",
+          "url": "https://github.com/altaysimsek?tab=following"
+        }
+      ],
+      "source_paths": [
+        {
+          "chain": [
+            {
+              "from": "altaysimsek",
+              "relation": "FOLLOWING",
+              "to": "yigitkonur",
+              "url": "https://github.com/altaysimsek?tab=following"
+            }
+          ],
+          "source_account": "yigitkonur",
+          "relation": "REPOSITORIES",
+          "repository": "yigitkonur/plugin-sentry-cli"
+        }
+      ]
+    },
+    "microsoft/tokeneconomizer": {
+      "owner_path": [
+        {
+          "from": "efesilaydin",
+          "relation": "FOLLOWING",
+          "to": "microsoft",
+          "url": "https://github.com/efesilaydin?tab=following"
+        }
+      ],
+      "source_paths": []
+    }
+  },
+  "prior_wave6_chain": {
+    "source_commit": "698d5ca8676f82996871e14ffe035095c549bc24",
+    "xerj": {
+      "owner_path": [
+        {
+          "from": "efesilaydin",
+          "relation": "STAR_OWNER",
+          "to": "sickn33",
+          "via_repo": "sickn33/agentic-awesome-skills"
+        },
+        {
+          "from": "sickn33",
+          "relation": "FOLLOWING",
+          "to": "xerj-org"
+        }
+      ],
+      "star_paths": [
+        {
+          "from": "sickn33",
+          "path_to_account": [
+            {
+              "from": "efesilaydin",
+              "relation": "STAR_OWNER",
+              "to": "sickn33",
+              "via_repo": "sickn33/agentic-awesome-skills"
+            }
+          ],
+          "hops_to_repo": 2,
+          "profile_url": "https://github.com/sickn33?tab=stars"
+        },
+        {
+          "from": "xerj-org",
+          "path_to_account": [
+            {
+              "from": "efesilaydin",
+              "relation": "STAR_OWNER",
+              "to": "sickn33",
+              "via_repo": "sickn33/agentic-awesome-skills"
+            },
+            {
+              "from": "sickn33",
+              "relation": "FOLLOWING",
+              "to": "xerj-org"
+            }
+          ],
+          "hops_to_repo": 3,
+          "profile_url": "https://github.com/xerj-org?tab=stars"
+        }
+      ]
+    }
+  },
+  "explicit_repo_link_edges": [
+    {
+      "from": "xerj-org/awesome-agent-memory",
+      "to": "OpenDataBox/awesome-agent-memory",
+      "relation": "FORK_PARENT"
+    },
+    {
+      "from": "OpenDataBox/awesome-agent-memory",
+      "to": "OpenDataBox/MemoryData",
+      "relation": "COMPANION_REPO_LINK",
+      "evidence": "README.md#L13"
+    },
+    {
+      "from": "OpenDataBox/awesome-agent-memory",
+      "to": "zjunlp/LightRSI",
+      "relation": "PAPER_TO_REPO",
+      "note": "Taxonomy TokenPilot title -> arXiv 2606.17016 -> current repository identified via official paper/project"
+    },
+    {
+      "from": "OpenDataBox/awesome-agent-memory",
+      "to": "Shweta-Mishra-ai/tokenmizer",
+      "relation": "PAPER_TO_REPO",
+      "note": "Taxonomy -> arXiv 2606.06337 -> author repo"
+    },
+    {
+      "from": "Shweta-Mishra-ai/tokenmizer",
+      "to": "Shweta-Mishra-ai/cortex",
+      "relation": "SAME_OWNER_REPOSITORIES"
+    },
+    {
+      "from": "Shweta-Mishra-ai/tokenmizer",
+      "to": "Shweta-Mishra-ai/tokenmizer-research",
+      "relation": "COMPANION_REPOSITORY"
+    },
+    {
+      "from": "f/tonl",
+      "to": "tonl-dev/tonl",
+      "relation": "FORK_PARENT"
+    },
+    {
+      "from": "laanwj/mcp-memory-service",
+      "to": "doobidoo/mcp-memory-service",
+      "relation": "FORK_PARENT"
+    },
+    {
+      "from": "cagataycali/llm-tracekit",
+      "to": "coralogix/llm-tracekit",
+      "relation": "FORK_PARENT"
+    },
+    {
+      "from": "cagataycali/async-agentic-tools",
+      "to": "mikegc-aws/async-agentic-tools",
+      "relation": "FORK_PARENT"
+    },
+    {
+      "from": "haruntuncay/get-shit-done",
+      "to": "gsd-build/get-shit-done",
+      "relation": "FORK_PARENT"
+    }
+  ],
+  "limits": "Only project-related paths, public handles and repos. No unrelated personal network dump."
+}

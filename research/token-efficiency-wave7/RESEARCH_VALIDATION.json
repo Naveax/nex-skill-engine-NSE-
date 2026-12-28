@@ -1,0 +1,27 @@
+{
+  "research_task": "COMPLETE_BOUNDED_SCOPE",
+  "external_benchmark_reproduction": "NOT_RUN",
+  "dataset_download_and_license_acceptance": "NOT_RUN",
+  "all_queued_public_profile_list_tasks_completed": true,
+  "method_refs_match_retrieved_pinned_files": "PASS",
+  "method_source_line_bounds": "PASS",
+  "profile_search_union_arithmetic": "PASS",
+  "candidate_names_unique": "PASS",
+  "previous_wave6_deep_pin_exact_overlap": 0,
+  "prior_other_index_hits": [
+    "doobidoo/mcp-memory-service"
+  ],
+  "profile_html_description_limitation": "Potential card-description association ambiguity; L0 names only, pinned repo metadata overrides.",
+  "unavailable": [
+    "showhe-dev follow/star panels 404",
+    "TencentCloud/TencentDB-Agent-Memory repo pin failure",
+    "cheaper-inference/OmniRoute repo pin failure",
+    "zjunlp/LightMem2 exact ref pin failed, related LightRSI and TokenPilot pinned",
+    "feiai2026/aios-context-compiler not pinned"
+  ],
+  "baseline_sha": "698d5ca8676f82996871e14ffe035095c549bc24",
+  "main_sha": "41f662796f8e295d01503eb083c4781390fd233e",
+  "no_production_changes": true,
+  "git_write_verification": "Post-publish verification performed independently; this pre-publish file does not claim it passed.",
+  "actual_runtime_tokonom": "NOT_RUN"
+}

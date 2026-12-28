@@ -1,0 +1,1162 @@
+{
+  "attempted_list_tasks": 1213,
+  "unique_account_tab_pairs": 1168,
+  "unique_accounts_attempted": 292,
+  "accounts_both_follow_lists_attempted": 292,
+  "accounts_both_follow_lists_complete": 109,
+  "seed_accounts_both_follow_lists_complete": 9,
+  "seed_direct_nonseed_observed": 252,
+  "seed_direct_nonseed_follow_lists_attempted_both": 252,
+  "seed_direct_nonseed_follow_lists_complete_both": 92,
+  "seed_direct_nonseed_repos_attempted": 252,
+  "seed_direct_nonseed_repos_complete": 148,
+  "unique_account_tab_pairs_successful": 1104,
+  "unique_complete_account_tab_pairs": 584,
+  "unique_profile_pages": 1268,
+  "unique_successful_profile_pages": 1187,
+  "status_counts": {
+    "OK": 1109,
+    "HTTP_404": 25,
+    "TAB_NOT_CONFIRMED": 79
+  },
+  "unique_directed_follow_edges": 19776,
+  "unique_social_accounts": 12696,
+  "unique_star_records": 6904,
+  "unique_starred_repos": 5683,
+  "unique_owned_repo_records": 6262,
+  "unique_repo_union": 11253,
+  "reachable_accounts_including_star_owners": 15328,
+  "reachable_hop_histogram": {
+    "0": 10,
+    "1": 380,
+    "2": 13159,
+    "3": 1766,
+    "4": 13
+  },
+  "seed_tab_status": {
+    "b7kompirine": {
+      "following": "COMPLETE",
+      "followers": "COMPLETE",
+      "stars": "COMPLETE",
+      "repositories": "COMPLETE"
+    },
+    "gorcc": {
+      "following": "COMPLETE",
+      "followers": "COMPLETE",
+      "stars": "COMPLETE",
+      "repositories": "COMPLETE"
+    },
+    "altaysimsek": {
+      "following": "COMPLETE",
+      "followers": "COMPLETE",
+      "stars": "COMPLETE",
+      "repositories": "COMPLETE"
+    },
+    "eren5515": {
+      "following": "COMPLETE",
+      "followers": "COMPLETE",
+      "stars": "COMPLETE",
+      "repositories": "COMPLETE"
+    },
+    "canturkmen": {
+      "following": "COMPLETE",
+      "followers": "COMPLETE",
+      "stars": "COMPLETE",
+      "repositories": "COMPLETE"
+    },
+    "eylltopcu": {
+      "following": "COMPLETE",
+      "followers": "COMPLETE",
+      "stars": "COMPLETE",
+      "repositories": "COMPLETE"
+    },
+    "efesilaydin": {
+      "following": "COMPLETE",
+      "followers": "COMPLETE",
+      "stars": "COMPLETE",
+      "repositories": "COMPLETE"
+    },
+    "merteor123": {
+      "following": "COMPLETE",
+      "followers": "COMPLETE",
+      "stars": "COMPLETE",
+      "repositories": "COMPLETE"
+    },
+    "shahbazahmed108": {
+      "following": "COMPLETE",
+      "followers": "COMPLETE",
+      "stars": "COMPLETE",
+      "repositories": "COMPLETE"
+    },
+    "showhe-dev": {
+      "following": "NOT_CONFIRMED",
+      "followers": "NOT_CONFIRMED",
+      "stars": "NOT_CONFIRMED",
+      "repositories": "COMPLETE"
+    }
+  },
+  "profile_page_caps": {
+    "seed": 4,
+    "maintainer": 2,
+    "direct_nonseed": 1,
+    "star_parser_recovery": 3,
+    "seed_star_resume": 10
+  },
+  "active_tasks_not_counted": true,
+  "scope_date": "2026-12-28 Europe/Istanbul",
+  "scope_semantics": "Recovered Wave 7 observations only, overlaps Wave 6; do not add wave totals.",
+  "all_queued_list_tasks_finished": true,
+  "repository_search": {
+    "owner_queries": 39,
+    "requested_owners": 229,
+    "pages": 146,
+    "errors": 0,
+    "unique_repo_names": 12645,
+    "owners_returned": 215,
+    "groups_at_1000_result_cap": [
+      23,
+      37,
+      32
+    ],
+    "group_page_results": [
+      {
+        "group": 0,
+        "owner_count": 6,
+        "page": 1,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 1,
+        "owner_count": 6,
+        "page": 1,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 2,
+        "owner_count": 6,
+        "page": 1,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 4,
+        "owner_count": 6,
+        "page": 1,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 5,
+        "owner_count": 6,
+        "page": 1,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 3,
+        "owner_count": 6,
+        "page": 1,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 7,
+        "owner_count": 6,
+        "page": 1,
+        "n": 97,
+        "scopeMatches": 97
+      },
+      {
+        "group": 6,
+        "owner_count": 6,
+        "page": 1,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 8,
+        "owner_count": 6,
+        "page": 1,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 9,
+        "owner_count": 6,
+        "page": 1,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 10,
+        "owner_count": 6,
+        "page": 1,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 11,
+        "owner_count": 6,
+        "page": 1,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 12,
+        "owner_count": 6,
+        "page": 1,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 13,
+        "owner_count": 6,
+        "page": 1,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 14,
+        "owner_count": 6,
+        "page": 1,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 16,
+        "owner_count": 6,
+        "page": 1,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 15,
+        "owner_count": 6,
+        "page": 1,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 17,
+        "owner_count": 6,
+        "page": 1,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 18,
+        "owner_count": 6,
+        "page": 1,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 19,
+        "owner_count": 6,
+        "page": 1,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 20,
+        "owner_count": 6,
+        "page": 1,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 21,
+        "owner_count": 6,
+        "page": 1,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 23,
+        "owner_count": 6,
+        "page": 1,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 22,
+        "owner_count": 6,
+        "page": 1,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 24,
+        "owner_count": 6,
+        "page": 1,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 25,
+        "owner_count": 6,
+        "page": 1,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 26,
+        "owner_count": 6,
+        "page": 1,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 27,
+        "owner_count": 6,
+        "page": 1,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 28,
+        "owner_count": 6,
+        "page": 1,
+        "n": 90,
+        "scopeMatches": 90
+      },
+      {
+        "group": 29,
+        "owner_count": 6,
+        "page": 1,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 30,
+        "owner_count": 6,
+        "page": 1,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 31,
+        "owner_count": 6,
+        "page": 1,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 32,
+        "owner_count": 6,
+        "page": 1,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 33,
+        "owner_count": 6,
+        "page": 1,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 34,
+        "owner_count": 6,
+        "page": 1,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 35,
+        "owner_count": 6,
+        "page": 1,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 36,
+        "owner_count": 6,
+        "page": 1,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 38,
+        "owner_count": 1,
+        "page": 1,
+        "n": 16,
+        "scopeMatches": 16
+      },
+      {
+        "group": 37,
+        "owner_count": 6,
+        "page": 1,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 2,
+        "owner_count": 6,
+        "page": 2,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 0,
+        "owner_count": 6,
+        "page": 2,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 1,
+        "owner_count": 6,
+        "page": 2,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 4,
+        "owner_count": 6,
+        "page": 2,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 5,
+        "owner_count": 6,
+        "page": 2,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 3,
+        "owner_count": 6,
+        "page": 2,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 6,
+        "owner_count": 6,
+        "page": 2,
+        "n": 92,
+        "scopeMatches": 92
+      },
+      {
+        "group": 8,
+        "owner_count": 6,
+        "page": 2,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 9,
+        "owner_count": 6,
+        "page": 2,
+        "n": 96,
+        "scopeMatches": 96
+      },
+      {
+        "group": 10,
+        "owner_count": 6,
+        "page": 2,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 12,
+        "owner_count": 6,
+        "page": 2,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 11,
+        "owner_count": 6,
+        "page": 2,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 14,
+        "owner_count": 6,
+        "page": 2,
+        "n": 64,
+        "scopeMatches": 64
+      },
+      {
+        "group": 13,
+        "owner_count": 6,
+        "page": 2,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 16,
+        "owner_count": 6,
+        "page": 2,
+        "n": 47,
+        "scopeMatches": 47
+      },
+      {
+        "group": 17,
+        "owner_count": 6,
+        "page": 2,
+        "n": 61,
+        "scopeMatches": 61
+      },
+      {
+        "group": 18,
+        "owner_count": 6,
+        "page": 2,
+        "n": 28,
+        "scopeMatches": 28
+      },
+      {
+        "group": 15,
+        "owner_count": 6,
+        "page": 2,
+        "n": 68,
+        "scopeMatches": 68
+      },
+      {
+        "group": 19,
+        "owner_count": 6,
+        "page": 2,
+        "n": 54,
+        "scopeMatches": 54
+      },
+      {
+        "group": 20,
+        "owner_count": 6,
+        "page": 2,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 21,
+        "owner_count": 6,
+        "page": 2,
+        "n": 92,
+        "scopeMatches": 92
+      },
+      {
+        "group": 22,
+        "owner_count": 6,
+        "page": 2,
+        "n": 20,
+        "scopeMatches": 20
+      },
+      {
+        "group": 23,
+        "owner_count": 6,
+        "page": 2,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 25,
+        "owner_count": 6,
+        "page": 2,
+        "n": 23,
+        "scopeMatches": 23
+      },
+      {
+        "group": 27,
+        "owner_count": 6,
+        "page": 2,
+        "n": 9,
+        "scopeMatches": 9
+      },
+      {
+        "group": 26,
+        "owner_count": 6,
+        "page": 2,
+        "n": 51,
+        "scopeMatches": 51
+      },
+      {
+        "group": 24,
+        "owner_count": 6,
+        "page": 2,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 30,
+        "owner_count": 6,
+        "page": 2,
+        "n": 17,
+        "scopeMatches": 17
+      },
+      {
+        "group": 31,
+        "owner_count": 6,
+        "page": 2,
+        "n": 3,
+        "scopeMatches": 3
+      },
+      {
+        "group": 29,
+        "owner_count": 6,
+        "page": 2,
+        "n": 67,
+        "scopeMatches": 67
+      },
+      {
+        "group": 32,
+        "owner_count": 6,
+        "page": 2,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 33,
+        "owner_count": 6,
+        "page": 2,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 34,
+        "owner_count": 6,
+        "page": 2,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 36,
+        "owner_count": 6,
+        "page": 2,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 35,
+        "owner_count": 6,
+        "page": 2,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 37,
+        "owner_count": 6,
+        "page": 2,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 2,
+        "owner_count": 6,
+        "page": 3,
+        "n": 99,
+        "scopeMatches": 99
+      },
+      {
+        "group": 0,
+        "owner_count": 6,
+        "page": 3,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 1,
+        "owner_count": 6,
+        "page": 3,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 5,
+        "owner_count": 6,
+        "page": 3,
+        "n": 19,
+        "scopeMatches": 19
+      },
+      {
+        "group": 3,
+        "owner_count": 6,
+        "page": 3,
+        "n": 63,
+        "scopeMatches": 63
+      },
+      {
+        "group": 4,
+        "owner_count": 6,
+        "page": 3,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 8,
+        "owner_count": 6,
+        "page": 3,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 10,
+        "owner_count": 6,
+        "page": 3,
+        "n": 32,
+        "scopeMatches": 32
+      },
+      {
+        "group": 12,
+        "owner_count": 6,
+        "page": 3,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 20,
+        "owner_count": 6,
+        "page": 3,
+        "n": 0,
+        "scopeMatches": 0
+      },
+      {
+        "group": 11,
+        "owner_count": 6,
+        "page": 3,
+        "n": 36,
+        "scopeMatches": 36
+      },
+      {
+        "group": 13,
+        "owner_count": 6,
+        "page": 3,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 23,
+        "owner_count": 6,
+        "page": 3,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 24,
+        "owner_count": 6,
+        "page": 3,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 34,
+        "owner_count": 6,
+        "page": 3,
+        "n": 40,
+        "scopeMatches": 40
+      },
+      {
+        "group": 33,
+        "owner_count": 6,
+        "page": 3,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 32,
+        "owner_count": 6,
+        "page": 3,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 36,
+        "owner_count": 6,
+        "page": 3,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 35,
+        "owner_count": 6,
+        "page": 3,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 37,
+        "owner_count": 6,
+        "page": 3,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 4,
+        "owner_count": 6,
+        "page": 4,
+        "n": 20,
+        "scopeMatches": 20
+      },
+      {
+        "group": 1,
+        "owner_count": 6,
+        "page": 4,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 0,
+        "owner_count": 6,
+        "page": 4,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 8,
+        "owner_count": 6,
+        "page": 4,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 12,
+        "owner_count": 6,
+        "page": 4,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 13,
+        "owner_count": 6,
+        "page": 4,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 23,
+        "owner_count": 6,
+        "page": 4,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 24,
+        "owner_count": 6,
+        "page": 4,
+        "n": 45,
+        "scopeMatches": 45
+      },
+      {
+        "group": 36,
+        "owner_count": 6,
+        "page": 4,
+        "n": 12,
+        "scopeMatches": 12
+      },
+      {
+        "group": 32,
+        "owner_count": 6,
+        "page": 4,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 33,
+        "owner_count": 6,
+        "page": 4,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 35,
+        "owner_count": 6,
+        "page": 4,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 37,
+        "owner_count": 6,
+        "page": 4,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 1,
+        "owner_count": 6,
+        "page": 5,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 8,
+        "owner_count": 6,
+        "page": 5,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 13,
+        "owner_count": 6,
+        "page": 5,
+        "n": 52,
+        "scopeMatches": 52
+      },
+      {
+        "group": 0,
+        "owner_count": 6,
+        "page": 5,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 12,
+        "owner_count": 6,
+        "page": 5,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 23,
+        "owner_count": 6,
+        "page": 5,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 32,
+        "owner_count": 6,
+        "page": 5,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 35,
+        "owner_count": 6,
+        "page": 5,
+        "n": 44,
+        "scopeMatches": 44
+      },
+      {
+        "group": 33,
+        "owner_count": 6,
+        "page": 5,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 37,
+        "owner_count": 6,
+        "page": 5,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 0,
+        "owner_count": 6,
+        "page": 6,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 8,
+        "owner_count": 6,
+        "page": 6,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 1,
+        "owner_count": 6,
+        "page": 6,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 23,
+        "owner_count": 6,
+        "page": 6,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 12,
+        "owner_count": 6,
+        "page": 6,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 32,
+        "owner_count": 6,
+        "page": 6,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 33,
+        "owner_count": 6,
+        "page": 6,
+        "n": 52,
+        "scopeMatches": 52
+      },
+      {
+        "group": 37,
+        "owner_count": 6,
+        "page": 6,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 0,
+        "owner_count": 6,
+        "page": 7,
+        "n": 28,
+        "scopeMatches": 28
+      },
+      {
+        "group": 1,
+        "owner_count": 6,
+        "page": 7,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 23,
+        "owner_count": 6,
+        "page": 7,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 8,
+        "owner_count": 6,
+        "page": 7,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 12,
+        "owner_count": 6,
+        "page": 7,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 37,
+        "owner_count": 6,
+        "page": 7,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 32,
+        "owner_count": 6,
+        "page": 7,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 1,
+        "owner_count": 6,
+        "page": 8,
+        "n": 21,
+        "scopeMatches": 21
+      },
+      {
+        "group": 23,
+        "owner_count": 6,
+        "page": 8,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 8,
+        "owner_count": 6,
+        "page": 8,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 12,
+        "owner_count": 6,
+        "page": 8,
+        "n": 77,
+        "scopeMatches": 77
+      },
+      {
+        "group": 37,
+        "owner_count": 6,
+        "page": 8,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 32,
+        "owner_count": 6,
+        "page": 8,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 8,
+        "owner_count": 6,
+        "page": 9,
+        "n": 10,
+        "scopeMatches": 10
+      },
+      {
+        "group": 23,
+        "owner_count": 6,
+        "page": 9,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 37,
+        "owner_count": 6,
+        "page": 9,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 32,
+        "owner_count": 6,
+        "page": 9,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 23,
+        "owner_count": 6,
+        "page": 10,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 37,
+        "owner_count": 6,
+        "page": 10,
+        "n": 100,
+        "scopeMatches": 100
+      },
+      {
+        "group": 32,
+        "owner_count": 6,
+        "page": 10,
+        "n": 100,
+        "scopeMatches": 100
+      }
+    ]
+  },
+  "profile_search_overlap": 4565,
+  "unique_repo_metadata_union": 19333,
+  "l0_candidates": 793,
+  "l0_not_in_wave6_l0": 563,
+  "metadata_pinned": 35,
+  "source_trees_read": 29,
+  "repos_with_files": 29,
+  "source_doc_files_read": 82,
+  "source_code_files_read": 27,
+  "source_and_doc_lines_read": 25679,
+  "ranked_records": 37,
+  "prior_exact_deep_pin_overlap": 0,
+  "prior_index_search_count": 11,
+  "taxonomy_title_entries": 625,
+  "taxonomy_github_repo_links": 102,
+  "taxonomy_targeted_title_entries": 20
+}
